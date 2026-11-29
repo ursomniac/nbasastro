@@ -54,7 +54,7 @@ The universe is about 13.8 billion years old, so the obvious answer is 13.8 bill
 wrong, and the ways it's wrong are the subject of this article. "How far can we see" turns out to be at
 least three different questions:
 
-- **How long has the light been travelling?** At most, 13.8 billion years.
+- **How long has the light been traveling?** At most, 13.8 billion years.
 - **How far away is its source *now*?** For the most distant light we receive, about 46 billion
   light-years.
 - **How far away can a galaxy be, and still have the light it sends *today* reach us someday?** About
@@ -73,16 +73,16 @@ in this series up to now, that has been close enough to true.
 
 It stops being true when the trip is long enough for the universe to change while the light is on its
 way. Space keeps stretching beneath the light during its whole journey, and the source keeps moving
-off with the expansion. So two numbers come apart: how long the light travelled (astronomers call it
+off with the expansion. So two numbers come apart: how long the light traveled (astronomers call it
 the **lookback time**), and how far away its source is today.
 
 {{< nbas-image src="fig-distance-vs-redshift.webp" fullwidth="true"
-caption="How long the light has travelled, and how far away its source is today, by redshift (Planck 2018 cosmology). Travel time levels off at 13.8 billion years; distance keeps climbing toward 46 billion light-years. The vertical line marks the event horizon, explained below."
+caption="How long the light has traveled, and how far away its source is today, by redshift (Planck 2018 cosmology). Travel time levels off at 13.8 billion years; distance keeps climbing toward 46 billion light-years. The vertical line marks the event horizon, explained below."
 alt="Graph against redshift on a log axis. A blue dashed curve, light travel time, levels at 13.8 billion years. A gold curve, distance today, climbs toward 46 billion light-years. A vertical line at redshift 1.85 marks the event horizon. Points mark a redshift-6 quasar at 27.5 billion light-years and 12.9 billion years, and the cosmic microwave background at 45.3 and 13.8." >}}
 
 At small redshifts the two curves lie on top of each other: that's the range where the simple division
 of the last article worked. Then they part company. The travel time levels off -- no light can have
-been travelling longer than the universe has existed -- while the distance keeps climbing.
+been traveling longer than the universe has existed -- while the distance keeps climbing.
 
 ### An ant on a rubber rope
 
@@ -105,22 +105,22 @@ caption="The ant on the rope, with real numbers: light from a quasar at redshift
 alt="Four horizontal bars, one above the other, each running from a blue dot labeled us to a gold star labeled quasar. At 0.9 billion years after the Big Bang the bar is 3.9 billion light-years long and the light is just setting out. At 4 billion years it is 10.5 long and the light, a white dot, is 5.9 from us. At 9 billion years it is 19.0 long and the light is 4.0 from us. Today it is 27.5 long and the light has arrived. Evenly spaced tick marks on each bar spread farther apart from row to row." >}}
 
 Take a quasar at redshift 6 -- a brilliant young galaxy core, the kind found by the hundred in deep
-surveys. Its light has been travelling for 12.9 billion years. It is now 27.5 billion light-years
-away. And when that light set out, the quasar was only about 4 billion light-years from the spot where
-our galaxy would one day be.[^z6]
+surveys. Its light has been traveling for 12.9 billion years. It is now 27.5 billion light-years
+away. The rope is now seven times as long as it was when that light set out, so back then the quasar was
+only a seventh as far from the spot where our galaxy would one day be: about 4 billion
+light-years.[^z6]
 <!-- COMPUTED: Planck18 comoving distance z=6: 27.48 Gly; lookback 12.86 Gyr; distance then 27.48/7 = 3.93 Gly.
 Snapshots (proper, Gly): t=0.93 quasar 3.93 light 3.93; t=4 10.51/5.88; t=9 19.01/4.05; today 27.48/0. -->
 
 Wait -- 12.9 billion years to cross a gap of 4 billion light-years? That's the ant. The rope kept
 stretching while the light crawled along it. For its first 3 billion years or so, the light actually
 lost ground: the rope between it and us was stretching faster than it could crawl, and the gap grew to
-almost 6 billion light-years. Only as the expansion rate dropped did it begin to close in. And a
-redshift of 6 says the rope is now seven times as long as when the light set out. Every wave of the
-quasar's light has been stretched by the same factor of seven, exactly as much as the universe itself
-has grown since the light left.
+almost 6 billion light-years. Only as the expansion rate dropped did it begin to close in. Every wave of the
+quasar's light has been stretched by that same factor of seven, exactly as much as the universe
+itself has grown since the light left.
 
 You can see that stretching in the quasar's spectrum. The hydrogen-alpha line, red light at 656.3 nm
-in the lab, arrives far into the infrared, at about 4.6 micrometres. Hydrogen's Lyman-alpha line, at
+in the lab, arrives far into the infrared, at about 4.6 micrometers. Hydrogen's Lyman-alpha line, at
 121.6 nm deep in the ultraviolet, arrives just past the red end of what our eyes can see, at about
 851 nm. And across the whole visible range, the quasar's spectrum is almost completely dark. That light
 started out bluer than Lyman-alpha, and on its way here it passed through hydrogen gas between the
@@ -144,10 +144,16 @@ Five billion years ago, around the time the Sun was forming, the universe on ave
 times as dense as today. Ten billion years ago, about twenty times.[^density]
 <!-- COMPUTED: lookback 5 Gyr -> z = 0.47, (1+z)^3 = 3.2; 10 Gyr -> z = 1.72, (1+z)^3 = 20. -->
 
-That's an average, and two cautions come with it. Our own Local Group never took part: it's held
-together by its own gravity, so it didn't expand, and the crowding happened *between* groups like ours.
-And "the same galaxies, closer together" isn't quite right either. Galaxies merge, so there were more,
-smaller ones then.
+That's an average, and two cautions come with it. First, it doesn't describe our own Local Group.
+The Milky Way and Andromeda did start out moving apart, but their gravity turned them around, and
+today they're closing in. The big change in crowding is *between* groups like ours.[^lgturn]
+And "the same galaxies, closer together" isn't quite right either. The galaxies themselves have
+changed: since then they've grown, by making new stars and by merging. At the time that quasar's light set
+out, our own galaxy was a town just breaking ground. Some of its oldest stars date from about then,
+but most of its stars came much later.[^mwbuild] And we can see that stage for ourselves. A galaxy with a long
+lookback time appears to us as it was early in its life, in many cases still under construction,
+which is why astronomers are so eager to study it. We never get to watch one galaxy grow up.
+Instead, we compare different galaxies, caught at different ages.
 
 A denser city is a busier one, and the record shows it. Around ten billion years ago, the universe as a
 whole was making stars faster than at any time before or since -- astronomers call that era "cosmic
@@ -167,7 +173,7 @@ spreading out and clumping up at the same time.
 
 Now push the redshift as far as it will go. The farthest light we can see at all is the **cosmic
 microwave background** (CMB), released when the universe was about 380,000 years old and first became
-transparent. Its light has travelled for almost the entire 13.8 billion years. It has the biggest
+transparent. Its light has traveled for almost the entire 13.8 billion years. It has the biggest
 redshift we can measure, about 1,090: the rope has stretched more than a thousand times since it left.
 It set out as the glow of gas at about 3,000 degrees -- close to the temperature of a cool star's
 surface -- and arrives as microwaves at 2.7 degrees above absolute zero. The gas that released it is
@@ -182,7 +188,7 @@ the **particle horizon**, and today it sits about 46 billion light-years away.[^
 
 The particle horizon is what people usually mean by the edge of the **observable universe**: a sphere
 about 46 billion light-years in radius, centered on us. It isn't 13.8 billion light-years, because
-13.8 billion years is how long the light has travelled, not how far away its source is now. (Double it
+13.8 billion years is how long the light has traveled, not how far away its source is now. (Double it
 and you get its diameter: a little over 90 billion light-years.)
 
 Two things are worth noticing about this edge. It isn't a wall in space -- there's no reason to think
@@ -440,6 +446,10 @@ the universe's life when it's still open. It's open tonight. Go outside and look
 [^gp]: Line wavelengths times 1 + *z* = 7 (our arithmetic). The dark stretch is called a Gunn–Peterson trough; it was first seen completely in a quasar at redshift 6.28 (R. H. Becker et al. 2001, *AJ* 122, 2850).
 
 [^density]: Our calculation, same cosmology: the average density scales as (1 + *z*)³; lookback 5 billion years is *z* = 0.47 (factor 3.2), 10 billion years is *z* = 1.72 (factor 20). The Sun's age, about 4.6 billion years, is the standard value.
+
+[^lgturn]: This is the picture behind the "timing argument": the two moved apart with the expansion until their gravity turned them around (F. D. Kahn & L. Woltjer 1959, *ApJ* 130, 705).
+
+[^mwbuild]: M. Xiang & H.-W. Rix 2022, *Nature* 603, 599: the Milky Way's old "thick disk" began forming about 13 billion years ago, 0.8 billion years after the Big Bang. P. G. van Dokkum et al. 2013, *ApJL* 771, L35: galaxies that end up with about the Milky Way's mass built about 90 percent of their stellar mass since redshift 2.5, roughly the past 11 billion years. That result compares many galaxies seen at different times; it isn't a record of our own.
 
 [^noon]: P. Madau & M. Dickinson 2014, *Annual Review of Astronomy and Astrophysics* 52 (arXiv:1403.0007): the cosmic star-formation rate peaked about 3.5 billion years after the Big Bang, at redshift about 1.9.
 

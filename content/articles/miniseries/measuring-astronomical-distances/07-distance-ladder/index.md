@@ -146,7 +146,7 @@ the **moving-cluster method**, and its natural subject is the Hyades, the V-shap
 around Aldebaran in Taurus (see the chart[^stellarium]). The Hyades is close enough to sprawl across several degrees of
 sky, which is exactly what makes the convergence visible.
 
-Lewis Boss published the convergent point of the Hyades in 1908, from the proper motions of 41
+Lewis Boss published the convergent point of the Hyades in 1908, from the proper motions of 39
 stars and the radial velocities of three. For the first time, a star cluster had a distance
 that didn't depend on knowing how bright any of its stars were.
 

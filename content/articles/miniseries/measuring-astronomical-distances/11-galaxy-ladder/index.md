@@ -35,7 +35,7 @@ learned to measure the universe beyond our own neighborhood, the Local Group.
 
 The last chapter, [The Local Group](/articles/2027/01/the-local-group-a-distance-that-changed-the-universe/), 
 ended at a fence. The rungs we built in [Building the Distance Ladder](/articles/2026/12/building-the-distance-ladder/) --
-parallaxes, Cepheids, RR Lyrae stars -- all depend on picking out individual stars in another galaxy.
+parallaxes, Cepheids, RR Lyrae stars -- all depend on picking out individual stars.
 From the ground, Cepheids can be found in galaxies out to roughly 7 million parsecs -- 7 Mpc, or about 23 million
 light-years (Mly). (For nearer galaxies we'll use kpc, thousands of parsecs.) The Hubble Space Telescope 
 stretches that to about 40 or 50 Mpc.[^reach] Past that, the problem isn't only faintness: a distant galaxy's 
@@ -134,7 +134,7 @@ giant branch, already familiar from globular clusters. Why the red giants should
 another decade to work out.[^baade1944]
 
 {{< nbas-image src="fig-trgb-track.webp" width="380" align="right"
-caption="One star's life, computed: a star of the Sun's mass, poor in heavy elements like an old halo star. As it climbs the red giant branch its helium core grows (dots), and its brightness grows with it. When the core reaches 0.48 solar masses, helium ignites and the star drops to the helium-burning branch (the drop is drawn simplified). Every such star stops at nearly the same core mass, and so at nearly the same peak brightness. Model: MIST stellar tracks (Choi et al. 2016; Dotter 2016)."
+caption="One star's life, computed: a star of the Sun's mass, poor in heavy elements like an old halo star. As it climbs the red giant branch its helium core grows (dots), and its brightness grows with it. When the core reaches 0.48 solar masses, helium ignites and the star drops to the helium-burning branch (the drop is drawn simplified). Every such star stops at nearly the same core mass, and so at nearly the same peak brightness. Model: MIST stellar tracks (Dotter 2016; Choi et al. 2016; Bauer et al. 2025; Dotter et al. 2026)."
 alt="Diagram of luminosity against surface temperature: a gold track runs from the main sequence near 1 solar luminosity up the red giant branch, with dots labeled core 0.2, 0.3 and 0.4, to a circled tip near 2,000 solar luminosities labeled helium ignites; a dashed arrow labeled helium flash drops to a blue dot labeled helium burning near 70 solar luminosities." >}}
 
 Here is the reasoning, worked out by Fred Hoyle and Martin Schwarzschild in 1955. A star
@@ -350,9 +350,10 @@ different way. If they agree, it isn't because they share a mistake. Here are th
 
 **Eclipsing binaries in the Large Magellanic Cloud.** When two stars orbit each other edge-on, they take
 turns blocking each other's light. How long each eclipse lasts, combined with how fast the stars move
-(from their spectra), gives each star's true size in kilometers. Separately, a star's color tells you
-how bright each patch of its surface is -- a direct consequence of how hot things glow -- and with its
-apparent brightness that gives its size as an angle on the sky. Kilometers divided by angle is the
+(from their spectra), gives each star's true size in kilometers. For their sizes on the sky, astronomers turn to color. For cool giant
+stars like these, color closely tracks *surface brightness*: how much light we get from each bit of sky
+the star's disk covers. Divide the star's total brightness, corrected for dust, by that amount, and you know
+how much sky its disk covers, and so its size as an angle. Kilometers divided by angle is the
 distance -- the "skinny triangle" formula, _distance = size ÷ &theta;_ (with &theta; in radians). 
 The one ingredient that isn't pure geometry, the link between color and surface brightness,
 was calibrated by measuring the actual angular sizes of 41 nearby red giants with interferometers.[^pietrzynski2019]
@@ -361,7 +362,10 @@ was calibrated by measuring the actual angular sizes of 41 nearby red giants wit
 caption="How a pair of eclipsing stars gives a distance. The eclipses and the stars' speeds give their true sizes in kilometers; their color and brightness give their sizes as angles on the sky. Schematic curves, not real data. The method behind the 1-percent distance to the Large Magellanic Cloud (Pietrzyński et al. 2019)."
 alt="Three panels. Left: a brightness curve over one orbit with two dips, one deep and one shallow. Middle: two velocity curves, gold and blue dashed, swinging in opposite directions and crossing zero at the eclipses. Right: text reading speed times time gives each star's true size in kilometers; color plus brightness gives its size as an angle on the sky; kilometers divided by angle equals distance." >}}
 
-The systems that work best are rare: pairs of aging giant stars on long, wide orbits. Astronomers in
+The systems that work best are rare: pairs of cool giant stars on long, wide orbits. Giants are bright
+enough to study in detail in the LMC, where pairs of cool dwarfs are too faint. Cool matters because the
+link between color and surface brightness is better calibrated for these stars than for hot ones. And in
+these well-separated pairs, we avoid many of the complications of stars crowded close together. Astronomers in
 the OGLE survey watched about 35 million stars in the LMC for 20 years to find only 20 good ones. The result,
 published in 2019, put the LMC at 49.6 kpc, good to about 1 percent -- the number quoted in
 [The Local Group](/articles/2027/01/the-local-group-a-distance-that-changed-the-universe/).
@@ -430,7 +434,7 @@ within a few percent.
 
 ## The Full Ladder
 
-Here is the whole ladder, from the bottom up. Each rung measures something that doesn't depend on
+Here is the whole ladder, from the bottom up. Above parallax, each rung measures something that doesn't depend on
 distance, and each one was calibrated where it overlaps the rung below.
 
 | Rung | What you measure | Why it works | Reach (roughly) | Calibrated on |
@@ -450,7 +454,7 @@ giants in its halo and its Cepheids put it at about 21 to 24 million. Every numb
 rests on the anchors at the bottom -- and the top rung, the Type Ia supernovae, reaches far enough to
 measure how fast the universe itself is expanding. Beyond a few hundred Mpc, a galaxy gets a direct
 distance only if a supernova happens to go off in it. For everything else, the supernovae
-calibrate a different ruler entirely: redshift. That's where the next chapter begins.
+calibrate a different ruler entirely: redshift. But first, it's time to put these rungs to use.
 
 <!-- FOOTNOTES (v15). Only verified bibliographic details are given; "via" = where we checked the claim. -->
 

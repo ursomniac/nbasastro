@@ -15,7 +15,7 @@ miniseries-sequence: 6
 
 {{< nbas-image src="banner.webp" fullwidth="true"
 caption="One patch of the winter sky, with distances. Left: Canis Major, Orion, Taurus and Canis Minor as they appear (north up, east left). Right: the same six objects sorted by distance. Aldebaran sits in front of the Hyades, not in them. Star positions: HYG database v4.1 (CC BY-SA 4.0)."
-alt="Star chart of the winter sky around Orion, with gold circles and distance labels: Sirius 2.6 parsecs, Procyon 3.5, Aldebaran 20, the Hyades 47 (a dashed circle around the cluster, with Aldebaran's smaller circle inside it), the Pleiades 136 and the Orion Nebula 389. To the right, the same six names on a logarithmic distance axis from 1 to 1,000 parsecs, from Sirius nearest to the Orion Nebula farthest." >}}
+alt="Star chart of the winter sky around Orion, with gold circles and distance labels: Sirius 2.6 parsecs, Procyon 3.5, Aldebaran 20.4, the Hyades 47.5 (a dashed circle around the cluster, with Aldebaran's smaller circle inside it), the Pleiades 136 and the Orion Nebula 388. To the right, the same six names on a logarithmic distance axis from 1 to 1,000 parsecs, from Sirius nearest to the Orion Nebula farthest." >}}
 
 At the end of the [article on parallax](/articles/2026/12/parallax/) we had a number: Proxima
 Centauri, the nearest star after the Sun, has a parallax of 768.07 milliarcseconds. Turn that
@@ -209,7 +209,7 @@ standard been 1 parsec instead, the formula would simply be *m* − *M* = 5 log�
 
 People noticed the oddity even then. At the IAU meeting in 1928, one astronomer pointed out how
 strange it was to use the parsec as the unit while defining absolute magnitude at *ten* parsecs.
-Eddington's reply: physics defines the liter as a cubic decimeter, and nobody minds.
+Eddington's reply: physics defines the liter as a cubic decimeter.
 
 {{< clear >}}
 ### Why it reaches so far
@@ -249,20 +249,20 @@ goes.
 | 3.5 pc | 11.4 ly | Procyon; and 61 Cygni, Bessel's first parallax star |
 | 7.7 pc | 25 ly | Vega |
 | **10 pc** | **32.6 ly** | **Kapteyn's distance -- where absolute magnitude is defined** |
-| 20 pc | 65 ly | Aldebaran, the red eye of Taurus |
-| 47 pc | 153 ly | The Hyades, the V-shaped cluster around Aldebaran |
-| 136 pc | 443 ly | The Pleiades |
-| 389 pc | 1,270 ly | The Orion Nebula |
-| 0.9 kpc | 3,000 ly | M35, the bright open cluster in Gemini |
+| 20.4 pc | 67 ly | Aldebaran, the red eye of Taurus |
+| 47.5 pc | 155 ly | The Hyades, the V-shaped cluster around Aldebaran |
+| 136 pc | 444 ly | The Pleiades |
+| 388 pc | 1,270 ly | The Orion Nebula |
+| 0.85 kpc | 2,800 ly | M35, the bright open cluster in Gemini |
 | 7.4 kpc | 24,000 ly | M13, the Great Globular Cluster in Hercules |
 | 8.2 kpc | 26,700 ly | The center of the Milky Way |
 | 50 kpc | 162,000 ly | The Large Magellanic Cloud |
-| 770 kpc | 2.5 million ly | The Andromeda Galaxy |
+| 761 kpc | 2.5 million ly | The Andromeda Galaxy |
 
-*Distances: Reylé et al. (2021, updated 2023) for the nearest stars; Hipparcos for Aldebaran and the
-Hyades; Gaia DR3 for the Pleiades; VLBA radio parallaxes (Kounkel et al. 2017) for the Orion Nebula;
-Wu et al. (2009) for M35; GRAVITY Collaboration (2019) for the Galactic center; Pietrzyński et al.
-(2019) for the LMC; the average of several methods for Andromeda.*
+*Distances: Reylé et al. (2021, updated 2023) for the nearest stars; Hipparcos for Aldebaran;
+Gaia DR2 for the Hyades; Gaia DR3 for the Pleiades; VLBA radio parallaxes (Kounkel et al. 2017) for the Orion Nebula;
+Gaia DR3 (Gaia Collaboration, Drimmel et al. 2023) for M35; Baumgardt & Vasiliev (2021) for M13; GRAVITY Collaboration (2019) for the Galactic center; Pietrzyński et al.
+(2019) for the LMC; Li et al. (2021) for Andromeda.*
 
 The last five rows are a preview. Past a few hundred parsecs, the numbers stop describing our
 neighbors and start describing the Galaxy and what lies beyond it, so the natural unit grows to
@@ -272,7 +272,7 @@ series is about.
 
 {{< nbas-image src="fig-scale-bar.svg" fullwidth="true"
 caption="A scale bar for the parsec, with light-years along the top. The shaded band marks where the Sun itself would sit among the faint backyard stars (10 parsecs) and where it would drop out of naked-eye view (about 17 parsecs)."
-alt="A horizontal logarithmic distance axis from 1 to about 500 parsecs, with light-years on a second axis above. Landmarks marked with dots: Proxima and Alpha Centauri at 1.3 parsecs, Sirius 2.6, Procyon and 61 Cygni 3.5, Vega 7.7, Aldebaran 20, the Hyades 47, the Pleiades 136, the Orion Nebula 389. A blue band from 10 to 17 parsecs is labeled: the Sun from here would be a faint backyard star, and invisible past about 17 parsecs." >}}
+alt="A horizontal logarithmic distance axis from 1 to about 500 parsecs, with light-years on a second axis above. Landmarks marked with dots: Proxima and Alpha Centauri at 1.3 parsecs, Sirius 2.6, Procyon and 61 Cygni 3.5, Vega 7.7, Aldebaran 20.4, the Hyades 47.5, the Pleiades 136, the Orion Nebula 388. A blue band from 10 to 17 parsecs is labeled: the Sun from here would be a faint backyard star, and invisible past about 17 parsecs." >}}
 
 Finally, the row in bold (at 10 pc) is the one worth stopping on, because there's another way it can be *felt*: the 
 Sun's absolute magnitude is about 4.8. So if you moved the Sun out to Kapteyn's 10 parsecs, it would shine at
@@ -288,10 +288,10 @@ farther.)
 |---------------|----------|-----------|
 | ξ Boötis A | 6.8 pc | 4.7 |
 | χ¹ Orionis | 8.7 pc | 4.4 |
-| κ¹ Ceti | 9.3 pc | 4.85 |
+| κ¹ Ceti | 9.3 pc | 4.8 |
 | *the Sun, moved to 10 pc* | *10 pc* | *4.8* |
-| δ Trianguli | 10.8 pc | 4.8 |
-| 18 Scorpii | 13.9 pc | 5.5 |
+| δ Trianguli | 10.8 pc | 4.9 |
+| 18 Scorpii | 14.1 pc | 5.5 |
 
 {{< /article-table >}}
 
@@ -303,8 +303,7 @@ Orion's "club." The last one, 18 Scorpii, is one of the closest known "solar twi
 properties, and it sits about midway between our 10-parsec reference point and where the Sun would
 fade from view.
 
-*Solar analog distances: Reylé et al. 2021/2023 (ξ Boo, χ¹ Ori, κ¹ Cet); Hipparcos via the HYG database
-(δ Tri, 18 Sco). All are G-type dwarfs like the Sun (G0–G7).*
+*Solar analog distances: CNS5 (Golovin et al. 2023). All are G-type dwarfs like the Sun (G0–G7).*
 
 
 
@@ -406,7 +405,7 @@ on its way.
 And now the parsec has a scale bar -- one you can find in a single patch of the December sky. By
 late evening, Sirius is up in the southeast: 2.6 parsecs. Procyon is above and to its left: 3.5 pc.
 Follow Orion's belt up to the right and you reach Aldebaran at 20 parsecs, sitting in front of the
-Hyades at 47 pc, which have nothing to do with it. Keep going and you reach the Pleiades at 136 pc.
+Hyades at 47.5 pc, which have nothing to do with it. Keep going and you reach the Pleiades at 136 pc.
 
 Back down in Orion's sword, the faint glow of the Orion Nebula is at about 390 pc. That's most of the
 table, in one winter view -- and the faintest stars you can see between them stand in for the

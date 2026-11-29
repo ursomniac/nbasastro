@@ -137,7 +137,7 @@ launch to its lunar flyby) got broken up by sleep and work. "Are we -- or they -
 You may have seen the claim that all the planets fit between the Earth and the Moon. The
 arrangement looks something like this:
 
-{{< nbas-image src="earth-moon/fig-planets-between-earth-moon-dark.png" fullwidth="true" 
+{{< nbas-image src="fig-planets-between-earth-moon-dark.png" fullwidth="true" 
 caption="Squeezing the planets between the Earth and Moon.  Pluto optional."
 alt="Earth, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, and the Moon drawn to scale and touching in a row, with Jupiter and Saturn visibly flattened; the Moon sits about 396,000 km from Earth's center" >}}
 
@@ -164,7 +164,7 @@ count against us too.
 | Equatorial | Without Pluto | 387,941 km | ❌ | ❌ | ✅ |
 | Equatorial | With Pluto    | 390,318 km | ❌ | ❌ | ✅ |
 
-{{< nbas-image src="earth-moon/fig-planets-fit-moon-distance-dark.svg" fullwidth="true" 
+{{< nbas-image src="fig-planets-fit-moon-distance-dark.svg" fullwidth="true" 
 caption="The finer details of what causes this thought experiment to succeed or fail."
 alt="A distance scale from 355,000 to 410,000 km showing the Moon's mean perigee, average distance, and mean apogee, and the distances at which the planets would fit using polar, mean, or equatorial diameters: about 372,900, 388,100, and 396,100 km" >}}
 

@@ -122,7 +122,7 @@ Here is the first layer of the onion, and it's Earth itself. Earth's orbit shows
 
 But Bradley's discovery did something else, too. It proved - directly - that the Earth moves.[^perryman] So, from 1729 on, nobody needed to detect parallax to prove Copernicus right. Now it was needed to comprehend how big the universe is.
 
-Half a century later, William Herschel tried a different approach: find two stars close together on the sky but very different in brightness. The faint one is presumably far behind the bright one (he assumed, incorrectly, that all stars have roughly the same intrinsic brightness), so the bright one should wobble back and forth against its partner over a year. He catalogued hundreds of such pairs in the 1780s. When he came back to them, decades later, many had moved — not back and forth with the seasons, but around each other. In 1803 he announced that many double stars are real pairs, orbiting each other — he coined the term "binary star." He'd found binary stars, but still no parallax.[^williams]
+Half a century later, William Herschel tried a different approach: find two stars close together on the sky but very different in brightness. The faint one is presumably far behind the bright one (he assumed, incorrectly, that all stars have roughly the same intrinsic brightness), so the bright one should wobble back and forth against its partner over a year. He catalogued hundreds of such pairs in the 1780s. When he came back to them, decades later, many had moved — not back and forth with the seasons, but around each other. In 1802–03 he announced that many double stars are real pairs, orbiting each other — he coined the term "binary star." He'd found binary stars, but still no parallax.[^williams]
 
 ### The Star Moves
 
@@ -262,9 +262,9 @@ But it hit a ceiling. The last great ground-based catalogue, published by Yale i
 
 The remaining layers were the air itself, and the reference stars. The way past both was to leave the Earth entirely.
 
-Hipparcos — the High Precision Parallax Collecting Satellite, a name chosen to echo Hipparchus, the Greek astronomer who made one of the first star catalogues — was launched by the European Space Agency on August 8, 1989. It nearly failed almost immediately. The rocket motor that was supposed to lift it into a circular, high orbit never fired, leaving it stranded in a stretched 10½-hour orbit that dipped through the Van Allen radiation belts twice a day. The mission team rebuilt the operations around the wrong orbit, and Hipparcos observed from November 1989 until radiation damage ended its work in 1993.[^hipp]
+Hipparcos — the High Precision Parallax Collecting Satellite, a name chosen to echo Hipparchus, the Greek astronomer who made one of the first star catalogues — was launched by the European Space Agency on August 8, 1989. It nearly failed almost immediately. The rocket motor that was supposed to lift it into a circular, high orbit never fired, leaving it stranded in a stretched orbit of over 10½ hours that dipped through the Van Allen radiation belts twice a day. The mission team rebuilt the operations around that stretched orbit, and Hipparcos observed from November 1989 until radiation damage ended its work in 1993.[^hipp]
 
-It still met its goals anyway. The Hipparcos Catalogue, published in 1997, gave parallaxes for 118,218 stars with typical errors of about one milliarcsecond — ten times better than the best from the ground, for fourteen times as many stars.
+It still met its goals anyway. The Hipparcos Catalogue, published in 1997, gave parallaxes for 118,218 stars with typical errors of about one milliarcsecond — ten times better than the best from the ground, for nearly fifteen times as many stars.
 
 One milliarcsecond: that's your friend standing on the Moon. By the same rule as before, it stretched the reach for a 10% distance from about 30 light-years to about 300.
 <!-- REPLY: yes — ~330 ly by the 10× rule (1 mas error → 10 mas parallax → 100 pc). -->

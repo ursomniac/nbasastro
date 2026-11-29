@@ -230,7 +230,7 @@ of kilometers away. Each measured Mars against nearby stars, and
 the difference gave Mars's parallax: about 25″, putting Mars about
 53 million km away. The map already said Mars was 0.381 AU away, so
 one AU came out at about 138 million km – a solar parallax of
-9.5″.[^britannica] That's about 7% short of the truth, and yet enormously larger than anything most
+9.5″.[^britannica] That's about 8% short of the truth, and yet enormously larger than anything most
 astronomers had imagined.
 
 That same year, John Flamsteed in England did it without a second
@@ -567,8 +567,6 @@ speed of light; radar needed the speed of light to get the AU.
 
 One distance, measured in real units, unlocks every other one in the Solar System. The next 
 step is to use the AU itself as the baseline – Earth on one side of its orbit, then the other – and reach for the stars.
-
----
 
 #### Footnotes
 

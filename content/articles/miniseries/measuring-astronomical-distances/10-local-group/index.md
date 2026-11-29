@@ -73,7 +73,8 @@ caption="NGC 6946/C 12 -- the Fireworks Galaxy. Bob Donahue, NBAS, eQuinox 2, 39
 **Faint novae.** The most promising candidate was the nova. In 1917, George Ritchey caught a "new star" flaring
 in the spiral NGC 6946 (the "[Fireworks Galaxy](/articles/2026/07/ngc-6946-the-fireworks-galaxy/)"),
 and a search of old photographic plates turned up more of them in other
-spirals -- eleven by the end of that year. The novae in the spirals were *faint*, far fainter
+spirals -- eleven by the end of that year.
+(In a twist, Ritchey's own star is now classed as a supernova.) The novae in the spirals were *faint*, far fainter
 than the novae seen in our own Galaxy. If they were the same kind of event, the spirals had to
 be very far away.
 
@@ -99,7 +100,7 @@ colleague and a friend.
 
 | Evidence | Pointed toward | What became of it |
 |---|---|---|
-| Faint novae in spirals (1917) | Spirals are far away | Correct: they were ordinary novae, seen at great distance |
+| Faint novae in spirals (1917) | Spirals are far away | Correct: the ordinary novae among them were seen at great distance |
 | S Andromedae (1885) | Andromeda is nearby | It was a *supernova* -- a different, far brighter kind of explosion |
 | Van Maanen's "rotating" spirals | Spirals are small and nearby | Measurement error; Hubble's remeasurement (1935) found no rotation |
 
@@ -254,7 +255,7 @@ their true size) -- get their own treatment later in the series. Here's how they
 | Eclipsing binary #1 | 772 ± 44 | 2.52 | Ribas et al. 2005 |
 | Eclipsing binary #2 | 724 ± 37 | 2.36 | Vilardell et al. 2010 |
 
-Five different methods, five different kinds of star, all within a few percent of each other.
+Five measurements, four different methods, all within about 5 percent of the Cepheid value.
 That's what a settled distance looks like.
 
 M 33, the Triangulum Galaxy, is a better story, because it wasn't settled -- not for a long time:
@@ -334,7 +335,7 @@ light is blueshifted: it is approaching at about 300 km/s. Surely that motion te
 about how far away it is?
 
 {{< nbas-image src="fig-velocity-distance.webp" width="500" align="right"
-caption="Inside the Local Group (left of the dashed line), velocity tells you nothing about distance: galaxies at the same distance from the group's center move toward and away from it at up to 300 km/s. Just outside, every member of the NGC 3109 group is receding. A few dwarfs just past the edge, such as SagDIG, are barely moving at all: the edge is fuzzy. Velocities are line-of-sight, corrected for the Sun's motion relative to the group (Karachentsev & Makarov 1996). Data: McConnachie (2012, updated 2021)."
+caption="Inside the Local Group (left of the dashed line), velocity tells you nothing about distance: galaxies at the same distance from the group's center move toward and away from it at up to 300 km/s. Farther out, every member of the NGC 3109 group is receding. A few dwarfs just past the edge, such as SagDIG, are barely moving at all: the edge is fuzzy. Velocities are line-of-sight, corrected for the Sun's motion relative to the group (Karachentsev & Makarov 1996). Data: McConnachie (2012, updated 2021)."
 alt="Scatter plot of velocity against distance from the middle of the Local Group: dozens of galaxies within 1 Mpc spread both above and below zero velocity, while six galaxies of the NGC 3109 group near 1.6–1.8 Mpc all have positive velocities of about 70 to 140 km/s." >}}
 
 It doesn't, and the reason is worth noting. Most of that 300 km/s isn't _Andromeda's_ motion at
@@ -362,9 +363,9 @@ the same galaxy. Plot them together and the edge shows up: inside it, galaxies s
 and away from the center; outside it, they recede.
 
 {{< nbas-image src="fig-local-group-map.webp" fullwidth="true"
-caption="The Local Group from measured distances, drawn on the plane that contains the Milky Way, Andromeda and M 33. Two big galaxies, each with its own swarm of dwarfs, and a few loners in between. Dots mark positions only, not sizes; the faintest dwarfs are dimmed. The dashed circle marks the edge of the group -- about 1 million parsecs, where galaxies stop falling inward -- centered halfway between the two giants (an approximation). The NGC 3109 group (blue) lies just beyond it; one of its members sits right on the circle. Because the map flattens a 3D arrangement, SagDIG, really just outside the edge, lands inside it. The dots at the top belong to the Sculptor group, about 2 million parsecs away. Data: McConnachie (2012, updated 2021); Andromeda at 761 kpc (Li et al. 2021)."
+caption="The Local Group from measured distances, drawn on the plane that contains the Milky Way, Andromeda and M 33. Two big galaxies, each with its own swarm of dwarfs, and a few loners in between. Dots mark positions only, not sizes; the faintest dwarfs are dimmed. The dashed circle marks the edge of the group -- about 1 million parsecs, where galaxies stop falling inward -- centered halfway between the two giants (an approximation). The NGC 3109 group (blue) lies beyond it. Because the map flattens a 3D arrangement, some galaxies look closer than they are. SagDIG, really just outside the edge, lands inside it. Leo P, a member of the NGC 3109 group, seems to sit on the circle but is about 1.8 million parsecs from the center. The dots at the top belong to the Sculptor group, about 2 million parsecs away; they lie far off the map's plane, so they plot much closer. Data: McConnachie (2012, updated 2021); Andromeda at 761 kpc (Li et al. 2021)."
 alt="Map of the Local Group: the Milky Way and Andromeda as two gold dots about 0.77 Mpc apart, each surrounded by small dots for dwarf galaxies, M 33 near Andromeda, a dashed circle about 1 Mpc in radius around both, a few blue dots for the NGC 3109 group to the left, SagDIG labeled inside the circle below center, and a few dots at the top labeled Sculptor group." >}}
-The best example sits right at the line. A little clump of small galaxies around NGC 3109 (located in Hydra), 
+A good example lies beyond the line. A little clump of small galaxies around NGC 3109 (located in Hydra), 
 about 1.3 to 1.6 million parsecs from us, was long counted as part of the Local Group -- and you'll
 still find them listed that way. But once their distances and velocities were measured better, all
 of them turned out to be moving away from the group. They're our nearest neighbors *outside* the
@@ -446,8 +447,8 @@ are closing, and how long they've had. Only one total mass fits all three.
 caption="Measuring the Local Group's mass with a distance. If the Milky Way and Andromeda started together and are now approaching at 110 km/s, their separation must have followed a curve like one of these -- and only one total mass fits each distance. Today's distance requires about 4.6 trillion solar masses; Hubble's 1929 distance would have required only 0.8 trillion. A simplified head-on model (published values, including sideways motion, are about 5 trillion); curves stop at today and are not a forecast."
 alt="Graph of Milky Way–Andromeda separation against time since the Big Bang: two arching curves rise and then fall toward today, a gold solid curve peaking near 1 Mpc labeled 4.6 trillion solar masses and a blue dashed curve peaking near 0.55 Mpc labeled 0.8 trillion solar masses." >}}
 
-The answer was startling. Kahn and Woltjer found that the pair had to contain at least ten
-times more mass than anyone could see -- one of the earliest hints of what we now call dark
+The answer was startling. Kahn and Woltjer concluded that the Local Group had to hold at least three times
+as much unseen matter as the two giants and their companions combined -- one of the earliest hints of what we now call dark
 matter. Modern versions of the calculation, which include Andromeda's small sideways motion,
 give about 5 trillion solar masses for the Milky Way and Andromeda together. Since the two giants
 dominate the group, that is close to the mass of the whole Local Group. (Timing estimates tend to
@@ -543,7 +544,7 @@ fruit bowl and the spice rack.
 | Large Magellanic Cloud | 3 cm | a walnut | 16 cm |
 | Small Magellanic Cloud | 2 cm | a grape | 20 cm |
 | M 32 and M 110 | 1–4 mm | grains of sand to a peppercorn | 2–3 cm from the grapefruit's center, as seen from the orange |
-| Smaller dwarfs | 2–10 mm | peppercorns to a pea | 0.8 to 2.5 m |
+| Smaller dwarfs | 2–15 mm | peppercorns to a marble | 0.8 to 3 m |
 
 *Galaxy sizes: standard optical diameters (the "D25" size) for the large galaxies; the Milky
 Way's is approximate, since we can't measure it from outside. Dwarf sizes are the diameters that
@@ -552,7 +553,7 @@ above.*
 
 Hold the Milky Way orange in one hand. The walnut and the grape -- the Magellanic Clouds -- sit a hand's
 width away. Across the room, about 2.5 meters off, is our Andromeda grapefruit, with a couple of
-peppercorns sitting right against its skin (as seen from the orange, they overlap it). The lime representing M 33 is a few steps beyond. 
+peppercorns sitting right against its skin (as seen from the orange, they overlap it). The lime representing M 33 is about a step beyond. 
 All of the major members fit in an ordinary room: the edge of the Local Group, where 
 galaxies stop falling inward, is about 3 meters from its center. The nearest galaxies *outside* it, 
 the NGC 3109 group, are just over in the next room.

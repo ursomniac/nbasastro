@@ -478,7 +478,7 @@ the next article.
 [^galileo]: Galileo, *Two New Sciences* (1638), First Day, [trans. H. Crew and A. de Salvio](https://galileoandeinstein.phys.virginia.edu/tns_draft/tns_001to061.html).
 [^romer]: O. Rømer, "Démonstration touchant le mouvement de la lumière," *Journal des Sçavans*, 7 December 1676.
 [^cassini]: L. Bobis and J. Lequeux, ["Cassini, Rømer and the Velocity of Light,"](https://articles.adsabs.harvard.edu/pdf/2008JAHH...11...97B) *Journal of Astronomical History and Heritage* 11 (2008), 97–105.
-[^bradley]: J. Bradley, "Account of a new discovered Motion of the Fix'd Stars," *Philosophical Transactions* 35 (1729), 637–660.
+[^bradley]: J. Bradley, "A Letter from the Reverend Mr. James Bradley … to Dr. Edmond Halley … Giving an Account of a New Discovered Motion of the Fix'd Stars," *Philosophical Transactions* 35 (1729, N.S.), 637–661, [doi:10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064).
 [^fizeau]: H. Fizeau, "Sur une expérience relative à la vitesse de propagation de la lumière," *Comptes rendus* 29 (1849), 90–92.
 [^weber]: A. K. T. Assis, ["On the First Electromagnetic Measurement of the Velocity of Light by Wilhelm Weber and Rudolf Kohlrausch"](https://www.ifi.unicamp.br/~assis/Weber-Kohlrausch(2003).pdf) (2003).
 [^c]: P. Gibbs, ["Why is *c* the symbol for the speed of light?"](https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/c.html) (2004).

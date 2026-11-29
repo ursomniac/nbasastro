@@ -31,11 +31,10 @@ The KaTeX stylesheet must match the KaTeX version inside Hugo. Set it once in hu
   {{- with .Err -}}
     {{- errorf "nbas-equation: KaTeX could not render the equation at %s: %s" $.Position . -}}
   {{- else -}}
-    {{- if not ($.Page.Store.Get "nbasKatexCSS") -}}
-      {{- $.Page.Store.Set "nbasKatexCSS" true -}}
-      {{- $v := site.Params.katexVersion | default "0.19.1" -}}
+    {{- /* The stylesheet link goes with EVERY equation. A once-per-page Page.Store guard left it out of the
+           built Ch 13 page (2026-11-29), so both the HTML and the MathML copies showed. */ -}}
+    {{- $v := site.Params.katexVersion | default "0.19.1" -}}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@{{ $v }}/dist/katex.min.css" crossorigin="anonymous">
-    {{- end -}}
 <div class="nbas-equation">{{ .Value }}
 {{- with $.Get "caption" }}<div class="eq-caption">{{ . | $.Page.RenderString }}</div>{{ end -}}
 </div>

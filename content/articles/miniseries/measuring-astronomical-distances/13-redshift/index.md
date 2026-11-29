@@ -110,18 +110,18 @@ measuring it disagree, and what that does to the age of the universe.
 Spread a galaxy's light into a spectrum and you see the fingerprints of its atoms: dark lines at
 wavelengths fixed by physics. Calcium, hydrogen, magnesium and sodium make the same lines in a galaxy
 as in a laboratory. But in a galaxy moving away from us, every line is shifted toward longer, redder
-wavelengths -- and all by the same *fraction*, so the red lines move farther in nanometres than the blue
+wavelengths -- and all by the same *fraction*, so the red lines move farther in nanometers than the blue
 ones. A galaxy moving toward us shows a blueshift instead.
 
 {{< nbas-image src="fig-spectrum-shift.webp" fullwidth="true"
-caption="What a redshift looks like. Top: absorption lines at their laboratory wavelengths. Bottom: the same lines in a galaxy receding at about 6,900 km/s, like a galaxy in the Coma Cluster. Every line moves by the same fraction, 2.3 percent, so the shift in nanometres grows toward the red: about 9 nm for calcium, about 15 nm for hydrogen-alpha. Schematic; a real galaxy spectrum has many more lines."
-alt="Two horizontal rainbow strips from violet at 380 nanometres to red at 700. The top strip, labeled laboratory, has dark lines marked Ca II H and K near 395, H-beta near 486, Mg near 517, Na near 589 and H-alpha near 656. The lower strip, labeled galaxy, has the same pattern of lines, each shifted to the right; gold arrows connect each line to its shifted position, and the H-alpha arrow is labeled delta lambda about 15 nanometres." >}}
+caption="What a redshift looks like. Top: absorption lines at their laboratory wavelengths. Bottom: the same lines in a galaxy receding at about 6,900 km/s, like a galaxy in the Coma Cluster. Every line moves by the same fraction, 2.3 percent, so the shift in nanometers grows toward the red: about 9 nm for calcium, about 15 nm for hydrogen-alpha. Schematic; a real galaxy spectrum has many more lines."
+alt="Two horizontal rainbow strips from violet at 380 nanometers to red at 700. The top strip, labeled laboratory, has dark lines marked Ca II H and K near 395, H-beta near 486, Mg near 517, Na near 589 and H-alpha near 656. The lower strip, labeled galaxy, has the same pattern of lines, each shifted to the right; gold arrows connect each line to its shifted position, and the H-alpha arrow is labeled delta lambda about 15 nanometers." >}}
 
 Let's make that our sample galaxy. Its hydrogen-alpha line, at 656.3 nm in the lab, shows up at about
 671.4 nm. That's Δλ ≈ 15.1 nm, so *z* ≈ 15.1 ÷ 656.3 ≈ 0.023, and its velocity is
 about 0.023 × 300,000 ≈ 6,900 km/s. A ruler-measured shift on a spectrum has become a speed.
 <!-- COMPUTED: 656.28 x 1.023 = 671.37; 15.09/656.28 = 0.0230; x 299,792 = 6,895 km/s. Coma's main
-cluster: heliocentric 6,863 km/s (Colless & Dunn 1996), so 6,900 is a fair member. -->
+cluster: heliocentric 6,853 km/s (Colless & Dunn 1996), so 6,900 is a fair member. -->
 
 But that 6,900 km/s isn't one motion. It's several, added together, and only one of them tells us the
 distance.
@@ -146,7 +146,7 @@ Here is everything we have to account for, and what we can do about each:
 | Motion | Typical size | Same in every direction? | What we do |
 |---|---|---|---|
 | Our own motion | 370 km/s (the Sun) | No: one arrow, measured precisely | Remove it exactly |
-| The galaxy's regional flow (the gust) | A few hundred km/s | No: differs region by region | Model it with flow maps; what the maps miss remains in as error |
+| The galaxy's regional flow (the gust) | A few hundred km/s | No: differs region by region | Model it with flow maps; what the maps miss remains as error |
 | The galaxy's darting within its group | A few hundred km/s; about 1,000 in a rich cluster | Yes: random | Can't remove it for one galaxy; average many, or go far |
 
 The first two are *arrows*: each adds to a galaxy's redshift or subtracts from it, depending on where the
@@ -174,9 +174,9 @@ That makes our own motion the easy one. Its direction and size are known, so for
 part of our motion that points toward it and remove it. Catalogs call the raw value "heliocentric" (as
 seen from the Sun) and the corrected one "in the CMB frame." Coma lies about 44 degrees from the
 direction we're heading, so we are partly moving toward it, and that hides some of its recession. Put
-it back -- about 220 km/s, in Coma's direction -- and our sample galaxy's 6,900 km/s becomes about
+it back -- about 230 km/s, in Coma's direction -- and our sample galaxy's 6,900 km/s becomes about
 7,100.[^comav]
-<!-- 222 = published CMB-frame minus heliocentric (7,085 - 6,863). Our own check: Sun's vector (264.0°, 48.3°)
+<!-- 232 = published CMB-frame minus heliocentric (7,085 - 6,853). Our own check: Sun's vector (264.0°, 48.3°)
 vs Coma (~58°, ~88°) = 43.6° apart; 369.8 cos 43.6° = 268 km/s. Difference not traced; footnote says so. -->
 
 ### The gust: regional flows
@@ -392,7 +392,7 @@ of about 0.6 degrees, to three parts in ten thousand.[^acoustic] A known size an
 distance -- the same step we used to work out the [Virgo Cluster's
 width](/articles/2027/02/beyond-the-local-group-the-universe-in-megaparsecs/), run the other way.
 
-But that's the distance out to light that has been travelling for nearly all of cosmic history. And the
+But that's the distance out to light that has been traveling for nearly all of cosmic history. And the
 expansion rate itself changes with time. The "constant" in Hubble constant means the same everywhere at
 one moment, not the same forever; H<sub>0</sub> is its value *today*. To get from the CMB's distance to
 today's rate, you need the rate at every moment in between, added up along the light's whole journey. That history comes
@@ -413,8 +413,7 @@ Here they are side by side:
 | Gravitational waves (2026) | No ladder, no model | 71 | +9 / −7 (about 11%) |
 | Planck (2018) | Early universe + standard model | 67.4 | ± 0.5 (0.7%) |
 
-In the 1980s, 10 percent error bars made a 10 percent disagreement in H<sub>0</sub> estimates an argument. 
-Now the error bars are around 1 percent, and the Cepheid ladder's and the early universe's no longer overlap.
+Today the error bars are around 1 percent, and the Cepheid ladder's and the early universe's don't overlap.
 The "gap" between the Cepheid ladder and the early universe is about 8 percent -- about five times the combined uncertainty. 
 That's the **Hubble tension**. The red-giant ladder, with wider error bars, sits within about one and a half of 
 its own uncertainties of *both* camps, which is why it's the subject of so much argument.[^sigma] 
@@ -483,7 +482,7 @@ the ladder was broken.
 
 Today the clock carries the tension with it. Using the ladder's 73, the Hubble time is about 13.4 billion
 years; at the early universe's 67.4, about 14.5. Neither is the age of the universe, because the
-expansion hasn't run at today's rate the whole time: it slowed for its first 9 billion years or so, and
+expansion hasn't run at today's rate the whole time: it slowed for its first 7.6 billion years or so, and
 has sped up since. To turn a Hubble time into an age you need that whole history, and the history comes
 from the standard model. Run the model, and the age comes out at 13.8 billion years -- the most familiar
 number in cosmology, and a product of the very model the tension calls into question. (A curiosity: at
@@ -521,7 +520,7 @@ from places that the expansion has moved on since. How far can we see?
 
 [^dipole]: Planck Collaboration 2020, *A&A* 641, A1 and A3: dipole amplitude 3362.08 ± 0.99 μK toward galactic (l, b) = (264.021°, 48.253°), the Sun moving at 369.82 ± 0.11 km/s. Local Group: 627 ± 22 km/s toward (276°, 30°) (A. Kogut et al. 1993, as given in the Particle Data Group's CMB review). The map is our drawing of that measured pattern, not a Planck image. Norma cluster at (325.3°, −7.2°): P. A. Woudt et al.; Shapley at (312°, 31°): T. Mutabazi et al. 2014, arXiv:1401.7478.
 
-[^comav]: Main Coma cluster, heliocentric 6,863 km/s with a velocity dispersion of 1,082 km/s (M. Colless & A. M. Dunn 1996); in the CMB frame, 7,085 ± 95 km/s (Smith et al. 2004); both as quoted in arXiv:1601.03047. The correction used here, about 220 km/s, is the difference between those two published values. Our own check, projecting the Sun's 370 km/s onto Coma's direction (about 44° away), gives about 270 km/s; we have not traced the difference.
+[^comav]: Main Coma cluster, heliocentric 6,853 km/s with a velocity dispersion of 1,082 km/s (M. Colless & A. M. Dunn 1996, *ApJ* 458, 435, doi:10.1086/176827); in the CMB frame, 7,085 ± 95 km/s (Smith et al. 2004, as quoted in arXiv:1601.03047). The correction used here, about 230 km/s, is the difference between those two published values. Our own check, projecting the Sun's 370 km/s onto Coma's direction (about 44° away), gives about 270 km/s; we have not traced the difference.
 
 [^virgoinfall]: The range of published values; direction from D. A. Dale et al. 1999, arXiv:astro-ph/9808158.
 
@@ -529,7 +528,7 @@ from places that the expansion has moved on since. How far can we see?
 
 [^samurai]: D. Burstein, R. L. Davies, A. Dressler, S. M. Faber, D. Lynden-Bell, R. J. Terlevich & G. Wegner: A. Dressler et al. 1987, *ApJ* 313, L37; D. Lynden-Bell et al. 1988, *ApJ* 326, 19.
 
-[^shapley]: Distance about 200 Mpc (redshift 0.046), as in [Beyond the Local Group](/articles/2027/02/beyond-the-local-group-the-universe-in-megaparsecs/); position from Mutabazi et al. 2014.
+[^shapley]: Redshift velocity 14,400 km/s (*z* ≈ 0.048) and position (312°, 31°): T. Mutabazi et al. 2014, *MNRAS* 439, 3666. The distance, about 200 Mpc, is our arithmetic at 70 km/s per Mpc.
 
 [^laniakea]: R. B. Tully et al. 2014, *Nature* 513, 71.
 

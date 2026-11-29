@@ -92,8 +92,8 @@ than the one before.
 {{< clear >}}
 
 {{< nbas-image src="fig-scale-strip.webp" fullwidth="true"
-caption="From Andromeda to the Hercules Cluster on a logarithmic scale, each stop labeled with the method that measured its distance. The farther the stop, the rougher the ruler."
-alt="A horizontal strip on a logarithmic distance scale from 0.5 to 300 megaparsecs. Gold dots mark Andromeda at 0.76 Mpc and the M 81 group at 3.6 Mpc (Cepheids and red giants), the Virgo Cluster at 16.5 Mpc (surface brightness fluctuations), the Coma Cluster at about 100 Mpc (Type Ia supernovae) and the Hercules Cluster at about 156 Mpc (Tully-Fisher, 39 spirals)." >}}
+caption="From Andromeda to the Hercules Cluster on a logarithmic scale, each stop labeled with the method that measured its distance. The ladder's rungs get rougher with distance; the last stop is placed by redshift."
+alt="A horizontal strip on a logarithmic distance scale from 0.5 to 300 megaparsecs. Gold dots mark Andromeda at 0.76 Mpc and the M 81 group at 3.6 Mpc (Cepheids and red giants), the Virgo Cluster at 16.5 Mpc (surface brightness fluctuations), the Coma Cluster at about 100 Mpc (Type Ia supernovae) and the Hercules Cluster at about 156 Mpc (redshift)." >}}
 
 ---
 
@@ -179,7 +179,7 @@ M 94 and M 64 in spring, IC 342 and NGC 253 in autumn.[^council]
 | M 64 | spiral | Coma Berenices | 5.0 Mpc (16.3 Mly) | 69° |
 | NGC 253 | spiral | Sculptor | 3.5 Mpc (11.3 Mly) | 22° |
 | M 83 | spiral | Hydra | 4.9 Mpc (16.1 Mly) | 18° |
-| Centaurus A | elliptical | Centaurus | 3.6 Mpc (11.6 Mly) | 4° |
+| Centaurus A | elliptical | Centaurus | 3.5 Mpc (11.6 Mly) | 4° |
 | NGC 4945 | spiral | Centaurus | 3.3 Mpc (10.9 Mly) | never rises |
 | Circinus | spiral | Circinus | 4.3 Mpc (13.9 Mly) | never rises |
 <!-- Distances: McCall 2014, MNRAS 440, 405, Table 1 distance moduli, converted (computed).
@@ -231,7 +231,7 @@ three-dimensional object.
 ### How big is "big"?
 
 Here's a puzzle. The Local Group is about 2 Mpc across and has around 100 known members. Virgo is
-about 2.9 Mpc across and has around 1,300. Per unit volume, Virgo comes out only about three times as
+about 2.9 Mpc across and has around 1,300. Per unit volume, Virgo comes out only about four times as
 crowded as our group. For a "big cluster," that sounds meager.
 
 The catch is in the counting. Most of the Local Group's members are faint dwarfs we know about only
@@ -250,8 +250,7 @@ changes. The Local Group has two, the Milky Way and Andromeda. Within 6 degrees 
 Mpc), Virgo has more than fifty.
 
 Mass tells the same story. The Local Group weighs a few trillion Suns. Virgo, measured by how fast
-galaxies around it are falling in, holds about 1.2 × 10^15 -- around four hundred times as much, in
-a region only about one and a half times as wide. Virgo isn't meager; it's untidy: irregular, made
+galaxies around it are falling in, holds about 1.2 × 10^15 -- around four hundred times as much. Virgo isn't meager; it's untidy: irregular, made
 of at least three clumps, and still pulling in groups from its surroundings. By mass, it's in the
 same league as Coma.[^virgomass] (What that crowding does to the galaxies themselves comes up in
 [Crowded and empty](#crowded-and-empty).)
@@ -318,7 +317,7 @@ magnitude 13.4.
 
 Abell's other number was a count of everything else. To call a cluster "rich," he took the magnitude
 of its third-brightest galaxy and counted every member up to two magnitudes fainter; only clusters
-with at least fifty made his catalog.[^abell] The bright few tell you how far away a cluster is; the crowd
+with at least fifty made his main statistical sample.[^abell] The bright few tell you how far away a cluster is; the crowd
 behind them tells you how big it is.
 
 {{< nbas-image src="hercules-s50-32m-annotated.webp" fullwidth="true"
@@ -326,8 +325,8 @@ caption="The Hercules Cluster, Seestar S50, 32 min. Green: NGC and IC galaxies. 
 alt="A star field densely labeled with galaxy names: a few dozen NGC and IC galaxies in green, clustered toward the center, and well over a hundred fainter PGC galaxies in blue spread across the whole frame." >}}
 
 The **Hercules Cluster**, half again as far as Coma at about 156 Mpc (510 Mly), shows the crowd at a
-glance. The galaxies labeled in green were bright enough to make the NGC and IC catalogs in the
-nineteenth century: 28 of them. The ones in blue are PGC galaxies, catalogued only in the age of sky
+glance. The galaxies labeled in green were bright enough to make the NGC and IC catalogs a
+century or more ago: 28 of them. The ones in blue are PGC galaxies, catalogued only in the age of sky
 surveys: about 180. Many belong to the cluster itself -- a deep spectroscopic survey has
 confirmed 360 members -- while others lie in front of it or far behind.[^hercules]
 <!-- COUNT (Claude, read off the 1920 px image): 179 PGC labels, 28 NGC/IC labels; automated checks
@@ -547,10 +546,10 @@ out are Coma and the Great Wall, and beyond the void, Hercules.
 
 Look at what measured each stop. M 81: Cepheids and red giants. Virgo: surface brightness
 fluctuations, calibrated on both. Coma: a handful of Type Ia supernovae, and an argument about the
-last few percent. Hercules: dozens of spirals averaged together. Each step outward trades precision
+last few percent. Hercules: redshift, backed by an average of 39 spirals. Each step outward trades precision
 for reach.
 
-But look at the maps themselves. Every galaxy on them was placed by redshift alone, because redshift
+But look at the maps themselves. Every galaxy on the two widest maps was placed by redshift alone, because redshift
 is the one measurement you can make for any galaxy you can get a spectrum of. Turning a redshift
 into a distance means knowing exactly how fast the universe is expanding -- and the only way to know
 that is to calibrate it against the ladder we just finished climbing. That's where the next article
@@ -595,7 +594,7 @@ begins.
 
 [^maffei]: Discovery: P. Maffei 1968, *PASP* 80, 618. Distance, extinction and unobscured size: R. L. Fingerhut et al. 2003 (2.9 Mpc); T. J. Davidge & S. van den Bergh 2001 (4.4 Mpc).
 
-[^zcat]: The galaxy maps in this article use the CfA Redshift Catalog (ZCAT), J. P. Huchra et al., version of June 1995 (CDS VII/193), obtained through NASA's High Energy Astrophysics Science Archive Research Center (HEASARC); see also J. Huchra, M. Geller, C. Clemens, S. Tokarz & A. Michel 1992, *Bull. Inf. CDS* 41, 31. Distances are redshift divided by 70 km/s per Mpc.
+[^zcat]: The two widest galaxy maps in this article use the CfA Redshift Catalog (ZCAT), J. P. Huchra et al., version of June 1995 (CDS VII/193), obtained through NASA's High Energy Astrophysics Science Archive Research Center (HEASARC); see also J. Huchra, M. Geller, C. Clemens, S. Tokarz & A. Michel 1992, *Bull. Inf. CDS* 41, 31. Distances are redshift divided by 70 km/s per Mpc.
 
 [^greatwall]: M. J. Geller & J. P. Huchra 1989, *Science* 246, 897: "a minimum extent of 60 h⁻¹ Mpc × 170 h⁻¹ Mpc." Converted with h = 0.7 (our arithmetic).
 
