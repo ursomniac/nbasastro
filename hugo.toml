@@ -5,7 +5,7 @@ title = "Northern Berkshire Astronomical Society"
 [params]
   tagline = "Whatever your experience, you belong under our skies."
   logo = "images/nbas-grey.png"
-  site_version = "v1.2.10"
+  site_version = "v1.2.11"
 
   # Astro Hub object pages (e.g. /dso_messier/1/) are indexed by search engines
   # only when at least this many articles are tagged with the object.
