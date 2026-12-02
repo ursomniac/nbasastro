@@ -18,19 +18,19 @@
 
     <!-- 1. REQUIRED GLOBAL METADATA -->
     <div class="card">
-        <label style="color: var(--gold-link);">{{ site.Data.builder_docs.title.label }}</label>
+        <label style="color: var(--gold-link);">{{ hugo.Data.builder_docs.title.label }}</label>
         <input type="text" id="r-title" placeholder="e.g. December 2025 Newsletter">
         
-        <label style="margin-top:20px;">{{ site.Data.builder_docs.date.label }}</label>
-        <p class="instr">{{ site.Data.builder_docs.date.hint }}</p>
+        <label style="margin-top:20px;">{{ hugo.Data.builder_docs.date.label }}</label>
+        <p class="instr">{{ hugo.Data.builder_docs.date.hint }}</p>
         <input type="text" id="r-date" value="{{ now.Format "2006-01-02" }}">
         
-        <label style="margin-top:20px;">{{ site.Data.builder_docs.authors.label }}</label>
-        <p class="instr">{{ site.Data.builder_docs.authors.hint }}</p>
-        <input type="text" id="r-authors" placeholder="{{ site.Data.builder_docs.authors.placeholder }}">
+        <label style="margin-top:20px;">{{ hugo.Data.builder_docs.authors.label }}</label>
+        <p class="instr">{{ hugo.Data.builder_docs.authors.hint }}</p>
+        <input type="text" id="r-authors" placeholder="{{ hugo.Data.builder_docs.authors.placeholder }}">
 
-        <label style="margin-top:20px;">{{ site.Data.builder_docs.byline.label }}</label>
-        <p class="instr">{{ site.Data.builder_docs.byline.hint }}</p>
+        <label style="margin-top:20px;">{{ hugo.Data.builder_docs.byline.label }}</label>
+        <p class="instr">{{ hugo.Data.builder_docs.byline.hint }}</p>
         <input type="text" id="r-byline">
     </div>
 
@@ -51,9 +51,9 @@
 
 <!-- 3. SOLAR SYSTEM -->
 <details class="card">
-    <summary>{{ site.Data.builder_docs.solar_system.label }}</summary>
+    <summary>{{ hugo.Data.builder_docs.solar_system.label }}</summary>
     <div class="card-content">
-        <p class="instr">{{ site.Data.builder_docs.solar_system.hint }}</p>
+        <p class="instr">{{ hugo.Data.builder_docs.solar_system.hint }}</p>
         {{ range (slice "Planets" "Meteors" "Comets" "Asteroids") }}
         <div class="input-row-wrapper" style="margin-bottom: 15px;">
             <label>{{ . }}</label>
@@ -65,9 +65,9 @@
 
 <!-- 4. DSO CATALOGS -->
 <details class="card">
-    <summary>{{ site.Data.builder_docs.catalogs.label }}</summary>
+    <summary>{{ hugo.Data.builder_docs.catalogs.label }}</summary>
     <div class="card-content">
-        <p class="instr">{{ site.Data.builder_docs.catalogs.hint }}</p>
+        <p class="instr">{{ hugo.Data.builder_docs.catalogs.hint }}</p>
         {{ range (slice "Messier" "Caldwell" "NGC" "Other") }}
         <div class="input-row-wrapper" style="margin-bottom: 15px;">
             <label>{{ . | upper }}</label>
@@ -79,9 +79,9 @@
 
 <!-- 5. STAR DATA -->
 <details class="card">
-    <summary>{{ site.Data.builder_docs.stars.label }}</summary>
+    <summary>{{ hugo.Data.builder_docs.stars.label }}</summary>
     <div class="card-content">
-        <p class="instr">{{ site.Data.builder_docs.stars.hint }}</p>
+        <p class="instr">{{ hugo.Data.builder_docs.stars.hint }}</p>
         {{ range (slice "Variable" "Nearby" "Bright" "Multiple" "Exotic") }}
         <div class="input-row-wrapper" style="margin-bottom: 15px;">
             <label>{{ . }}</label>
@@ -94,9 +94,9 @@
 
     <!-- 6. OBJECT SPECS (TABLE) -->
     <details class="card">
-        <summary>{{ site.Data.builder_docs.object_info.label }}</summary>
+        <summary>{{ hugo.Data.builder_docs.object_info.label }}</summary>
         <div class="card-content">
-            <p class="instr">{{ site.Data.builder_docs.object_info.hint }}</p>
+            <p class="instr">{{ hugo.Data.builder_docs.object_info.hint }}</p>
             <div id="specs-list">
                 <div class="check-row-wrapper" style="display: flex; gap: 10px; margin-bottom: 10px;">
                     <input type="text" class="spec-label" placeholder="Label (e.g. Magnitude)" style="flex: 1;">

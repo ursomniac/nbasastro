@@ -57,7 +57,8 @@ chapter, you're standing on the rungs as they actually are today.
 
 The first person to try this on the scale of the whole sky was William Herschel. In the 1780s
 he counted stars in hundreds of small patches of sky ("star gauges") and turned the counts
-into a map of our star system. When it came to putting distances on the stars, he reached for
+into a map of our star system. The shape of that map didn't depend on how bright the stars are.
+But elsewhere Herschel did use brightness to judge distance.[^timberlake] When it came to putting distances on the stars, he reached for
 brightness. His unit of distance was the distance of Sirius, standing in for a typical bright
 star, and the reasoning behind it was simple: a fainter star is a farther star. However, that 
 assumption only works if the stars are all roughly alike.
@@ -66,7 +67,7 @@ assumption only works if the stars are all roughly alike.
 caption="Herschel's \"Section of our sidereal system,\" worked out from his star counts, with the Sun near the center (\"On the Construction of the Heavens,\" 1785). Drawing credited to Caroline Herschel; public domain, via Wikimedia Commons."
 alt="A long, irregular, flattened outline of our star system, like a lumpy lens, split into two arms at one end, with the Sun marked near the middle." >}}
 
-In streetlight terms, Herschel assumed every light on the road was the same kind of lamp. 
+In streetlight terms, that assumes every light on the road was the same kind of lamp. 
 Except they're not. Some are porch lights, some are stadium floodlights, but from a distance they all look
 like points. We now know that stars span a range of more than a billion in true brightness.
 (The [H-R diagram in our winter star colors article](/articles/2026/12/winter-star-colors/)
@@ -266,11 +267,9 @@ The argument lasted more than fifteen years, and it got sharp. The resolution ca
   release.
 
 So what was the problem?
-The problem turned out to be in Hipparcos, specifically in how its data were reduced. 
-The errors in its parallaxes weren't independent from star to star: stars close together in the
-sky, within the satellite's field of view of about a degree, shared a common error. 
-The Pleiades is compact, so its stars all shared the same offset. The Hyades is spread over many
-degrees, so its errors largely averaged out, which is why it came through fine.
+The error was in Hipparcos. One explanation is that stars close together on the sky shared an error introduced
+in processing the data, which would hit the compact Pleiades harder than the spread-out Hyades. That
+explanation is disputed.[^pleiadescause]
 
 {{< nbas-image src="fig-pleiades-distances.webp" fullwidth="true"
 caption="Distances to the Pleiades by method, in parsecs, with quoted uncertainties. The main-sequence value is a typical pre-1997 result. Sources: Percival et al. 2005; van Leeuwen 1999, 2009; Soderblom et al. 2005; Melis et al. 2014; Gaia Collaboration 2018."
@@ -311,8 +310,7 @@ thousands of stars.
 But we need to be honest about what this rung can and can't do. It's a calibration, not a 
 measurement: a star gets sorted into a type and a luminosity class, then assigned the 
 _typical_ true brightness for that class. In reality, stars of the same class aren't entirely identical. 
-A 1921 review quoted an accuracy of about 20% for the Mount Wilson method, and that's in 
-the right range for a single star, but still only a rough answer. Nonetheless, for thousands of stars, 
+The Mount Wilson method was only good to a rough figure for any single star. Nonetheless, for thousands of stars, 
 it was the first real map of the solar neighborhood beyond parallax.
 
 ---
@@ -625,3 +623,7 @@ been genuinely in dispute for years.
 ### Footnotes
 
 [^stellarium]: Star fields rendered with Stellarium (stellarium.org); Stellarium contributors, Stellarium v26.2 (2026), doi:10.5281/zenodo.23020615; G. Zotti et al., "The Simulated Sky: Stellarium for Cultural Astronomy Research," *Journal of Skyscape Archaeology* 6(2), 221–258 (2021), doi:10.1558/jsa.17822.
+
+[^timberlake]: T. Timberlake, "Mapping the Milky Way: William Herschel's Star-Gages," *The Physics Teacher* 51, 48 (2013); arXiv:1112.3635.
+
+[^pleiadescause]: For the explanation: D. An et al., *ApJ* 655, 233 (2007). Against: reprocessing that greatly reduced the correlated errors still gave 120.2 parsecs (F. van Leeuwen, *A&A* 497, 209, 2009); see also M. Palmer, F. Arenou, X. Luri & E. Masana, *A&A* 564, A49 (2014). C. Melis et al., *Science* 345, 1029 (2014), left the nature of the error open.

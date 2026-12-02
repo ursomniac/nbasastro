@@ -48,7 +48,7 @@
     {{ with .context.Params.miniseries }}
       {{ $msSlug := . }}
       {{ $msPage = site.GetPage (printf "miniseries/%s" $msSlug) }}
-      {{ with site.Data.miniseries }}
+      {{ with hugo.Data.miniseries }}
         {{ with index . $msSlug }}{{ $ms = . }}{{ end }}
       {{ end }}
     {{ end }}

@@ -420,9 +420,9 @@ turned out to overshoot by about 0.014 milliarcseconds, so astronomers now solve
 everything else. A shift of 0.02 milliarcseconds sounds like nothing, but it is 2 percent of the
 distance to a star 1,000 parsecs away.
 
-This is the same lesson the Hipparcos satellite taught us with the Pleiades in
-[Building the Distance Ladder](/articles/2026/12/building-the-distance-ladder/): the hardest errors in a
-space mission are the small ones that affect every star the same way.
+As with Hipparcos and the Pleiades (see
+[Building the Distance Ladder](/articles/2026/12/building-the-distance-ladder/)), agreement among many measurements in a
+space mission doesn't rule out an error they share.
 
 Three anchors -- stars eclipsing each other in a neighboring galaxy, gas orbiting a black hole in a
 more distant one, and parallaxes in our own -- each with its own way to go wrong. But today they agree to

@@ -4,7 +4,7 @@
 {{/* ── sidecar file. No date-comparison logic needed here anymore --        */}}
 {{/* ── generate.py always writes the true "current" week as slot 1 at      */}}
 {{/* ── build time, and the site rebuilds nightly, so slot 1 stays fresh.   */}}
-{{ $slotsData := .Site.Data.starmap_slots }}
+{{ $slotsData := hugo.Data.starmap_slots }}
 {{ $slots := slice }}
 {{ if $slotsData }}{{ $slots = $slotsData.slots }}{{ end }}
 {{ $current := "" }}
