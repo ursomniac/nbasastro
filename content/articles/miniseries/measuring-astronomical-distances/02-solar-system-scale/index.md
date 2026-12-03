@@ -314,7 +314,7 @@ alt="Ten images of Mars in two rows, one for each opposition from 2025 to 2045, 
 
 (Why the oppositions come about every 26 months, and why the great ones come only every
 15 or 17 years, is a story about lapping on a racetrack -- we'll run that race in its own
-article in February, just before Mars's next opposition.)
+article in February -- Mars Returns! -- just before Mars's next opposition.)
 
 For almost everything else in the Solar System, the distances change too slowly to notice
 in a lifetime. Halley's Comet is the rare exception: its orbit swings it from inside
