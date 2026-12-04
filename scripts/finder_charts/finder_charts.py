@@ -268,7 +268,7 @@ def resolve_simbad(names: list) -> list:
             try:
                 from astropy.coordinates import SkyCoord
                 import astropy.units as u
-                s = Simbad()
+                s = Simbad(simbad_server="simbad.cfa.harvard.edu")
                 s.add_votable_fields("otype")
                 leg = s.query_object(name)
                 if leg is None or len(leg) == 0:
@@ -533,7 +533,7 @@ def fetch_stars_local(ra_deg, dec_deg, radius_deg, mag_limit) -> pd.DataFrame:
 # bug, so the fix is a mirror fallback rather than anything about the query
 # itself: try the configured default first, then fall back to a
 # known-good alternate if it comes back empty or errors out.
-VIZIER_MIRRORS = [None, "vizier.cfa.harvard.edu"]
+VIZIER_MIRRORS = ["vizier.cfa.harvard.edu", None]
 
 
 def fetch_stars(ra_deg, dec_deg, radius_deg, mag_limit) -> pd.DataFrame:
