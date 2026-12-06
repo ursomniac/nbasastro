@@ -6,7 +6,7 @@ byline: "One motion, four windows: the whole sky wheels around the pole"
 authors: ["bob-donahue"]
 series: ["how-the-sky-works"]
 thumbnail: "thumbnail.webp"
-banner: "US_VT_BENN_HOME_26_0208-0003.webp"
+banner: "startrails-sw-2026-02-08.webp"
 miniseries: "as-the-sky-turns"
 miniseries-sequence: 1
 ---
@@ -16,7 +16,7 @@ miniseries-sequence: 1
 
 ## Introduction
 
-{{< nbas-image src="US_VT_BENN_HOME_26_0208-0003.webp" filter="lanczos" fullwidth="true" caption="Seven and a half hours of the sky turning, facing southwest on February 8, 2026 (thirty 15-minute frames, stacked). Michael A. Archer, NBAS, used with permission." >}}
+{{< nbas-image src="startrails-sw-2026-02-08.webp" filter="lanczos" fullwidth="true" caption="Seven and a half hours of the sky turning, facing southwest on February 8, 2026 (thirty 15-minute frames, stacked). Michael A. Archer, NBAS, used with permission." >}}
 
 Everyone knows the stars rise in the east and set in the west. It's one of the first things
 anyone learns about the night sky, and it's true. But go outside on a clear January evening and
@@ -222,7 +222,7 @@ they're long, sweeping arcs. It's the merry-go-round again, recorded on the sens
 enough exposure, even Polaris draws a small arc of its own, because it's close to the pole but
 not on it.
 
-{{< nbas-image src="US_VT_BENN_HOME_26_0302-0001.webp" filter="lanczos" width="500" align="left"
+{{< nbas-image src="startrails-sw-2026-03-02.webp" filter="lanczos" width="500" align="left"
 caption="Facing southwest, March 2, 2026: 100 minutes of trails (ten 10-minute frames). Away from the pole the trails are long, nearly straight, and slant down toward the western horizon. Orion and Sirius are among them; the blue sky is moonlight. Michael A. Archer, NBAS, used with permission."
 alt="Long, nearly straight star trails slanting down to the right across a deep blue sky above a line of bare trees." >}}
 
@@ -290,5 +290,5 @@ DECIDED (Bob, 2026-11-12/13):
 - Length: ≤ ~3,000 words.
 - Star trails: Michael Archer photos (Death Valley pole shot here; 7.5 h SW stack = banner;
   100 min SW companion). Credit settled. PRIVACY (Bob 2026-11-13): no home location in the
-  article — and rename the US_VT_BENN_HOME_* files at the WebP pass (filenames are public URLs).
+  article — and photo files renamed 2026-12-05 (filenames are public URLs).
 -->

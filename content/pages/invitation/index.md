@@ -12,7 +12,7 @@ span.we { color: #d4af37; margin-right: 4px; font-weight: bold; }
 The **Northern Berkshire Astronomical Society** is a group of astronomy enthusiasts from across the Northern Berkshires and into southern Vermont and eastern New York — a region that has something increasingly hard to find: genuinely dark skies. On a clear night here, the Milky Way is visible. Most people who live in the area have no idea what's above them once the lights go out.
 
 ## What We Do
-{{< nbas-image src="US_VT_BENN_HOME_26_0621-0008.webp" width="400" align="right"  >}}
+{{< nbas-image src="milky-way-2026-06-21.webp" width="400" align="right"  >}}
 
 <span class="we">We observe.</span> Several times a year we hold star parties at dark sites around the Berkshires — places far enough from city lights that the Milky Way is actually visible. We also observe informally: a clear night, a few people, a couple of telescopes. If you've never seen Saturn's rings, or the Andromeda Galaxy, or a star cluster through an eyepiece, that experience is available to you.
 

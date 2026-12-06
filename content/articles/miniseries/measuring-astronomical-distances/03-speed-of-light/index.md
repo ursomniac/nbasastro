@@ -318,14 +318,15 @@ Divide the distance by the time and you get about 313,000 km/s.  (Fizeau's publi
 ### Foucault: A Spinning Mirror, and Light in Water
 
 {{< nbas-image src="fig-foucault-mirror.webp" fullwidth="true"
-caption="Foucault's spinning mirror. While the light travels out to the fixed mirror and back, the spinning mirror turns slightly, so the returning beam lands beside the source instead of on it. The size of that shift gives the travel time."
-alt="Diagram of a light source, a small spinning mirror, and a curved fixed mirror about 20 meters away. A blue ray goes from the source to the spinning mirror and on to the fixed mirror; a gold ray returns, reflects off the spinning mirror at a slightly different angle, and lands at a point next to the source." >}}
+caption="Foucault's spinning mirror. While the light travels out to the fixed mirror and back, the spinning mirror turns slightly, so the returning beam lands beside the source instead of on it. The size of that shift gives the travel time. Simplified: Foucault used a chain of five concave mirrors."
+alt="Diagram of a light source, a small flat spinning mirror, and a fixed concave mirror, with 20 meters of light path each way. The one concave mirror stands for a chain of five. A blue ray goes from the source to the spinning mirror and on to the fixed mirror; a gold ray returns, reflects off the spinning mirror at a slightly different angle, and lands at a point next to the source." >}}
 
-Léon Foucault replaced the wheel with a rapidly spinning mirror. In the time the
-light took to go out to a fixed mirror and back, the spinning one had turned a
-tiny bit, so the returning beam came back slightly displaced -- and the
-displacement gave the time. The whole path was about 20 meters; it fit inside a 
-laboratory. By 1862 he had 298,000 km/s, within about 0.6% of the modern value.
+Léon Foucault replaced the wheel with a small flat mirror spinning 400 times a second.
+It sent a beam of sunlight to a chain of five concave mirrors, which folded a 20-meter
+path into a small space and then sent the light back the way it came. During that
+40-meter round trip, the spinning mirror turned a tiny bit, so the returning image was
+shifted by 0.7 millimeters -- and that shift gave the time. By 1862 he had 298,000 km/s,
+within about 0.6% of the modern value.[^foucault]
 
 The same method settled an older argument. If light were a stream of particles,
 it should travel *faster* in water than in air; if it were a wave, *slower*. In
@@ -480,6 +481,7 @@ the next article.
 [^cassini]: L. Bobis and J. Lequeux, ["Cassini, Rømer and the Velocity of Light,"](https://articles.adsabs.harvard.edu/pdf/2008JAHH...11...97B) *Journal of Astronomical History and Heritage* 11 (2008), 97–105.
 [^bradley]: J. Bradley, "A Letter from the Reverend Mr. James Bradley … to Dr. Edmond Halley … Giving an Account of a New Discovered Motion of the Fix'd Stars," *Philosophical Transactions* 35 (1729, N.S.), 637–661, [doi:10.1098/rstl.1727.0064](https://doi.org/10.1098/rstl.1727.0064).
 [^fizeau]: H. Fizeau, "Sur une expérience relative à la vitesse de propagation de la lumière," *Comptes rendus* 29 (1849), 90–92.
+[^foucault]: L. Foucault, "Détermination expérimentale de la vitesse de la lumière; parallaxe du Soleil" and "... description des appareils," [*Comptes rendus* 55](https://www.biodiversitylibrary.org/item/23649): 501–503 and 792–796 (1862).
 [^weber]: A. K. T. Assis, ["On the First Electromagnetic Measurement of the Velocity of Light by Wilhelm Weber and Rudolf Kohlrausch"](https://www.ifi.unicamp.br/~assis/Weber-Kohlrausch(2003).pdf) (2003).
 [^c]: P. Gibbs, ["Why is *c* the symbol for the speed of light?"](https://math.ucr.edu/home/baez/physics/Relativity/SpeedOfLight/c.html) (2004).
 [^metre]: 17th CGPM (1983), [Resolution 1](https://www.bipm.org/en/committees/cg/cgpm/17-1983/resolution-1), BIPM.

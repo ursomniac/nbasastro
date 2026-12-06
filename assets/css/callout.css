@@ -30,10 +30,17 @@
   border-color: rgba(212, 175, 55, 0.45);
 }
 
-/* definition boxes (key terms defined once per miniseries): border toward the blue
-   used for the miniseries badge (#4aa3df). Added 2026-11-13. */
+/* definition boxes (key terms defined once per miniseries): a reference entry, not an aside.
+   Solid bar on the left, blue title and a faint blue wash, using the miniseries badge blue
+   (#4aa3df). Added 2026-11-13; restyled 2026-12-05. */
 .article-body aside.nbas-callout-definition {
-  border-color: rgba(74, 163, 223, 0.5);
+  background: rgba(74, 163, 223, 0.09);
+  border: 1px solid rgba(74, 163, 223, 0.25);
+  border-left: 4px solid rgb(74, 163, 223);
+  border-radius: 0 6px 6px 0;
+}
+.article-body aside.nbas-callout-definition .nbas-callout-title {
+  color: rgb(74, 163, 223);
 }
 
 /* experiment boxes ("try it tonight"): same treatment as exercise boxes. */

@@ -2,7 +2,7 @@
 layout: "single-constellation"
 title: "Taurus"
 main_subject: "Taurus"
-date: 2026-12-06
+date: 2026-12-05
 authors: ["nbas-staff"]
 series: ["constellation-highlights"]
 constellations: ["Taurus"]
