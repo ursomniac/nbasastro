@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "The Turning Sky"
 date: 2027-01-27
 description: "The night sky turns about 15° an hour around Polaris, but \"east to west\" looks different in every direction you face. One motion explains rising and setting, star trails, and why stars drift out of an eyepiece."
