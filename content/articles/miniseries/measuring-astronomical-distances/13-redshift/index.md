@@ -1,6 +1,6 @@
 ---
 title: "Velocities and the Hubble Tension"
-date: 2027-02-27
+date: 2027-02-26
 description: "Far enough out, redshift is the only distance ruler left. Follow one galaxy in the Coma Cluster from a shifted spectrum line to a distance: what else hides in its measured velocity, how the expansion rate H0 has to be measured, why the methods still disagree, and what that does to the age of the universe."
 byline: "One galaxy, one spectrum, and a constant that won't settle."
 authors: ["bob-donahue"]
