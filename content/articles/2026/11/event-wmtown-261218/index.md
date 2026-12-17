@@ -1,5 +1,6 @@
 ---
 title: "NBAS Public Observing: Williamstown Rural Lands"
+draft: true
 date: 2026-11-19
 pin_until: 2026-12-19
 event_date: 2026-12-18T18:00:00-05:00
@@ -10,6 +11,7 @@ series: ["nbas-events"]
 thumbnail: "thumbnail.jpg"
 banner: "banner.webp"
 ---
+<!-- this event was cancelled 16 Dec due to inclement weather... -->
 
 ## Dec 18: Williamstown Public Lands (Sheep Hill), Williamstown MA - 6:00 PM
 
