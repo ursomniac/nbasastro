@@ -93,7 +93,7 @@ The Moon's average distance is 238,855 miles (384,400 km) -- call it 240,000 mil
 That's just under 10 times the circumference of the Earth, so it isn't too hard to fathom. But show
 that distance *to scale*, with the Earth and Moon drawn at their true sizes, and it's quite a gap:
 
-{{< nbas-image src="Earth_moon_to_scale.png" fullwidth="true"
+{{< nbas-image src="Earth_moon_to_scale.webp" fullwidth="true"
 caption="Pablo Carlos Budassi, CC0, via Wikimedia Commons"
 alt="Earth and the Moon drawn to scale in both size and separation: the Moon is a small ball about 30 Earth-widths away" >}}
 
@@ -137,7 +137,7 @@ launch to its lunar flyby) got broken up by sleep and work. "Are we -- or they -
 You may have seen the claim that all the planets fit between the Earth and the Moon. The
 arrangement looks something like this:
 
-{{< nbas-image src="fig-planets-between-earth-moon-dark.png" fullwidth="true" 
+{{< nbas-image src="fig-planets-between-earth-moon-dark.webp" fullwidth="true" 
 caption="Squeezing the planets between the Earth and Moon.  Pluto optional."
 alt="Earth, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, and the Moon drawn to scale and touching in a row, with Jupiter and Saturn visibly flattened; the Moon sits about 396,000 km from Earth's center" >}}
 

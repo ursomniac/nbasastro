@@ -23,7 +23,7 @@ priority.
 
 ### Red Flashlight
 
-{{< nbas-image src="red-light.jpg" width="350" align="right" >}}
+{{< nbas-image src="red-light.webp" width="350" align="right" >}}
 
 This is your single most important accessory and costs almost
 nothing. White light destroys your night vision — the dark adaptation
@@ -89,7 +89,7 @@ they can't turn a city sky into a dark sky — but they help with
 emission nebulae in particular.
 
 {{< clear >}}
-{{< nbas-image src="narrow-passbands.png" width="450" align="left" >}}
+{{< nbas-image src="narrow-passbands.webp" width="450" align="left" >}}
 **Narrowband filters** (O III, H-alpha, UHC) pass only specific
 wavelengths of light emitted by certain nebulae. They can dramatically
 improve contrast on objects like the Veil Nebula or the Ring Nebula,
@@ -104,7 +104,7 @@ green, or blue) that enhance contrast on specific planetary features
 inexpensive and useful if you do a lot of planetary observing.
 
 {{< clear >}}
-{{< nbas-image src="solar-filter.jpg" width="400" align="left" >}}
+{{< nbas-image src="solar-filter.webp" width="400" align="left" >}}
 **Solar filters** fit over the front of the telescope tube (not the
 eyepiece end — NEVER the eyepiece end) and reduce sunlight to safe
 viewing levels. They're essential for solar observing. **Never
@@ -122,7 +122,7 @@ spike pattern in the eyepiece. When the scope is perfectly focused,
 the central spike bisects the outer two spikes exactly. When it's
 not, the central spike is visibly offset.
 
-{{< nbas-image src="bahtinov_focus.jpg" 
+{{< nbas-image src="bahtinov_focus.webp" 
 caption="The diffraction pattern a Bahtinov Mask creates. Perfect focus is unmistakable." >}}
 
 It sounds fancier than it is — the mask itself costs $10–20 and
@@ -137,7 +137,7 @@ visual observing - it's a fast way to achieve perfect focus.
 
 Reflectors and compound scopes need periodic mirror alignment (collimation). The tools:
 
-{{< nbas-image src="col-cap.jpg" width="250" align="right" >}}
+{{< nbas-image src="col-cap.webp" width="250" align="right" >}}
 **A collimation cap** is a simple plastic cap with a pinhole — free
 or nearly free, and sufficient for a rough collimation check.
 
@@ -180,7 +180,7 @@ objective lens, corrector plate, or eyepiece can end an observing
 session without warning. One moment the image is sharp; the next
 it's a blurry fog.
 
-{{< nbas-image src="dew-strap.jpg" width="250" align="right" >}}
+{{< nbas-image src="dew-strap.webp" width="250" align="right" >}}
 Dew heaters are thin resistive strips that wrap around the telescope
 tube near the objective and keep the glass slightly above ambient
 temperature, preventing condensation. A dew controller regulates

@@ -37,7 +37,7 @@ change what you're looking at. Low power (longer focal length) for
 wide star fields and large objects; high power (shorter focal length)
 for planets, the Moon, and tight double stars.
 
-{{< nbas-image src="eyepiece-comparison.jpg" align="center" caption="A selection of eyepieces showing different focal lengths — the numbers on the barrel tell you everything." >}}
+{{< nbas-image src="eyepiece-comparison.webp" align="center" caption="A selection of eyepieces showing different focal lengths — the numbers on the barrel tell you everything." >}}
 
 ## Barrel Size
 
@@ -66,7 +66,7 @@ your observing experience more than almost any other upgrade.
 
 ## Optical Considerations
  
-{{< nbas-image src="nagler_comparison.jpg" caption="Quality eyepieces — like these Tele Vue Naglers — are an investment that outlasts any telescope." >}}
+{{< nbas-image src="nagler_comparison.webp" caption="Quality eyepieces — like these Tele Vue Naglers — are an investment that outlasts any telescope." >}}
  
 Not all eyepieces are created equal. A few things worth knowing:
  
@@ -78,7 +78,7 @@ Not all eyepieces are created equal. A few things worth knowing:
  
 ## Eye Relief and High Magnification
  
-{{< nbas-image src="eye_relief.jpg" width="250" align="right" >}}
+{{< nbas-image src="eye_relief.webp" width="250" align="right" >}}
  
 At high magnification, eye relief becomes critical. Short eye relief forces you to hold your eye uncomfortably close to the lens, making it easy to lose the image entirely with the slightest movement. If you wear glasses, you may not be able to see the full field at all.
  

@@ -31,14 +31,14 @@ find your house by looking through a drinking straw.
 A finder scope solves this by giving you a wider, lower-magnification
 view to aim with before switching to the main eyepiece.
 
-{{< nbas-image src="reddot.jpg" width="300" align="right" >}}
+{{< nbas-image src="reddot.webp" width="300" align="right" >}}
 **Red dot finders** (also called reflex sights) project a small red
 dot onto a lens — you look through it with both eyes open and place
 the dot on your target. They're fast and intuitive but have no
 magnification, so faint objects can be hard to find.
 
 {{< clear >}}
-{{< nbas-image src="telrad_m81.png" width="300" align="left" >}}
+{{< nbas-image src="telrad_m81.webp" width="300" align="left" >}}
 The **Telrad** is a popular variant of the red dot concept with a
 key difference: instead of a single dot, it projects a bullseye
 reticle of three concentric circles onto the viewing glass,
@@ -49,7 +49,7 @@ prefer a Telrad over any other finder — it's simple, robust, and
 remarkably effective.
 
 {{< clear >}}
-{{< nbas-image src="finderscope.jpg" align="right" width="300" >}}
+{{< nbas-image src="finderscope.webp" align="right" width="300" >}}
 **Optical finder scopes** are small auxiliary telescopes mounted
 on the side of the main tube, typically 6× to 9× magnification.
 They show more stars than a red dot finder, which helps with
@@ -58,7 +58,7 @@ flipped or inverted.  Plus you have to align the scope to your main
 scope.
 
 {{< clear >}}
-{{< nbas-image src="starsense.png" align="left" width="300" caption="Celestron's StarSense Explorer uses your smartphone camera to identify where the telescope is pointing." >}}
+{{< nbas-image src="starsense.webp" align="left" width="300" caption="Celestron's StarSense Explorer uses your smartphone camera to identify where the telescope is pointing." >}}
 **Smartphone-based alignment systems** — like Celestron's StarSense
 Explorer — use your phone's camera and motion sensors to identify
 where the telescope is pointed in real time, then guide you to any
@@ -103,18 +103,18 @@ no provision for it.
 Beyond finder systems, several telescopes now offer smartphone
 integration for control and planning:
 
-{{< nbas-image src="vixen.jpg" width="300" align="right" >}}
+{{< nbas-image src="vixen.webp" width="300" align="right" >}}
 **Bluetooth/WiFi control** lets you control the telescope's GoTo system from a planetarium app on your phone — tap an object on the screen and the scope slews to it. Apps like SkySafari, Celestron's own app, and others support this on compatible mounts.
 
 **Electronic focusers** can be controlled remotely via app, which is useful for astrophotography where touching the telescope causes vibration.
 
-{{< nbas-image src="starsense2.jpg" width="300" align="left" >}}
+{{< nbas-image src="starsense2.webp" width="300" align="left" >}}
 **The Celestron StarSense Explorer** system deserves special mention as an example of clever design: rather than adding expensive motors, it uses your existing smartphone's camera to do plate-solving — comparing what the camera sees against a star database to identify the scope's exact pointing position. It then displays a live "navigate to target" overlay. It turns a completely manual telescope into something that can find any object in the sky, for around $70 added to the cost of a compatible scope.
 
 {{< clear >}}
 ## Collimation
 
-{{< nbas-image src="collimator.jpg" width="250" align="left" >}}
+{{< nbas-image src="collimator.webp" width="250" align="left" >}}
 Reflectors and compound scopes require periodic collimation —
 alignment of the mirrors. How easy this is varies significantly
 between designs.
@@ -125,14 +125,14 @@ collimator (sold separately). If you're buying a reflector, it's
 worth checking what collimation involves for that specific model
 and whether the necessary tools are included.
 
-{{< nbas-image src="collimator-diagram.jpg" 
+{{< nbas-image src="collimator-diagram.webp" 
 caption="Here you just adjust the primary mirror until the laser is centered." >}}
 
 Refractors generally don't require collimation, which is one of their practical advantages.
 
 ## Dew Protection
 
-{{< nbas-image src="dewshield.jpeg" width="250" align="left" >}}
+{{< nbas-image src="dewshield.webp" width="250" align="left" >}}
 In humid climates, dew forming on the objective lens or corrector plate can end an observing session prematurely. Some telescopes include dew shield provisions — mounting points for heated dew shields that keep the optics warm enough to prevent condensation.
 
 If you live somewhere with humid nights (New England, for instance), this is worth thinking about. A dew shield is a relatively inexpensive addition but only works if your scope has a place to put one.

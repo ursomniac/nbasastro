@@ -40,7 +40,7 @@ require thousands of dollars of equipment and considerable technical
 knowledge. Smart scopes have packaged all of this into a device
 that genuinely works out of the box, often in minutes.
 
-{{< nbas-image src="seestar.jpeg" width="300" align="left" 
+{{< nbas-image src="seestar.webp" width="300" align="left" 
 caption="The Seestar S50, S30, and S30Pro" >}}
 Point one at the Andromeda Galaxy. Tap a button. Within a few
 minutes, a detailed image is building on your screen — structure,
@@ -50,8 +50,8 @@ improving.
 {{< clear >}}
 
 {{< nbas-gallery width="300" style="grid" >}}
-dwarf3-2.jpg | Dwarf 3 image of the Orion Nebula |
-dwarf3.jpg |  |
+dwarf3-2.webp | Dwarf 3 image of the Orion Nebula |
+dwarf3.webp |  |
 {{< /nbas-gallery >}}
 
 ## What They Produce
@@ -63,12 +63,12 @@ scope can produce from a backyard or even a balcony under light-polluted
 skies.
 
 {{< nbas-gallery width="400" style="carousel" >}}
-m_33-62m.jpg | Triangulum Galaxy | 62m
-m_20-62m.jpg | Trifid Nebula | 62m
-ngc_6819-10m.jpg | Open Cluster NGC 6819 | 10m
-m_27-31m.jpg | Dumbbell Nebula | 31m
-m_92-16m.jpg | Globular Cluster M 92 | 16m
-c_34-70m.jpg | Veil Nebula | 70m
+m_33-62m.webp | Triangulum Galaxy | 62m
+m_20-62m.webp | Trifid Nebula | 62m
+ngc_6819-10m.webp | Open Cluster NGC 6819 | 10m
+m_27-31m.webp | Dumbbell Nebula | 31m
+m_92-16m.webp | Globular Cluster M 92 | 16m
+c_34-70m.webp | Veil Nebula | 70m
 {{< /nbas-gallery >}}
 
 For the solar system, the Moon images from current smart scopes are spectacular — detailed,
@@ -80,11 +80,11 @@ focal lengths to have any decent resolution.  Smart scopes "can" do planets, but
 they can't do them _well_  although it's not impossible:
 
 {{< nbas-gallery width="400" style="carousel" >}}
-moon-s50.jpeg | Moon with a Seestar S50 |
-jupiter.png | Jupiter with an eQuinox2 showing the Great Red Spot | 
+moon-s50.webp | Moon with a Seestar S50 |
+jupiter.webp | Jupiter with an eQuinox2 showing the Great Red Spot | 
 saturn.webp | Saturn taken with an eQuinox2 |
-uranus-moons.jpg | Uranus with moons | Bob Donahue, NBAS |
-pluto.png | Pluto identified within a star field |
+uranus-moons.webp | Uranus with moons | Bob Donahue, NBAS |
+pluto.webp | Pluto identified within a star field |
 eclipse_in_out.gif | Solar Eclipse time-lapse |
 {{< /nbas-gallery >}}
 
@@ -149,7 +149,7 @@ to this network, can contribute to that.
 
 ## The Market
 
-{{< nbas-image src="smartscopes.jpg" fullwidth="true" >}}
+{{< nbas-image src="smartscopes.webp" fullwidth="true" >}}
 
 The smart scope market has expanded rapidly and now spans a wide
 range. Entry-level models start around $350–500 and deliver genuinely
@@ -191,7 +191,7 @@ through a good telescope — can be a genuine surprise. A smart scope
 shows something that looks more like what the observer expected,
 and adds the ability to share it.
 
-{{< nbas-image src="m1_compare.png" 
+{{< nbas-image src="m1_compare.webp" 
 caption="Comparison of the Crab Nebula optically with an unprocessed smart scope image" >}}
 
 Another benefit to smart scope observing is that you don't have to

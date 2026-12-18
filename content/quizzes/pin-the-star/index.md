@@ -7,7 +7,7 @@ series: ["astronomy-quiz"]
 knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Twelve stars, one diagram. Can you place each one in its correct location on the Hertzsprung–Russell Diagram?"
-thumbnail: "icon.png"
+thumbnail: "icon.webp"
 quiz:
   passing_score: 80
   scoring: "first-only"

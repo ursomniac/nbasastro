@@ -6,7 +6,7 @@ knowledgetopics: ["quizzes"]
 level: "expert"
 description: "An advanced quiz on the mechanisms behind ten kinds of variable stars — not recognizing light curves, but understanding why each one behaves the way it does."
 banner: "banner.webp"
-thumbnail: "star-icon.png"
+thumbnail: "star-icon.webp"
 quiz:
   renderer: "text-choice"
   passing_score: 70

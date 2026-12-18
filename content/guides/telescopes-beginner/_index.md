@@ -15,7 +15,7 @@ series: ['getting-started']
 knowledgetopics: ['tech']
 description: "Information you want when considering a telescope!"
 byline: "Information you want when considering a telescope!"
-thumbnail: "icon.png"
+thumbnail: "icon.webp"
 tags: []
 ---
 
@@ -27,7 +27,7 @@ for five minutes) and you'll encounter a wall of unfamiliar terms — refractors
 reflectors, Dobsonians, alt-az mounts, focal ratios,
 Barlow lenses — and prices ranging from $50 to $5,000. It's a lot.
 
-{{< nbas-image src="guy_with_telescopes2.png" fullwidth="true" >}}
+{{< nbas-image src="guy_with_telescopes2.webp" fullwidth="true" >}}
  
 This guide is here to help. We'll walk you through what you actually
 need to know before spending a dollar, in plain language, in a

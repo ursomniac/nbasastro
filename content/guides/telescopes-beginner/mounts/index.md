@@ -22,7 +22,7 @@ the background and lets you focus on the sky.
 
 There are two fundamental mount types, with motorized variants of each.
 
-{{< nbas-image src="mount-comparison.jpeg" align="center" caption="Left to right: alt-azimuth (refractor), alt-azimuth (Dobsonian), and equatorial mounts." >}}
+{{< nbas-image src="mount-comparison.webp" align="center" caption="Left to right: alt-azimuth (refractor), alt-azimuth (Dobsonian), and equatorial mounts." >}}
 
 ## Alt-Azimuth Mounts
 
@@ -81,7 +81,7 @@ of equivalent stability, and significantly more expensive.
 
 ## Field Rotation
 
-{{< nbas-image src="field-rotation.jpg" width="350" align="right" >}}
+{{< nbas-image src="field-rotation.webp" width="350" align="right" >}}
 When an alt-az mount tracks an object using motors on both axes,
 the image slowly rotates in the field of view. For visual observing
 this is invisible and irrelevant. For astrophotography — where you

@@ -25,7 +25,7 @@ for what they're about to see through the eyepiece.
 
 ## Talks at Your Venue
 
-{{< nbas-image src="me_ah_talk_250830.jpg" >}}
+{{< nbas-image src="me_ah_talk_250830.webp" >}}
 We can also bring a talk to you. If your library, school, museum, civic group, or
 organization is interested in an astronomy presentation, we can work with you on a
 topic and format that fits your audience and event.

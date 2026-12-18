@@ -26,13 +26,13 @@ A refractor uses a lens at the front of the tube to gather and focus
 light. It's the telescope most people picture when they think of a
 telescope — a long tube with a big glass lens at one end.
 
-{{< nbas-image src="galileo.jpeg" width="300" align="right" >}}
+{{< nbas-image src="galileo.webp" width="300" align="right" >}}
 The first telescopes were refractors;  Galileo used one back in 1609 to start examining 
 the heavens showing unprecedented views of the Moon and planets.  It was small - the 
 aperture was only about 15 mm (0.6 inches) with a focal length of 980 mm (38.5 inches),
 with a magnification of only about 20x.   
 
-{{< nbas-image src="refractor.png" fullwidth="true" caption="A classic refractor design" >}}
+{{< nbas-image src="refractor.webp" fullwidth="true" caption="A classic refractor design" >}}
 
 Refractors are the lowest-maintenance of all telescope types. The
 optics are sealed inside the tube, so they never need alignment
@@ -74,7 +74,7 @@ mirror sits at the bottom of an open tube; light travels down the
 tube, reflects off the primary mirror, then off a smaller secondary
 mirror, and into the eyepiece at the side of the tube.  
 
-{{< nbas-image src="reflector.png" fullwidth="true"  caption="A Newtonian reflector" >}}
+{{< nbas-image src="reflector.webp" fullwidth="true"  caption="A Newtonian reflector" >}}
 
 This design — called a Newtonian reflector — gives you the most
 aperture for your money of any telescope type. Mirrors are cheaper
@@ -86,7 +86,7 @@ The tradeoff: reflectors require periodic collimation (alignment of the mirrors)
 and the open tube means the mirrors can collect dust and dew. They're also bulkier 
 than refractors of similar aperture.
 
-{{< nbas-image src="newton_telescope.jpg" width="300" align="right" >}}
+{{< nbas-image src="newton_telescope.webp" width="300" align="right" >}}
 Sir Isaac Newton introduced this telescope in 1668, though it was small compared to
 many introductory amateur telescopes on the market today: only 2" aperture, with a
 focal length of just 6.25" and had a magification of ~40x.   He improved on this
@@ -113,7 +113,7 @@ a corrector lens to fold a long optical path into a short, compact tube.
 The two most common designs are the **Schmidt-Cassegrain (SCT)** and the 
 **Maksutov-Cassegrain (Mak)**.
 
-{{< nbas-image src="cassegrain.png" fullwidth="true"  caption="A Schmidt-Cassegrain telescope" >}}
+{{< nbas-image src="cassegrain.webp" fullwidth="true"  caption="A Schmidt-Cassegrain telescope" >}}
 
 The big appeal is portability: an 8" SCT has a tube only about 18" long, compared to a 
 Newtonian reflector of the same aperture which would be 4–5 feet long.  Compound scopes are 
@@ -149,7 +149,7 @@ improved with emerging technology, the overall design has been the same for deca
 
 ## Dobsonians
 
-{{< nbas-image src="dobsonian.png" width="400" align="right"  caption="A classic Dobsonian" >}}
+{{< nbas-image src="dobsonian.webp" width="400" align="right"  caption="A classic Dobsonian" >}}
 The Dobsonian is a Newtonian reflector mounted on a simple, stable alt-azimuth rocker-box mount. 
 It was designed by amateur astronomer John Dobson in the 1960s specifically to maximize 
 aperture at minimum cost — and it succeeds spectacularly.

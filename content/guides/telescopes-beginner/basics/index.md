@@ -23,7 +23,7 @@ Aperture is the diameter of a telescope's main optical element — the objective
 a refractor, or the primary mirror in a reflector. It's measured in millimeters 
 (or sometimes inches).
 
-{{< nbas-image src="aperture_focal.png" >}}
+{{< nbas-image src="aperture_focal.webp" >}}
 **Aperture is the single most important specification of any telescope.** A larger aperture 
 gathers more light, which means you can see fainter objects, resolve finer detail, 
 and get more out of high magnification. A 100mm telescope gathers roughly 
@@ -49,7 +49,7 @@ by the aperture.
 
 $ \text{Focal\ Ratio\ (}f\text{-number)}=\frac{\text{Telescope\ Focal\ Length}}{\text{Aperture}} $
 
-{{< nbas-image src="f_ratio.png" >}}
+{{< nbas-image src="f_ratio.webp" >}}
 - **Fast scopes (f/6 and lower)** have shorter tubes, wider fields of view, and are 
 better for viewing large objects like nebulae and star clusters.  They're more compact 
 and easier to transport.
@@ -68,7 +68,7 @@ The formula is simple:
 
 (Yes, eyepieces have a focal length too!  That's the number you'll see printed on them.)
 
-{{< nbas-image src="magnification.png" >}}
+{{< nbas-image src="magnification.webp" >}}
 So a telescope with a 1000mm focal length used with a 10mm eyepiece gives 100× magnification. 
 Swap in a 25mm eyepiece and you get 40×.
 
@@ -82,7 +82,7 @@ and washed out regardless of eyepiece quality.
 
 ## Field of View
 
-{{< nbas-image src="fov.png" >}}
+{{< nbas-image src="fov.webp" >}}
 Field of view is how much sky you can see through the eyepiece at once.  It's related to 
 both the eyepiece design _and_ the focal ratio of the telescope.
 
@@ -96,7 +96,7 @@ Exit pupil is the diameter of the beam of light that reaches your eye. It's calc
 
 **Exit pupil = Aperture ÷ Magnification**
 
-{{< nbas-image src="exit_pupil.png" >}}
+{{< nbas-image src="exit_pupil.webp" >}}
 Your eye's pupil dilates to about 7 mm in the dark.  If the exit pupil of your 
 telescope/eyepiece combination is larger than that, some light is wasted. 
 If it's very small (under 1mm), the image can look dim and grainy. A good general 

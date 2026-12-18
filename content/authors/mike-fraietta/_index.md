@@ -1,7 +1,7 @@
 ---
 title: "Mike Fraietta"
 role: "NBAS Contributor"
-photo: "headshot-crop.png"
+photo: "headshot-crop.webp"
 short_bio: "Physicist, aerospace engineer, consultant"
 ---
 
