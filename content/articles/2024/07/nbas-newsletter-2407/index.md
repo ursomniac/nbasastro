@@ -44,7 +44,7 @@ clusters and nebulae.
 
 ### The Summer Triangle
 
-{{< nbas-image src="summertriangle.jpeg" width="400" align="left" >}}
+{{< nbas-image src="summertriangle.webp" width="400" align="left" >}}
 
 The three bright stars of Summer!
 
@@ -80,7 +80,7 @@ existence: as the originally more-massive star component evolved,
 it transferred mass to the companion which now has most of the mass
 of the system, surrounded by a thick accretion disk.
 
-{{< nbas-image src="Lyra_constellation_map.svg.png" >}}
+{{< nbas-image src="Lyra_constellation_map.svg.webp" >}}
 
 Because their mutual orbit is in the line of sight viewed from Earth
 it’s an eclipsing binary: the total light dims when one star is “in
@@ -99,7 +99,7 @@ it to monitor the variations of β Lyrae over time.
 
 ## This Month's Image
 
-{{< nbas-image src="m_83-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="m_83-92U-PIXRCAGRAXGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 M 83 in Hydra is one of the furthest south of all Messier objects,

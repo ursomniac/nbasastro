@@ -42,29 +42,29 @@ Mars, the Moon, and the Beehive star cluster have several interactions
 over the first week of May!  First Mars is slowly traversing the
 cluster.
 
-{{< nbas-image src="mars-trail.png" caption="Path of Mars, early May in Cancer" >}}
+{{< nbas-image src="mars-trail.webp" caption="Path of Mars, early May in Cancer" >}}
 
 {{< clear >}}
 
 On the 3rd, the Moon invades the region:
 
-{{< nbas-image src="moon-mars-m44-20250504.png" width="400" float="left"
+{{< nbas-image src="moon-mars-m44-20250504.webp" width="400" float="left"
 caption="Moon and Mars in Cancer" >}}
 
 and will occult the mag 4.6 star Gamma (&gamma;) Cancri: the star will 
 disappear behind the dark side of the lunar disk at about 10:10 PM (EST), 
 and re- appear on the sunlit side at 11:15 PM.
 
-{{< nbas-image src="moon-0210.png" width="350" align="left"
+{{< nbas-image src="moon-0210.webp" width="350" align="left"
 	caption="Beginning of occultation: 10:10 PM EDT" >}}
-{{< nbas-image src="moon-0315.png" width="350" align="right"
+{{< nbas-image src="moon-0315.webp" width="350" align="right"
 	caption="End of occultation: 11:15 PM EDT" >}}
 
 {{< clear >}}
 ## South of Spica
 
 
-{{< nbas-image src="south-of-spica.png" fullwidth="true" >}}
+{{< nbas-image src="south-of-spica.webp" fullwidth="true" >}}
 
 While our attentions are in the center of the Virgo galaxy cluster,
 we might overlook the more southern objects, made more difficult
@@ -94,7 +94,7 @@ have a proper name): the face-on **NGC 5068** and the edge-on **NGC 5170**.
 
 ## This Month's Image
 
-{{< nbas-image src="ngc_3486-93U-PIXRCAGRAXGHS-square.jpg" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="ngc_3486-93U-PIXRCAGRAXGHS-square.webp" caption="Bob Donahue, NBAS" >}}
 
 NGC 3486 in Leo Minor is a face-on galaxy, with a large number of
 spiral arms, 27 Mly away. Even though it’s comparatively large

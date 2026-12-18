@@ -44,7 +44,7 @@ return to the evening skies! It’s August!
 
 ## Perseid Meteor Shower
 
-{{< nbas-image src="perseid-195.jpeg" fullwidth="true" >}}
+{{< nbas-image src="perseid-195.webp" fullwidth="true" >}}
 
 Mid-August is the peak of the Perseid meteor shower (esp. the nights
 of 8/11-13). This year, it will be slightly hindered by the First
@@ -69,7 +69,7 @@ star Fomalhaut. But compared to other years, it doesn’t stand out
 quite as much, even though it’s in a comparatively uncrowded part
 of the sky.
 
-{{< nbas-image src="saturn.jpg" >}}
+{{< nbas-image src="saturn.webp" >}}
 
 The reason for this is because - like the Earth - Saturn’s poles
 are inclined to its orbit, which gives us the seasons here (and
@@ -94,7 +94,7 @@ for example.
 ## What about Neptune?
 
 
-{{< nbas-image src="path_of_neptune.png" width="450" align="right" >}}
+{{< nbas-image src="path_of_neptune.webp" width="450" align="right" >}}
 
 Rising shortly after Saturn, in Pisces, Neptune can be elusive if
 you don’t know where to look for it.  
@@ -107,7 +107,7 @@ nearby stars is generally a good indicator you’ve found it.
 
 ## This Month's Image
 
-{{< nbas-image src="ngc_6357-92S-PIXRCAABEGHS-square.jpg"
+{{< nbas-image src="ngc_6357-92S-PIXRCAABEGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 NGC 6357 is low in the sky above the “tail” of Scorpio, just west

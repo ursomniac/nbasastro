@@ -65,24 +65,24 @@ objects to look at in the Western parts of Ursa Major.
 Here’s a finding chart for all four of these and other interesting objects.
 
 
-{{< nbas-image src="NBAS_finder_202403.png" fullwidth="true"  >}}
+{{< nbas-image src="NBAS_finder_202403.webp" fullwidth="true"  >}}
 
 {{< clear >}}
 ### Bode's Galaxy
-{{< nbas-image src="m_81-hst.jpg" width="350" align="right" >}}
+{{< nbas-image src="m_81-hst.webp" width="350" align="right" >}}
 M 81 is one of the brighter galaxies, visible in all telescopes,
 and binoculars under dark skies.
 
 {{< clear >}}
 ### Exploding Cigar
-{{< nbas-image src="m_82.jpg" width="350" align="right" >}}
+{{< nbas-image src="m_82.webp" width="350" align="right" >}}
 Only 3/4° to the E, this very active galaxy is edge-on with lots
 of structure even noticeable with small telescopes.
 
 {{< clear >}}
 ### Ghostly Owl
 
-{{< nbas-image src="m_97.jpg" width="350" align="right" >}}
+{{< nbas-image src="m_97.webp" width="350" align="right" >}}
 
 Finally, it’s the last chance to see this comet (mag 11-13), which
 is close to 4th mag star ο Vir all month.
@@ -90,14 +90,14 @@ is close to 4th mag star ο Vir all month.
 {{< clear >}}
 ### Dragon's Needle
 
-{{< nbas-image src="c_3.jpg" width="350" align="right" >}}
+{{< nbas-image src="c_3.webp" width="350" align="right" >}}
 Caldwell 3 is in the tail of Draco, typically overlooked. It’s an edge-on
 galaxy at the same distance as M 81 (12 Mly).
 
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="ngc_2024-92U-PIXRCADBEGHS-square_PTFBo91.jpg"
+{{< nbas-image src="ngc_2024-92U-PIXRCADBEGHS-square_PTFBo91.webp"
 caption="Bob Donahue, NBAS" >}}
 
 The Flame Nebula is just to the East of Alnitak (ζ Orionis), the

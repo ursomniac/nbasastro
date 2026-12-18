@@ -38,7 +38,7 @@ dso_ngc: ["253"]
 
 ## Twilight Inner Planet Challenge
 
-{{< nbas-image src="twilight.png" fullwidth="true" >}}
+{{< nbas-image src="twilight.webp" fullwidth="true" >}}
 
 In the last week of November, if you’re lucky, you might catch both
 inner planets, Venus and Mercury low in the SW just after sunset.
@@ -59,7 +59,7 @@ the Full Moon which will likely make seeing faint meteors impossible.
 
 ## Around Perseus
 
-{{< nbas-image src="tour_2411.png" fullwidth="true" >}}
+{{< nbas-image src="tour_2411.webp" fullwidth="true" >}}
 
 This month we’re going to work around the sky centering on Perseus.
 Most of these objects are good for binoculars; a few will need
@@ -87,7 +87,7 @@ climb in aperture. Imaging scopes can show the expanse of nebulosity.
 
 ## This Month's Image
 
-{{< nbas-image src="c_65-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="c_65-92U-PIXRCAGRAXGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 

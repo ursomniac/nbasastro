@@ -42,7 +42,7 @@ dso_other: ["Sh 2-162"]
 
 ### Jupiter and Venus
 
-{{< nbas-image src="jupiter_venus.png" fullwidth="true"
+{{< nbas-image src="jupiter_venus.webp" fullwidth="true"
 caption="Jupiter and Venus, early AM, Aug. 12" >}}
 
 **This is worth getting up for!**
@@ -55,7 +55,7 @@ view.
 
 ### Adding Mercury and the Moon
 
-{{< nbas-image src="moon_mercury.png" width="400" align="left"
+{{< nbas-image src="moon_mercury.webp" width="400" align="left"
 caption="The Moon near Mercury join in, early AM, Aug. 19" >}}
 
 **Then** on the 19th, the waning crescent Moon and Mercury join in!
@@ -97,7 +97,7 @@ something, right?
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="c_11-93S-PIXRCADBEGHS-LP-square-453.jpg"
+{{< nbas-image src="c_11-93S-PIXRCADBEGHS-LP-square-453.webp"
 alt="The Bubble Nebula: C 11" caption="Bob Donahue, NBAS" >}}
 
 The “Bubble” Nebula (Caldwell 11, NGC 7635, Sh 2-162) is a bright

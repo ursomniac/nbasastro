@@ -74,7 +74,7 @@ are all spectacular (and reachable with effort) objects!
 
 ## Excellent Conditions for the Leonids!
 
-{{< nbas-image src="radiant_LEO.jpg" >}}
+{{< nbas-image src="radiant_LEO.webp" >}}
 
 This mid-November meteor shower (peak: Nov 18) can be full of
 surprises. While we’re still a few years off from it’s periodic
@@ -90,7 +90,7 @@ might get lucky. greatly.
 
 ## Uranus at Opposition
 
-{{< nbas-image src="uranus_track.png" align="left" width="450" alt="Uranus in Taurus" >}}
+{{< nbas-image src="uranus_track.webp" align="left" width="450" alt="Uranus in Taurus" >}}
 
 Uranus reaches opposition on Nov. 21st, in Taurus, just south of
 the Pleiades star cluster. Although it’s only naked-eye brightness
@@ -105,7 +105,7 @@ The crosses show its track over the month (every 4 days).
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="ngc_1501-93U-PIXRCAABEGHS-square.jpg" 
+{{< nbas-image src="ngc_1501-93U-PIXRCAABEGHS-square.webp" 
 alt="Camel's Eye Nebula" caption="Bob Donahue, NBAS" >}}
 
 While we’re checking out the late-Fall constellations to the South,

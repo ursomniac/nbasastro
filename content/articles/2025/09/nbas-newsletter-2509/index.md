@@ -46,7 +46,7 @@ with a lecture on “The History of the Constellations”.
 
 ## Event at Greylock Visitor's Center!
 
-{{< nbas-image src="IMG_1913-490.jpeg" fullwidth="true"
+{{< nbas-image src="IMG_1913-490.webp" fullwidth="true"
 caption="Mt. Greylock Visitor's Center, Lanesborough MA" >}}
 
 Join us on Friday the 26th in Lanesborough for our first sponsored
@@ -61,7 +61,7 @@ of “ex-“constellations along the way!
 {{< clear >}}
 
 ## Fall is for Open Clusters!
-{{< nbas-image src="CAS-CEP-LAC-map-492.png" fullwidth="true" alt="Fall Open Clusters" >}}
+{{< nbas-image src="CAS-CEP-LAC-map-492.webp" fullwidth="true" alt="Fall Open Clusters" >}}
 
 Even though the Summer Milky Way is getting lower in the sky and setting earlier, the Fall Milky Way has much to offer, especially in binoculars and small telescopes!
 
@@ -86,7 +86,7 @@ Stretching from Perseus (with the famous “Double Cluster”) all the way acros
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="c_30SN2025rbs-93U-PIXRCAABEGHS-square-center-annotated.jpg"
+{{< nbas-image src="c_30SN2025rbs-93U-PIXRCAABEGHS-square-center-annotated.webp"
 alt="C 30 = NGC 7331" caption="Bob Donahue, NBAS" >}}
 
 NGC 7331 is the primary galaxy in the “Deer Lick Group” in Pegasus

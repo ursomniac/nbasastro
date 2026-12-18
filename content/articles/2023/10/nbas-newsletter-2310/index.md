@@ -38,7 +38,7 @@ dso_ngc: ["6992"]
 
 ## Welcome!
 
-{{< nbas-image src="DSC04038-24.jpeg" fullwidth="true" >}}
+{{< nbas-image src="DSC04038-24.webp" fullwidth="true" >}}
 
 Our new astronomy group had its first meeting at the North
 Adams Public Library on 6 Sep 2023, with 8 people present.
@@ -62,7 +62,7 @@ sessions with his 12.5” Meade telescope around the Berkshires,
 he’s also a talented artist, specializing in “space art” showcasing
 the Milky Way and other solar-system objects.
 
-{{< nbas-image src="rick_painting-28.jpeg" fullwidth="true" >}}
+{{< nbas-image src="rick_painting-28.webp" fullwidth="true" >}}
 
 His paintings are currently on display at Kimball Farms, in the
 Connector Gallery, 235 Walker St. in Lenox.
@@ -82,7 +82,7 @@ the Sun!
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="processed_c-33 crop-22.png" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="processed_c-33 crop-22.webp" caption="Bob Donahue, NBAS" >}}
 
 Thanks to some prodding I
 turned my small imaging scope

@@ -39,7 +39,7 @@ dso_ngc: ["457", "1245", "1893", "2169"]
 
 ## Winter is Coming!
 
-{{< nbas-image src="becky_pontier_milky_way-30.jpeg"
+{{< nbas-image src="becky_pontier_milky_way-30.webp"
 fullwidth="true" caption="Becky Pontier, NBAS" >}}
 
 At our October meeting, we discussed the possibility of having a
@@ -66,21 +66,21 @@ objects in the Fall sky that are particularly nice in binoculars:
 
 {{< clear >}}
 ### Andromeda
-{{< nbas-image src="m31_binoc.png" width="500" align="right" >}}
+{{< nbas-image src="m31_binoc.webp" width="500" align="right" >}}
 Even in 7x50 binoculars, the Great Galaxy of Andromeda
 can be seen as a fuzzy patch.  Under darks skies, it might be
 possible to see the two satellite galaxies: M 110 and M 32.
 
 {{< clear >}}
 ### Triangulum
-{{< nbas-image src="m33_binoc.png" width="500" align="left" >}}
+{{< nbas-image src="m33_binoc.webp" width="500" align="left" >}}
 More challenging, but still visible, is the large open spiral
 galaxy, M 33. You might be able to see the faint spiral arms under
 darker skies.
 
 {{< clear >}}
 ### The Pleiades
-{{< nbas-image src="m45_binoc.png" width="500" align="right" >}}
+{{< nbas-image src="m45_binoc.webp" width="500" align="right" >}}
 This bright and young (only about 70 million years old) star
 cluster in Taurus is easily seen with the naked eye with the
 “Seven Sisters” of its brightest stars. In binoculars, many
@@ -96,7 +96,7 @@ several small star clusters.
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="jupiter_equinox.png" width="400" align="left"
+{{< nbas-image src="jupiter_equinox.webp" width="400" align="left"
 caption="Bob Donahue, NBAS" >}}
 
 The Unistellar eQuinox imaging telescopes are not designed for

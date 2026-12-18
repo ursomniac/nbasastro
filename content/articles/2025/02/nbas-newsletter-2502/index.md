@@ -39,7 +39,7 @@ dso_caldwell: ["49", "50"]
 
 We might easily forget Uranus as it’s competing with Mars and Jupiter in the late-winter skies. But it’s actually easy to find with binoculars or a small telescope hiding in plain sight in Taurus near the Pleiades cluster.
 
-{{< nbas-image src="uranus.png" fullwidth="true" >}}
+{{< nbas-image src="uranus.webp" fullwidth="true" >}}
 
 Starting with the Pleiades, use the “back” stars in its dipper shape
 (Alcyone and Merope) to move Southwest until you encounter a clump
@@ -55,7 +55,7 @@ will probably make it even easier to find!
 
 ## Southern Open Clusters
 
-{{< nbas-image src="CMA-MON-OCs.png" align="right" width="500" >}}
+{{< nbas-image src="CMA-MON-OCs.webp" align="right" width="500" >}}
 
 While Spring is definitely “galaxy season”, late winter might be
 called “open cluster” season.
@@ -90,7 +90,7 @@ West). Finally, **NGC 2509** is irregular - almost “lumpy”.
 
 ## This Month's Image
 
-{{< nbas-image src="c_49-93S-PIX+RCA+ABE+GHS-full-rotated-280.jpg"
+{{< nbas-image src="c_49-93S-PIX+RCA+ABE+GHS-full-rotated-280.webp"
 caption="Bob Donahue, NBAS" >}}
 
 The Rosette Nebula is an H II region (ionized hydrogen) in Monoceros,

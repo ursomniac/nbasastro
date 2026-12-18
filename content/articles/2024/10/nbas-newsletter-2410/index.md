@@ -37,7 +37,7 @@ dso_ngc: ["281"]
 
 ## Late-Night Meteors
 
-{{< nbas-image src="Orionid-radiant-225.jpg" width="450" align="right" >}}
+{{< nbas-image src="Orionid-radiant-225.webp" width="450" align="right" >}}
 
 Late October is the first of the main Fall meteor showers - the
 Orionids.  Though the waning Gibbous Moon will plague dark skies,
@@ -50,7 +50,7 @@ meteors can happen all month and into early November.
 
 ## Twilight Challenge!
 
-{{< nbas-image src="twilight.png" fullwidth="true" >}}
+{{< nbas-image src="twilight.webp" fullwidth="true" >}}
 
 Near the end of October - just after sunset (before 7PM) - you might
 be able to glimpse Venus low on the horizon and maybe this year’s
@@ -58,7 +58,7 @@ possibly naked-eye comet C/2023 A1 low on the W- SW horizon!
 
 ## Binocular Fall Tour
 
-{{< nbas-image src="BINOC_FALL-229.png" fullwidth="true" >}}
+{{< nbas-image src="BINOC_FALL-229.webp" fullwidth="true" >}}
 
 Here’s a challenge for finding several open clusters (and a couple of galaxies) using binoculars. Most of these should stand out under moon-less dark skies.
 
@@ -80,7 +80,7 @@ Way stretching across Cepheus and Cassiopeia, and into Perseus.
 
 ## This Month's Image
 
-{{< nbas-image src="ngc_281-92S-PIXRCADBEGHS-square-223.jpg"
+{{< nbas-image src="ngc_281-92S-PIXRCADBEGHS-square-223.webp"
 caption="Bob Donahue, NBAS" >}}
 
 The Pacman Nebula (NGC 281) in Cassiopeia is 9.2 kly away in the

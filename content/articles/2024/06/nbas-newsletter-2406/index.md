@@ -51,7 +51,7 @@ Though comet C/2023 A3 (Tsuchinshan-ATLAS) is still almost 2 AU
 away is speeding towards the Sun from the Oort Cloud, and will make
 its closest approach to Earth in October.
 
-{{< nbas-image src="c2023-159.png" width="500" align="right" >}}
+{{< nbas-image src="c2023-159.webp" width="500" align="right" >}}
 
 It has the potential of being a spectacular comet, easily visible
 to the naked eye, but you can catch it now at 9-10th magnitude in
@@ -71,7 +71,7 @@ consisting of a red giant and a white dwarf. As the red giant loses
 mass, it’s transferred to an accretion disc surrounding the white
 dwarf.
 
-{{< nbas-image src="t_crb-system.jpg" width="350" align="right" >}}
+{{< nbas-image src="t_crb-system.webp" width="350" align="right" >}}
 
 About every 80 years, this causes the white dwarf to heat up, causing
 an explosion which brightens the system from its normal visual
@@ -81,7 +81,7 @@ quiescent phase for another 80 yr.
 
 {{< clear >}}
 
-{{< nbas-image src="t_crb-finder.jpg" fullwidth="true" >}}
+{{< nbas-image src="t_crb-finder.webp" fullwidth="true" >}}
 
 To find T CrB, first find the semi-circle of stars that is the
 Northern Crown (Corona Borealis) just “left” of Boötes with the
@@ -95,7 +95,7 @@ red compared to the stars nearby.
 
 ## This Month's Image
 
-{{< nbas-image src="m_84+86-90U-PIX+RCA-167.jpg" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_84+86-90U-PIX+RCA-167.webp" caption="Bob Donahue, NBAS" >}}
 
 M 84 and M 86 are part of Markarian’s Chain - a string of 8 primary
 galaxies that extends for 1 1/2° in Virgo. The small edge- on galaxy

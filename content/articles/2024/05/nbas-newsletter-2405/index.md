@@ -37,7 +37,7 @@ dso_messier: ["100"]
 
 ## Eclipse Event
 
-{{< nbas-image src="crowd.jpg" fullwidth="true" >}}
+{{< nbas-image src="crowd.webp" fullwidth="true" >}}
 
 The weather (mostly) cooperated! Hundreds of people successfully
 participated in a once-in-a-lifetime event at the NAPL to observe
@@ -46,8 +46,8 @@ safely observe the Sun, including a solar telescope purchased for
 the event.
 
 {{< nbas-gallery style="grid" title="Eclipse Event!" size="350px" >}}
-eclipse.jpg | Sun partially eclipsed | 
-solar_scope.jpg | Our solar scope |  
+eclipse.webp | Sun partially eclipsed | 
+solar_scope.webp | Our solar scope |  
 {{< /nbas-gallery >}}
 
 {{< clear >}}
@@ -60,7 +60,7 @@ are bright enough to see with small telescopes:
 
 ### Virgo Galaxies
 
-{{< nbas-image src="constellation-virgo-star-chart.jpeg" >}}
+{{< nbas-image src="constellation-virgo-star-chart.webp" >}}
 
 There are far too many galaxies in Virgo to discuss. Scanning the
 sky East of Denebola (β Leonis), even small telescopes will uncover
@@ -73,7 +73,7 @@ Galaxy, M 104 with its prominent dust band.
 
 ### Near the Big Dipper
 
-{{< nbas-image src="M101_Finder_Chart.png" >}}
+{{< nbas-image src="M101_Finder_Chart.webp" >}}
 
 Likewise, there are several bright galaxies in the skies 
 near the handle of the Big Dipper!
@@ -82,7 +82,7 @@ M 106, M 51, M 109 are all popular.
 
 ### Elusive Pinwheel
 
-{{< nbas-image src="Messier-83.jpg" width="350" align="right" >}}
+{{< nbas-image src="Messier-83.webp" width="350" align="right" >}}
 
 Very low in the sky, is the beautiful Southern Pinwheel galaxy,
 Messier 83, sitting on the Hydra/Centaurus border.
@@ -91,7 +91,7 @@ Messier 83, sitting on the Hydra/Centaurus border.
 
 ## This Month's Image
 
-{{< nbas-image src="m_100-92U-PIXRCAGRAXGHS-square.jpg" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_100-92U-PIXRCAGRAXGHS-square.webp" caption="Bob Donahue, NBAS" >}}
 
 Messier 100 was one of the first spiral galaxies to be discovered,
 and is just one of many bright large galaxies in the Virgo Cluster.

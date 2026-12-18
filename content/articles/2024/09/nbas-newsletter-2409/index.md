@@ -38,7 +38,7 @@ dso_ngc: ["281"]
 
 ## Happy Anniversary!
 
-{{< nbas-image src="napl.jpg" width="450" align="right" >}}
+{{< nbas-image src="napl.webp" width="450" align="right" >}}
 
 We’re 1 years old! In this first year, we’ve made significant
 progress, observed together, provided public support for a solar
@@ -55,7 +55,7 @@ respectively) at which point they’ll be their largest and brightest.
 
 ## Partial Lunar Eclipse
 
-{{< nbas-image src="moon_eclipse.png" width="450" align="right" >}}
+{{< nbas-image src="moon_eclipse.webp" width="450" align="right" >}}
 
 On the night of the 17th for about an hour (between 10PM and 11PM)
 there will a partial lunar eclipse. As you can see this is a very
@@ -73,7 +73,7 @@ Taurus. The orange lines show the path of each over the course of
 the month. Uranus is somewhat easy to find in binoculars, just west
 and slightly south of the two 6th magnitude stars 13 and 14 Tauri.
 
-{{< nbas-image src="tau_3pl.png" >}}
+{{< nbas-image src="tau_3pl.webp" >}}
 
 ## Mercury in the Morning
 
@@ -83,7 +83,7 @@ before sunrise.
 
 ## This Month's Image
 
-{{< nbas-image src="c_4-93TM-PIXRCADBEGHS-square.jpg"
+{{< nbas-image src="c_4-93TM-PIXRCADBEGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 The Iris Nebula (C 4, NGC 7023) in Cepheus is a bright reflection

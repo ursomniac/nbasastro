@@ -38,7 +38,7 @@ dso_other: ["Barnard 33"]
 
 ## Moving Towards Spring
 
-{{< nbas-image src="becky_pontier.jpg" fullwidth="true"  
+{{< nbas-image src="becky_pontier.webp" fullwidth="true"  
 caption="Becky Pontier, NBAS" >}}
 
 The days are getting longer, but despite the cold and snow, as we
@@ -62,36 +62,36 @@ objects to see with small telescopes.
 
 Here’s a finding chart for all four of these and other interesting objects.
 
-{{< nbas-image src="nbas_2402_finder-88.png" fullwidth="true"  >}}
+{{< nbas-image src="nbas_2402_finder-88.webp" fullwidth="true"  >}}
 
 {{< clear >}}
 ### Clown in the Cold
-{{< nbas-image src="c_39-92U-PIXRCAGRAX-GHS-cropped.jpg" width="350" align="right" >}}
+{{< nbas-image src="c_39-92U-PIXRCAGRAX-GHS-cropped.webp" width="350" align="right" >}}
 C 39 (NGC 2392) is a small planetary nebula with a lot of
 structure under high magnification. It is a good “challenge” object.
 
 {{< clear >}}
 ### "Twinkling Comet"
-{{< nbas-image src="ngc_2420-92U-PIXRCAGRAXGHS-square.jpg" width="350" align="right" >}}
+{{< nbas-image src="ngc_2420-92U-PIXRCAGRAXGHS-square.webp" width="350" align="right" >}}
 No, it’s not a comet, but cluster NGC 2420 has a tendency to
 pop in and out of view in a small telescope. Try it!
 
 {{< clear >}}
 ### Wanderer?
-{{< nbas-image src="c_25-other.jpg" width="350" align="right" >}}
+{{< nbas-image src="c_25-other.webp" width="350" align="right" >}}
 C 25 (NGC 2419) is a distant globular cluster that takes 3
 billion years to orbit the Milky Way.
 
 {{< clear >}}
 ### Dusty Hand
-{{< nbas-image src="ngc_2146-93U-PIXRCAABEGHS-square.jpg" width="350" align="right" >}}
+{{< nbas-image src="ngc_2146-93U-PIXRCAABEGHS-square.webp" width="350" align="right" >}}
 NGC 2146 is in Camelopardalis has an odd shape, and is bright
 enough to see with a moderate aperture telescope.
 
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="b_33-92U-PIXRCAABEGHS-full.jpg" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="b_33-92U-PIXRCAABEGHS-full.webp" caption="Bob Donahue, NBAS" >}}
 
 The Horsehead Nebula is something of a “right of
 passage” for amateurs because it’s challenging to detect visually

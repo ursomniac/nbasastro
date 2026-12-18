@@ -40,9 +40,9 @@ dso_ngc: ["7293"]
 
 ## Jupiter Returns!
 
-{{< nbas-image align="right" width="450" src="Jupiter-and-moons.jpg" 
+{{< nbas-image align="right" width="450" src="Jupiter-and-moons.webp" 
 alt="Jupiter" caption="In Binoculars" >}}
-{{< nbas-image align="right" width="350" src="galileans.jpg" 
+{{< nbas-image align="right" width="350" src="galileans.webp" 
 alt="Galilean satellites" caption="w/ Red Spot and Moon Shadow" >}}
 
 Rising just after evening twilight, Jupiter is definitely the
@@ -71,7 +71,7 @@ of the Galilean moons on the disk (sometimes even more than one).
 
 ## Excellent Conditions for the Geminids!
 
-{{< nbas-image src="radiant_GEM.jpeg" >}}
+{{< nbas-image src="radiant_GEM.webp" >}}
 
 Through the middle of December, but peaking on the 13th are the
 Geminids. Unlike most showers, here the radiant rises just after
@@ -86,7 +86,7 @@ the break-up of a comet).
 {{< clear >}}
 ## T CrB: Still no Outburst!
 
-{{< nbas-image src="TCrB_system.jpg" align="left" width="350"
+{{< nbas-image src="TCrB_system.webp" align="left" width="350"
 alt="Helix Nebula" caption="Bob Donahue, NBAS" >}}
 This recurrent nova has been a bit of an enigma: outbursts happen
 about every 78-81 years, with the last in 1946. The system has an
@@ -96,12 +96,12 @@ same phase of that orbit (after 126-129 orbits). The most recent
 alignment happened on November 10th (so far with no outburst) - the
 next (orbit 129) is on 25 June 2026 (when it will be well-placed
 for observation).
-{{< nbas-image src="TCrB-lightcurve.png" >}}
+{{< nbas-image src="TCrB-lightcurve.webp" >}}
 
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="c_63-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="c_63-92U-PIXRCAGRAXGHS-square.webp"
 alt="Helix Nebula" caption="Bob Donahue, NBAS" >}}
 
 The Helix Nebula (C 63, NGC 7293) in Aquarius has a much larger

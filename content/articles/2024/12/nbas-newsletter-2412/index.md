@@ -37,7 +37,7 @@ dso_other: ["IC 1871"]
 
 ## Venus and the Moon
 
-{{< nbas-image src="venus_moon.png" fullwidth="true" >}}
+{{< nbas-image src="venus_moon.webp" fullwidth="true" >}}
 
 The Moon passes close to Venus in the Southwest on the evening of
 Dec. 4th. (the chart is for 6PM, local time), separated by 3°.
@@ -57,7 +57,7 @@ brighter meteors might be possible while avoiding the Moon’s glare.
 
 ## Scanning Around Taurus
 
-{{< nbas-image src="tau-aur-2412.png" fullwidth="true" >}}
+{{< nbas-image src="tau-aur-2412.webp" fullwidth="true" >}}
 
 This month, we’re in the neighborhood of Taurus.
 planets Jupiter which dominates the sky and Uranus, visible in binoculars. The Hyades and Pleiades clusters are marked, along with the proper names of several of the brighter stars. Starting in Auriga and working our way South through Taurus and just touching the top of Orion, Perseus, and Auriga we can find:
@@ -70,7 +70,7 @@ planets Jupiter which dominates the sky and Uranus, visible in binoculars. The H
 
 ## This Month's Image
 
-{{< nbas-image src="ngc_660-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_660-92U-PIXRCAGRAXGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 There are several interesting galaxies in the Fall sky, in Pisces,

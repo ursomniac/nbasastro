@@ -37,7 +37,7 @@ dso_other: ["IC 1871"]
 
 ## Mars at Opposition
 
-{{< nbas-image src="mars.png" fullwidth="true" >}}
+{{< nbas-image src="mars.webp" fullwidth="true" >}}
 
 Mars at opposition is exciting because it’s when we’re closest to
 it, that it’s (finally) large enough to spy the polar caps, and try
@@ -64,7 +64,7 @@ hemisphere).
 
 ## Scanning Around Gemini
 
-{{< nbas-image src="gemini-obj.png" fullwidth="true" >}}
+{{< nbas-image src="gemini-obj.webp" fullwidth="true" >}}
 
 Aside from Mars dominating the region, there are plenty of DSOs to
 find in Gemini and a few real challenges!
@@ -93,7 +93,7 @@ can you figure out what its nickname is from its shape?
 
 ## This Month's Image
 
-{{< nbas-image src="ic_1871-92S-PIXRCADBEGHS-square.jpg"
+{{< nbas-image src="ic_1871-92S-PIXRCADBEGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 This is just a part of the Soul Nebula (IC 1871) in Cassiopeia (the

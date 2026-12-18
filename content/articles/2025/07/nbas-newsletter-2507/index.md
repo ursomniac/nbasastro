@@ -41,7 +41,7 @@ dso_ngc: ["5195"]
 
 ### Jupiter and Uranus near the Pleiades
 
-{{< nbas-image src="venus_uranus.png" align="right" width="500"
+{{< nbas-image src="venus_uranus.webp" align="right" width="500"
 caption="Venus, Uranus, and the Pleiades" >}}
 
 Before sunrise at the start of July, Venus passes below Uranus and
@@ -52,7 +52,7 @@ spot with binoculars.
 
 ## S. Delta Aquarid Meteor Shower
 
-{{< nbas-image src="Delta-Aquariid-radiant.jpg" caption="S. Delta Aquarids" >}}
+{{< nbas-image src="Delta-Aquariid-radiant.webp" caption="S. Delta Aquarids" >}}
 
 While generally not as bright as the Perseids (which happen a few
 weeks later, but this year close to Full Moon!), these early- morning
@@ -64,7 +64,7 @@ of the month, but overall this is a strong shower (avg. 15–20/hour).
 ## Skimming Scorpius' Southern Horizon
 
 
-{{< nbas-image src="scorpius.png" >}}
+{{< nbas-image src="scorpius.webp" >}}
 
 If you’re lucky enough to have a full view of the Southern horizon
 away from light domes, _and_ an un-hazy clear night, you might try
@@ -99,7 +99,7 @@ few additional small open clusters in the curving tail of Scorpius
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="m_51-92T-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="m_51-92T-PIXRCAGRAXGHS-square.webp"
 alt="The Whirlpool Galaxy" caption="Bob Donahue, NBAS" >}}
 
 One of the best galaxies to look at in the early Summer is M 51 -

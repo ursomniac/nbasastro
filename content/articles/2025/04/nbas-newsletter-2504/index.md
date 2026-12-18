@@ -38,7 +38,7 @@ dso_ngc: ["3344"]
 
 ## Remember T CrB?
 
-{{< nbas-image src="t_crb.jpg" align="left" width="450"
+{{< nbas-image src="t_crb.webp" align="left" width="450"
 caption="Interpretation of the T CrB system" >}}
 
 <div class="float-table-left">
@@ -62,7 +62,7 @@ the orbital period is ~227.6 days, and it appears that the eruptions
 typically happen after 125–129 orbits (so there’s a range in the
 frequency between 78–81 years - we’re in year 79 now.
 
-{{< nbas-image src="tcrb-2025-03.jpeg" align="right" width="550"
+{{< nbas-image src="tcrb-2025-03.webp" align="right" width="550"
 caption="Light of T CrB" >}}
 
 This means there are particular dates that might have a higher
@@ -81,16 +81,16 @@ The morning of April 25th, there’s a triple conjunction between
 Venus, Saturn and the crescent Moon (also Neptune and Mercury though
 they’ll be largely invisible in the twilight).
 
-{{< nbas-image src="smiley.png" caption="Venus, Saturn and the Moon on April 25th"  >}}
+{{< nbas-image src="smiley.webp" caption="Venus, Saturn and the Moon on April 25th"  >}}
 
-{{< nbas-image src="tel_venus.png" align="left" width="300" >}}
+{{< nbas-image src="tel_venus.webp" align="left" width="300" >}}
 **Venus** is still a thinnish crescent, shining at magnitude -4.7:
 It will higher over the next few months, and will be the “morning
 star” all the way through to the end of the year.  
 
 {{< clear >}}
 
-{{< nbas-image src="tel_saturn.png" align="left" width="300" >}}
+{{< nbas-image src="tel_saturn.webp" align="left" width="300" >}}
 
 **Saturn** fainter at mag 1.2 has almost edge-on rings that might be
 essentially invisible in small telescopes (the rings disappeared
@@ -103,7 +103,7 @@ one more visible heading into 2026.
 
 ## This Month's Image
 
-{{< nbas-image src="ngc_3344092U-PIXRCAGRAXGHS-square.jpg" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="ngc_3344092U-PIXRCAGRAXGHS-square.webp" caption="Bob Donahue, NBAS" >}}
 
 NGC 3344 in Leo Minor is the “Sliced Onion” Galaxy, almost face-on
 with several, thin and extensive spiral arms. It’s about the same

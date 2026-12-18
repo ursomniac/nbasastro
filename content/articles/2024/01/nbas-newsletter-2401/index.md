@@ -38,7 +38,7 @@ dso_other: ["Barnard 33", "Collinder 121", "Sh 2-308"]
 
 ## Happy New Year!
 
-{{< nbas-image src="winter_hex.png" fullwidth="true" >}}
+{{< nbas-image src="winter_hex.webp" fullwidth="true" >}}
 
 2024 promises to be exciting! We have a nearly-total eclipse in
 April, and hopefully many clear nights to explore the skies.
@@ -68,31 +68,31 @@ exposure astrophotography, their shapes are truly fascinating.
 
 Here’s a finding chart for all four of these and other interesting objects.
 
-{{< nbas-image src="winter_chart.png" fullwidth="true"  >}}
+{{< nbas-image src="winter_chart.webp" fullwidth="true"  >}}
 
 {{< clear >}}
 ### Flame + Horsehead
 
-{{< nbas-image src="flame_horsehead.jpeg" width="350" align="right" >}}
+{{< nbas-image src="flame_horsehead.webp" width="350" align="right" >}}
 Surrounding the Orion’s Belt star Alnitak, are these well-known nebulae, 
 but need a moderate telescope and very dark skies (or a camera).
 
 {{< clear >}}
 ### Thor's Helmet
-{{< nbas-image src="thor.jpeg" width="350" align="right" >}}
+{{< nbas-image src="thor.webp" width="350" align="right" >}}
 You’ll need a 10” scope or camera to see this distant
 (12,000 light years) nebula in Canis Major, 8° NE of Sirius.
 
 
 {{< clear >}}
 ### Dolphin Head
-{{< nbas-image src="dolphin.jpg" width="350" align="right" >}}
+{{< nbas-image src="dolphin.webp" width="350" align="right" >}}
 In the other direction, 8° S of Sirius is even more-challenging
 Sh2-308, a nebula formed about 70,000 years ago.
 
 {{< clear >}}
 ### Witch's Head
-{{< nbas-image src="ngc_1909.png" width="350" align="right" >}}
+{{< nbas-image src="ngc_1909.webp" width="350" align="right" >}}
 In Eridanus near Orion and Rigel, is this faint and large
 reflection nebula.
 
@@ -100,7 +100,7 @@ reflection nebula.
 ## This Month's Image
 
 
-{{< nbas-image src="m_4243-92U-PIXRCANBEGHS-full.jpg"
+{{< nbas-image src="m_4243-92U-PIXRCANBEGHS-full.webp"
 caption="Bob Donahue, NBAS" >}}
 
 The Orion Nebula (M 42 and M 43) is visible to the naked eye in the

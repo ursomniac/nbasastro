@@ -42,10 +42,10 @@ Solar Eclipse on Monday April 8th. From North Adams, we’ll experience
 96% totality.
 
 {{< nbas-gallery style="grid" title="Eclipse Event!" size="350px" >}}
-eclipse1.png | 1st contact: 2:15 PM | 
-eclipse2.png | Mid-Eclipse: 2:50 PM | 
-eclipse3.png | Maximum coverage: 3:25 PM |  
-eclipse4.png | 4th contact 4:35 PM | 
+eclipse1.webp | 1st contact: 2:15 PM | 
+eclipse2.webp | Mid-Eclipse: 2:50 PM | 
+eclipse3.webp | Maximum coverage: 3:25 PM |  
+eclipse4.webp | 4th contact 4:35 PM | 
 {{< /nbas-gallery >}}
 
 
@@ -82,7 +82,7 @@ eruptions), it should be easily findable with binoculars.
 {{< clear >}}
 ### C/2023 A3 (Tsuchinshan-ATLAS)
 
-{{< nbas-image src="c2023_chart.png" fullwidth="true"  >}}
+{{< nbas-image src="c2023_chart.webp" fullwidth="true"  >}}
 
 This comet is in Virgo, and very faint (11th mag) as it’s still 3
 AU from the Sun. This could be 2024’s prize comet as it brightens
@@ -91,7 +91,7 @@ up this Fall.
 {{< clear >}}
 ### 62P/Tsuchinshan
 
-{{< nbas-image src="62_chart.png" width="450" align="right" >}}
+{{< nbas-image src="62_chart.webp" width="450" align="right" >}}
 
 Finally, it’s the last chance to see this comet (mag 11-13), which
 is close to 4th mag star ο Vir all month.
@@ -99,7 +99,7 @@ is close to 4th mag star ο Vir all month.
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="ngc_3628-92U-PIXRCAGRAXGHS-square.jpg" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="ngc_3628-92U-PIXRCAGRAXGHS-square.webp" caption="Bob Donahue, NBAS" >}}
 
 NGC 3628 - the “Hamburger Galaxy” is part of the Leo Triplet (with
 M 65 and 66), edge-on with a very prominent dust lane. It’s one of

@@ -39,7 +39,7 @@ dso_messier: ["13"]
 ## The Milky Way Returns!
 
 
-{{< nbas-image src="mwg_map.png" align="right" width="500"
+{{< nbas-image src="mwg_map.webp" align="right" width="500"
 caption="Map of the Milky Way" >}}
 
 One of the most exciting features of the Summer sky is looking up
@@ -58,7 +58,7 @@ center!
 
 ## Mercury Challenge!
 
-{{< nbas-image src="mercury_moon.png" caption="Mercury and the after sunset" >}}
+{{< nbas-image src="mercury_moon.webp" caption="Mercury and the after sunset" >}}
 
 On June 27th, Mercury - only ~10° above the horizon in the twilight
 appears just 3° East of the very thin crescent Moon. While this
@@ -71,7 +71,7 @@ using the Moon as a guide.
 ## Mars Passes Regulus
 
 
-{{< nbas-image src="mars_regulus.png" align="right" width="500" >}}
+{{< nbas-image src="mars_regulus.webp" align="right" width="500" >}}
 
 Mars passes Regulus in Leo mid-month: on the 17th, coming as close
 as 45’ to the star (1.5x the width of the Moon). The star’s bluish
@@ -80,7 +80,7 @@ tint compared to Mars’ red hue will have a striking color contrast!
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="m_13-93T-PIXRCAGRAXGHS-square-367.jpg"
+{{< nbas-image src="m_13-93T-PIXRCAGRAXGHS-square-367.webp"
 alt="The Whirlpool Galaxy" caption="Bob Donahue, NBAS" >}}
 
 M 13 is a delight, because you can experience it in any telescope,

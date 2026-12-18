@@ -36,7 +36,7 @@ dso_ngc: ["2903"]
 
 ## Galaxy Season is Starting!
 
-{{< nbas-image src="galaxy_season-1.png" align="right" width="550" >}}
+{{< nbas-image src="galaxy_season-1.webp" align="right" width="550" >}}
 
 Spring means galaxies!  While there are several hundred reachable with
 a larger (or imaging) telescope, many can be found with smaller
@@ -56,7 +56,7 @@ The “good part” starts around 1AM, lasting for ~2 hours.
 
 ## The Messier Marathon
 
-{{< nbas-image src="Charles_Messier.jpg" align="right" width="250" >}}
+{{< nbas-image src="Charles_Messier.webp" align="right" width="250" >}}
 Due to a quirk of the distribution of the objects in the Messier
 catalog: i.e., there are few objects close to the Ecliptic in Pisces
 and Aquarius, there’s a small window from the mid-March into early
@@ -68,7 +68,7 @@ attempted from northern mid-latitudes. It doesn’t require a large
 telescope - 4”-6” are sufficient enough. Either the weekend of the
 22nd or the 29th falls in the window - aided by the New Moon on the 29th.
 
-{{< nbas-image src="marathon.jpg" fullwidth="true" >}}
+{{< nbas-image src="marathon.webp" fullwidth="true" >}}
 
 You’ll begin observing as soon as the Sun sets: one of the largest
 challenges happens at the very outset: bagging galaxies M 74 (in
@@ -85,7 +85,7 @@ this point you’re really racing the clock and morning twilight).
 
 ## This Month's Image
 
-{{< nbas-image src="ngc_2903-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_2903-92U-PIXRCAGRAXGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 NGC 2903 is just west of the “Sickle” of Leo - 1.5° south of λ

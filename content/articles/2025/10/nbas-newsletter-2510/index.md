@@ -62,21 +62,21 @@ are small but bright!
 
 
 {{< nbas-gallery style="carousel" title="Fall DSO Sampler!" size="300px" >}}
-slides/b_150-92S-PIXRCAGRAXGHS-square.jpg | Barnard 150 | Dark Nebula
-slides/c_4-92U-PIXRCAGRAXGHS-square.jpg | Iris Nebula | Reflection Nebula
-slides/c_55-92U-PIXRCAGRAXGHS-square.jpg | Saturn Neb. | Planetary Nebula
-slides/ic_1848-93T-PIXRCANBEGHS-full-rotated.jpg | Heart Neb. | Emission Nebula
-slides/m_2-92U-PIXRCAGRAXGHS-square.jpg | Messier 2 | Globular Cluster
-slides/m_33-92S-PIXRCADBEGHS-square.jpg | Messier 33 | Spiral Galaxy
-slides/ngc_7510-92U-PIXRCAABEGHS-square.jpg | NGC 7510 | Open Cluster
-slides/sh2_136-92U-PIXRCAABEGHS-full.jpg | Sh 2-136 | Nebula
+slides/b_150-92S-PIXRCAGRAXGHS-square.webp | Barnard 150 | Dark Nebula
+slides/c_4-92U-PIXRCAGRAXGHS-square.webp | Iris Nebula | Reflection Nebula
+slides/c_55-92U-PIXRCAGRAXGHS-square.webp | Saturn Neb. | Planetary Nebula
+slides/ic_1848-93T-PIXRCANBEGHS-full-rotated.webp | Heart Neb. | Emission Nebula
+slides/m_2-92U-PIXRCAGRAXGHS-square.webp | Messier 2 | Globular Cluster
+slides/m_33-92S-PIXRCADBEGHS-square.webp | Messier 33 | Spiral Galaxy
+slides/ngc_7510-92U-PIXRCAABEGHS-square.webp | NGC 7510 | Open Cluster
+slides/sh2_136-92U-PIXRCAABEGHS-full.webp | Sh 2-136 | Nebula
 {{< /nbas-gallery >}}
 
 {{< clear >}}
 
 ## Excellent Conditions for the Orionids!
 
-{{< nbas-image src="Orionid_radiant_new_f.jpg" >}}
+{{< nbas-image src="Orionid_radiant_new_f.webp" >}}
 
 Visible throughout October, but particularly around the 21st, the
 Orionids feature fast, bright meteors with glowing trains. This
@@ -109,7 +109,7 @@ its faint magnitude of 18.7.
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="c_27-93-PIXRCAABEGHS-LP-square.jpg"
+{{< nbas-image src="c_27-93-PIXRCAABEGHS-LP-square.webp"
 alt="C 27 = NGC 6888" caption="Bob Donahue, NBAS" >}}
 
 Caldwell 27 (NGC 6888) is 5 kly away in Cygnus, discovered by
