@@ -77,7 +77,7 @@ Caldwell_74=NGC_3132.webp | NGC 3432 | Partially looking down the barrel
 HST-catseye.webp | NGC 6543 | Extremely complex
 {{< /nbas-gallery >}}
 
-{{< nbas-image src="pn_orientation.png" width="450" align="left"
+{{< nbas-image src="pn_orientation.webp" width="450" align="left"
 caption="Different orientations of planetary nebulae">}}
 
 To understand why how this orientation changes, consider M27 — the Dumbbell Nebula in Vulpecula. M27 is a planetary nebula very similar in nature to M57, but we're viewing it from the side, roughly edge-on to its barrel. That's why it has that distinctive double-lobed "dumbbell" shape rather than a ring. If you could somehow teleport to a point 90° around M57 in the galaxy, it would look remarkably like M27. And somewhere out there, observers looking at M57 from that angle are probably calling it their version of the Dumbbell Nebula.

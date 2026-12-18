@@ -34,7 +34,7 @@ though it might take some patience!
 
 ## The Realm of the Dwarf Planets
 
-{{< nbas-image src="dp_orbits.png" align="left" size="450"  >}}
+{{< nbas-image src="dp_orbits.webp" align="left" size="450"  >}}
 
 Out in this part of the solar system, we're looking at objects whose
 orbital periods are in the range of over ~250 years.  High inclinations
@@ -47,7 +47,7 @@ dominated by water ice, methane ice, and nitrogen ice, with thin
 transient atmospheres in some cases that freeze out as they recede 
 from the Sun.
 
-{{< nbas-image src="dp_sizes.png" fullwidth="true" >}}
+{{< nbas-image src="dp_sizes.webp" fullwidth="true" >}}
 
 In terms of size, it's evident how quickly these "planets" approach the sizes
 of some of the middle-sized moons of Saturn and Uranus.  Regardless of anyone's
@@ -85,7 +85,7 @@ Still it definitely belongs in the class of _dwarf_ planets: over 500 Haumeas
 could fit within the Earth (or 11 within our Moon).   
 
 I was able to catch it with my eQuinox2 rather handily: 
-{{< nbas-image src="haumea.jpg" fullwidth="true"
+{{< nbas-image src="haumea.webp" fullwidth="true"
 caption="eQuinox2 image taken 8-Jul-2024, 23m" >}}
 
 Despite it being so small and faint such that it will only look like a 
@@ -94,7 +94,7 @@ is reachable with an amateur scope.
 
 ## Mysterious Makemake 
 
-{{< nbas-image src="makemake_hst.jpg" width="300" align="left" >}}
+{{< nbas-image src="makemake_hst.webp" width="300" align="left" >}}
 About 15° to the West in Coma Berenices, is another dwarf planet: Makemake.
 It's of similar brightness, but a little more "traditional" in its likely
 physical makeup: roughly spherical (maybe very slightly flattened at the poles),
@@ -110,7 +110,7 @@ magnitudes brighter!
 My one successful observation of Makemake almost didn't happen:  I put in the
 wrong coordinates, and it was at the very top of the image (the previous
 attempt had it behind a nearby telephone pole)!
-{{< nbas-image src="makemake.jpg" fullwidth="true"
+{{< nbas-image src="makemake.webp" fullwidth="true"
 caption="eQuinox2 image taken 18-Apr-2025, 28m" >}}
 
 
@@ -150,7 +150,7 @@ weeks: they're only moving about 25"/day so that's only about 3'/week.
 Comparing the two image should (hopefully) show the dwarf planet moving
 against the background stars.
 
-{{< nbas-image src="pluto-discovery.jpg" 
+{{< nbas-image src="pluto-discovery.webp" 
 caption="The discovery images of Pluto made in 1930" >}}
 
 ## Ephemeris Predictions

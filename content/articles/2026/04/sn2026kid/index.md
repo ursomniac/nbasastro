@@ -1,6 +1,6 @@
 ---
 title: "SN 2026kid in NGC 5907 (Draco)"
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 date: 2026-04-26
 description: "Learn how to spot SN 2026kid in NGC 5907, an edge-on galaxy with a newly discovered supernova, and contribute to accurate models of these explosive events."
 authors: ['bob-donahue']
@@ -40,7 +40,7 @@ that precipitated the explosive event.
 
 Here's the galaxy before the supernova:
 
-{{< nbas-image src="ngc_5907-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_5907-92U-PIXRCAGRAXGHS-square.webp"
 caption="\"Before\" image - Bob Donahue, NBAS, 27 May 2025, eQuinox 2, 22 min" >}}
 
 NGC 5907 is an edge-on galaxy only 1.5° ENE of Messier 102.  It's fairly large and bright,
@@ -52,7 +52,7 @@ nice way of commemorating the 238th anniversary of its discoverey).
 But the image below, taken in the last day by Sándor Szabó with his Seestar S50, shows 
 the new supernova close to the nucleus, but clearly standing out:
 
-{{< nbas-image src="sn2026kid_image.jpg"
+{{< nbas-image src="sn2026kid_image.webp"
 caption="Sándor Szabó: 27 Apr 2026, Seestar S50, 140 min, used with permission" >}}
 
 [Facebook post](https://www.facebook.com/groups/seestar/posts/961496503329299)
@@ -63,12 +63,12 @@ caption="Sándor Szabó: 27 Apr 2026, Seestar S50, 140 min, used with permission
 (Stellarium lists this as NGC 5906 - there are many examples of "dual designations" of
 objects in the NGC catalog.)
 
-{{< nbas-image src="NGC_5907-finder.png" fullwidth="true" >}}
+{{< nbas-image src="NGC_5907-finder.webp" fullwidth="true" >}}
 The galaxy is easy to find going from M 102: it's high declination means it's "up" most of 
 the night (especially this time of year).
 
 {{< clear >}}
-{{< nbas-image src="NGC-5907-s50.png" width="400" align="right" 
+{{< nbas-image src="NGC-5907-s50.webp" width="400" align="right" 
 caption="Seestar S50 FOV overlaid on the galaxy" >}}
 This image shows the S50 FOV (aligned for equatorial mounts; for alt-az there will be
 some frame rotation present).

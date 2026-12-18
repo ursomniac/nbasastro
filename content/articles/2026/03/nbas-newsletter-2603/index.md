@@ -49,7 +49,7 @@ we can reflect on what happens “next” to stars as they use up their
 nuclear fuel. Here are a few objects to examine:
 
 {{< nbas-image align="right" width="250px" 
-src="MichaelTeoh_SiriusAandB_PenagMalaysia_Jan26_2020.jpg"
+src="MichaelTeoh_SiriusAandB_PenagMalaysia_Jan26_2020.webp"
 alt="Sirius A and B" caption="Sirius A and B"
 >}}
 <u>Sirius B and Procyon B</u>: Both are actually the less-massive siblings 
@@ -67,7 +67,7 @@ stars will have become a faint white dwarf binary stars.
 {{< clear >}}
 
 {{< nbas-image align="left" width="250px" 
-src="m_1-92U-PIXRCAGRAXGHS-square.jpg"
+src="m_1-92U-PIXRCAGRAXGHS-square.webp"
 alt="Crab Nebula" caption="Bob Donahue, NBAS"
 >}}
 <u>Crab Nebula Pulsar</u>:
@@ -88,7 +88,7 @@ nurseries show hot young stars, pre-Main Sequence stars, and nebula
 features indicating as-yet unseen infant stars about to shine
 
 {{< nbas-image align="left" width="250px" 
-src="m_42-93U-PIXRCADBEGHS-square.jpg"
+src="m_42-93U-PIXRCADBEGHS-square.webp"
 alt="Orion Nebula" caption="Bob Donahue, NBAS"
 >}}
 <u>Orion Nebula</u>: the obvious place to start is the Trapezium
@@ -105,7 +105,7 @@ eyes!
 
 {{< clear >}}
 {{< nbas-image align="right" width="250px" 
-src="c_49-93S-PIXRCAABEGHS-LP-square.jpg"
+src="c_49-93S-PIXRCAABEGHS-LP-square.webp"
 alt="Crab Nebula" caption="Bob Donahue, NBAS"
 >}}
 <u>Rosette Nebula/Harp Cluster</u>:
@@ -116,7 +116,7 @@ Here, the stars have carved out a “hole” in the center of nebula
 
 {{< clear >}}
 {{< nbas-image align="left" width="250px" 
-src="ngc_2264-93S-PIXRCADBEGHS-LP-square.jpg"
+src="ngc_2264-93S-PIXRCADBEGHS-LP-square.webp"
 alt="Crab Nebula" caption="Bob Donahue, NBAS"
 >}}
 <u>Cone Nebula and “Christmas Tree” Cluster</u>: 
@@ -129,7 +129,7 @@ two, hosts new hot stars just a few Myr old.
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="ngc_2903-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_2903-92U-PIXRCAGRAXGHS-square.webp"
 alt="NGC 2903" caption="Bob Donahue, NBAS"
 >}}
 Spring is coming! And that means Galaxy Season! One of the first

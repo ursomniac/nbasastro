@@ -5,7 +5,7 @@ description: "Michael Archer Creates a Video Taken from Arunah Hill"
 byline: "Watch the Milky Way pass over the Springfield light dome"
 series: ["members-skies"]
 contributors: ["Michael Archer"]
-thumbnail: icon.jpg
+thumbnail: icon.webp
 tags: ["Milky Way"]
 
 ---

@@ -43,7 +43,7 @@ also North and South Ecliptic "poles" (the North in Draco, and the South in Dora
   closer to the Milky Way;  galaxies are all over, but harder to see if they're at low
   galactic latitudes: the Milky Way is "in the way"!   
 
-{{< nbas-image src="GalLongLat_ofStar.jpg"
+{{< nbas-image src="GalLongLat_ofStar.webp"
 align="left" width="400" >}}
 
   Globular clusters are slightly different:
@@ -93,7 +93,7 @@ measured in degrees from 0° to 90° overhead), and just wait for objects to cro
 the _meridian_ in front of the eyepiece's field of view.
 
 So, one rotation = 24 hours.  Easy.
-{{< nbas-image src="sidereal_solar_explanation.jpg"
+{{< nbas-image src="sidereal_solar_explanation.webp"
 align="left" width="400" >}}
 
 But *that's* not right either!   In that 24 hours, the Earth has _also_ moved around the Sun
@@ -108,7 +108,7 @@ Latitude is easy because there are specific points for the poles: once you know 
 they are, you can measure the angular distance from either pole and confidently know
 you latitude.  Just like on the sky with latitudes or declinations.
 
-{{< nbas-image src="Prime-meridian.jpg" width="500" 
+{{< nbas-image src="Prime-meridian.webp" width="500" 
 align="right" caption="Wikimedia commons" >}}
 Longitude is different:  there's no specific "zero point" - and basically you have to 
 arbitrarily set one.   On Earth, "zero longitude" is set at a point at the Greenwich 
@@ -139,7 +139,7 @@ You might've read that Polaris hasn't always been the North Star, and the locati
 "North" with respect to the background stars changes over time.   This is the 26,000-year
 _precession_ of the Earth's axis - the "wobble" that it has.
 
-{{< nbas-image src="precession-earth-zodiac.png"
+{{< nbas-image src="precession-earth-zodiac.webp"
 align="right" width="400" caption="Human Origin Project" >}}
 
 What this does is it moves that Vernal Equinox point westward over time.  Right now it's in 

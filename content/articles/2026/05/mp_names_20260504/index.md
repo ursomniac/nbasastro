@@ -19,7 +19,7 @@ If you click on the "Orbit diagram" links below, you will be taken to an interac
 
 ### (30578) Lawless
 
-{{< nbas-image src="30578.png" align="left" width="300px" caption="(30578) Lawless orbit" >}}
+{{< nbas-image src="30578.webp" align="left" width="300px" caption="(30578) Lawless orbit" >}}
 
 This main-belt object was discovered in 2001 by the [Lowell Observatory Near-Earth-Object Survey](https://en.wikipedia.org/wiki/Mount_Lemmon_Survey) at the Lowell Observatory in Arizona.  It is named after the New Zealand actress [Lucy Lawless](https://en.wikipedia.org/wiki/Lucy_Lawless), best known as the title character in the TV series [_Xena: Warrior Princess_](https://en.wikipedia.org/wiki/Xena:_Warrior_Princess).  She also portrayed a humanoid Cylon in the rebooted [_Battlestar Galactica_](https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)) TV series.
 
@@ -30,7 +30,7 @@ Lawless is about 3 km in diameter and orbits the Sun every 4.0 years in a very-l
 
 ### (79871) Earthrise
 
-{{< nbas-image src="79871.png" align="right" width="300px" caption="(79871) Earthrise orbit" >}}
+{{< nbas-image src="79871.webp" align="right" width="300px" caption="(79871) Earthrise orbit" >}}
 
 A somewhat unusual naming.  This object is named after a photograph.  The iconic photograph of Earth taken from lunar orbit by astronaut [William Anders](https://en.wikipedia.org/wiki/William_Anders) during the [Apollo 8](https://en.wikipedia.org/wiki/Apollo_8) mission that was the first to orbit the Moon.  The _Earthrise_ photograph has been credited as one of the inspirations for the first [Earth Day](https://en.wikipedia.org/wiki/Earth_Day) in 1970.  This mid-main-belt object was discovered by the [Catalina Sky Survey](https://en.wikipedia.org/wiki/Catalina_Sky_Survey) at Mount Bigelow.
 
@@ -40,7 +40,7 @@ Earthrise is about 4 km in diameter and orbits the Sun every 4.2 years in a low-
 
 ### (152341) Rupesnigra
 
-{{< nbas-image src="152341.png" align="left" width="300px" caption="(152341) Rupesnigra orbit" >}}
+{{< nbas-image src="152341.webp" align="left" width="300px" caption="(152341) Rupesnigra orbit" >}}
 
 Another unusual naming.  [Rupes Nigra](https://en.wikipedia.org/wiki/Rupes_Nigra) was a black rock believed to be located at either the North Magnetic Pole or the geographical North Pole.  The rock was supposed to be magnetic, providing a supposed explanation for why compasses point north.  The idea came from a now-lost work titled [_Inventio Fortunata_](https://en.wikipedia.org/wiki/Inventio_Fortunata), believed to have been written in the mid-14th century, but lost by the 1490s.  It appeared on maps into the 17th century.  Rupesnigra is an outer-main-belt object discovered by the [Catalina Sky Survey](https://en.wikipedia.org/wiki/Catalina_Sky_Survey) at Mount Bigelow.
 
@@ -50,7 +50,7 @@ Rupesnigra is about 2 km in diameter and orbits the Sun every 5.0 years in a low
 
 ### (280924) Eurypterus
 
-{{< nbas-image src="280924.png" align="right" width="300px" caption="(280924) Eurypterus orbit" >}}
+{{< nbas-image src="280924.webp" align="right" width="300px" caption="(280924) Eurypterus orbit" >}}
 
 This is another unusual naming.  The mid-main-belt object is named after the extinct genus of sea scorpion from the Silurian period, about 430 million years ago.  The species _Eurypterus remipes_, which is the most common _Eurypterus_ species, became the official state fossil of New York in 1984.  The object was discovered in 2006 by the [Catalina Sky Survey](https://en.wikipedia.org/wiki/Catalina_Sky_Survey) at Mount Bigelow.
 
@@ -60,7 +60,7 @@ Eurypterus is about 2 km in diameter and orbits the Sun every 4.4 years in a mod
 
 ### (666312) Aroneisenberg
 
-{{< nbas-image src="666312.png" align="left" width="300px" caption="(666312) Aroneisenberg orbit" >}}
+{{< nbas-image src="666312.webp" align="left" width="300px" caption="(666312) Aroneisenberg orbit" >}}
 
 This mid-main-belt object has been named for the American actor [Aron Eisenberg](https://en.wikipedia.org/wiki/Aron_Eisenberg) (1969-2019), best known for his seven-season stint on _Star Trek: Deep Space Nine_ as the Ferengi Nog, son of Rom and nephew of Quark.  The character developed from a youthful troublemaker into the first Ferengi to join Starfleet, where he excelled as a cadet and as an officer.  Nog was the main character in the episode "It's Only a Paper Moon", in which he retreats into a holodeck program to cope with his PTSD as a result of losing a leg in an earlier episode.  The object was discovered in 2010 by the [Mount Lemmon Survey](https://en.wikipedia.org/wiki/Mount_Lemmon_Survey) at Mount Lemmon.
 

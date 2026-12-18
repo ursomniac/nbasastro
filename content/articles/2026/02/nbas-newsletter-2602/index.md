@@ -40,7 +40,7 @@ dso_ngc: ["2438"]
 ## Catching Jupiter's Great Red Spot
 
 {{< nbas-image align="right" width="350" 
-src="jupiter_grs.png" alt="Jupiter" 
+src="jupiter_grs.webp" alt="Jupiter" 
 >}}
 With Jupiter high in the sky in Gemini, and close to opposition
 (back on Jan 10), this is a good time attempt some “close-up”
@@ -74,7 +74,7 @@ times:
 
 ## Or the GRS and Moon Shadow
 
-{{< nbas-image align="right" width="450px" src="jup_moon.png" >}}
+{{< nbas-image align="right" width="450px" src="jup_moon.webp" >}}
 If you can brave the cold into the late evening/early morning there
 are also opportunities to see the Great Red Spot along with a shadow
 transit of one of Jupiter’s moons! opportunities this month:
@@ -93,7 +93,7 @@ transit of one of Jupiter’s moons! opportunities this month:
 {{< clear >}}
 ## Mercury in the Evening
 
-{{< nbas-image src="mercury-260220.png"
+{{< nbas-image src="mercury-260220.webp"
 alt="Mercury" caption="Mercury after twilight, mid-April" >}}
 
 2026 isn’t the best year for catching Mercury, but the best chance
@@ -108,7 +108,7 @@ will be a magnitude fainter than Mercury.
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="m_46.jpg" alt="M 46" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_46.webp" alt="M 46" caption="Bob Donahue, NBAS" >}}
 Messier 46 in Puppis is a two-fer!
 
 Cataloged as an open cluster, it’s typically overshadowed by other

@@ -39,7 +39,7 @@ dso_other: ["vdb 20"]
 
 ## The Supergiants of Orion
 
-{{< nbas-image align="right" width="350" src="Orion-region.jpg" alt="Orion" >}}
+{{< nbas-image align="right" width="350" src="Orion-region.webp" alt="Orion" >}}
 The two brightest stars in Orion look very different in the sky:
 very orangey-red Betelgeuse as Orion’s shoulder, blue-white Rigel
 as his knee. But they’re more alike than you think!  Both are
@@ -82,7 +82,7 @@ in the sky, Betelgeuse will just be a memory.
 ## The Galactic "Anti-Center"
 
 
-{{< nbas-image align="right" width="450px" src="galanti.png" >}}
+{{< nbas-image align="right" width="450px" src="galanti.webp" >}}
 Whenever the Milky Way is above the horizon, there are plenty of
 things to discover!  Stretching from Perseus and Auriga almost
 overhead, and all the way to the Southern horizon in Canis Major
@@ -91,9 +91,9 @@ to casually discover many open clusters and brighter nebulae with
 binoculars or a small telescope: just point in that direction and
 casually scan!
 
-{{< nbas-image fullwidth="true" src="sideview.jpeg" >}}
+{{< nbas-image fullwidth="true" src="sideview.webp" >}}
 
-{{< nbas-image align="right" width="450px" src="mw.jpg" >}}
+{{< nbas-image align="right" width="450px" src="mw.webp" >}}
 In contrast to the Summer Milky Way we’re now looking “out” and
 away from the Galactic Center (at the spout of the “Teapot” of
 Sagittarius); in fact the Galactic “Anti-Center” is in Auriga. Here
@@ -110,7 +110,7 @@ discover and appreciate!
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="m_45-93T-PIXRCADBEGHS-mosaic-square.jpg"
+{{< nbas-image src="m_45-93T-PIXRCADBEGHS-mosaic-square.webp"
 alt="Pleiades" caption="Bob Donahue, NBAS" >}}
 
 The Pleiades is one of the oldest known deep-sky objects even though

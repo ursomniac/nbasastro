@@ -49,7 +49,7 @@ _(1 Mly = 1 million light years)_
 
 ### M 84 and M 86
 
-{{< nbas-image src="mchain-93T-PIXRCAABEGHS-full-rotated.jpg"
+{{< nbas-image src="mchain-93T-PIXRCAABEGHS-full-rotated.webp"
 credit="Bob Donahue, NBAS" >}}
 This is something of two-fer since they're only 0.3° apart, so can fit in 
 most wide eyepiece fields of view.
@@ -62,7 +62,7 @@ this pair.
 ### M 87 = Virgo A
 
 
-{{< nbas-image src="m_87-92U-PIXRCAGRAXGHS-square.jpg" width="350" align="left" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_87-92U-PIXRCAGRAXGHS-square.webp" width="350" align="left" caption="Bob Donahue, NBAS" >}}
 
 One of the largest and most massive galaxies in the local universe: it has probably consumed many
 other galaxies in past encounters.  It has over 15,000 globular clusters (about 100x the number
@@ -76,7 +76,7 @@ a jet of plasma (which you might see as a blue spot in the image) traveling at r
 {{< clear >}}
 ### M 88
 
-{{< nbas-image src="m_88-92U-PIXRCAGRAXGHS-square.jpg" width="350" align="right" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_88-92U-PIXRCAGRAXGHS-square.webp" width="350" align="right" caption="Bob Donahue, NBAS" >}}
 This spiral galaxy has very tight arms, and a very bright nucleus.  At present, it's about 1.5 Mly from the 
 center of the Virgo cluster, and on a direct course towards it (and M 87) where it will arrive in about 
 200-300 million years.   When that happens it will probably be consummed by the giant elliptical.
@@ -86,7 +86,7 @@ the spiral arms.
 
 {{< clear >}}
 ### M 90
-{{< nbas-image src="m_90-92U-PIXRCAGRAXGHS-square.jpg" width="350" align="left" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_90-92U-PIXRCAGRAXGHS-square.webp" width="350" align="left" caption="Bob Donahue, NBAS" >}}
 This is labelled as an "intermediate spiral galaxy" which just means that it has features of both "regular"
 spiral galaxies and "barred" sprial galaxies.  Here, the structure in the center has some mottling, but the
 outer spiral arms are very faint and indistinct.   With a small telescope, you'll see the elongated core
@@ -95,7 +95,7 @@ with a bright center.
 {{< clear >}}
 ### M 91
 
-{{< nbas-image src="m_91-92U-PIXRCAGRAXGHS-square.jpg" width="350" align="right" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_91-92U-PIXRCAGRAXGHS-square.webp" width="350" align="right" caption="Bob Donahue, NBAS" >}}
 Here's a face-on spiral, but with the interesting twist that only one spiral arm dominates (and is still fairly
 faint).  The center definitely shows a bar-like structure, and the nucleus is very stellar looking,  
 
@@ -104,7 +104,7 @@ In small telescopes, you'll probably notice that it's elongated with an oval haz
 {{< clear >}}
 ### M 99
 
-{{< nbas-image src="m_99-92U-PIXRCAGRAXGHS-square.jpg" width="350" align="left" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_99-92U-PIXRCAGRAXGHS-square.webp" width="350" align="left" caption="Bob Donahue, NBAS" >}}
 "St. Catherine's Wheel" is another face-on spiral (though a little lopsided) but a little more "classic" 
 in that it has spiral arms dotted with star-forming regions.  It's slightly disturbed shape is probably 
 due to graviational effects from an encounter with a nearby galaxy (M 98 is a good contender).
@@ -115,7 +115,7 @@ and should be able to discern pieces of the spiral arms.
 {{< clear >}}
 ### M 100
 
-{{< nbas-image src="m_100-92U-PIXRCAGRAXGHS-square.jpg" width="350" align="right" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_100-92U-PIXRCAGRAXGHS-square.webp" width="350" align="right" caption="Bob Donahue, NBAS" >}}
 Yet another face-on galaxy, and another that has clearly felt the gravitational effects of its neighbors.
 The spiral arms start out from the center, bright and peppered with star-formation, but then abruptly that
 activity ends, leaving the outer parts of the arms fainter and more indistinct.   One of the arms seems
@@ -125,7 +125,7 @@ a past encounter.
 {{< clear >}}
 ### NGC 4216
 
-{{< nbas-image src="ngc_4216_92S_PIX_RCA_ABE_GHS-square.jpg" width="350" align="left" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="ngc_4216_92S_PIX_RCA_ABE_GHS-square.webp" width="350" align="left" caption="Bob Donahue, NBAS" >}}
 Somehow Messier missed this galaxy in his catalog.   Now we have an edge-on galaxy - very pencil or needle-like.
 But wait!  There are two other fainter companions on either side, that are _also_ (coincidentally) edge-on
 galaxies too!   NGC 4206 (12' SW, mag 14.8, 4.7'x0.9') will be hard to detect even in a medium telescope;
@@ -136,7 +136,7 @@ capture all three in the same field of view with enough exposure (a couple of ho
 {{< clear >}}
 ### NGC 4298 and NGC 4302 = a curious pairing
 
-{{< nbas-image src="ngc_4302_4298.jpg" width="450" align="right" >}}
+{{< nbas-image src="ngc_4302_4298.webp" width="450" align="right" >}}
 Finally another two-fer, and what a weird setup this one is!
 First they are at different angles to our line of sight:  NGC 4298 is nearly face-on, and is described as
 "flocculent" (fluffy) with tight spiral arms.   It'll probably look like a fuzzy oval in most scopes.
@@ -148,7 +148,7 @@ in the Messier or Caldwell catalogs tend to be overlooked by many observers.
 {{< clear >}}
 ## Finder Chart
 
-{{< nbas-image src="map2.png" fullwidth="true" caption="Challenge galaxies, marked 1-10" >}}
+{{< nbas-image src="map2.webp" fullwidth="true" caption="Challenge galaxies, marked 1-10" >}}
 
 All of the galaxies here are in the same region of the sky - and there dozens of others to encounter!
 

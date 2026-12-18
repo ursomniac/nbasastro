@@ -59,9 +59,9 @@ so you might have to sneak a peek before it's completely dark.
 
 
 {{< nbas-gallery style="carousel" title="Venus and Jupiter in Twilight" size="350px" >}}
-may10-9pm.png | May 10, 9PM | Venus in Taurus, Jupiter in Gemini
-may20-9pm.png | May 20, 9PM | And the Moon in between them!
-may30-9pm.png | May 30, 9PM | And Mercury hugging the horizon!
+may10-9pm.webp | May 10, 9PM | Venus in Taurus, Jupiter in Gemini
+may20-9pm.webp | May 20, 9PM | And the Moon in between them!
+may30-9pm.webp | May 30, 9PM | And Mercury hugging the horizon!
 {{< /nbas-gallery >}}
 
 The Moon stands between the two around the 20th which might be a neat photo-op 
@@ -78,7 +78,7 @@ Two meteor showers in May!
 
 ### The Eta (&eta;) Aquarids
 
-{{< nbas-image src="radiant_ETA.jpg" width="450" align="right"
+{{< nbas-image src="radiant_ETA.webp" width="450" align="right"
 	alt="Map with &eta; Aquarid radiant"
 	caption="How to Observe the &eta; Aquarids"
 >}}
@@ -94,7 +94,7 @@ so for most of May you'll have to contend with the Moon getting in the way.
 {{< clear >}}
 ### The Eta (&eta;) Lyrids
 
-{{< nbas-image src="radiant_ELY.png" width="450" align="left"
+{{< nbas-image src="radiant_ELY.webp" width="450" align="left"
 	alt="Map with &eta; Lyrid radiant"
 	caption="How to Observe the &eta; Lyrids"
 >}}
@@ -109,7 +109,7 @@ about 4 per hour.
 Launched in 2023, the _Psyche_ probe is on a 6-year journey to visit it's namesake,
 asteroid 16 Psyche.
 
-{{< nbas-image src="Psyche_VLT.png" align="left" width="200px" 
+{{< nbas-image src="Psyche_VLT.webp" align="left" width="200px" 
 alt="16 Psyche from the VLT" caption="Psyche" >}}
 What makes Psyche an interesting asteroid is that it's the largest
 metallic asteroid (and in the top 20 overall), about 223 km in diameter 
@@ -132,7 +132,7 @@ experienced "ferrovolcanism" with iron being transported and spewed on the surfa
 If that's the case, then when the probe reaches 16 Psyche it should see localized regions
 of higher iron content.
 
-{{< nbas-image src="PIA24930.jpg" alt="_Psyche_ mission" caption="_Psyche_ encouters Mars on its way to the Asteroid Belt"
+{{< nbas-image src="PIA24930.webp" alt="_Psyche_ mission" caption="_Psyche_ encouters Mars on its way to the Asteroid Belt"
 >}}
 
 ### The _Psyche_ Mission
@@ -145,7 +145,7 @@ several months in orbit around the asteroid, mapping it in three-dimensions.
 {{< clear >}}
 ## This Month's Image
 
-{{< nbas-image src="m_5-92U-PIXRCAGRAXGHS-cropped.jpg"
+{{< nbas-image src="m_5-92U-PIXRCAGRAXGHS-cropped.webp"
 	alt="Messier 5" caption="Bob Donahue, NBAS" >}}
 
 This globular is overshadowed by the competition, namely the Great Hercules Cluster (M 13),

@@ -9,8 +9,8 @@ series: ["nbas-events"]
 ## Observing
 
 {{< nbas-gallery style="carousel" size="400px" >}}
-IMG_2608.jpeg
-IMG_2613.jpeg
+IMG_2608.webp
+IMG_2613.webp
 {{< /nbas-gallery >}}
 
 One of the best functions of the club are the Observing Nights. 
@@ -21,7 +21,7 @@ to resist.
 
 ## The Venus/Jupiter Conjunction
 
-{{< nbas-image src="venus-jupiter.jpeg" width="350" align="left"
+{{< nbas-image src="venus-jupiter.webp" width="350" align="left"
 caption="Venus (right) and Jupiter (left)"
 >}}
 Of course the main attraction was seeing Venus and Jupiter - the two brightest objects in the sky aside from the Moon and Sun - nestled close together in Gemini.   This is a day before minimum separation (but - as usual - the weather forecast wasn't looking cooperative), but they were still close enough together to be fascinating.
@@ -34,7 +34,7 @@ Using the Dobsonian on-hand (thanks Kevin!) we were able to look at Venus a litt
 
 ## Mercury Too!
 
-{{< nbas-image src="mercury.PNG" width="350" align="right" >}}
+{{< nbas-image src="mercury.webp" width="350" align="right" >}}
 
 Mercury reaches greatest elongation on June 15th, but it was above the horizon for this event, also in Gemini.  It took a little digging but we found it, hugging the horizon just over the tree line: binoculars helped, but once we knew where to look you could make it out in the twilight glare.
 
@@ -52,8 +52,8 @@ While the humidity made it impossible to get very deep views of the Milky Way, y
 
 {{< clear >}}
 {{< nbas-gallery style="grid" size="350px" title="Milky Way Rising" >}}
-mw-aql.JPG | Milky Way in Aquila
-mw-cyg.JPG | Detecting the Cygnus Rift 
+mw-aql.webp | Milky Way in Aquila
+mw-cyg.webp | Detecting the Cygnus Rift 
 {{< /nbas-gallery >}}
 
 ## Upcoming Events

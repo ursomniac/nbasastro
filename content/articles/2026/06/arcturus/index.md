@@ -6,8 +6,8 @@ authors: ["bob-donahue"]
 byline: "The brightest star in the Northern Hemisphere"
 series: ["closer-look"]
 tags: ["giant-stars"]
-thumbnail: "icon.jpg"
-banner: "banner.png"
+thumbnail: "icon.webp"
+banner: "banner.webp"
 stars_bright: ["Arcturus"]
 
 object_info:
@@ -34,7 +34,7 @@ and 4th overall in the night sky.  It's name means "Guardian of the Bear" in anc
 and is one of the few stars with a Greek name.   It's the brightest star
 in Boötes (Bo-OH-teez) the Herdsman. 
 
-{{< nbas-image src="hist_BOO.jpg" fullwidth="true" >}}
+{{< nbas-image src="hist_BOO.webp" fullwidth="true" >}}
 In the original Greek myth, Arcas, the son of Zeus and the nymph Callisto
 was a great hunter.   Hera, the jealous wife of Zeus transformed Callisto
 into a bear.   Arcas - not recognizing his mother as a bear - raised his
@@ -66,7 +66,7 @@ the West (at which point the constellation names were Latinized).
 
 ## Finding Arcturus
 
-{{< nbas-image src="spike.png" width="500" align="left" >}}
+{{< nbas-image src="spike.webp" width="500" align="left" >}}
 ### "Arc to Arcturus" 
 
 Even though Arcturus is a bright star and stands out, one commonly used
@@ -107,7 +107,7 @@ Even though the constellation is no more, the star 44 Boötis was named
 "Quadrans" to commemorate it, and the Quadrantid meteor shower just after
 New Year's still retains it name.
 
-{{< nbas-image src="mons-maenalus.jpg" width="400" align="left" >}}
+{{< nbas-image src="mons-maenalus.webp" width="400" align="left" >}}
 ### Mons Maenalus
 
 Not pictured above, but there was _another_ ex-constellation - this time 
@@ -123,7 +123,7 @@ Some Arcturus trivia: it was the first star recorded to have
 been observed in daylight with a telescope back in 1635 by the 
 French astronomer Jean-Baptiste Morin.
 
-{{< nbas-image src="worldsfair.jpg" width="400" align="left" >}}  
+{{< nbas-image src="worldsfair.webp" width="400" align="left" >}}  
 ### The 1933 World's Fair
 
 The light of Arcturus was used with a photoelectric cell 
@@ -149,7 +149,7 @@ up, and reach 100 million Kelvin - triggering a "helium flash" (and in
 fact this may have already happened). The core will cool and the star will 
 shrink - for a time.
 
-{{< nbas-image src="Arcturus-size.jpg" width="300" align="left" >}}
+{{< nbas-image src="Arcturus-size.webp" width="300" align="left" >}}
 But over the next 100 million years, it will burn that helium (making 
 carbon and oxygen) at an accelerated rate, until there's a helium 
 shell and a thin hydrogen shell.  The star will swell up again, becoming

@@ -1,6 +1,6 @@
 ---
 title: "Welcome to our new NBAS Website"
-thumbnail: "NAPL-small.jpg"
+thumbnail: "NAPL-small.webp"
 date: 2026-05-05
 description: "138"
 author: ["NBAS Staff"]

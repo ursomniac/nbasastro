@@ -52,7 +52,7 @@ impressive.
 {{< nbas-gallery size="325px" style="grid" 
 title="Examples of Raised Relief Diagrams in \"Touch the Stars\"" >}}
 tts/moon-phase.webp | Phases of the Moon |
-tts/jupiter.png | Jupiter and the Great Red Spot |
+tts/jupiter.webp | Jupiter and the Great Red Spot |
 tts/saturn.webp | Saturn and rings to scale |
 tts/orion.webp | the stars of Orion |
 tts/lyra.webp | Lyra and the Ring Nebula |

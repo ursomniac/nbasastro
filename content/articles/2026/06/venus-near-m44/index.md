@@ -57,7 +57,7 @@ cluster.
 
 {{< nbas-gallery style="carousel" size="300px" >}}
 moon-10pm.webp | 10 PM EDT
-06180130-moon-80mm+25mm.png | View in a small telescope
+06180130-moon-80mm+25mm.webp | View in a small telescope
 06180130-moon-binoc.webp | View in binoculars
 {{< /nbas-gallery >}}
 
@@ -72,7 +72,7 @@ it's a sight.
 binoc.webp | View in binoculars
 {{< /nbas-gallery >}}
 
-{{< nbas-image src="venus-tel.png" width="350" align="right" >}}
+{{< nbas-image src="venus-tel.webp" width="350" align="right" >}}
 In larger telescopes, under magnification, you can see that Venus has
 phases.  Right now it's still in a gibbous phase.   Over June and into 
 July, the planet will appear larger and more crescent-like, though it will be 

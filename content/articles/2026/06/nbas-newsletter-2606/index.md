@@ -45,7 +45,7 @@ Officers:
 
 ## 🌐 Our Website Has Launched!
 
-{{< nbas-image src="webshot.png" width="450" align="right" >}}
+{{< nbas-image src="webshot.webp" width="450" align="right" >}}
 We're really excited to announce our new website:  https://nbasastro.org  and hope it can be a regional "point of presence" for
 astronomy and educational outreach!   The site offers:
 
@@ -72,15 +72,15 @@ Plus there's NBAS calendar, with almanac, and regional events (if you know of an
 
 ## 🌞 Summer Solstice
 
-{{< nbas-image src="solstice.jpg" width="550" align="right" >}}
+{{< nbas-image src="solstice.webp" width="550" align="right" >}}
 
 June 21st the Summer Solstice, when Sun reaches its maximum northern 
 declination (in Gemini).   Nights are short (just under 9 hours) with even 
 more limited "dark time" (just over 4 hours).   
 
-{{< nbas-image src="sun-gemini.jpg" >}}
+{{< nbas-image src="sun-gemini.webp" >}}
 
-{{< nbas-image src="solstice2.jpg" width="450" align="left"  >}}
+{{< nbas-image src="solstice2.webp" width="450" align="left"  >}}
 This is caused by the Earth's axial tilt (23&12frac;°) - at summer solstice 
 the North Pole is pointed in the direction of the Sun's position:  people
 above the Arctic Circle experience 24-hour days for several weeks on either
@@ -92,7 +92,7 @@ Antarctica: our Summer Solstice is their Winter Solstice, and in Antarctica,
 
 ## 📸 This Month's Image
 
-{{< nbas-image src="m_8-93T-PIXRCAABEGHS-square.jpg"
+{{< nbas-image src="m_8-93T-PIXRCAABEGHS-square.webp"
 	alt="Messier 8" caption="Bob Donahue, NBAS" >}}
 
 The Lagoon Nebula in Sagittarius is one of the brighter emission nebulae, 

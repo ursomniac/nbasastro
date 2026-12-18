@@ -4,8 +4,8 @@ date: 2026-06-25
 description: "Jupiter and Venus fade from view this summer while Saturn, Mars, and Uranus take the stage — including a 336-year-old mystery. Planet guide, summer/fall 2026."
 authors: ["bob-donahue"]
 byline: "What's in store for the planets Summer/Fall 2026"
-thumbnail: "icon.jpg"
-banner: "banner.jpg"
+thumbnail: "icon.webp"
+banner: "banner.webp"
 series: ["planet-watch"]
 ---
 
@@ -20,8 +20,8 @@ then wondering "when will they come back?"
 ## Say Goodbye! to Venus and Jupiter
 
 {{< nbas-gallery style="grid" size="350px" >}}
-0629-2130-jupiter-venus.jpg | Venus and Jupiter in late June
-venus-telescope.jpg | Venus in a telescope
+0629-2130-jupiter-venus.webp | Venus and Jupiter in late June
+venus-telescope.webp | Venus in a telescope
 {{< /nbas-gallery >}}
 
 If you've been enjoying that brilliant pair hanging in the western sky after sunset, take a good look now — Jupiter is almost gone. By July it disappears behind the Sun entirely, and won't be back in the evening sky until late in the year. Catch it while you can: on the 29th at 9:30 PM it's barely above the horizon, already fading into the twilight glow.
@@ -31,13 +31,13 @@ Venus lingers a little longer. It's still setting after 10:30 PM through early s
 ## Say Hello! to Saturn and Neptune
 
 {{< nbas-gallery style="grid" size="350px" >}}
-neptune1.jpg
-saturn-track copy.jpg
+neptune1.webp
+saturn-track copy.webp
 {{< /nbas-gallery >}}
 
 Saturn is back. After spending time as a morning object, it's now rising earlier each evening and making itself at home in the fall sky. Better still: if you've looked at Saturn over the last couple of years and wondered why the famous rings seemed so thin, this year they're opening back up again, tilted more toward us and unmistakable even in a small telescope. It's worth pulling out the eyepiece just for that.
 
-{{< nbas-image src="saturn.jpg" width="400" align="right" >}}
+{{< nbas-image src="saturn.webp" width="400" align="right" >}}
 
 For the rest of this year, Saturn is mostly in Cetus and Pisces.
 Why Cetus?  This is an artifact of the IAU's definition of 
@@ -50,13 +50,13 @@ Nearby — though you'll need binoculars or a telescope to confirm it — Neptun
 
 ## Mars Makes a Late Appearance
 
-{{< nbas-image src="earth_mars_chase.jpg" width="500" align="left" >}}
+{{< nbas-image src="earth_mars_chase.webp" width="500" align="left" >}}
 
 Mars is out there right now, but it's making you work for it. For the next few months it doesn't rise until around 4 AM — strictly pre-dawn territory. That's the nature of where we are in the chase: Earth and Mars are on opposite sides of the Sun, and we're slowly gaining ground.
 
 Think of it as a footrace on a circular track. Earth laps Mars roughly every 26 months, and the moment we pass it — called an _opposition_ — is when Mars is closest and biggest in the sky. Right now we're still well behind, but closing. The diagram above shows the geometry month by month, with the gap between the two planets visibly shrinking as we approach February 2027.
 
-{{< nbas-image src="mars_angular_size.jpg" fullwidth="true" >}}
+{{< nbas-image src="mars_angular_size.webp" fullwidth="true" >}}
 
 The progression is real and you can see it in a telescope. Mars is only about 4 arcseconds across right now — barely a dot. By opposition on February 19th it'll be nearly 14 arcseconds, more than three times larger. The simulated disks above show exactly what to expect as the months tick by. It won't become an evening object until late in the year, but when it does, the timing will be worth it.
 
@@ -74,7 +74,7 @@ catalog. What Flamsteed didn't know, and couldn't have known, was
 that "34 Tauri" was no star. It was Uranus. The planet wouldn't be
 formally discovered for another 91 years.
 
-{{< nbas-image src="34-tauri.jpg" fullwidth="true" 
+{{< nbas-image src="34-tauri.webp" fullwidth="true" 
 caption="Flamsteed's Atlas of Taurus showing the faint 'star' 34 Tauri">}}
 Here's where it gets interesting. Uranus takes about 84 years to
 complete one orbit of the Sun. That means in 2026 — roughly 336
@@ -91,8 +91,8 @@ forgot about. That's a rare kind of connection.
 ## Mars **and** Uranus
 
 {{< nbas-gallery style="grid" size="350px" title="Mars and Uranus - July 4, 4:30 AM" >}}
-binoc-mars-uranus.jpg | Mars with Uranus just above it, and the Pleiades | 7 x35 binocular view
-60x-mars-uranus.jpg | Mars and Uranus in a small telescope | 60x magnification |
+binoc-mars-uranus.webp | Mars with Uranus just above it, and the Pleiades | 7 x35 binocular view
+60x-mars-uranus.webp | Mars and Uranus in a small telescope | 60x magnification |
 {{< /nbas-gallery >}}
 
 Before Uranus becomes an evening object though, there's an early-morning
@@ -113,7 +113,7 @@ Of all the planets, Mercury is the one most likely to make you feel like you ima
 
 Mercury reaches maximum elongation several times a year — alternating between the evening sky (eastern elongation) and the morning sky (western elongation). But not all elongations are equal. The angle of the ecliptic relative to your horizon determines how high Mercury actually gets, even at maximum separation. Some elongations lift it comfortably above the haze; others leave it practically skimming the rooftops. In 2026 there are six elongations in total, and for observers at northern latitudes, the two morning apparitions this summer and fall are the most favorable.
 
-{{< nbas-image src="mercury_elongation.jpg" fullwidth="true" 
+{{< nbas-image src="mercury_elongation.webp" fullwidth="true" 
 caption="Mercury's 2026 morning apparitions at 42.7°N. Each dot marks a weekly position at 45 minutes before local sunrise. The August window is narrow — Mercury rises and sets almost straight up from the ENE. November offers a more favorable arc in the ESE, with a longer window and slightly greater altitude."
 >}}
 

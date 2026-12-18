@@ -57,7 +57,7 @@ It’s an early-morning comet in the N Hemisphere the figure above is the for 4 
 
 One of the best meteor showers of the Spring are the Lyrids which peak on the 22nd (the crescent Moon will be up at sunset, but will sets just after midnight), though you’ll see sporadic meteors over the second half of April.    In the late evening, Lyra rises in the NE (easy to find from the 0th magnitude star Vega).   These meteors are dust shed from the long-period comet C/1861 G1 Thatcher; observations of this shower go back to 687 BCE!
 
-{{< nbas-image src="Lyrid-radiant-678.png"
+{{< nbas-image src="Lyrid-radiant-678.webp"
 	alt="Map with Lyrid radiant"
 	caption="How to Observe the Lyrids"
 >}}
@@ -69,7 +69,7 @@ Like the Leonids, there are periodic “good years” for this shower - about ev
 {{< clear >}}
 ## Venus is Back!
 
-{{< nbas-image src="Venus.png"
+{{< nbas-image src="Venus.webp"
 align="left" width="400px" alt="Map with Venus"
 caption="Venus and Jupiter late April"
 >}}

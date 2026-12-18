@@ -1,6 +1,6 @@
 ---
 title: "T Coronae Borealis: The Blaze Star Prepares to Erupt"
-thumbnail: "system2.jpg"
+thumbnail: "system2.webp"
 date: 2026-04-15
 authors: ["bob-donahue"]
 byline: "The Blaze Star prepares to erupt!"
@@ -21,7 +21,7 @@ object_info:
   distance: "3,000 ly"
 ---
 
-{{< nbas-image src="system.jpg" align="left" width="200px" caption="T CrB drawing" >}}
+{{< nbas-image src="system.webp" align="left" width="200px" caption="T CrB drawing" >}}
 {{< clear >}}
 {{< object-specs align="right" >}}
 
@@ -37,7 +37,7 @@ in 1946 (seen by a Welsh teenager) led to the hypothesis that it
 was a recurrent nova, with the expectation that another outburst
 might happen before 2027.  
 
-{{< nbas-image src="1946_lightcurve.png" caption="1946 Light Curve" >}}
+{{< nbas-image src="1946_lightcurve.webp" caption="1946 Light Curve" >}}
 {{< clear >}}
 
 ### The System
@@ -47,7 +47,7 @@ in a nearly-circular orbit.  The separation is about the same as
 the Earth and the Sun (0.96 AU), and they're locked in a 227.58-day
 orbit.
 
-{{< nbas-image src="system_diagram.png" caption="T CrB system diagram" >}}
+{{< nbas-image src="system_diagram.webp" caption="T CrB system diagram" >}}
 
 ### System Parameters: T Coronae Borealis
 
@@ -92,7 +92,7 @@ it happens".
 
 #### So - when will it happen?
 
-{{< nbas-image src="recent_obs-seestar.jpg" align="right" width="350px" 
+{{< nbas-image src="recent_obs-seestar.webp" align="right" width="350px" 
 caption="T CrB drawing" >}}
 
 An interesting study of the timings of recorded outbursts done by
@@ -106,7 +106,7 @@ Orbit 129 happens on June 27, 2026.
 {{< clear >}}
 #### Or not?
 
-{{< nbas-image src="system2.jpg" align="left" width="350px" caption="T CrB drawing" >}}
+{{< nbas-image src="system2.webp" align="left" width="350px" caption="T CrB drawing" >}}
 Remember that no eruptions are recorded between 1787 back to 1217.
 Telescopic observations wouldn't be possible before the early-to-mid
 17th century, and while it defintely is visible to the naked eye
@@ -145,7 +145,7 @@ mass onto the white dwarf, "igniting" it.
 
 ### Finding T CrB
 
-{{< nbas-image src="map1.jpg" caption="Finding chart for T CrB." >}}
+{{< nbas-image src="map1.webp" caption="Finding chart for T CrB." >}}
 
 hello?
 
@@ -158,7 +158,7 @@ numbers are the magnitudes with the decimal point removed (so "108"
 would be mag 10.8).
 
 {{< clear >}}
-{{< nbas-image src="map2.jpg" align="left" width="350px" caption="Finding chart for T CrB." >}}
+{{< nbas-image src="map2.webp" align="left" width="350px" caption="Finding chart for T CrB." >}}
 
 So, Corona Borealis being a late-Spring constellations just East
 of Boötes rises just after sunset, making continued monitoring of

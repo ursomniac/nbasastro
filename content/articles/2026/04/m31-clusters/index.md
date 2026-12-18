@@ -1,6 +1,6 @@
 ---
 title: "Identifying Clusters in the Andromeda Galaxy"
-thumbnail: "m31_thumb.jpg"
+thumbnail: "m31_thumb.webp"
 date: 2026-04-23
 authors: ["bob-donahue"]
 byline: "Finding DSOs in DSOs"
@@ -22,7 +22,7 @@ Here is an image I took of the Andromeda Galaxy with my
 Seestar S50 ("Elusippe"): 82 min, back on 8 Nov 2024.   
 (Don't mind the weird picture-frame border.)
 
-{{< nbas-image src="m_31-clusters.jpg" fullwidth="true" caption="Bob Donahue, NBAS">}}
+{{< nbas-image src="m_31-clusters.webp" fullwidth="true" caption="Bob Donahue, NBAS">}}
 
 _Anyway_, what you first see is the main galaxy (obviously), and the two primary 
 satellites, M 32 and M 110.   Andromeda enthusiasts might also notice the massive 

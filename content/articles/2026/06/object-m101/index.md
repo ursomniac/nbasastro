@@ -4,8 +4,8 @@ date: 2026-06-15
 description: "At 250,000 light years across, the Pinwheel Galaxy dwarfs our Milky Way; it was the site of SN 2023ixf, one of the best-observed supernovae in recent history."
 byline: "A \"Grand Design\" Spiral next to the Big Dipper"
 series: ["closer-look"]
-thumbnail: "icon.jpg"
-banner: "banner.jpg"
+thumbnail: "icon.webp"
+banner: "banner.webp"
 dso_messier: ["101"]
 
 object_info:
@@ -36,7 +36,7 @@ looking for comets (and discovered eight of them) - the catalog was
 really just to identify things that _could_ have been mistaken for
 comets with the telescopes available at that time.
 
-{{< nbas-image src="rosse-drawing.jpg" width="250" align="left" >}}
+{{< nbas-image src="rosse-drawing.webp" width="250" align="left" >}}
 William Herschel observed it in 1784 noting that it was almost resolvable,
 but it wasn't until the latter-half of the 19th century when Lord Rosse, 
 observing with his 72-inch "Leviathan" telescope (the largest at the time),
@@ -48,7 +48,7 @@ of this "island universe" became apparent.
 {{< clear >}}
 
 ## Similar to the Milky Way - Or is It?
-{{< nbas-image src="m_101-RAD.jpg" caption="Bob Donahue, NBAS" >}}
+{{< nbas-image src="m_101-RAD.webp" caption="Bob Donahue, NBAS" >}}
 
 {{< object-specs align="right" >}}
 
@@ -67,13 +67,13 @@ and form huge bubbles.
 But those spiral arms - though distinct - are not entirely symmetric: 
 they've been warped a bit through interactions with its companion galaxies.
 
-{{< nbas-image src="m101-comp.png" caption="Two companion galaxies to M 101">}}
+{{< nbas-image src="m101-comp.webp" caption="Two companion galaxies to M 101">}}
 
 {{< clear >}}
 
 ## Observing M 101
 
-{{< nbas-image src="M101_Finder_Chart.png" width="400" align="right" >}}
+{{< nbas-image src="M101_Finder_Chart.webp" width="400" align="right" >}}
 Messier 101 isn't difficult to find - it's just off of the handle of the
 Big Dipper.   Starting from the first star of the handle, 
 Alioth (&epsilon; Ursae Majoris) across to the double star pair of Alcor
@@ -92,7 +92,7 @@ appear even more mottled, and under dark and steady conditions you might
 start to make out the spiral nature.   Larger telescopes (like Dobsonians)
 will show many details: brighter spots in the core and along the spiral arms.
 
-{{< nbas-image src="m_101-annotated.jpg" width="400" align="left"
+{{< nbas-image src="m_101-annotated.webp" width="400" align="left"
 caption="Click to enlarge" >}}
 Of course in any of the "smart" scopes this galaxy is a favorite: even after
 a few minutes of imaging, it's clear that this is a spiral galaxy, and the
@@ -104,7 +104,7 @@ regions.
 {{< clear >}}
 ## A Well-Observed Supernova
 
-{{< nbas-image src="sn2023ixf-RAD.png" width="400" align="right"
+{{< nbas-image src="sn2023ixf-RAD.webp" width="400" align="right"
  caption="eQuinox2 image, Bob Donahue, NBAS" >}}
 
 In May 2023, a supernova was reported in M 101 by Kōichi Itagaki, a Japanese
@@ -121,7 +121,7 @@ scopes could submit their images to a citizen science program for
 supernovae.   Unbeknowst to some of them, they actually captured pre-discovery
 images of the galaxy, some just hours after the explosion.
 
-{{< nbas-image src="sn2023ixf-light-curve.jpg" fullwidth="true"
+{{< nbas-image src="sn2023ixf-light-curve.webp" fullwidth="true"
 caption="Light curve | Unistellar Citizen Science Network" >}}
 
 Here the red dashed line is the timing of Itagaki's discovery observation,

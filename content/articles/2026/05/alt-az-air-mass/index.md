@@ -17,7 +17,7 @@ position in the sky relative to the horizon.
 
 ## Altitude and Azimuth
 
-{{< nbas-image src="horizontal-coordinate-system.png" width=500 align="right" >}}
+{{< nbas-image src="horizontal-coordinate-system.webp" width=500 align="right" >}}
 Just like the other coordinate systems we've discussed in the article 
 [Coordinate Systems in the Sky]({{< relref "articles/2026/05/coordinate-systems/index.md" >}}),
 there's also the 
@@ -37,7 +37,7 @@ Overhead is 90°.  (Also, the declination at the zenith is equal to your latitud
 Azimuth is basically the compass heading:  North is 0°, East is 90°, South is 180°, and
 West is 270°.  
 
-{{< nbas-image src="CS-z-m-riseset.jpg" width=500 align="left" >}}
+{{< nbas-image src="CS-z-m-riseset.webp" width=500 align="left" >}}
 As objects cross the sky, they'll rise at a particular azimuth (related to their declination)
 on the horizon, traverse to the _meridian_ (the line going from N to S crossing overhead), 
 and then set at another azimuth.
@@ -60,7 +60,7 @@ the Big Dipper, either.)
 
 ## Air Mass
 
-{{< nbas-image src="Air-Mass-Angles-01-1.jpg" width=500 align="right" >}}
+{{< nbas-image src="Air-Mass-Angles-01-1.webp" width=500 align="right" >}}
 You may have noticed that objects closer to the horizon are dimmer than overhead, or that
 it's harder to see fainter stars until that area of sky is higher in altitude.  Aside from
 light pollution (another topic for another time), this is an effect _airmass_.

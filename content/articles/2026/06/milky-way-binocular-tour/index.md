@@ -6,8 +6,8 @@ authors: ["bob-donahue"]
 series: ["whats-up-in-the-sky"]
 byline: "Discover the Summer Milky Way: clusters, nebulae, and the center of the Galaxy!"
 tags: []
-thumbnail: "icon2.png"
-banner: "banner.jpg"
+thumbnail: "icon2.webp"
+banner: "banner.webp"
 dso_messier: ["6", "7", "11", "17"]
 dso_other: ["Cr 399"]
 stars_bright: ["Deneb", "Antares", "Altair"]
@@ -15,7 +15,7 @@ stars_bright: ["Deneb", "Antares", "Altair"]
 
 ## Introduction: The Summer Sky
 
-{{< nbas-image src="map2.png" width="300" align="left" >}}
+{{< nbas-image src="map2.webp" width="300" align="left" >}}
 One of the best ways to explore the Summer Milky Way is with binoculars!
 So, let's take a tour of the Milky Way and see what we encounter.
 
@@ -31,7 +31,7 @@ or an app that will align you with the sky (more modern).
 
 ## Follow the Birds!  
 
-{{< nbas-image src="summer-triangle2.jpg" fullwidth="true" >}}
+{{< nbas-image src="summer-triangle2.webp" fullwidth="true" >}}
 
 To start, locate the bright star Deneb (it's part of the Summer Triangle
 of bright stars).   Deneb is the bright star in Cygnus, the constellation
@@ -55,7 +55,7 @@ constellations:  why are the bright stars in the tail feathers?
 
 ## The Great Rift
 
-{{< nbas-image src="great-rift.jpg" >}}
+{{< nbas-image src="great-rift.webp" >}}
 As you go along through Cygnus - and it pays to pan SLOWLY - you'll come
 across a few open star clusters.  If there's no Moon in the sky (in 2026
 that'll happen in the middle of the month), and you're in a darkish site
@@ -76,7 +76,7 @@ a great double star in small telescopes), we move into Vulpecula - the
 Little Fox - a faint "invented" constellation by Hevelius and introduced 
 in 1687.  Anyway, you might spy something that'll make you stop and blink:
 
-{{< nbas-image src="coathanger.jpg" align="right" width="400" >}}
+{{< nbas-image src="coathanger.webp" align="right" width="400" >}}
 What is a coathanger doing in the sky?
 
 This is one of my favorite asterisms - Collinder 399 - also known 
@@ -91,7 +91,7 @@ see it as a faint fuzzy spot: a piece of "lint" to go with the Coathanger!
 {{< clear >}}
 ## A Very Dense Open Cluster
 
-{{< nbas-image src="m-11.jpg" align="left" width="300" >}}
+{{< nbas-image src="m-11.webp" align="left" width="300" >}}
 Continuing South, we move through Aquila, and then into Scutum the 
 Shield - another minor constellation - but Scutum hosts one of the
 finest open clusters in the sky.
@@ -109,7 +109,7 @@ and you should be able to detect it with the naked eye.)
 {{< clear >}}
 ## Dark Clouds
 
-{{< nbas-image src="b-104.jpg" align="right" width="250" >}}
+{{< nbas-image src="b-104.webp" align="right" width="250" >}}
 Before we leave the area - in the region surrounding M 11 are several
 dark nebulae.  These are dense clouds of dust;  some might even contain
 stars in the making.  They're too frequently overlooked, but some of 
@@ -121,7 +121,7 @@ Cygnus, through Aquila and Scutum.
 {{< clear >}}
 ## Highly Structured Star-Forming Region
 
-{{< nbas-image src="m-17.jpg" align="left" width="300" >}}
+{{< nbas-image src="m-17.webp" align="left" width="300" >}}
 As we move into Sagittarius, we pass lots of open clusters, patches of
 nebulosity, and voids of dark nebulae.   One of the brighter nebulae
 we can see is the Omega or Swan Nebula: it's overall shape is even apparent
@@ -132,7 +132,7 @@ years across and almost 6,000 light years away.
 {{< clear >}}
 ## Finding the Galactic Center
 
-{{< nbas-image src="galactic-center.jpg" align="right" width="400" >}}
+{{< nbas-image src="galactic-center.webp" align="right" width="400" >}}
 This is the part of the Milky Way where we're looking directly towards its
 center.   We can't "see" the actual center - it's hidden behind all of
 the inner parts of the Galaxy, but it's still there with a massive black
@@ -146,8 +146,8 @@ edge of one of the outer spiral arms, 25,000 light years "out".
 ## Two Bright Open Clusters 
 
 {{< nbas-gallery style="grid" size="300px" >}}
-m-6.jpg | Messier 6 | the Butterfly Cluster
-m-7.jpg | Messier 7 | Ptolemy's Cluster
+m-6.webp | Messier 6 | the Butterfly Cluster
+m-7.webp | Messier 7 | Ptolemy's Cluster
 {{< /nbas-gallery >}}
 
 Going west we enter Scorpius the Scorpion - another constellation whose
@@ -164,7 +164,7 @@ dark skies but a little more challenging.
 
 ## Antares
 
-{{< nbas-image src="sco.jpg" width="250" align="left" >}}
+{{< nbas-image src="sco.webp" width="250" align="left" >}}
 Finally, we can move West to the bright star Antares - a red supergiant
 star similar to Betelgeuse in the winter sky.   Antares translates from
 the Greek as "rival to Ares" (the God or War), but also what the Greeks
@@ -179,7 +179,7 @@ million years from now.
 {{< clear >}}
 
 ## Cluster in the "Galactic Suburbs"
-{{< nbas-image src="m-4.jpg" width="350" align="right" >}}
+{{< nbas-image src="m-4.webp" width="350" align="right" >}}
 Nearby is the globular cluster Messier 4.  It's one of the brighter 
 globular clusters visible to the naked eye from northern latitudes (there 
 are brighter ones in the south that we can't see from here):  

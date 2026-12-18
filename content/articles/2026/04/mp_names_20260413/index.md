@@ -18,7 +18,7 @@ If you click on the "Orbit diagram" links below, you will be taken to an interac
 
 ### (9660) Brucewillis
 
-{{< nbas-image src="9660.png" align="left" width="300px" caption="(9660) Brucewillis orbit" >}}
+{{< nbas-image src="9660.webp" align="left" width="300px" caption="(9660) Brucewillis orbit" >}}
 
 This main-belt object, discovered in 1996 by the Near-Earth Asteroid Tracking team observing from Haleakala, is named for the American actor
 [Bruce Willis](https://en.wikipedia.org/wiki/Bruce_Willis) (b. 1955), best known for his roles in the *Die Hard* franchise and the sci-fi movie *Armageddon*.
@@ -29,7 +29,7 @@ Brucewillis is about 13 km in diameter and orbits the Sun every 5.7 years in a l
 
 ### (463368) Eurytus
 
-{{< nbas-image src="463368.png" align="right" width="300px" caption="(463368) Eurytus orbit" >}}
+{{< nbas-image src="463368.webp" align="right" width="300px" caption="(463368) Eurytus orbit" >}}
 
 This Centaur-type asteroid was discovered in 2012 and is named for Eurytus the centaur, who took part in the battle between the centaurs and the Lapiths.  Aocording to
 Greek mythology...  Centaur-type objects are objects whose orbits remain in the outer solar system, beyond the orbit of Jupiter.  One of the discoverers was the
@@ -42,7 +42,7 @@ Eurtyus is about 190 km in diameter and orbits the Sun every 159 years in a mode
 
 ### (533671) Nabu
 
-{{< nbas-image src="533671.png" align="left" width="300px" caption="(533671) Nabu orbit" >}}
+{{< nbas-image src="533671.webp" align="left" width="300px" caption="(533671) Nabu orbit" >}}
 
 (533671) Nabu is named for the Mesopotamian god of writing and wisdom, and the patron of scribes in Babylonian mythology.  Nabu is an Apollo-class object discovered
 by the NASA-funded [Catalina Sky Survey](https://catalina.lpl.arizona.edu/) in 2014, with an orbit whose perihelion (point of closest approach to the Sun) lies
@@ -56,8 +56,8 @@ Nabu is about 2 km in diameter and orbits the Sun every 4.9 years in a highly-ec
 
 ### (721153) Gunda and (721154) Heinz
 
-{{< nbas-image src="721153.png" align="left" width="300px" caption="(721153) Gunda orbit" >}}
-{{< nbas-image src="721154.png" align="right" width="300px" caption="(721154) Heinz orbit" >}}
+{{< nbas-image src="721153.webp" align="left" width="300px" caption="(721153) Gunda orbit" >}}
+{{< nbas-image src="721154.webp" align="right" width="300px" caption="(721154) Heinz orbit" >}}
 
 These two main-belt objects, discovered on the same night in 2003, were named by the discoverer (Felix Hormuth, a German amateur astronomer) for his mother and father.
 
@@ -67,7 +67,7 @@ Gunda is about 1 km in diameter and orbits the Sun every 5.2 years in a somewhat
 
 ### (858334) Gioacchinopecci 
 
-{{< nbas-image src="858334.png" align="left" width="300px" caption="(858334) Gioacchinopecci orbit" >}}
+{{< nbas-image src="858334.webp" align="left" width="300px" caption="(858334) Gioacchinopecci orbit" >}}
 
 This was a slightly unusual naming, as it was named for Gioacchino Vincenzo Raffaele Luigi Pecci (1810–1903), who is better known as Pope Leo XIII.  While
 there are rules preventing naming asteroids after living religious figures, historical cases are handled on a case-by-case basis.  Leo was accepted as he
@@ -81,7 +81,7 @@ Gioacchinopecci is about 700 m in diameter and orbits the Sun every 5.2 years in
 
 ### (870437) Leilani
 
-{{< nbas-image src="870437.png" align="right" width="300px" caption="(870437) Leilani orbit" >}}
+{{< nbas-image src="870437.webp" align="right" width="300px" caption="(870437) Leilani orbit" >}}
 
 Another main-belt object, discovered in 2017 by the COIAS team observing from Maunakea, is named after the community in the Puna district of the 
 Island of Hawaiʻi that suffered extensive destruction during the 2018 Kīlauea eruption.

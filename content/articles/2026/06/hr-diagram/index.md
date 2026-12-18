@@ -7,7 +7,7 @@ byline: "Stellar Astronomy's \"Swiss Army Knife\""
 series: ["astronomical-frameworks"]
 knowledgetopics: ["astronomy"]
 tags: ["stellar-evolution", "white-dwarfs", "giant-stars", "main-sequence stars"]
-thumbnail: "icon.png"
+thumbnail: "icon.webp"
 ---
 ## Introduction
 
@@ -28,7 +28,7 @@ of stargazing.
 
 ### The Flawed Map
 
-{{< nbas-image src="herschel_w.jpg" width="250" align="right" 
+{{< nbas-image src="herschel_w.webp" width="250" align="right" 
 caption="William Herschel, 1738-1822" >}}
 Our modern understanding of the stars was born out of a colossal,
 brilliant mistake. In 1785, the legendary astronomer Sir William
@@ -41,7 +41,7 @@ Herschel was already well-established as an important astronomer: four
 years earlier, he had discovered the planet Uranus from his back yard in 
 Bath.
 
-{{< nbas-image src="Herschel-Galaxy.png" fullwidth="true"
+{{< nbas-image src="Herschel-Galaxy.webp" fullwidth="true"
 caption="Herschel's map of the cosmos, 1785" >}}
 
 However, Herschel operated under a fundamentally flawed assumption:
@@ -49,7 +49,7 @@ he believed that all stars were intrinsically identical in brightness
 (luminosity). He assumed that if a star appeared faint, it was
 simply very far away, much like streetlights on a long road.
 
-{{< nbas-image src="herschel_c.jpg" width="250" align="left" 
+{{< nbas-image src="herschel_c.webp" width="250" align="left" 
 caption="Caroline Herschel, 1750-1848" >}}
 Furthermore, because the concept of external galaxies wouldn’t be
 established for nearly 150 years, Herschel believed this map
@@ -76,7 +76,7 @@ that this wealth of data held a hidden pattern:
 
 - Ejnar Hertzsprung: A Danish astronomer and chemical engineer, Hertzsprung began plotting the absolute brightness of stars against their colors.
 
-{{< nbas-image src="russell.jpg" width="200" align="right"
+{{< nbas-image src="russell.webp" width="200" align="right"
 caption="Henry Norris Russell, 1877-1957" >}}
 - Henry Norris Russell: An American astrophysicist at Princeton,
 Russell independently created a similar chart, plotting absolute
@@ -109,7 +109,7 @@ red) gives you a _color index_ that you can correlate to temperature (astronomer
 construct several color indicies across the entire spectrum, even outside of
 visible light, like infrared).
 
-{{< nbas-image src="stellar_lines.jpeg" width="400" align="right" >}}
+{{< nbas-image src="stellar_lines.webp" width="400" align="right" >}}
 
 - Stellar Spectra are another way to estimate both:  the strength and wavelength 
 of different lines in the spectrum are related to both temperature and 
@@ -127,7 +127,7 @@ When you drop thousands of stars onto this grid, they do not scatter
 randomly. Instead, they sort themselves into distinct groups that
 reveal their age, size, and current stage of life.
 
-{{< nbas-image src="hrdiagram-stars.jpg" width="450" align="right" >}}
+{{< nbas-image src="hrdiagram-stars.webp" width="450" align="right" >}}
 
 - The Main Sequence: This is the crowded, diagonal highway stretching
 from the top-left to the bottom-right. Stars spend roughly 90% of
@@ -161,7 +161,7 @@ cool dwarf star:
 heavier elements from long-gone stars.   As it contracts, and the core gets denser, it
 starts to heat up and moves to the left, towards the Main Sequence.
 
-{{< nbas-image src="ms-star-diagram.png" width="300" align="right" >}}
+{{< nbas-image src="ms-star-diagram.webp" width="300" align="right" >}}
 
 2. **Main Sequence** (~10 Gyr; currently 4.6 Gyr through this stage): this is the longest
 period of its life cycle: here gravity and radiation pressure is balanced 
@@ -174,7 +174,7 @@ helium builds up in the core.
 it starts to cool, moving rightward, though its luminosity stays somewhat constant.
 Internally, the core is mostly helium, surrounded by a shell of hydrogen.
 
-{{< nbas-image src="sun-giant-nasa.jpg" width="350" align="right" caption="NASA" >}}
+{{< nbas-image src="sun-giant-nasa.webp" width="350" align="right" caption="NASA" >}}
 
 4. **Red Giant Branch** (RGB; ~1 Gyr): the helium core contracts and heats up, causing
 and the hydrogen shell to burn furiously.  The outer layers swell up - to over 100x
@@ -194,7 +194,7 @@ its maximum size, and becomes unstable, with violent thermal pulses.  Earth's fa
 will either be vaporized (drag on the Earth will pull it back inward), or possibly
 it will be pushed out further during the thermal pulsas and avoid being swallowed.
 
-{{< nbas-image src="a_39-92U-PIXRCAGRAXGHS-square.jpg" width="300" align="right"
+{{< nbas-image src="a_39-92U-PIXRCAGRAXGHS-square.webp" width="300" align="right"
 caption="Abell 39, Bob Donahue, NBAS" >}}
 
 7. **Planetary Nebula** (~10 to 100 kyr): blazes to the left (becoming hotter), 
@@ -211,7 +211,7 @@ energy, cooling very slowly over eons until it becomes a cold _Black Dwarf_.
 
 ### The Evolution of Other Stars
 
-{{< nbas-image src="evoltrack.jpg" >}}
+{{< nbas-image src="evoltrack.webp" >}}
 
 All stars follow a similar path to the Sun's, except the timings and where they
 end up on the Main Sequence will differ based on their **mass**:
