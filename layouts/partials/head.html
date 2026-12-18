@@ -52,7 +52,11 @@
 {{ if .Params.banner }}
   <meta property="og:image" content="{{ printf "%s%s" .Permalink .Params.banner }}">
 {{ else if .Params.thumbnail }}
-  <meta property="og:image" content="{{ (path.Join .File.Dir .Params.thumbnail) | absURL }}">
+  {{ with .Resources.Get .Params.thumbnail }}
+  <meta property="og:image" content="{{ .Permalink }}">
+  {{ else }}
+  <meta property="og:image" content="{{ "images/og-default.jpg" | absURL }}">
+  {{ end }}
 {{ else }}
   <meta property="og:image" content="{{ "images/og-default.jpg" | absURL }}">
 {{ end }}
