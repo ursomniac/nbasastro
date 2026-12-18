@@ -46,6 +46,7 @@ highlights:
   - name: "Messier 72"
     type: "Globular Cluster"
     using: "Small/Medium Telescope"
+aliases: ["/articles/2024/10/aquarius/"]
 ---
 
 ## The Water Bearer

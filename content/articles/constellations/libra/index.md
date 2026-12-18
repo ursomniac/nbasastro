@@ -43,6 +43,7 @@ highlights:
   - name: "Alpha (&alpha;) Librae"
     type: "Double Star"
     using: "Binoculars"
+aliases: ["/articles/2026/05/libra/"]
 ---
 ---
 

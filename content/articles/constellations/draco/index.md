@@ -44,6 +44,7 @@ highlights:
   - name: "Alpha (&alpha;) Draconis"
     type: "Giant Star"
     using: "Naked Eye/Binoculars"
+aliases: ["/articles/2025/06/draco/"]
 ---
 
 ## The Dragon

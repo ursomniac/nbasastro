@@ -42,6 +42,7 @@ highlights:
   - name: "NGC 784"
     type: "Spiral Galaxy"
     using: "Small/Medium Telescope"
+aliases: ["/articles/2026/01/triangulum/"]
 ---
 
 ## The Triangle

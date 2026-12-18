@@ -44,6 +44,7 @@ highlights:
   - name: "Barnard's Star"
     type: "Nearby Star"
     using: "Medium/Imaging Telescope"
+aliases: ["/articles/2025/07/ophiuchus/"]
 ---
 
 ## The Serpent Bearer

@@ -45,6 +45,7 @@ highlights:
     type: "Eclipsing Variable"
     using: "Naked Eye/Binoculars"
 
+aliases: ["/articles/2023/12/perseus/"]
 ---
 
 ## The Hero

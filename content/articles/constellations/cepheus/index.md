@@ -43,6 +43,7 @@ highlights:
   - name: "Delta (&delta;) Cephei"
     type: "Variable Star"
     using: "Naked Eye/Binoculars"
+aliases: ["/articles/2025/10/cepheus/"]
 ---
 
 ## The King

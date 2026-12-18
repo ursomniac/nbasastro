@@ -44,6 +44,7 @@ highlights:
   - name: "Antares"
     type: "Double Star"
     using: "Naked Eye/Medium Telescope"
+aliases: ["/articles/2024/07/scorpius/"]
 ---
 
 ## The Scorpion

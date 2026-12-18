@@ -47,6 +47,7 @@ highlights:
     type: "Cepheid Variable"
     using: "Binoculars/Small Telescope"
 
+aliases: ["/articles/2023/11/camelopardalis/"]
 ---
 
 ## The Giraffe

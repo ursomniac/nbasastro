@@ -43,6 +43,7 @@ highlights:
   - name: "BL Lac"
     type: "Active Galactic Nucleus"
     using: "Imaging Telescope"
+aliases: ["/articles/2026/08/lacerta/"]
 ---
 
 ## The Lizard

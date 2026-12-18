@@ -43,6 +43,7 @@ highlights:
   - name: "Gliese 710"
     type: "Late Dwarf Star"
     using: "Small/Medium Telescope"
+aliases: ["/articles/2026/06/serpens/"]
 ---
 
 ## The Serpent

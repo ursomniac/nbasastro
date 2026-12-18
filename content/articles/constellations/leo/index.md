@@ -45,6 +45,7 @@ highlights:
     type: "Variable Star"
     using: "Binoculars"
 
+aliases: ["/articles/2024/03/leo/"]
 ---
 
 ## The Lion

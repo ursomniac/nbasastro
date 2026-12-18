@@ -42,6 +42,7 @@ highlights:
   - name: "STF 1659"
     type: "Asterism"
     using: "Binoculars/Small Telescope"
+aliases: ["/articles/2026/04/corvus/"]
 ---
 
 ## The Crow

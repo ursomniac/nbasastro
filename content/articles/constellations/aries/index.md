@@ -51,6 +51,7 @@ highlights:
     type: "Reflection Nebula"
     using: "Medium/Imaging Telescope"
 
+aliases: ["/articles/2026/11/aries/"]
 ---
 ## The Ram
 

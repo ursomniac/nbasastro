@@ -44,6 +44,7 @@ highlights:
   - name: "Arcturus (&alpha; Boötis)"
     type: "Red Giant Star"
     using: "Naked Eye"
+aliases: ["/articles/2025/05/boötes/"]
 ---
 
 ## The Herdsman

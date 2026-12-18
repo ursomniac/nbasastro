@@ -43,6 +43,7 @@ highlights:
   - name: "NGC 6830"
     type: "Open Cluster"
     using: "Small/Medium Telescope"
+aliases: ["/articles/2025/09/vulpecula/"]
 ---
 
 ## The Little Fox

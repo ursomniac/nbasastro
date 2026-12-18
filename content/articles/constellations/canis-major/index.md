@@ -44,6 +44,7 @@ highlights:
   - name: "Sirius"
     type: "Nearby Star"
     using: "Naked Eye/All Telescopes"
+aliases: ["/articles/2025/02/canis-major/"]
 ---
 
 ## The Greater Dog

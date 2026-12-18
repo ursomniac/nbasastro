@@ -41,6 +41,7 @@ highlights:
   - name: "NGC 6814"
     type: "Spiral Galaxy"
     using: "Medium/Imaging Telescope"
+aliases: ["/articles/2026/07/aquila/"]
 ---
 
 ## The Eagle

@@ -50,6 +50,7 @@ highlights:
   - name: "Alpha Capricornids"
     type: "Meteor Shower"
     using: "Naked Eye"
+aliases: ["/articles/2026/09/capricornus/"]
 ---
 ## The Sea Goat
 

@@ -44,6 +44,7 @@ highlights:
     type: "Open Cluster + Nebula"
     using: "Binoculars/Telescopes"
 
+aliases: ["/articles/2024/01/monoceros/"]
 ---
 
 ## The Unicorn

@@ -47,6 +47,7 @@ highlights:
     type: "Variable Star"
     using: "Binoculars"
 
+aliases: ["/articles/2024/02/cancer/"]
 ---
 
 ## The Crab

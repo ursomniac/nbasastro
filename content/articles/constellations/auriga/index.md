@@ -45,6 +45,7 @@ highlights:
   - name: "Epsilon (&epsilon;) Aurigae"
     type: "Eclipsing Binary Star"
     using: "Naked Eye"
+aliases: ["/articles/2026/02/auriga/"]
 ---
 
 ## The Charioteer

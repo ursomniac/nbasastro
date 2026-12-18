@@ -42,6 +42,7 @@ highlights:
   - name: "NGC 7793"
     type: "Spiral Galaxy"
     using: "Small/Medium Telescope"
+aliases: ["/articles/2025/12/sculptor/"]
 ---
 
 ## The Sculptor's Workshop

@@ -48,6 +48,7 @@ highlights:
     type: "Planetary Nebula"
     using: "Small/Medium Telescope"
 
+aliases: ["/articles/2026/12/taurus/"]
 ---
 
 
@@ -107,7 +108,7 @@ Off the bull's shoulder, to the northwest, sits the Pleiades.
 Taurus is a zodiacal constellation: the ecliptic runs through it, between the Hyades and the
 Pleiades, and the Sun is in Taurus from about May 14 to June 21. That's why the Moon and planets
 regularly pass through this field, sometimes right between the two clusters. Its
-place on the ecliptic also gave it a role in the calendar. As our [Aries](/articles/2026/11/aries/)
+place on the ecliptic also gave it a role in the calendar. As our [Aries](/articles/constellations/aries/)
 article describes, precession slowly drags the vernal equinox westward along the zodiac. Before it
 crossed into Aries in 1866 BCE, it spent roughly 2,700 years in Taurus, from about 4530 BCE: through
 the stretch of history when the first cities and the first writing appeared, the Bull marked

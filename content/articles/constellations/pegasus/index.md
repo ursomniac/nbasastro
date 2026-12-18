@@ -44,6 +44,7 @@ highlights:
   - name: "51 Pegasi"
     type: "Exoplanet System"
     using: "Binoculars/All Telescopes"
+aliases: ["/articles/2024/11/pegasus/"]
 ---
 
 ## The Winged Horse

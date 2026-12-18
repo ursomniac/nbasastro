@@ -42,6 +42,7 @@ highlights:
   - name: "0ΣΣ 104"
     type: "Asterism"
     using: "Binoculars/Small Telescope"
+aliases: ["/articles/2026/04/leo-minor/"]
 ---
 
 ## The Lesser Lion

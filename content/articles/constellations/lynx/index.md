@@ -42,6 +42,7 @@ highlights:
   - name: "JE 1"
     type: "Planetary Nebula"
     using: "Medium/Imaging Telescope"
+aliases: ["/articles/2025/04/lynx/"]
 ---
 
 ## The Lynx

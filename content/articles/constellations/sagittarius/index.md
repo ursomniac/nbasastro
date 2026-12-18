@@ -43,6 +43,7 @@ highlights:
   - name: "Sgr A"
     type: "Galactic Center"
     using: "Naked Eye/Binoculars"
+aliases: ["/articles/2024/08/sagittarius/"]
 ---
 
 ## The Archer

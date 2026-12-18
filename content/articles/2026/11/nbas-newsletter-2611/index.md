@@ -147,7 +147,7 @@ Here are the articles to look for in November:
 
 - <span class="yellow">Nov 3, 2026</span>: **[Planet Watch: Mars and Jupiter Dance](/articles/2026/11/planet-watch-mars-and-jupiter-dance/)** -- Two bright wanderers meet before dawn
 
-- <span class="yellow">Nov 5, 2026</span>: **[Aries](/articles/2026/11/aries/)** -- A quiet field of far-off galaxies, guarded by a golden ram and one invisible, very nearby neighbor.
+- <span class="yellow">Nov 5, 2026</span>: **[Aries](/articles/constellations/aries/)** -- A quiet field of far-off galaxies, guarded by a golden ram and one invisible, very nearby neighbor.
 
 - <span class="yellow">Nov 8, 2026</span>: **[The Speed of Light](/articles/2026/11/the-speed-of-light/)** -- Too fast to catch on Earth, until astronomers looked up, and how light became the ruler for everything else
 

@@ -43,6 +43,7 @@ highlights:
     type: "Spiral Galaxy"
     using: "Small Telescope"
 
+aliases: ["/articles/2024/04/coma-berenices/"]
 ---
 
 ## Berenice's Hair

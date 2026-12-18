@@ -51,6 +51,7 @@ highlights:
   - name: "NGC 278"
     type: "Spiral Galaxy"
     using: "Medium/Imaging Telescope"
+aliases: ["/articles/2026/10/cassiopeia/"]
 ---
 ## The Queen
 

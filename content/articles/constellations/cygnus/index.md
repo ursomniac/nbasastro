@@ -45,6 +45,7 @@ highlights:
   - name: "&beta; Cygni (Albireo)"
     type: "Double Star"
     using: "Small Telescope"
+aliases: ["/articles/2024/09/cygnus/"]
 ---
 
 ## The Swan

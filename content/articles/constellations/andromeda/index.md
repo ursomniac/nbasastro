@@ -43,6 +43,7 @@ highlights:
     type: "Planetary Nebula"
     using: "Small Telescope"
 
+aliases: ["/articles/2026/04/andromeda/"]
 ---
 
 ## The Chained Lady

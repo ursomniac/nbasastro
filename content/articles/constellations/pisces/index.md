@@ -42,6 +42,7 @@ highlights:
   - name: "NGC 507 Group"
     type: "Galaxy Cluster"
     using: "Medium/Imaging Telescope"
+aliases: ["/articles/2025/11/pisces/"]
 ---
 
 ## The Fish

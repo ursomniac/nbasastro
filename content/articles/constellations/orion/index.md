@@ -44,6 +44,7 @@ highlights:
   - name: "Betelgeuse"
     type: "Long-Period Variable Star"
     using: "Medium/Imaging Telescopes"
+aliases: ["/articles/2025/01/orion/"]
 ---
 
 ## The Hunter

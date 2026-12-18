@@ -45,6 +45,7 @@ highlights:
     type: "Carbon Star"
     using: "Binoculars"
 
+aliases: ["/articles/2024/05/canes-venatici/"]
 ---
 
 ## The Hunting Dogs

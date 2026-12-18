@@ -45,6 +45,7 @@ highlights:
   - name: "Castor"
     type: "Triple Binary Star System"
     using: "Naked Eye/All Telescopes"
+aliases: ["/articles/2025/03/gemini/"]
 ---
 
 ## The Twins

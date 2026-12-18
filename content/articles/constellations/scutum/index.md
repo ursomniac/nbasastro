@@ -44,6 +44,7 @@ highlights:
   - name: "Delta (&delta;) Scuti"
     type: "Variable Star"
     using: "Binoculars/Telescopes"
+aliases: ["/articles/2025/08/scutum/"]
 ---
 
 ## The Shield

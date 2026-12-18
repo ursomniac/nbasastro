@@ -43,6 +43,7 @@ highlights:
   - name: "Alpha (&alpha;) Herculis"
     type: "Double Star"
     using: "Small Telescope"
+aliases: ["/articles/2024/06/hercules/"]
 ---
 
 ## Hercules

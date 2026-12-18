@@ -44,6 +44,7 @@ highlights:
   - name: "Omicron (&omicron;) Ceti = \"Mira\""
     type: "Long-Period Veriable Star"
     using: "Binoculars/All Telescopes"
+aliases: ["/articles/2024/12/cetus/"]
 ---
 
 ## The Whale

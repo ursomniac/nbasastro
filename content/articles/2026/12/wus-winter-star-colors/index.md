@@ -116,7 +116,7 @@ six-star system, though that's a story for another time). Pollux is an orange K0
 
 Aldebaran, the orange eye of Taurus, looks as though it belongs to the V-shaped Hyades cluster
 around it. It doesn't -- it's a foreground star, less than half the cluster's distance, as we saw
-in [our look at Taurus](/articles/2026/12/taurus/). It's a K5 giant at about 3,900 K, and the color
+in [our look at Taurus](/articles/constellations/taurus/). It's a K5 giant at about 3,900 K, and the color
 contrast with the white and yellowish Hyades stars behind it is easy in binoculars.
 
 ### Capella
