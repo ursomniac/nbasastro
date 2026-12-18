@@ -85,7 +85,7 @@
   {{ if strings.HasPrefix . "http" }}
     {{ $image = . }}
   {{ else }}
-    {{ $image = (path.Join $.File.Dir .) | absURL }}
+    {{ with $.Resources.Get . }}{{ $image = .Permalink }}{{ end }}
   {{ end }}
 {{ end }}
 
@@ -151,7 +151,7 @@
   {{ if strings.HasPrefix . "http" }}
     {{ $image = . }}
   {{ else }}
-    {{ $image = (path.Join $.File.Dir .) | absURL }}
+    {{ with $.Resources.Get . }}{{ $image = .Permalink }}{{ end }}
   {{ end }}
 {{ end }}
 
