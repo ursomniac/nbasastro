@@ -24,7 +24,7 @@ The **Northern Berkshire Astronomical Society** is a group of astronomy enthusia
 
 {{< nbas-gallery style="grid" size="300px" >}}
 readsboro.webp | NBAS Member Observing
-artemus-launch.jpg | Watching the Artemis launch at a meeting
+artemus-launch.webp | Watching the Artemis launch at a meeting
 bob-lecture.webp | Outreach lecture
 {{< /nbas-gallery >}}
 ---
