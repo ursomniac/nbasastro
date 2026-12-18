@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Cygnus"]
 byline: "Flying down the Milky Way"
 description: "Learn about the majestic Cygnus constellation, its mythological connections, and the fascinating star Deneb, a blue supergiant 2600 light years away."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": CYG
@@ -58,7 +58,7 @@ constellation Lyra).
 
 {{< clear >}}
 
-{{< nbas-image src="hist_CYG.jpg" width="550" align="right" 
+{{< nbas-image src="hist_CYG.webp" width="550" align="right" 
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 Deneb is one of the stars in the Summer Triangle, but despite their
@@ -115,7 +115,7 @@ star containing Cygnus X-1 - the first black hole discovered. 
 ### Tulip Nebula
 
 
-{{< nbas-image src="sh2_101-92S-LP-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="sh2_101-92S-LP-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 6000 light years away, this H II region has patches resembling the
@@ -129,7 +129,7 @@ X-ray flux it emits.
 
 ### North American Nebula
 
-{{< nbas-image src="c_20.jpg" width="400" align="right" >}}
+{{< nbas-image src="c_20.webp" width="400" align="right" >}}
 
 Close to Deneb, this very large nebula complex has a distinct shape
 that mimics the outline of the coast along the Caribbean (the Cygnus
@@ -141,7 +141,7 @@ nebula is about 2590 light years distant. 
 
 ### Cooling Tower Cluster
 
-{{< nbas-image src="m_29-92S-PIX+RCA+ABE+GHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_29-92S-PIX+RCA+ABE+GHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 This small cluster - sort of a “mini-Pleiades” is an easy target
@@ -153,7 +153,7 @@ Myr).  
 
 ### Cosmic Veil
 
-{{< nbas-image src="c_33-92T-PIXRCAABEGHS-full-rotated.jpg" >}}
+{{< nbas-image src="c_33-92T-PIXRCAABEGHS-full-rotated.webp" >}}
 
 Another famous nebula in Cygnus is the supernova remnant of the
 Veil Nebula or “Cygnus Loop”. The supernova itself exploded over
@@ -171,7 +171,7 @@ under dark skies.
 
 ### A Galaxy — in Cygnus?
 
-{{< nbas-image src="c_12-92U-PIX+RCA+GRAX+GHS-square.jpg" width="400" align="left" >}}
+{{< nbas-image src="c_12-92U-PIX+RCA+GRAX+GHS-square.webp" width="400" align="left" >}}
 
 On the Cepheus border, is one of the few summertime galaxies: the
 “Fireworks” galaxy - so named because it has produced supernovae
@@ -188,7 +188,7 @@ Milky Way constellations.
 
 ### "Galactic Center"
 
-{{< nbas-image src="albireo.jpg" width="200" align="right" >}}
+{{< nbas-image src="albireo.webp" width="200" align="right" >}}
 
 Finally we come to one of the most-popular double stars in the sky.
 “beta” it’s actually the fifth brightest star in Cygnus, but its

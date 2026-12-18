@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Auriga"]
 byline: "Location of the Galactic Anticenter"
 description: "Learn about the history and mythology behind the constellation Auriga, including its association with Erichthonius and St. Jerome."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": AUR
@@ -57,7 +57,7 @@ in most artistic depictions of Auriga, you see references to both
 cultures: he is holding the reins of the chariot horses (sometimes
 depicted as a whip), and carrying goats under his left arm.
 
-{{< nbas-image src="hist_AUR.jpg" align="right" width="400"
+{{< nbas-image src="hist_AUR.webp" align="right" width="400"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 
@@ -87,7 +87,7 @@ Center.
 
 ## Map of Auriga
 
-{{< nbas-image src="AUR.gif" caption="Map of Auriga" >}}
+{{< nbas-image src="AUR.webp" caption="Map of Auriga" >}}
 
 The brightest stars form a pentagon — including Capella, the sixth
 brightest star in the sky. Capella is a complex object: it’s actually
@@ -125,7 +125,7 @@ orbiting the Galactic Center.
 
 ### Salt and Pepper Cluster
 
-{{< nbas-image src="m_37-92S-PIXRCAABEGHS-square.jpg" align="left" width="400"
+{{< nbas-image src="m_37-92S-PIXRCAABEGHS-square.webp" align="left" width="400"
 caption="Bob Donahue, NBAS" >}}
 
 Auriga has three open clusters in Messier’s catalog (36, 37, and
@@ -141,7 +141,7 @@ some hot blue stars for contrast. 
 
 ### Brought to You by the Letter "Y"
 
-{{< nbas-image src="ngc_1893-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right"
+{{< nbas-image src="ngc_1893-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 This cluster of young (only 3 Myr!) stars is embedded in a cavity
@@ -157,7 +157,7 @@ a nebula filter) to bring out the nebulosity and structure. 
 
 ### Fly in the Sky
 
-{{< nbas-image src="NGC1931HunterWilson.jpg" width="400" align="left" 
+{{< nbas-image src="NGC1931HunterWilson.webp" width="400" align="left" 
 caption="Hunter Wilson" >}}
 
 The “Fly” Nebula surrounds a young cluster of 10th-11th magnitude
@@ -169,7 +169,7 @@ within (but invisible to us) are many more pre-main sequence stars.
 
 ### Flaming Star Nebula
 
-{{< nbas-image src="ic_405-seestar.jpg" width="550" align="right" >}}
+{{< nbas-image src="ic_405-seestar.webp" width="550" align="right" >}}
 
 This nebula surrounds the star AE Aur, but unlike many nebulae the
 star wasn’t “born” there: it’s just passing through and coincidentally
@@ -182,7 +182,7 @@ the emission nebulae.
 
 ### "Runaway" Star
 
-{{< nbas-image src="AE_runaway.png" width="500" align="left"  >}}
+{{< nbas-image src="AE_runaway.webp" width="500" align="left"  >}}
 
 This very hot, young (4 Myr) star is a low-amplitude variable star,
 but that’s not what makes it intriguing. It has a very high space
@@ -210,7 +210,7 @@ remarkable star: it’s an F-type supergiant (though pinning down its
 mass and size has been difficult) about 3300 ly from the Sun (or
 it’s closer) orbited by another unseen star of similar mass.
 
-{{< nbas-image src="eps_aur-chara.jpg" >}}
+{{< nbas-image src="eps_aur-chara.webp" >}}
 
 But what causes the eclipses? Over the last 100 years several
 theories have been offered; the current consensus is that the

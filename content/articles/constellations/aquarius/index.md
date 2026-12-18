@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Aquarius"]
 byline: "One of the \"Water\" constellations."
 description: "Learn about the ancient associations and mythology behind the constellation Aquarius, including its connection to floods and the Nile River."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": AQR
@@ -63,7 +63,7 @@ surrounding the potential for floods.
 
 {{< clear >}}
 
-{{< nbas-image src="hist_AQR.jpg" width="550" align="right" 
+{{< nbas-image src="hist_AQR.webp" width="550" align="right" 
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 Specifically, for the ancient Egyptians, Aquarius was associated
@@ -113,7 +113,7 @@ it could take and where on the planet.  
 
 ### "Eye of God"
 
-{{< nbas-image src="c_63-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="c_63-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 The Helix Nebula is one of the closest planetary nebulas (only ~650
@@ -127,7 +127,7 @@ binoculars under very dark conditions. 
 
 ### Adopted Globular
 
-{{< nbas-image src="m_2-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="m_2-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 This is one of the largest globular clusters (diam. 87y), about
@@ -141,7 +141,7 @@ easy to find in binoculars or a small telescope. 
 
 ### Hugging Galaxies - Arp 93
 
-{{< nbas-image src="NGC_7284_85_Arp_93.jpg" width="400" align="left" 
+{{< nbas-image src="NGC_7284_85_Arp_93.webp" width="400" align="left" 
 caption="DSS2 image" >}}
 
 Two galaxies – a spiral (NGC 7285) and an elliptical (NGC 7284) –
@@ -155,7 +155,7 @@ aperture to see this visually (mag 13). 
 
 ### Not Saturn
  
-{{< nbas-image src="c_55-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right"
+{{< nbas-image src="c_55-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 Another planetary nebula in Aquarius - the “Saturn” Nebula gets its
@@ -172,7 +172,7 @@ in color. 
 
 ### Faint Galaxy Group
 
-{{< nbas-image src="hcg_88_map.png" width="400" align="left" >}}
+{{< nbas-image src="hcg_88_map.webp" width="400" align="left" >}}
 
 Like other small groups of galaxies in the Fall sky (Deer Lick, Stephan’s Quintet) this string of four faint galaxies – are all about 260 Mly distant – are NGC 6978, 6977, 6976, and 6975 (a–d on the chart). All are mag 14-15 (so a bit of a challenge) with three mostly face-on spirals and one edge-on. 
  
@@ -180,7 +180,7 @@ Like other small groups of galaxies in the Fall sky (Deer Lick, Stephan’s Quin
 
 ### Messier's "Oops"
 
-{{< nbas-image src="m_73-92U-PIXRCAGRAXGHS-square.jpg" width="300" align="right" 
+{{< nbas-image src="m_73-92U-PIXRCAGRAXGHS-square.webp" width="300" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 Finally we come to Messier 73, which he described as a small cluster
@@ -194,7 +194,7 @@ the object off” in the quest to observe the complete catalog. 
 
 {{< clear >}}
 
-{{< nbas-image src="m_72-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_72-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 As a consolation prize, though, just 1 1/2° to the East is globular

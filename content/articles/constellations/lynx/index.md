@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Lynx"]
 byline: "Added by Heveleus in 1687"
 description: "Learn about the Lynx constellation, introduced by Polish astronomer Hevelius in the late 17th century as a lynx-eyed challenge."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": LYN
@@ -53,7 +53,7 @@ from Camelopardalis in the north, touching Auriga, Gemini, Cancer
 and Leo. Being away from the Milky Way, most of the deep-sky objects
 are galaxies, with a few other types of objects scattered within. 
 
-{{< nbas-image src="hist_LYN.jpg" width="550" align="right" 
+{{< nbas-image src="hist_LYN.webp" width="550" align="right" 
 caption="From _Urania's Mirror_, c. 1825" >}}
  
 Lynx was introduced as a constellation in the late 17th-century by
@@ -99,7 +99,7 @@ formerly ψ<sup>10</sup> Aurigae.
 ### Former "Intergalactic Wanderer"
 
 
-{{< nbas-image src="c_25.jpg" width="400" align="left" >}}
+{{< nbas-image src="c_25.webp" width="400" align="left" >}}
 
 One of the most remote globular clusters (300 kly - it’s further
 than the LMC and SMC) - it was long thought to not be orbiting our
@@ -116,7 +116,7 @@ faint but findable on dark nights.
 
 ### UFO Galaxy
 
-{{< nbas-image src="ngc_2683-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="ngc_2683-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 30 Mly away - this nearly edge-on spiral has extended dust superimposed
@@ -128,7 +128,7 @@ galaxy, but has almost double our number of globular clusters (over 300 ).  �
 
 ### The Bear Paw
 
-{{< nbas-image src="ngc_2537-93S-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="ngc_2537-93S-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 Situated close to the border with Ursa Major, this distorted galaxy
@@ -140,7 +140,7 @@ away.
 
 ### Galactic Bat Signal?
 
-{{< nbas-image src="ngc_2552-92U-PIXRCADBEGHS-square.jpg" width="400" align="right" >}}
+{{< nbas-image src="ngc_2552-92U-PIXRCADBEGHS-square.webp" width="400" align="right" >}}
 
 Another peculiarly-shaped galaxy is NGC 2552 (32 Mly away), an
 Magellanic spiral galaxy but with only one spiral arm 
@@ -154,7 +154,7 @@ get the name “The Bat Signal” galaxy! 
 ### Purgathofer-Weinberger 1
 
 
-{{< nbas-image src="pw_1.jpg" width="400" align="left" >}}
+{{< nbas-image src="pw_1.webp" width="400" align="left" >}}
 
 This is one of the faintest PNs known to exist. And compared to
 most PNs it’s very large (20’ - about 1/2 the size of the Moon) and
@@ -167,7 +167,7 @@ typically takes a few hours of narrow- band (Ha+O III) imaging.
 
 ### Galactic Headphones
 
-{{< nbas-image src="jones_1.jpg" >}}
+{{< nbas-image src="jones_1.webp" >}}
 
 Another faint (though more doable) challenge — is 
 Jones-Emberson 1 (PK 164+31.1) — also a faint planetary nebula 

@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Cancer"]
 byline: "The dimmest constellation in the Zodiac"
 description: "Learn about the constellation Cancer, its mythological significance and notable star clusters like the Beehive and Golden-Eye."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": CNC
@@ -51,7 +51,7 @@ highlights:
 
 ## The Crab
 
-{{< nbas-image src="hist_CNC.jpg" align="left" width="325" 
+{{< nbas-image src="hist_CNC.webp" align="left" width="325" 
 caption="Depiction of _Cancer_ from Urania’s Mirror, c. 1825"
 >}}
 
@@ -72,7 +72,7 @@ a snapping turtle.
 
 {{< clear >}}
 
-{{< nbas-image src="zeta_cnc.jpg" align="left" width="325" 
+{{< nbas-image src="zeta_cnc.webp" align="left" width="325" 
 caption="Telescope view of &zeta; Cancri"
 >}}
 
@@ -84,7 +84,7 @@ primary star is also a close double star - only 1” apart,
 and a good challenge to discern under very good
 seeing conditions.  
 
-{{< nbas-image src="iota_cancri.jpg" align="right" width="200" caption="&iota; Cancri" >}}
+{{< nbas-image src="iota_cancri.webp" align="right" width="200" caption="&iota; Cancri" >}}
 
 Iota (ι) Cancri is a blue/
 yellow pair similar to Gamma Andromedae.
@@ -106,7 +106,7 @@ Messier 67.
 {{< constellation-objects-table >}}
 
 ### The "Beehive" Cluster
-{{< nbas-image src="m_44.jpg" width="400" align="left" >}}
+{{< nbas-image src="m_44.webp" width="400" align="left" >}}
 
 One of the closest clusters to the Sun (~600 ly), the Latin name
 means “manger”. Galileo observed it as early as 1609, seeing
@@ -119,7 +119,7 @@ stars, about 600 Myr old all within ~25 ly of each other.
 
 ### Messier 67
 
-{{< nbas-image src="m_67.jpg" width="400" align="right" 
+{{< nbas-image src="m_67.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS">}}
 
 Dimmer than the Beehive, this cluster is very important
@@ -134,7 +134,7 @@ binoculars and small telescopes.
 
 ### Caldwell 48
 
-{{< nbas-image src="ngc_2775.jpg" width="400" align="left" >}}
+{{< nbas-image src="ngc_2775.webp" width="400" align="left" >}}
 
 As we move away from the Milky Way in Auriga, Gemini, and Orion, we
 start to find more galaxies outside the Galactic plane. This spiral
@@ -146,7 +146,7 @@ galaxy cluster, which in turn is an outlier to the Virgo supercluster.
 
 ### NGC 2672/3
 
-{{< nbas-image src="ngc_2672.jpg" width="500" align="right" >}}
+{{< nbas-image src="ngc_2672.webp" width="500" align="right" >}}
 
 These two galaxies are clearly interacting, but you’ll need a
 telescope of moderate aperture to see the disrupting companion
@@ -156,7 +156,7 @@ galaxy.
 
 ### A Family of Exoplanets
 
-{{< nbas-image src="55_cnc.jpg" >}}
+{{< nbas-image src="55_cnc.webp" >}}
 
 Seen on the map as Rho-1 (ρ¹) Cancri, and 55 Cancri
 in Flamsteed’s catalog, this system is 40 ly away and
@@ -173,7 +173,7 @@ at about the same distance as Jupiter is from the Sun.
 
 ### A Gem in the Crab
 
-{{< nbas-image src="x_cnc-lightcurve.png" width="500" align="right" >}}
+{{< nbas-image src="x_cnc-lightcurve.webp" width="500" align="right" >}}
 
 X Cancri is a “carbon” star - an aging red giant that
 has more carbon in its atmosphere than oxygen, one
@@ -185,7 +185,7 @@ brightest (under dark skies) but an
 easy object to find with binoculars.
 
 {{< clear >}}
-{{< nbas-image src="x_cnc.png" width="200" align="left" >}}
+{{< nbas-image src="x_cnc.webp" width="200" align="left" >}}
 
 What makes it interesting is its deep red color: it’s one of the reddest bright stars in
 the sky, much more so than other bright red giants: e.g., Betelgeuse or Antares, and

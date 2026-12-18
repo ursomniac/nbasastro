@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Andromeda"]
 byline: "All about this Fall constellation, and the most famous galaxy"
 description: "Learn about the mythological origins of the Andromeda constellation and its connection to ancient Greek legends, as well as its modern-day astronomical signi..."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": AND
@@ -54,7 +54,7 @@ more beautiful than the sea nymph Nereids,
 who - offended by this remark - called upon
 Poseidon to punish Cassiopeia.
 
-{{< nbas-image src="hist_AND-17.jpeg" align="right" width="400" 
+{{< nbas-image src="hist_AND-17.webp" align="right" width="400" 
 caption="Depiction of Andromeda from _Urania's Mirror_, a set of constellation cares published in London, about 1825, along with _Gloria Frederici_."
 >}}
 
@@ -101,7 +101,7 @@ Andromeda has several objects of different types to check out! Most notably is t
 {{< constellation-objects-table >}}
 
 ### Almach (γ And)
-{{< nbas-image src="almach.jpg" width="200" align="left" caption="Mt. Lemmon Obs." >}}
+{{< nbas-image src="almach.webp" width="200" align="left" caption="Mt. Lemmon Obs." >}}
 
 Located at the eastern end of Andromeda, this 2nd magnitude star system is about 350 light years from Earth, only about 6.5 million years old, and is actually a quadruple star system.
 
@@ -110,7 +110,7 @@ In a small telescope, it's seen as a bright orange/gold colored red-giant star w
 {{< clear >}}
 
 ### The Andromeda Galaxy
-{{< nbas-image src="m31.jpg" width="400" align="right" caption="By Torben Hansen - CC BY 2.0" >}}
+{{< nbas-image src="m31.webp" width="400" align="right" caption="By Torben Hansen - CC BY 2.0" >}}
 
 Probably the most famous galaxy, M 31 is the closest major galaxy to the Milky Way, about 2.5 million light years from Earth.  Like the Milky Way Galaxy, Andromeda has several satellite galaxies:  Messier 32 and 110 are the largest, to the left and below right of M 31, respectively.
 
@@ -118,7 +118,7 @@ M31 and the Milky Way _might_ be on a collision course (models of each galaxy's 
 
 ### NGC 752
 
-{{< nbas-image src="NGC_752.png" width="400" align="left" 
+{{< nbas-image src="NGC_752.webp" width="400" align="left" 
 caption="Stellarium - CC BY 2.0" >}}
 
 Also known as Caldwell 752, this open cluster is easy to detect with binoculars and has about 60 stars of roughly 9th magnitude.  It's slightly older than most open clusters – about 1.3 billion years.
@@ -127,7 +127,7 @@ Also known as Caldwell 752, this open cluster is easy to detect with binoculars 
 
 ### The Blue Snowball Nebula
 
-{{< nbas-image src="c22.jpg" width="400" align="right" 
+{{< nbas-image src="c22.webp" width="400" align="right" 
 caption="As seen by _Hubble Space Telescope_" >}}
 
 This is NGC 7662, also known as Caldwell 22, a planetary nebular almost 6,000 light years from Earth, the remnant of a star that ejected its outer layers, about 3,000 years ago.  In a small telescope this will appear like a bluish ring; the color is caused by glowing atoms of oxygen that have lost two of their electrons - this happens because the gas is still heated by the hot star at the center, which itself is on the way to becoming a white dwarf star.
@@ -136,7 +136,7 @@ This is NGC 7662, also known as Caldwell 22, a planetary nebular almost 6,000 li
 
 ### The Silver Sliver Galaxy
 
-{{< nbas-image src="NGC891HunterWilson.jpg" width="400" align="left" 
+{{< nbas-image src="NGC891HunterWilson.webp" width="400" align="left" 
 caption="Hunter Wilson - CC 3.0" >}}
 
 Finally, there's NGC 891 (Caldwell 23) an edge-on spiral galaxy, this galaxy is very similar to the Milky Way with a prominent band of interstellar dust.  It is 27 million light years away.

@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Leo Minor"]
 byline: "Introduced by Johannes Hevelius in 1687"
 description: "Learn about Leo Minor, one of the lesser-known constellations introduced in 1687 by Hevelius, and its fascinating history as part of defunct constellation Jo..."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": LMI
@@ -55,7 +55,7 @@ uranographers from carving up the sky (mostly to help produce their
 constellation additions) crafting constellations out of those
 “unformed” regions.
 
-{{< nbas-image src="hist_LMI.jpg" align="right" width="400"
+{{< nbas-image src="hist_LMI.webp" align="right" width="400"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 Leo Minor is one of these early “new” constellations, introduced
@@ -121,7 +121,7 @@ Way, which means galaxies, and in this, Leo Minor does not disappoint!
 
 ### Seyfert Galaxy
 
-{{< nbas-image src="ngc_3486-thin.jpg" align="left" width="400"
+{{< nbas-image src="ngc_3486-thin.webp" align="left" width="400"
 caption="Bob Donahue, NBAS" >}}
 
 This nearly face-on barred-spiral galaxy is classified as a Seyfert
@@ -136,7 +136,7 @@ regions.
 
 ### An Almond-Shaped Bulge
 
-{{< nbas-image src="ngc_3003-thin.jpg" width="400" align="right"
+{{< nbas-image src="ngc_3003-thin.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 Another barred-galaxy (though the bar is hard to see), NGC 3003 is
@@ -149,7 +149,7 @@ the galaxy. It’s just under 64 Mly away.
 
 ### The "Sliced Onion"
 
-{{< nbas-image src="ngc_3344-thin.jpg" width="400" align="left" 
+{{< nbas-image src="ngc_3344-thin.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 This double-ringed galaxy has a high star-formation rate in clusters
@@ -164,7 +164,7 @@ outer ring was formed (and how long it will last) is a mystery.
 
 ### Spectacular Interacting System 
 
-{{< nbas-image src="ngc_3395-thin.jpg" width="400" align="right" 
+{{< nbas-image src="ngc_3395-thin.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 NGC 3395/3396 (Arp 270) are clearly interacting, and in an ongoing
@@ -178,7 +178,7 @@ below and to the left of where the two galaxies intersect.
 
 ### "Knitting Needle"
 
-{{< nbas-image src="ngc_3432-thin.jpg" width="400" align="left"  
+{{< nbas-image src="ngc_3432-thin.webp" width="400" align="left"  
 caption="Bob Donahue, NBAS" >}}
 
 This interacting galaxy is 37 Myr away (with UGC 5983 off the right
@@ -197,7 +197,7 @@ as a supernova.
 
 ### Nice Grouping
 
-{{< nbas-image src="OSS104-thin.png" width="500" align="left"  >}}
+{{< nbas-image src="OSS104-thin.webp" width="500" align="left"  >}}
 
 In binoculars or a small telescope this grouping of five stars is
 a nice find. Of particular interest is the double star at the “top”

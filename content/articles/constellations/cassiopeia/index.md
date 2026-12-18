@@ -67,7 +67,7 @@ Cassiopeia straddles a genuinely rich stretch of the Milky Way, and it shows: th
 
 ### A Nice Double Star
 
-{{< nbas-image src="eta-cas-eyepiece-mockup.png" width="200" align="right"
+{{< nbas-image src="eta-cas-eyepiece-mockup.webp" width="200" align="right"
 caption="Simulation of a 130x eyepiece view of &eta; Cas" >}}
 
 Achird (&eta; Cassiopeiae) is an easy target and a satisfying one: at only 19.3 light-years away, it's the closest star system in the constellation, and a genuine double -- a Sun-like yellow dwarf paired with a fainter orange companion, separated by about 12 arcseconds. That's wide enough to split cleanly in a small telescope, and the color contrast between the two is obvious once you find it.

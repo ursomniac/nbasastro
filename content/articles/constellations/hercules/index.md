@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Hercules"]
 byline: "The mythical strongman in the sky"
 description: "Learn about Hercules, one of the 48 constellations, and its mythological origins, including its association with Greek hero Heracles and the story behind its..."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": HER
@@ -63,7 +63,7 @@ aegis of Zeus, Heracles won the battle. It was
 this kneeling position of Heracles when prayed to his father 
 Zeus that gave the name "the Kneeler".
 
-{{< nbas-image src="hist_HER.jpg" caption="From _Urania's Mirror_, c. 1825" >}}
+{{< nbas-image src="hist_HER.webp" caption="From _Urania's Mirror_, c. 1825" >}}
 
 The traditional visualization imagines α Herculis as Hercules's
 head; its name, Rasalgethi, literally means "head of the kneeling
@@ -111,7 +111,7 @@ than the field of galaxies to the West.
 
 ### The Great Hercules Cluster
 
-{{< nbas-image src="m_13-92S-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_13-92S-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 The Great Hercules Cluster is the most famous globular cluster to
@@ -128,7 +128,7 @@ average distance between stars in the cluster is under a light year!
 
 ### NGC 6207
 
-{{< nbas-image src="ngc_6207-hst.jpg" width="400" align="right" 
+{{< nbas-image src="ngc_6207-hst.webp" width="400" align="right" 
 caption="Hubble Space Telescope" >}}
 
 Frequently overlooked, because it’s only 1/2° away from the famous M 13, this small galaxy might be more famous if it were elsewhere in the sky. Overall it’s “flocculent” with traces of spiral arms, and is 30 Mly away.
@@ -137,7 +137,7 @@ Frequently overlooked, because it’s only 1/2° away from the famous M 13, this
 
 ### Not So Ugly Step-Sister
 
-{{< nbas-image src="m_92-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_92-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 Sometimes it feels like “all globular clusters look the same”, but
@@ -149,7 +149,7 @@ differences are apparent. Comparing the two globulars M 13 and M
 
 ### Hercules Galaxy Cluster
 
-{{< nbas-image src="ngc_6047-cluster.jpg" >}}
+{{< nbas-image src="ngc_6047-cluster.webp" >}}
 
 Half a billion light years away, this cluster of over 200 galaxies
 is faint (the brightest member - NGC 6047 - is only magnitude 13).
@@ -161,7 +161,7 @@ are interacting with each other.
 
 ### Spooky Soap Bubble
 
-{{< nbas-image src="abell_39.jpg" width="400" align="left" >}}
+{{< nbas-image src="abell_39.webp" width="400" align="left" >}}
 
 There are two Abell catalogs: one is for galaxy clusters (like the
 Hercules cluster above), and one for planetary nebulae. In the
@@ -177,7 +177,7 @@ so it’s a true challenge to detect visually. 
 
 ### Color Contrasted Double Star
 
-{{< nbas-image src="alpha_her.jpg" width="200" align="right" >}}
+{{< nbas-image src="alpha_her.webp" width="200" align="right" >}}
 
 Rasalgethi is one of the cases where the star marked α (alpha) in
 a constellation is not the brightest star in that constellation

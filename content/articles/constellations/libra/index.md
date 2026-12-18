@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Libra"]
 byline: "The only Ecliptic constellation that's an inanimate object"
 description: "Learn about the mysterious history and significance of Libra, the only zodiac constellation representing an object, not a creature or person."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": LIB
@@ -54,7 +54,7 @@ the second dimmest zodiacal constellation (behind Cancer), and tends
 to be “overlooked” because the neighboring constellations have
 brighter stars, or more interesting deep-sky objects.
 
-{{< nbas-image src="hist_LIB.jpg" align="right" width="550"
+{{< nbas-image src="hist_LIB.webp" align="right" width="550"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 Even its historical provenance is murky: while the Romans associated
@@ -109,7 +109,7 @@ especially images).
 
 ### Galaxies with a Past
 
-{{< nbas-image src="ngc_5595-dss.jpg" align="left" width="400" 
+{{< nbas-image src="ngc_5595-dss.webp" align="left" width="400" 
 caption="DSS2 image" >}}
 
 Members of the “Southern Virgo-Libra Cloud” - an extension of the
@@ -124,7 +124,7 @@ interaction must have been slight.
 
 ### Triple-Ringed Barred Spiral
 
-{{< nbas-image src="ngc_5728-hst.jpg" width="400" align="right" 
+{{< nbas-image src="ngc_5728-hst.webp" width="400" align="right" 
 caption="Hubble Space Telescope image" >}}
 
 This galaxy has a complicated structure: a bright core, a faint
@@ -135,7 +135,7 @@ formation in outer ring, making the overall appearance very “eye-like”.
 
 ### Metal-Poor and Loose Globular Cluster
 
-{{< nbas-image src="ngc_5897-92S-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="ngc_5897-92S-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 With so many globular clusters in the Spring and Summer skies, this
@@ -148,7 +148,7 @@ or M 3 in Canes Venatici.
 
 ### Dark Nebula Complex
 
-{{< nbas-image src="ldn_134.jpg" width="400" align="right" >}}
+{{< nbas-image src="ldn_134.webp" width="400" align="right" >}}
 
 Several molecular clouds are in Libra, extending over 1° all the
 way to Serpens. LDN 134 and LDN 10 are interesting because they’re
@@ -163,7 +163,7 @@ against the surrounding stars in the area.
 
 ### Methuselah
 
-{{< nbas-image src="methuseleh.png" width="400" align="left"  
+{{< nbas-image src="methuseleh.webp" width="400" align="left"  
 caption="Generated in Stellarium" >}}
 
 200 ly away, this mag 7.5 star is a puzzle. It’s one of the oldest
@@ -181,7 +181,7 @@ to find in binoculars. 
 
 ### A Naked-Eye Double?
 
-{{< nbas-image src="alp_lib_eyepiece.png" width="500" align="left"  
+{{< nbas-image src="alp_lib_eyepiece.webp" width="500" align="left"  
 caption="Generated in Stellarium"  >}}
 
 Separated by 3.8’, this mag 2.8 and 5.2 pair is just at the limit

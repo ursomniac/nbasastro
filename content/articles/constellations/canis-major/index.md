@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Canis Major"]
 byline: "Hosts the brightest star in the sky"
 description: "Learn about the ancient mythologies and astronomical significance of Canis Major, one of Ptolemy's original constellations."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": CMA
@@ -55,7 +55,7 @@ that resembles a dog looking up at Orion.
 In Babylonian astronomy, the stars of Canis Major (plus others from
 neighboring Puppis) depicted an arrow aimed at Orion. The Greeks
 changed this to a dog with varying identifications including Laelaps
-{{< nbas-image src="hist_CMA.jpg" width="550" align="right" 
+{{< nbas-image src="hist_CMA.webp" width="550" align="right" 
 caption="From _Urania's Mirror_, c. 1825" >}}
 (a gift from Zeus to Europa). In the sky, Orion’s hunting dog is
 either chasing Lepus the Hare, or possibly helping Orion defeat
@@ -67,7 +67,7 @@ also has his hunting dogs via the constellation of Canes Venatici.)
 
 The Romans continued this in their mythology - guarding Europa from Zeus (masquerading as a bull). Similarly the medieval Arabs have “the dog of the Giant”. 
  
-{{< nbas-image src="coinage.jpg" width="200" align="left" 
+{{< nbas-image src="coinage.webp" width="200" align="left" 
 caption="Greek coin with Canis Major showing \"heat rays\""
 >}}
 To the Egyptians, however, Canis Major - and particularly Sirius -
@@ -114,7 +114,7 @@ capture, but outstanding in long-exposure images).
 
 ### The Little Beehive Cluster
 
-{{< nbas-image src="m_41-92U-PIX+RCA+GRAX+GHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_41-92U-PIX+RCA+GRAX+GHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 M 41 is a large cluster (about the size of the Full Moon) is an
@@ -128,7 +128,7 @@ Myr before it dissipates into the disk of our Galaxy.
 
 ### Caroline's Cluster
 
-{{< nbas-image src="NGC2360_-_SDSS_DR14_(panorama).jpg" width="400" align="right" 
+{{< nbas-image src="NGC2360_-_SDSS_DR14_(panorama).webp" width="400" align="right" 
 caption="SDSS image " >}}
 
 This cluster is smaller (only 15 ly across) but is 10x older than
@@ -140,7 +140,7 @@ Herschel who discovered it in 1783. either NGC 2360 or Caldwell 58. 
 
 ### Thor's Helmet
 
-{{< nbas-image src="ngc_2359-93U-PIX+RCA+GRAX+GHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="ngc_2359-93U-PIX+RCA+GRAX+GHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 NGC 2359 is an emission nebula almost 12,000 ly distant and 30 ly
@@ -154,7 +154,7 @@ product of the intense stellar wind.
 
 ### Dolphin Head
 
-{{< nbas-image src="SH2-308_Wide.jpg" width="500" align="right" >}}
+{{< nbas-image src="SH2-308_Wide.webp" width="500" align="right" >}}
 
 Another nebula with a similar situation and history to Thor’s Helmet
 is Sharpless 308: the “Dolphin’s Head” nebula. Again the central
@@ -169,7 +169,7 @@ does resemble a dolphin - eerily 3-d! 
 
 ### An Ex-Galaxy?
 
-{{< nbas-image src="canismajordwarf1.jpg" width="400" align="left" >}}
+{{< nbas-image src="canismajordwarf1.webp" width="400" align="left" >}}
 
 A mysterious object (or not?) discovered in 2003 might be the closest
 dwarf galaxy to the Milky Way (only 25 kly from the Sun) that might
@@ -185,7 +185,7 @@ disk.
 ### The Dog Star
 
 
-{{< nbas-image src="sirius.jpg" width="300" align="right" >}}
+{{< nbas-image src="sirius.webp" width="300" align="right" >}}
 
 Of the closest 10 stars/star systems to the Sun, only Alpha Centauri
 and Sirius are visible to the naked eye, and Sirius also has the
@@ -200,7 +200,7 @@ of the two stars describes an ellipse with the separation of the
 two stars varying between 3” and 11”: in 2025, they’re close to
 maximum separation.
 
-{{< nbas-image src="SiriusB-1.jpg" width="450" align="left" 
+{{< nbas-image src="SiriusB-1.webp" width="450" align="left" 
 caption="The orbit of the Sirius system" >}}
 
 The system is about ~250 Myr old - meaning that Sirius B was once

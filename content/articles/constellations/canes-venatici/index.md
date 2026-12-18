@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Canes Venatici"]
 byline: "The only constellation named after an historical figure"
 description: "Learn about the history and astronomy of the Canes Venatici constellation, featuring bright galaxies and a notable double star system."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": CVN
@@ -51,7 +51,7 @@ highlights:
 
 Created by Hevelius in the 17th century, this dim constellation (in Latin “hunting dogs”) links the constellations of the Herdsman (Boötes) to the East, with Ursa Major to the North and West, with idea that they’ve been unleashed to chase the Bear across the sky (and in fact the bright star Arcturus means “follower of the bear”. But even this is something of an accident: the Arabic description had these stars part of Boötes as a club, but when translated into Arabic, they became “dogs”.
 
-{{< nbas-image src="hist_CVN.jpg" align="right" width="500" 
+{{< nbas-image src="hist_CVN.webp" align="right" width="500" 
 	caption="From _Urania's Mirror_, c. 1825" >}}
 
 Its stars were shown in Ptolemy’s catalog, but were not given any description.
@@ -69,7 +69,7 @@ especially for navigation.
 
 ### Charles' Heart
 
-{{< nbas-image src="cor_caroli.png" align="right" width="200" >}}
+{{< nbas-image src="cor_caroli.webp" align="right" width="200" >}}
 
 The brightest star, Cor Caroli is a wide double star, easily observable with the smallest telescopes with a wide color contrast (blue/yellow), 110 light years away. Its name honors either King Charles I or Charles II (accounts vary).
 
@@ -103,7 +103,7 @@ NGC 4656 “The Crowbar” have interesting shapes.
 
 ### The Whirlpool
 
-{{< nbas-image src="m_51-92T-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_51-92T-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 The most famous object in this constellation (Messier 51 + NGC 5195): 
@@ -113,7 +113,7 @@ two interacting galaxies, 31 Mly away. The companion is passing behind the spira
 
 ### Flocculent Sunflower
 
-{{< nbas-image src="m_63-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="m_63-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 27 Mly away, Messier 63 doesn’t have the large-scale spiral structure of M 51 (two 
@@ -123,7 +123,7 @@ distinct arms are present in infrared images).
 
 ### A Whale and a Calf
 
-{{< nbas-image src="c_32-92U-PIXRCAGRAXHDR-square.jpg" width="400" align="left" 
+{{< nbas-image src="c_32-92U-PIXRCAGRAXHDR-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 The oddly shaped galaxy Caldwell 32 (NGC 4631) is edge-on with significant dust clouds. 
@@ -133,7 +133,7 @@ The companion is NGC 4627, a dwarf elliptical galaxy.
 
 ### Messier 3
 
-{{< nbas-image src="m_3-92S-PIXRCAGRAXGHS_wJXTIMv.jpg" width="400" align="right" 
+{{< nbas-image src="m_3-92S-PIXRCAGRAXGHS_wJXTIMv.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS">}}
 
 A somewhat isolated globular cluster (it’s high above the Galactic Plane, 
@@ -144,7 +144,7 @@ for small telescopes, and larger binoculars.
 
 ### Very Distant Super-Massive Black Hole
 
-{{< nbas-image src="ton_618.png" width="400" align="left" 
+{{< nbas-image src="ton_618.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 While not interesting visually, TON 618 is a quasar whose coming
@@ -160,7 +160,7 @@ reach of larger telescopes and imaging telescopes.
 
 ### La Superba
 
-{{< nbas-image src="y_cvn.jpg" width="400" align="right" >}}
+{{< nbas-image src="y_cvn.webp" width="400" align="right" >}}
 
 Finally, an overlooked object, competing against all of the exciting
 deep- sky objects: Y Canum Veniticorum is a semi-regular variable/carbon

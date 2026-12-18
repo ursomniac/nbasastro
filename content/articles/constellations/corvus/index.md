@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Corvus"]
 byline: "Apollo's raven"
 description: "Learn about the ancient Greek legends behind the constellation Corvus, its history, and fascinating connections to other constellations in our night sky."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": CRV
@@ -51,7 +51,7 @@ crow has a very long history: it was included in Ptolemy’s Almagest
 and was probably introduced to the Greeks about 500 years before
 that. The Babylonians also saw a crow figure here.
 
-{{< nbas-image src="hist_CRV.jpg" align="right" width="550"
+{{< nbas-image src="hist_CRV.webp" align="right" width="550"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 In one Greek legend, the crow was sent to fetch water for Apollo,
@@ -78,7 +78,7 @@ and Lynx - seems only fair to keep the balance and include Felis!)
 
 ## Map of Corvus
 
-{{< nbas-image src="CRV.jpg" caption="Map of Corvus" >}}
+{{< nbas-image src="CRV.webp" caption="Map of Corvus" >}}
 
 In the Spring sky the guide for locating bright stars is to start
 from the handle of the Big Dipper, “arc to Arcturus,” then “spike
@@ -107,7 +107,7 @@ are magnitudes 5 and 6, separated by 7’.
 
 ### The Antennae
 
-{{< nbas-image src="755px-NGC4038_Large_01.jpg" align="left" width="400" >}}
+{{< nbas-image src="755px-NGC4038_Large_01.webp" align="left" width="400" >}}
 
 These two galaxies are in the midst of a violent collision that
 began about 700 Myr ago. Both have had their outer halos stripped
@@ -123,7 +123,7 @@ will start to show the faint tails.
 
 ### Warped Planetary Nebula
 
-{{< nbas-image src="600px-N4361s.jpg" width="400" align="right" >}}
+{{< nbas-image src="600px-N4361s.webp" width="400" align="right" >}}
 
 This PN is a bit hazier looking than others which might have to do
 with its location in the galaxy: the star is metal-poor and those
@@ -137,7 +137,7 @@ stars creating the nebular shells.
 
 ### Highly Disturbed Spiral
 
-{{< nbas-image src="450px-NGC_4027.jpg" width="400" align="left" >}}
+{{< nbas-image src="450px-NGC_4027.webp" width="400" align="left" >}}
 
 This “one armed bandit” actually does have two arms, but one is
 highly truncated both dotted with star forming regions. How it got
@@ -149,7 +149,7 @@ galaxies.
 
 ### Non-Interacting System
 
-{{< nbas-image src="ngc_4724-lite.jpg" width="400" align="right" >}}
+{{< nbas-image src="ngc_4724-lite.webp" width="400" align="right" >}}
 
 For this pair, we have the open (but hazy) spiral NGC 4727 and only
 1’ W, the lenticular NGC 4724. But what looks like another interacting
@@ -162,7 +162,7 @@ in a semi-circle - a great challenge for larger scopes and imagers.
 
 ### Cosmic "Eye"
 
-{{< nbas-image src="480px-NGC_4050.jpg" width="400" align="left"  >}}
+{{< nbas-image src="480px-NGC_4050.webp" width="400" align="left"  >}}
 
 Rounding out our selection of Corvus galaxies, is NGC 4050, a barred
 spiral 125 Myr away. Here you’re seeing it “mostly” face-on, with
@@ -176,7 +176,7 @@ with a redder inner core dominated by red giant stars.
 
 ### The "Stargate"
 
-{{< nbas-image src="Stargate2.jpg" width="500" align="left"  >}}
+{{< nbas-image src="Stargate2.webp" width="500" align="left"  >}}
 
 This “triangle within a triangle” gets its name from the movie
 because it resembles one of the glyphs on the Stargate. It’s made

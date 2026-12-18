@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Coma Berenices"]
 byline: "The only constellation named after an historical figure"
 description: "Learn about Berenice's Hair, a constellation named after an ancient queen's sacrifice, and discover its significance in astronomy and history."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": COM
@@ -52,7 +52,7 @@ this dim collection of stars between Leo and Boötes dates from Ptolemaic times.
 Berenices II was queen regent of Cyrenaica (E. Libya) and later co-regent 
 of Ptolemaic Egypt in the mid-3rd century BCE.
 
-{{< nbas-image src="hist_COM.jpg" align="right" width="500" 
+{{< nbas-image src="hist_COM.webp" align="right" width="500" 
 caption="From Bode's _Uranometria_ 1801"
 >}}
 
@@ -60,7 +60,7 @@ How her hair becomes celestial is connected to a story that she would shave her 
 
 {{< clear >}}
 
-{{< nbas-image src="Berenike_II_coin-134.jpeg" align="left" width="350" >}}
+{{< nbas-image src="Berenike_II_coin-134.webp" align="left" width="350" >}}
 
 Despite being in an area without very bright stars, the association isn’t surprising since there is a scattering of dim naked-eye stars there, mostly 5th magnitude, which are actually mostly part of a
 very sparse open cluster (Melotte 111, or the “Coma star cluster”). Astrophysically, it’s actually important: at 280 light years away, and forms a rung of the “cosmic distance ladder”. The cluster has an age of 1/10th the Sun’s, so the stars similar to the Sun in the cluster also give us a glimpse into the Sun’s earlier history.
@@ -92,13 +92,13 @@ the lion’s head”, ζ “the braid” (referring to the lion’s mane).
 The Coma cluster has hundreds of galaxies, mostly ellipticals and lenticulars. 
 Two are moderately bright: the rest small and faint but make a fun challenge.
 
-{{< nbas-image src="coma_cluster.jpg" >}}
+{{< nbas-image src="coma_cluster.webp" >}}
 
 {{< clear >}}
 
 ### The Box
 
-{{< nbas-image src="hcg_61.jpg" width="400" align="right" >}}
+{{< nbas-image src="hcg_61.webp" width="400" align="right" >}}
 
 Four very different galaxies, all within a few arcminutes of each other. 
 They’re faint (mag 12-13), especially the strewn-out NGC 4173, 
@@ -108,7 +108,7 @@ which unlike the others (at 190 Mly) appears to be much closer (46 Mly).
 
 ### Classic Spiral
 
-{{< nbas-image src="m_100-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_100-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 M 100 is a face-on spiral with very extended arms, one of the brightest galaxies in the 
@@ -118,7 +118,7 @@ Virgo Cluster, 55 Mly away. It’s only 60% the size of the Milky Way.
 
 ### Cosmic Black Eye
 
-{{< nbas-image src="m_64-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="m_64-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS">}}
 
 Messier 64, though in the same part of the sky as the Virgo Cluster galaxies, is actually closer - only 17 Mly distant. Its most-notable feature is the dark dust band, noticeable in even smaller telescopes.
@@ -127,7 +127,7 @@ Messier 64, though in the same part of the sky as the Virgo Cluster galaxies, is
 
 ### Edge-On Needle
 
-{{< nbas-image src="ngc_4565_92S_PIX_RCA_GRAX_GHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="ngc_4565_92S_PIX_RCA_GRAX_GHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 40 Million light-years (Mly) distant, NGC 4565 is a favorite object in all telescopes.
@@ -138,7 +138,7 @@ outside, with a halo and dust lanes bisecting a slightly-warped disk.
 
 ### Berenice's Locks
 
-{{< nbas-image src="mel_111.jpg" width="400" align="right" >}}
+{{< nbas-image src="mel_111.webp" width="400" align="right" >}}
 
 Although not as densely packed as some other star clusters, 
 this unassuming open cluster is very important, and has been 

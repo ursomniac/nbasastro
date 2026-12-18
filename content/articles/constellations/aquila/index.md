@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Aquila"]
 description: "Explore Aquila the Eagle: planetary nebulae like the Snowglobe and Dandelion Puffball, dark nebulae, star clusters, and the galaxy NGC 6814."
 byline: "The Eagle of summer skies, packed with planetary nebulae, dark nebulae, and a face-on spiral galaxy."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": AQL
@@ -45,7 +45,7 @@ highlights:
 
 ## The Eagle
 
-{{< nbas-image src="hist_AQL.jpg" width="550" align="left"
+{{< nbas-image src="hist_AQL.webp" width="550" align="left"
 caption="From _Urania's Mirror_, c. 1825" >}}
 Aquila's history as a constellation reaches as far back as the Greeks: both Eudoxus and Aratus mentioned it in their writings and it was one of the 48 constellations listed by Ptolemy in the _Almagest_.   The Romans also saw it as a bird, but instead of an eagle, it was sometimes "the Flying Vulture", and not the _only_ vulture in the sky - Lyra was _Vultur Cadens_ - "the Swooping Vulture".  As an eagle though it was typically depicted as holding Zeus's (or Jupiter's) thunderbolts.
 
@@ -59,8 +59,8 @@ The southern part of Aquila for a time was reformed as the now-extinct "constell
 The Milky Way extends through the Western Half of Aquila, and the celestial equator bisects it.  Therefore, it's not surprising that most of the deep-sky objects are types found close to the plane of the Galaxy: planetary nebulae, dark nebulae, and open star clusters.   A few globular clusters are there too that are closer to the Galactic Plane than most.   
 
 ### Variable Star &eta; Aquilae
-{{< nbas-image src="eta_aql_comp.jpg" width="400px" align="left" >}}
-{{< nbas-image src="eta-aql-phase.jpg" width="400px" align="left" >}}
+{{< nbas-image src="eta_aql_comp.webp" width="400px" align="left" >}}
+{{< nbas-image src="eta-aql-phase.webp" width="400px" align="left" >}}
 {{< clear >}}
 
 &eta; (Eta) Aquilae is one of the brighter Cepheid variable stars.  It pulses with a period of 7.18 days and ranges between magnitudes 3.5 and 4.4.  This is something you can track with the naked eye if you have patience.
@@ -72,7 +72,7 @@ Once you've located the star, you can use the other stars in Aquila to estimate 
 
 ### Snowglobe in Space
 {{< nbas-image width="400" align="right"
-src="ngc_6781-92U-PIXRCAGRAXGHS-square.jpg"
+src="ngc_6781-92U-PIXRCAGRAXGHS-square.webp"
 caption="Bob Donahue, NBAS" >}}
 
 Also known as the "Snowglobe Nebula" (with other foreground stars being the "snowflakes", it has the distinctive colors like the Ring Nebula but is more opaque in the center.  Like the Ring Nebula we're looking at it pole-on:  the nebular shell is really hourglass-shaped;  if we were viewing it from another place in the galaxy it might look more like the Dumbbell Nebula in Vulpecula.   
@@ -83,7 +83,7 @@ The very faint central star expelled its atmosphere about 8,000 years ago and is
 
 ### Barnard's "E"
 
-{{< nbas-image src="b_143-92S-PIXRCAGRAXGHS-full.jpg" fullsize="true"
+{{< nbas-image src="b_143-92S-PIXRCAGRAXGHS-full.webp" fullsize="true"
 caption="Bob Donahue, NBAS" >}}
 
 Dark Nebulae abound in Aquila and the constellations surrounding it (Scutum, Cygnus).   While generally overlooked, when you take the time to examine them, they're fascinating, with complex shapes.   The top parts of the "E" are made up of the darker Barnard 143, while the bottom part is Barnard 142:  these two nebula are not physically connected, though they're both about 2,000 light years away.   
@@ -93,10 +93,10 @@ These nebulae occur throughout the Galactic disk, and are a prominent feature wi
 
 ### Dandelion Puffball
 
-{{< nbas-image src="ngc_6751-93U-PIXRCAABEGHS-square.jpg"
+{{< nbas-image src="ngc_6751-93U-PIXRCAABEGHS-square.webp"
 width="380" align="left"
 caption="Bob Donahue, NBAS | eQuinox 2 image, 33 min" >}}
-{{< nbas-image src="NGC6751-HST.jpeg" width="400" align="left"
+{{< nbas-image src="NGC6751-HST.webp" width="400" align="left"
 caption="HST image" >}}
 {{< clear >}}
 
@@ -104,7 +104,7 @@ Another smaller planetary nebula is NGC 6751 the "Dandelion Puffball", also know
 
 ## Flying Unicorn Cluster
 
-{{< nbas-image src="ngc_6709-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_6709-92U-PIXRCAGRAXGHS-square.webp"
 width="400" align="left" caption="Bob Donahue, NBAS" >}}
 
 Aside from planetary nebulae (of which Aquila has many), there are a few
@@ -115,7 +115,7 @@ about the same age as the Pleiades.  It looks very different because it so much 
 
 ## Very Elliptical Planetary
 
-{{< nbas-image src="ngc_6772-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_6772-92U-PIXRCAGRAXGHS-square.webp"
 width="400" align="right" caption="Bob Donahue, NBAS" >}}
 
 Most planetary nebulae are only a few thousand years old.  NGC 6772 is interesting because it's a bit older: about 11,000 years.   It was discovered by William Herschel in 1784.  Unlike other popular planetaries, like the Ring Nebula, the shape of this one is distorted: this is probably due to the expanding gas colliding and interacting with the interstellar medium.
@@ -123,7 +123,7 @@ Most planetary nebulae are only a few thousand years old.  NGC 6772 is interesti
 {{< clear >}}
 
 ### An Extra-Galactic Oddball
-{{< nbas-image src="ngc_6814-93U-PIXRCAABEGHS-square.jpg"
+{{< nbas-image src="ngc_6814-93U-PIXRCAABEGHS-square.webp"
 width="400" align="left" caption="Bob Donahue, NBAS" >}}
 
 A galaxy?  In Aquila?  It's rare to find galaxies so close to the Milky Way, although this one does have a galactic latitude of +10° putting it at the edge of the "Zone of Avoidance".   Of course there are galaxies all over the sky, but the Milky Way blocks almost all of them from view.   

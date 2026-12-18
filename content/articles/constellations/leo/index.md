@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Leo"]
 byline: "Gateway constellation to Spring"
 description: "Learn about the constellation Leo and its deep-sky objects, including galaxies like the Leo Triplet and Copeland's Septet."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": LEO
@@ -59,7 +59,7 @@ other cultures: the Greeks, Persians,
 Mesopotamians, and Indians all saw a lion here
 in the sky.
 
-{{< nbas-image src="hist_LEO.jpg" align="left" width="425" 
+{{< nbas-image src="hist_LEO.webp" align="left" width="425" 
 caption="Depiction of _Leo_ from Urania’s Mirror, c. 1825"
 >}}
 
@@ -113,7 +113,7 @@ the lion’s head”, ζ “the braid” (referring to the lion’s mane).
 {{< constellation-objects-table >}}
 
 ### Messier 65 and 66
-{{< nbas-image src="m_6665-93S-PIXRCAGRAXGHS-full-rotated.jpg" width="400" align="left" 
+{{< nbas-image src="m_6665-93S-PIXRCAGRAXGHS-full-rotated.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 There are three galaxies in the Leo Triplet. Two are in the
@@ -126,7 +126,7 @@ very bright.
 
 ### Extragalactic Hamburger
 
-{{< nbas-image src="ngc_3628-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="ngc_3628-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS">}}
 
 The third Leo Triplet member NGC 3628 lies 0.6° North of
@@ -140,7 +140,7 @@ very dark skies.
 
 ### A Fine Spiral
 
-{{< nbas-image src="ngc_2903-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="ngc_2903-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 Strangely, this galaxy isn't include in Messier's catalog, 
@@ -157,10 +157,10 @@ season”.
 
 ### Challenging Double Star
 
-{{< nbas-image src="gamma_leo-orbit.png" width="300" align="left" 
+{{< nbas-image src="gamma_leo-orbit.webp" width="300" align="left" 
 caption="Orbit of &gamma; Leonis"
 >}}
-{{< nbas-image src="gamma_leo.jpg" width="150" align="right" >}}
+{{< nbas-image src="gamma_leo.webp" width="150" align="right" >}}
 
 Algebra (γ Leo) is the 3rd brightest star in Leo, in the middle of the
 Sickle asterism. It’s a close binary pair of two giant stars - both
@@ -173,7 +173,7 @@ them, but it should be doable with a 4” or larger.
 
 ### Very Dim Neighbor
 
-{{< nbas-image src="wolf_359-chart.jpg" width="450" align="right"
+{{< nbas-image src="wolf_359-chart.webp" width="450" align="right"
 caption="Finding Chart for Wolf 359" >}}
 
 Wolf 359 - despite its proximity to home is actually
@@ -192,9 +192,9 @@ magnitudes for comparison.
 
 ### Catch a Pulsating Red Giant
 
-{{< nbas-image src="r_leo-lightcurve.png" >}}
+{{< nbas-image src="r_leo-lightcurve.webp" >}}
 
-{{< nbas-image src="r_leo-chart.png" width="400" align="right" >}}
+{{< nbas-image src="r_leo-chart.webp" width="400" align="right" >}}
 
 R Leonis is a “Mira”-type long-period
 variable star with a period of roughly 312
