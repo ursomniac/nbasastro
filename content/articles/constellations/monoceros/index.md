@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Monoceros"]
 byline: "Constellation going back to at least the 17th century"
 description: "Learn about the hidden treasures of the Monoceros constellation, including star clusters and nebulae often overlooked by nearby bright stars."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": MON
@@ -57,7 +57,7 @@ century, but might be older.
 The brightest stars are only
 4th magnitude.
 
-{{< nbas-image src="hist_MON.jpg" align="right" width="500" 
+{{< nbas-image src="hist_MON.webp" align="right" width="500" 
 caption="Depiction of _Monoceros_ from Urania’s Mirror, c. 1825"
 >}}
 
@@ -101,7 +101,7 @@ Messier 11 in Scutum).
 {{< constellation-objects-table >}}
 
 ### The Rosette Nebula
-{{< nbas-image src="c_49.jpg" width="400" align="left" >}}
+{{< nbas-image src="c_49.webp" width="400" align="left" >}}
 
 Somehow this object evaded Messier’s catalog, though it rivals
 many objects he included. 5000 light years away, the stars in the
@@ -112,7 +112,7 @@ in turn lights up the surrounding gas.
 
 ### Messier 50
 
-{{< nbas-image src="m_50.jpg" width="400" align="right" 
+{{< nbas-image src="m_50.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS">}}
 
 Discovered before 1711
@@ -125,7 +125,7 @@ clusters, it’s relatively young - only about 140 Myr old.
 
 ### The Cosmic Butterfly
 
-{{< nbas-image src="ngc_2346.jpg" width="400" align="left" >}}
+{{< nbas-image src="ngc_2346.webp" width="400" align="left" >}}
 
 This “bipolar” planetary nebula probably gets its shape from having
 a binary star at its center. When one star became a red giant it
@@ -136,7 +136,7 @@ light years) when the core was exposed.
 
 ### Galactic Seagull
 
-{{< nbas-image src="seagull.jpg" width="500" align="right" >}}
+{{< nbas-image src="seagull.webp" width="500" align="right" >}}
 
 This faint nebula generally requires imaging, and
 straddles the border between Monoceros and Canis
@@ -148,7 +148,7 @@ structure
 
 ### A Variable Nebula
 
-{{< nbas-image src="c_46.png" width="400" align="left" >}}
+{{< nbas-image src="c_46.webp" width="400" align="left" >}}
 
 Illuminated by the star R Mon, this comet-shaped
 reflection nebulae shows discernible changes over
@@ -162,7 +162,7 @@ by modest-aperture telescopes.
 
 ### Cosmic Christmas Tree
 
-{{< nbas-image src="ngc_2264.jpg" width="400" align="right" >}}
+{{< nbas-image src="ngc_2264.webp" width="400" align="right" >}}
 
 This large complex - 2,300 light-years away has a star cluster
 in the shape of a Christmas Tree (upside-down in this image),

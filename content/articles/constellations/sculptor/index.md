@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Sculptor"]
 byline: "Home to the South Galactic Pole"
 description: "Learn about the history and hidden gems of Sculptor, one of 14 constellations added by Nicolas Louis de Lacaille in 1751, including many galaxies to spot."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": SCL
@@ -54,7 +54,7 @@ not already taken up with other constellations. Lacaille’s contribution
 to the celestial sphere added 14 constellations - mostly dim, and
 generally in honor of instruments produced in the Age of Enlightenment.
 
-{{< nbas-image src="hist_SCL.jpg" align="right" width="550"
+{{< nbas-image src="hist_SCL.webp" align="right" width="550"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 At this time, star charts largely had to do with some artistic
@@ -75,7 +75,7 @@ able to locate a few of them!
 
 ## Map of Sculptor
 
-{{< nbas-image src="SCL.jpeg" caption="Map of Sculptor" >}}
+{{< nbas-image src="SCL.webp" caption="Map of Sculptor" >}}
 
 Hugging the southern horizon (in the same way that most of Scorpius
 does in the Summer), Sculptor has no bright stars to guide you to
@@ -100,7 +100,7 @@ NGP is located in Coma Berenices.)
 
 ### The Silver Coin
 
-{{< nbas-image src="c_65-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left"
+{{< nbas-image src="c_65-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left"
 caption="Bob Donahue, NBAS" >}}
 
 Surprisingly, this is one of the most easily viewed galaxies after
@@ -114,7 +114,7 @@ just a few degrees south of the bright star β Ceti (Diphda).  
 
 ### Irregular Globular
 
-{{< nbas-image src="ngc_288-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right"
+{{< nbas-image src="ngc_288-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 This cluster is slightly loose (class X) with an asymmetric
@@ -127,7 +127,7 @@ definitely looking out the bottom of the Milky Way Galaxy!   
 
 ### Sculptor Pinwheel
 
-{{< nbas-image src="c_70.jpg" width="400" align="left" >}}
+{{< nbas-image src="c_70.webp" width="400" align="left" >}}
 
 Observing from North Adams, this is about “as low as you can go”: with a
 declination of almost –38°, it only reaches 10° maximum altitude
@@ -141,7 +141,7 @@ the MWG (94 kly across).  
 
 ### Primitive Satellite
 
-{{< nbas-image src="scl_dsph.jpg" width="400" align="right" >}}
+{{< nbas-image src="scl_dsph.webp" width="400" align="right" >}}
 
 This dwarf spheroidal galaxy almost looks like a loose (but very
 large) globular cluster. It’s a satellite of the Milky Way, only
@@ -154,7 +154,7 @@ galaxies we see at great distances from the early Universe. 
 
 ### Elongated Barred Spiral
 
-{{< nbas-image src="ngc_613-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left"  
+{{< nbas-image src="ngc_613-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left"  
 caption="Bob Donahue, NBAS" >}}
 
 This galaxy has a little of everything: a central bar, inner ring
@@ -168,7 +168,7 @@ across).
 
 ### Bond's Galaxy
 
-{{< nbas-image src="ngc_7793-93S-PIXRCAABEGHS-square.jpg" width="400" align="right"
+{{< nbas-image src="ngc_7793-93S-PIXRCAABEGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 Somewhat nearby at 12.2 Mly (about the same distance and M 81 and

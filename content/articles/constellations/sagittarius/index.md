@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Sagittarius"]
 byline: "Looking to the center of our Galaxy"
 description: "Learn about the origins and mythology behind the constellation Sagittarius, including its connection to Greek heroes and ancient astronomical traditions."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": SGR
@@ -55,7 +55,7 @@ Orion.
 
 {{< clear >}}
 
-{{< nbas-image src="hist_SGR.jpg" width="550" align="right" 
+{{< nbas-image src="hist_SGR.webp" width="550" align="right" 
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 In Greek mythology, Sagittarius is usually identified as a centaur:
@@ -107,7 +107,7 @@ the Galaxy. 
 
 ### Upside-Down Swan
 
-{{< nbas-image src="m_17-92U-LP3x-PIXRCADBEGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_17-92U-LP3x-PIXRCADBEGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 Also known as the “Omega” Nebula, is a star forming region about 5500 light years away. Most of the several hundred hot young (~1 Myr) stars
@@ -118,7 +118,7 @@ The entire cloud of interstellar matter spans 40 light years.
 
 ### Colorful Trifid
 
-{{< nbas-image src="m_20-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="m_20-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 This nebula has everything: a bright “three-lobed” (hence the name)
@@ -133,8 +133,8 @@ scattered by grains of dust.
 
 ### Crackerjack Cluster
 
-{{< nbas-image src="GJJC1=PK9-7-257.jpg" width="200" align="right" caption="Bob Donahue, NBAS">}}
-{{< nbas-image src="m_22-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="GJJC1=PK9-7-257.webp" width="200" align="right" caption="Bob Donahue, NBAS">}}
+{{< nbas-image src="m_22-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 100 ly across, this bright globular cluster is one of the closest to us, 10.6 kly distant. Like M 15, it contains a planetary nebula - one of only four globulars known to do so.
@@ -145,7 +145,7 @@ caption="Bob Donahue, NBAS">}}
 
 ### Barnard's Galaxy
 
-{{< nbas-image src="1200px-Barnard's_Galaxy-248.jpg" align="right" size="400" >}}
+{{< nbas-image src="1200px-Barnard's_Galaxy-248.webp" align="right" size="400" >}}
 
 Caldwell 57 (NGC 6822) is a member of the Local Group - the closest
 non-satellite galaxy to us (1.6 Mly), and may have interacted with
@@ -156,7 +156,7 @@ the Milky Way 3-4 Gyr ago; just after the Sun was born.
 ### Webb's Cross
 
 
-{{< nbas-image src="m_21-92U-PIXRCAABEGHS-square.jpg" width="400" align="left" >}}
+{{< nbas-image src="m_21-92U-PIXRCAABEGHS-square.webp" width="400" align="left" >}}
 
 4000 ly away this very young (6.6 Myr) cluster has mostly lower-mass faint stars and fewer hot blue stars all packed into a cluster only 24 ly across. It’s findable with binoculars just north of the Trifid.
 
@@ -164,10 +164,10 @@ the Milky Way 3-4 Gyr ago; just after the Sun was born.
 
 ### "Galactic Center"
 
-{{< nbas-image src="Teapot-galaxy-center-Milky-Way-cp-e1469703857591-244.jpg" >}}
+{{< nbas-image src="Teapot-galaxy-center-Milky-Way-cp-e1469703857591-244.webp" >}}
 {{< clear >}}
 
-{{< nbas-image src="GC-Map-258.jpg" width="400" align="right" >}}
+{{< nbas-image src="GC-Map-258.webp" width="400" align="right" >}}
 
 26,000 light years away sits a massive (~4 million solar mass) black
 hole - Sgr A - the center of our Galaxy, whose size (in the place

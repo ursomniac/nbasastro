@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Scorpius"]
 byline: "The celestial arachnid holding the Milky Way’s heart in its sting."
 description: "Learn about the ancient constellation Scorpius, its mythological origins and how to spot it in the night sky with bright red Antares as your guide."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": SCO
@@ -53,7 +53,7 @@ very characteristic distribution of stars, pre-dating the Greeks.
 
 {{< clear >}}
 
-{{< nbas-image src="hist_SCO.jpg" width="400" align="right" 
+{{< nbas-image src="hist_SCO.webp" width="400" align="right" 
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 In Greek mythology, several myths associated with the constellation
@@ -101,7 +101,7 @@ extremely similar to the Sun in age and activity.  {{< clear >}}
 
 ### Butterfly Cluster
 
-{{< nbas-image src="m_6-92S-PIXRCAABEGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_6-92S-PIXRCAABEGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 Messier 6 is 1500 light years away, and only 100 Myr old, this
@@ -113,7 +113,7 @@ with one evolved red giant (BM Sco).
 
 ### Ptolemy's Cluster
 
-{{< nbas-image src="m_7-93S-PIXRCADBEGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="m_7-93S-PIXRCADBEGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 Just south of Messier 6 - and the most southern of all the Messier
@@ -125,7 +125,7 @@ Both have been known for centuries. 
 
 ### Crab Globular
 
-{{< nbas-image src="m_4-92S-PIXRCAABEGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_4-92S-PIXRCAABEGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS">}}
 
 Two bright globular clusters are in the vicinity of Antares in the
@@ -138,7 +138,7 @@ With a larger scope, the core has a bar-shaped set of stars. 
 ### Blue Horsehead
 
 
-{{< nbas-image src="IC_4592_Blue_Horsehead_Nebula.jpg" >}}
+{{< nbas-image src="IC_4592_Blue_Horsehead_Nebula.webp" >}}
 
 This faint nebulosity is adjacent to the Rho (ρ) Ophiuchi molecular
 cloud complex. Made of illuminated dust (as opposed to the obscured
@@ -152,7 +152,7 @@ components!   
 ### Lobster/Cat's Paw in the Scorpion
 
 
-{{< nbas-image src="SHO-Lobster-CatsPaw-218.jpg" width="400" align="left" >}}
+{{< nbas-image src="SHO-Lobster-CatsPaw-218.webp" width="400" align="left" >}}
 
 These two emission nebulae are a challenge because they’re so far
 south, but are bright, and can be aided with a hydrogen filter.
@@ -162,7 +162,7 @@ Both are above the tail of Scorpius west of cluster M 6. 
 
 ### "Not Mars"
 
-{{< nbas-image src="antares.jpg" width="200" align="right" >}}
+{{< nbas-image src="antares.webp" width="200" align="right" >}}
 
 Its name - literally - means “not Ares” (the Greek name for Mars),
 because it’s of similar brightness and color to the Red planet.

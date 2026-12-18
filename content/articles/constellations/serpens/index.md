@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Serpens"]
 byline: "The only non-contiguous constellation"
 description: "Learn about Serpens, the only constellation split into two parts, its mythological significance and how it's associated with rebirth and healthcare."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": SER
@@ -55,7 +55,7 @@ Caput, “the head of the snake” is the western half; Serpens Cauda
 the Serpent Bearer - Oφιϛ in Greek (or Ophis in Latin) meaning
 “serpent”.
 
-{{< nbas-image src="hist_SER.jpg" width="450" align="right"
+{{< nbas-image src="hist_SER.webp" width="450" align="right"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 Mythologically, Serpens is being held by the healer Asclepius
@@ -78,8 +78,8 @@ in the sky, Barnard’s Star. 5.96 light years away.
 {{< clear >}}
 
 ## Maps of Serpens
-{{< nbas-image src="SERCD.jpeg" caption="Map of Serpens Cauda" >}}
-{{< nbas-image src="SERCP.jpeg" caption="Map of Serpens Caput" >}}
+{{< nbas-image src="SERCD.webp" caption="Map of Serpens Cauda" >}}
+{{< nbas-image src="SERCP.webp" caption="Map of Serpens Caput" >}}
 
 Serpens is one the constellations whose “stick figure” somewhat
 resembles what it represents. You can make out the head, just below
@@ -105,7 +105,7 @@ famous) and star clusters.
 
 ### Summer Rose Cluster
 
-{{< nbas-image src="m_5-93S-PIXRCAGRAXGHS-square.jpg" width="400" align="right"
+{{< nbas-image src="m_5-93S-PIXRCAGRAXGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 This globular is a nice object - under very dark skies it is visible
@@ -119,7 +119,7 @@ scopes will show both hot blue stars and cooler red giants.
 
 ### The Eagle Nebula
 
-{{< nbas-image src="m_16-92U-PIXRCAABEGHS-full.jpg"
+{{< nbas-image src="m_16-92U-PIXRCAABEGHS-full.webp"
 width="500" align="left" caption="Bob Donahue, NBAS" >}}
 
 This is a large star-forming region with the cluster NGC 6611, and
@@ -136,7 +136,7 @@ young: only 1-2 Myr old: stellar “infants”. 
 
 ### "Blinking" Galaxy
 
-{{< nbas-image src="ngc_6118-93U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_6118-93U-PIXRCAGRAXGHS-square.webp"
 width="400" align="right" caption="Bob Donahue, NBAS" >}}
 
 70 Myr away, this elongated “Grand Design” spiral is a challenge
@@ -152,13 +152,13 @@ in the past few years. 
 
 ### Seyfert's Sextet
 
-{{< nbas-image src="hcg_79_map.png" width="400" align="right" >}}
+{{< nbas-image src="hcg_79_map.webp" width="400" align="right" >}}
 
 These interacting galaxies (NGC 6027) are ~200 Mly away (except for
 “e” on the map: that galaxy is over 900 Mly distant, the spiral in
 the _HST_ image). The 6th “galaxy” (unlabeled, top-left) is actually
 part of “b”.    
-{{< nbas-image src="Seyfert_Sextet_full.jpg"
+{{< nbas-image src="Seyfert_Sextet_full.webp"
 width="300" align="left" caption="_Hubble Space Telescope_" >}}
 
 These galaxies are in a long process of gravitational interactions,
@@ -171,7 +171,7 @@ assemblage is also small, only about 2’ from end to end.
 
 ### Wallflower Globular
 
-{{< nbas-image src="ngc_6539-92U-PIXRCAGRAXGHS-square.jpg"
+{{< nbas-image src="ngc_6539-92U-PIXRCAGRAXGHS-square.webp"
 width="400" align="right" caption="Bob Donahue, NBAS" >}}
 
 Here’s another example of a DSO that is bright, yet neither Messier
@@ -185,7 +185,7 @@ light is attenuated and reddened by foreground galactic dust.
 
 ### The Death Star?
 
-{{< nbas-image src="gj_710-map copy.png"
+{{< nbas-image src="gj_710-map copy.webp"
 width="400" align="right" caption="Finder chart for GJ 710" >}}
 
 An unassuming 9th magnitude late K-type dwarf (only slightly more than half the
@@ -201,7 +201,7 @@ it is well within the Oort Cloud, and this passage may very well
 be the closest encounter experienced by the Sun in its entire
 lifetime, and possibly in its future.
 
-{{< nbas-image src="gliese-710-path-1.png" fullwidth="true" >}}
+{{< nbas-image src="gliese-710-path-1.webp" fullwidth="true" >}}
 
 What’s the threat? Penetrating the Oort Cloud will have enormous
 effect: it will disrupt orbits, sending showers of comets into the

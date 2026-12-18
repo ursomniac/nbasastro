@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Pegasus"]
 byline: "Perseus's Pony"
 description: "Learn about the mythological origins and deep-sky objects in the constellation Pegasus, including its connection to Greek mythology and notable galaxy clusters."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": PEG
@@ -56,7 +56,7 @@ the Chimera (a fire- breathing creature, part lion, part serpent).
 
 {{< clear >}}
 
-{{< nbas-image src="hist_PEG.jpg" width="550" align="right" 
+{{< nbas-image src="hist_PEG.webp" width="550" align="right" 
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 It was also seen as a horse to the Persians, though facing East
@@ -106,7 +106,7 @@ theoretically (under the darkest skies) 35 are possible
 
 ### The Great Pegasus Cluster
 
-{{< nbas-image src="m_15-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="m_15-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 Messier 15 is one of the oldest globular cluster (12.5 Gyr), 35.7
@@ -120,7 +120,7 @@ with the naked eye under very dark skies.   
 
 ### Deer Lick Group
 
-{{< nbas-image src="c_30-92S-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="c_30-92S-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 This grouping of five galaxies is a superposition of the bright
@@ -133,7 +133,7 @@ Galaxy in size, shape, and mass.   
 
 ### Extragalactic Superman
 
-{{< nbas-image src="c_44-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="c_44-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 NGC 7479 is about 3° S of the bright star α Pegasi (Markab). Its
@@ -145,7 +145,7 @@ experiencing significant starburst activity. 
 
 ### Stephan's Quintet
  
-{{< nbas-image src="hcg_92-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right"
+{{< nbas-image src="hcg_92-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 One of the most famous compact galaxy groups, like the Deer Lick
@@ -160,7 +160,7 @@ as well. 
 
 ### Electric Arc Galaxy
 
-{{< nbas-image src="c_43_92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="c_43_92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 In the SE corner of the Great Square is another bright edge-on
@@ -171,8 +171,8 @@ great number of very faint more-distant galaxies.     {{< clear >}}
 
 ### The First Exoplanet
 
-800px-51_Pegasi_b_v3.jpg
-{{< nbas-image src="800px-51_Pegasi_b_v3.jpg" width="300" align="right" >}}
+800px-51_Pegasi_b_v3.webp
+{{< nbas-image src="800px-51_Pegasi_b_v3.webp" width="300" align="right" >}}
 
 51 Pegasi - “Helvetios” is a star very similar to the Sun in
 properties and age. And - like the Sun - has at least one planet.

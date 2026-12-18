@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Vulpecula"]
 byline: "Another constellation added by Hevelius in 1690"
 description: "Learn about the history behind the minor constellation Vulpecula, introduced by Hevelius in 1687, and its unique place among the Summer Triangle constellations."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": VUL
@@ -52,7 +52,7 @@ _Firmamentum Sobiescianum_, along with several others.
 
 {{< clear >}}
 
-{{< nbas-image src="hist_VUL.jpg" align="right" width="550"
+{{< nbas-image src="hist_VUL.webp" align="right" width="550"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 Why? While now we have “official” constellations with “official”
@@ -63,7 +63,7 @@ but were referenced to its imagined rendition in the sky: all the
 the source for many added constellations though most didn’t survive
 the test of time.
 
-{{< nbas-image src="hevelius_large.jpg" fullwidth="true"
+{{< nbas-image src="hevelius_large.webp" fullwidth="true"
 caption="From _Firmamentum Sobiescianum sive Uranographia_, c. 1687" >}}
 
 So thus it was for Vulpecula. There isn’t any mythology involved,
@@ -100,7 +100,7 @@ across the constellation.
 
 ### Dumbbell Nebula
 
-{{< nbas-image src="m_27-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left"
+{{< nbas-image src="m_27-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left"
 caption="Bob Donahue, NBAS" >}}
 
 The first planetary nebula to be discovered (in 1764 - before the
@@ -120,7 +120,7 @@ easy object to find with a small telescope - or even binoculars.
 
 ### Stellar Concentration
 
-{{< nbas-image src="ngc_6802-92S-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="ngc_6802-92S-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 NGC 6802 is 9000 ly away, just under 1 Gyr old, just E of the
@@ -132,7 +132,7 @@ magnitude stars. 
 
 ### Two Clusters in One
 
-{{< nbas-image src="c_37-92S-PIXRCAABEGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="c_37-92S-PIXRCAABEGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 In comparison, Caldwell 37 is another open cluster that is far from
@@ -145,7 +145,7 @@ then NGC 6885).
 
 ### The "Coathanger"
 
-{{< nbas-image src="cr_399-93T-PIXRCANBEGHS-full-rotated.jpg" width="400" align="right" 
+{{< nbas-image src="cr_399-93T-PIXRCANBEGHS-full-rotated.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 Once you’ve seen it, you can’t help but notice it. In binoculars
@@ -160,7 +160,7 @@ Dipper stars, though some of them probably do have a shared history).
 
 ### Still Forming Cluster
 
-{{< nbas-image src="ngc_6823-92S-PIXRCAABEGHS-LP-square.jpg" width="400" align="left"  
+{{< nbas-image src="ngc_6823-92S-PIXRCAABEGHS-LP-square.webp" width="400" align="left"  
 caption="Bob Donahue, NBAS" >}}
 
 NGC 6820 is an emission nebula (with some distinct dark nebula
@@ -173,7 +173,7 @@ telescope; you’ll need something larger to detect the nebulosity
 
 ### Poodle Cluster
 
-{{< nbas-image src="ngc_6830-92U-PIXRCAGRAXGHS-square.jpg" width="500" align="right" 
+{{< nbas-image src="ngc_6830-92U-PIXRCAGRAXGHS-square.webp" width="500" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 That’s the name given to NGC 6830 another relatively easy target

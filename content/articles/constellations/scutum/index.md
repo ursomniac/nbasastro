@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Scutum"]
 byline: "The only \"political\" constellation"
 description: "Learn about Scutum, a constellation created in honor of Polish royalty, featuring deep-sky objects like Messier 11 and M 26."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": SCT
@@ -51,7 +51,7 @@ highlights:
 
 “Most Serene, Most Powerful, and Most Invincible, John III, King of Poland.” begins the dedication by Hevelius in his 1687 Uranographia, which included several “new” constellations - including “Scutum Sobiescianum”: the “Shield of Sobieski”, the ruling family in Poland.
 
-{{< nbas-image src="hist_SCT.jpg" fullwidth="true"
+{{< nbas-image src="hist_SCT.webp" fullwidth="true"
 caption="From _Firmamentum Sobiescianum sive Uranographia_, c. 1687" >}}
 
 This of course was one of several “new” constellations which were
@@ -93,7 +93,7 @@ background of the Milky Way.
 
 ### Wild Duck Cluster
 
-{{< nbas-image src="m_11-93S-PIXRCAGRAXGHS-square.jpg" width="400" align="left"
+{{< nbas-image src="m_11-93S-PIXRCAGRAXGHS-square.webp" width="400" align="left"
 caption="Bob Donahue, NBAS" >}}
 
 Messier 11 is one of the standout open clusters in the sky. While
@@ -107,7 +107,7 @@ known. 
 
 ### Overshadowed Gem
 
-{{< nbas-image src="m_26-92S-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="m_26-92S-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 If it were elsewhere in the sky, this bright, rich cluster would
@@ -120,7 +120,7 @@ Milky Way: it’s much easier with a small telescope. 
 
 ### Letter "E"
 
-{{< nbas-image src="b_104-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left" 
+{{< nbas-image src="b_104-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left" 
 caption="Bob Donahue, NBAS" >}}
 
 Most of the deep-sky objects in Scutum are dark nebulae: in fact,
@@ -136,7 +136,7 @@ against the stellar background, especially against the Milky Way.
 
 ### Metal-Rich Globular
 
-{{< nbas-image src="ngc__6712-92S-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="ngc__6712-92S-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 NGC 6712 — like many other globular clusters — is about 12 Gyr old,
@@ -150,7 +150,7 @@ low-mass companion to slowly evaporate. 
 
 ### A Bright Section of the Milky Way
 
-{{< nbas-image src="Scutum-Star-Cloud-locator.jpg" fullwidth="true" >}}
+{{< nbas-image src="Scutum-Star-Cloud-locator.webp" fullwidth="true" >}}
 
 Adjacent to Messier 11, is the Scutum Star Cloud. Under dark skies
 it appears to be one of the brighter “clumps” in the Milky Way just
@@ -161,7 +161,7 @@ at the bottom of Cygnus.  In binoculars it really stands out.
 
 ### Wildly Pulsating Star
 
-{{< nbas-image src="DeltaSctLightCurve.jpg" width="500" align="right" >}}
+{{< nbas-image src="DeltaSctLightCurve.webp" width="500" align="right" >}}
 
 200 light years from the Sun is an interesting variable star - the
 fifth brightest star in Scutum. Unlike many pulsating stars like

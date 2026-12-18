@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Pisces"]
 byline: "Present home to the vernal equinox"
 description: "Learn about the ancient Greek legend behind the two fish of Pisces, and discover its connections to other water constellations in the Fall sky."
-thumbnail: "icon.jpg"
+thumbnail: "icon.webp"
 
 profile_data:
   "Abbreviation": PSC
@@ -51,7 +51,7 @@ and Eros (her son) turning themselves into fishes to escape the
 monster Typhon (who is said to be buried under Mt. Etna). In the
 Greek sky they’re joined together by a cord.
 
-{{< nbas-image src="hist_PSC.jpg" align="right" width="550"
+{{< nbas-image src="hist_PSC.webp" align="right" width="550"
 caption="From _Urania's Mirror_, c. 1825" >}}
 
 The earlier Babylonians here have two or three constellations for
@@ -79,7 +79,7 @@ checkout. And of course Saturn is located amongst them!
 
 ## Map of Pisces
 
-{{< nbas-image src="PSC.jpg" caption="Map of Pisces" >}}
+{{< nbas-image src="PSC.webp" caption="Map of Pisces" >}}
 
 Pisces is both an Ecliptic and Equatorial constellation (the other
 is Virgo) — at least for now. The intersection of the two “great
@@ -111,7 +111,7 @@ especially the rich Pisces Cluster (the NGC 507 Group).
 
 ### Phantom Galaxy
 
-{{< nbas-image src="m_74-82U-PIXRCAGRAXGHS-square.jpg" width="400" align="left"
+{{< nbas-image src="m_74-82U-PIXRCAGRAXGHS-square.webp" width="400" align="left"
 caption="Bob Donahue, NBAS" >}}
 
 M 74 is one of the “Fall highlight” galaxies: a “Grand Design”
@@ -126,7 +126,7 @@ fainter irregular galaxies.
 
 ### A Ring and a Bar
 
-{{< nbas-image src="ngc_266-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right"
+{{< nbas-image src="ngc_266-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 NGC 266 is a massive barred spiral galaxy, about 200 Myr distant.
@@ -142,7 +142,7 @@ the intermediate tightness of the spiral arms.
 
 ### Very Tight Spirals
 
-{{< nbas-image src="ngc_488-92U-PIXRCAGRAXGHS-square.jpg" 
+{{< nbas-image src="ngc_488-92U-PIXRCAGRAXGHS-square.webp" 
 width="400" align="left" caption="Bob Donahue, NBAS" >}}
 
 Speaking of tightly-wound, the “Whirligig” Galaxy (NGC 488) has
@@ -158,7 +158,7 @@ others are background galaxies over 500 Myr further away.
 
 ### Flying Ghost
 
-{{< nbas-image src="ngc_520-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="right" 
+{{< nbas-image src="ngc_520-92U-PIXRCAGRAXGHS-square.webp" width="400" align="right" 
 caption="Bob Donahue, NBAS" >}}
 
 Starting 300 Myr ago, two galaxies began a violent collision (that
@@ -175,7 +175,7 @@ less disturbance.
 
 ### Elongated Spiral
 
-{{< nbas-image src="ngc_660-92U-PIXRCAGRAXGHS-square.jpg" width="400" align="left"  
+{{< nbas-image src="ngc_660-92U-PIXRCAGRAXGHS-square.webp" width="400" align="left"  
 caption="Bob Donahue, NBAS" >}}
 
 Another likely product of a long-ago galaxy merger, NGC 660 is
@@ -186,7 +186,7 @@ supergiant stars only a few million years old).
 
 ### Bright Galaxy Cluster
 
-{{< nbas-image src="ngc_507-93S-PIXRCAABEGHS-annotated-rotated.jpg" 
+{{< nbas-image src="ngc_507-93S-PIXRCAABEGHS-annotated-rotated.webp" 
 fullwidth="true" caption="Bob Donahue, NBAS" >}}
 
 The NGC 503 group (which includes Arp 229 = NGC 507+508) has over
