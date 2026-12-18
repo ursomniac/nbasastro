@@ -4,8 +4,8 @@ date: 2026-07-16
 description: "Dark sky adaptation and averted vision are two techniques every observer needs to know — and the eye anatomy that explains why they work."
 byline: "The faintest objects at the eyepiece aren't invisible. You're just looking at them with the wrong part of your eye."
 series: ["getting-started"]
-thumbnail: "icon.jpg"
-banner: "banner.png"
+thumbnail: "icon.webp"
+banner: "banner.webp"
 ---
 
 ## The Trick That Feels Wrong
@@ -63,7 +63,7 @@ If you're briefly caught needing white light — dropping something, checking eq
 
 Knowing how dark adaptation works is only half the job — the other half is arranging your observing sessions so it can actually happen.
 
-{{< nbas-image align="left" width="350" src="using_telescope.jpg"
+{{< nbas-image align="left" width="350" src="using_telescope.webp"
 caption="LassenNPS, Public domain, via Wikimedia Commons" >}}
 
 **Arrive before you need to.** If you're planning to observe faint objects, you want to be dark-adapted when the sky gets interesting — not when you arrive. Budget 30–40 minutes of genuine dark time before you start pushing for difficult targets. Arriving at the site just as astronomical twilight ends and immediately pointing at a faint galaxy is starting the game at a disadvantage.

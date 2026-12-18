@@ -225,7 +225,7 @@ But a wrong theory that tells you where to look can still find things, and this 
 
 ## Juno, and a Map Without Monsters
 
-{{< nbas-image src="harding-1811.png" width="220" align="left"
+{{< nbas-image src="harding-1811.webp" width="220" align="left"
 caption="Karl Ludwig Harding - 1811. Credit: Bautsch, CC0, via Wikimedia Commons" 
 alt="Portrait of Karl Ludwig Harding in 1811." >}}
 Karl Ludwig Harding had come to Lilienthal in 1796 to tutor Schröter's son, and ended up running

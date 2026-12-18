@@ -73,7 +73,7 @@ The modern number, from Gaia's third data release, is 285.9949 milliarcseconds �
 
 ## Two Old Suns Next Door
 
-{{< nbas-image src="960px-61_Cygni_comparison.png" width="300" align="right"
+{{< nbas-image src="960px-61_Cygni_comparison.webp" width="300" align="right"
 caption="61 Cyg A and B compared to the Sun" >}}
 
 Neither star in this system is intrinsically bright. 61 Cygni A is a K5V dwarf with about 68% of the Sun's mass; 61 Cygni B is a slightly cooler K7V dwarf at about 63%. Both are smaller, dimmer, and objectively less interesting to look at than the Sun. What makes them naked-eye objects isn't luminosity — it's proximity. At 11.4 light-years, this is the 15th-nearest star system to Earth, and 61 Cygni A specifically is the fourth-nearest star visible without a telescope from mid-northern latitudes, trailing only Sirius, Epsilon Eridani, and Procyon A. It's a clean, concrete demonstration of something the magnitude system trips people up on constantly: how bright a star looks from here depends on both how bright it actually is and how far away it happens to be, and distance can win. They're not just examples of K5V and K7V stars, either — they're *the* examples: A has served as the Morgan-Keenan system's anchor point for K5V since 1943, and B has done the same for K7V since 1953. When any astronomer anywhere says "K5V," part of the definition traces back to this exact star.

@@ -4,8 +4,8 @@ date: 2026-07-27
 description: "NGC 6946 has produced 10 confirmed supernovae since 1917: more than any other known galaxy. One of those stars didn't even bother to explode. It just vanished."
 byline: "Ten supernovae, one vanishing act, and a star-forming machine in the summer sky"
 series: ["closer-look"]
-thumbnail: "thumbnail.jpg"
-banner: "banner.jpg"
+thumbnail: "thumbnail.webp"
+banner: "banner.webp"
 dso_caldwell: ["12"]
 dso_ngc: ["6946"]
 
@@ -43,7 +43,7 @@ One of those stars didn't explode at all. It was catalogued, measured, and watch
 
 ## Discovery — and Why Messier Missed It
 
-{{< nbas-image src="herschel.jpg" align="right" width="250"
+{{< nbas-image src="herschel.webp" align="right" width="250"
 caption="William Herschel (1738–1822)" >}}
 
 NGC 6946 was discovered by William Herschel on September 9, 1798 — fourteen years after Messier had effectively stopped adding objects to his catalog. Messier's final entries were made in 1784; by 1798 he was in his late seventies and no longer active. Had Herschel's discovery come a decade earlier, this galaxy would almost certainly have earned a Messier number. At magnitude 9 it would have been a plausible comet mimic through the telescopes of that era, which is precisely the criterion Messier used.
@@ -56,12 +56,12 @@ Herschel saw what every visual observer since has seen: a faint, diffuse glow, s
 
 ## A Star-Forming Machine
 
-{{< nbas-image src="c_12-92U-40m.jpg" fullwidth="true"
+{{< nbas-image src="c_12-92U-40m.webp" fullwidth="true"
 caption="NGC 6946. Bob Donahue, NBAS, eQuinox 2, 40 min" >}}
 
 Even in a 40-minute exposure like the one above, the structure of NGC 6946 is striking: a bright core surrounded by a disk speckled with brighter, slightly blue-white knots. Those knots are not individual stars — they're HII regions, vast clouds of hydrogen gas energized by newly-formed massive stars burning at temperatures many times hotter than the Sun. Each one is a stellar nursery, a place where stars are actively being born.
 
-{{< nbas-image src="spitzer.jpg" align="right" width="450"
+{{< nbas-image src="spitzer.webp" align="right" width="450"
 caption="NGC 6946 in a deep broadband composite. The pink and red amorphous patches throughout the spiral arms are HII regions in hydrogen-alpha emission — the same features visible as blue-white knots in the image above. NASA, ESA, STScI / R. Gendler / Subaru Telescope (NAOJ)" >}}
 
 The professional composite at right makes the scale of the activity impossible to miss. The pink and red amorphous patches are the same HII regions shown at far greater depth and in narrowband light that isolates hydrogen-alpha emission — the characteristic glow of ionized gas. Features that appear as subtle knots in a broadband amateur image become unmistakable here. The spiral arms are not smooth; they're almost continuously studded with these regions, one after another, for tens of thousands of light years.
@@ -101,7 +101,7 @@ Second: SN 2017eaw was discovered by Patrick Wiggins, an amateur astronomer in U
 
 In the outer reaches of one of NGC 6946's spiral arms sat a red supergiant catalogued as N6946-BH1. It was a massive star — roughly 25 times the mass of the Sun — which made it a prime supernova candidate. Astronomers monitoring it with Hubble watched its luminosity increase dramatically in early 2009, then fade. By 2015, it was gone. Not dimmed — gone. Optical observations found nothing where the star had been, replaced only by a faint infrared glow.
 
-{{< nbas-image src="bh1-nasa.jpg" fullwidth="true"
+{{< nbas-image src="bh1-nasa.webp" fullwidth="true"
 caption="N6946-BH1 in 2007 (left, Hubble WFPC2) and 2015 (right, Hubble WFC3). The star visible in the left frame is simply gone in the right frame — replaced by nothing detectable in optical wavelengths. NASA / ESA / Hubble Space Telescope" >}}
 
 The leading explanation is a *failed supernova*: a stellar collapse so rapid and complete that the star fell directly into a black hole without producing the shock wave that drives a normal supernova explosion. In the standard picture, when a massive star's iron core collapses, the resulting supernova explosion is driven by a flood of neutrinos. In some cases — particularly for very massive stars — the core may collapse too quickly for that mechanism to launch the envelope outward. The star simply implodes. The energy that would have powered the explosion is instead carried away by neutrinos, and the outer layers of the star fall in behind, leaving nothing but a black hole and a brief, fading infrared glow from the disrupted envelope.
@@ -116,19 +116,19 @@ Whether or not this specific case is confirmed, the broader implication stands: 
 
 The following features are revealed by imaging rather than visual observation — but knowing they're there changes what you're seeing when you look.
 
-{{< nbas-image src="hodge-me.jpg" fullwidth="true"
+{{< nbas-image src="hodge-me.webp" fullwidth="true"
 caption="NGC 6946 with Hodge's Complex marked." >}}
 
 ### The Red Ellipse
 
-{{< nbas-image src="red-ellipse.jpg" width="400" align="left"
+{{< nbas-image src="red-ellipse.webp" width="400" align="left"
 caption="Efremov, Yu. (2017). Unusual Objects in the Spiral Galaxy NGC 6946. Open Astronomy. 25. 10.1515/astro-2017-0255." >}}
 
 At the outer periphery of the galaxy's disk — beyond where the main spiral structure fades — lies an object called the Red Ellipse. It's a large bubble roughly 300 parsecs (nearly 1,000 light years) across, distinctly elliptical in shape. It was originally thought to be a supernova remnant, and at that scale it would be among the largest ever identified. More recent analysis suggests it may instead be a *super-bubble*: a cavity carved out by the combined stellar winds and multiple supernova explosions from a massive open cluster. Either way, it is itself evidence of the same furious stellar activity responsible for the galaxy's supernova record. This one is for the narrowband imager — it won't show in a standard broadband exposure.
 
 ### Hodge's Complex
 
-{{< nbas-image src="hodge.jpg" width="400" align="right"
+{{< nbas-image src="hodge.webp" width="400" align="right"
 caption="Hodge's Complex in NGC 6946 (HST). The concentration of young, luminous stars south of the galaxy's nucleus has been reinterpreted as a possible interacting dwarf galaxy rather than a stellar complex within NGC 6946 itself." >}}
 
 About 5 kiloparsecs (roughly 16,000 light years) south of the galaxy's nucleus sits a peculiar structure first identified by astronomer Paul Hodge in 1967. For decades it was classified as an unusually large, young stellar complex — a supercluster containing about two dozen smaller clusters and many exceptionally luminous young stars. In 2017 it was reconsidered: the current interpretation is that it may be a small dwarf galaxy interacting with NGC 6946, its stars superimposed on the outer disk rather than embedded within it. If so, that gravitational interaction could itself be a contributor to the elevated star-formation rate in the southwestern regions of the disk — a small cosmic collision slowly turning up the star-formation dial. This remains an open question.
@@ -137,7 +137,7 @@ About 5 kiloparsecs (roughly 16,000 light years) south of the galaxy's nucleus s
 
 ## Finding and Observing It
 
-{{< nbas-image src="stellarium.jpg" fullwidth="true" >}}
+{{< nbas-image src="stellarium.webp" fullwidth="true" >}}
 
 NGC 6946 sits almost exactly on the Cygnus/Cepheus border, about 2.5° southwest of the open cluster NGC 6939. A convenient starting point is η Cephei (Eta Cephei), a 3rd-magnitude star roughly 2–3° to the north. Drop southwest from η Cep and both NGC 6939 and NGC 6946 come into view — they fit comfortably in a low-power eyepiece field, which makes the cluster a natural stepping-stone to the galaxy.
 

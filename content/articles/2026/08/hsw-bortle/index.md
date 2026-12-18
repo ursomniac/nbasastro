@@ -6,15 +6,15 @@ byline: "Everyone talks about Bortle. Here's what it actually means — and what
 authors: ["bob-donahue"]
 series: ["how-the-sky-works"]
 knowledgetopics: ["observing"]
-banner: "banner.jpg"
-thumbnail: "icon.jpg"
+banner: "banner.webp"
+thumbnail: "icon.webp"
 ---
 
 ## Introduction
 
 "My site is Bortle 4." You hear this constantly in amateur astronomy circles. Someone describes where they observe, and the Bortle number follows automatically — shorthand for how dark the sky is, how much deep-sky work is possible, how ambitious you can be with your target list. People look up their address on an online map, see a color and a class number, and walk away with a fact. Bortle 4. Noted.
 
-{{< nbas-image src="vt-milky-way.jpeg" fullwidth="true"
+{{< nbas-image src="vt-milky-way.webp" fullwidth="true"
 caption="The Milky Way from a dark-sky site in southern Vermont — and the yellow-green glow of distant city light at the horizon. This is what a good sky looks like: extraordinary overhead, compromised at the rim. Credit: Michael Archer, NBAS." >}}
 
 The problem is that it's not quite a fact. It's a simplification of a simplification of a simplification — and the gap between the number and the actual sky you're observing under is large enough to matter. A location doesn't have *a* Bortle rating. It has many: one for each direction you point the telescope, one for each phase of the Moon, one depending on whether you asked a satellite, an instrument, or your own eyes. Understanding what "Bortle 4" actually means requires understanding where the number comes from — and where it breaks down.
@@ -31,7 +31,7 @@ The result was a nine-point scale. Each class is defined by what you can and can
 
 The most useful single test across the scale is M 33, the Triangulum Galaxy. It has a total visual magnitude of about 5.7 — theoretically within naked-eye reach — but its light is spread over nearly 1.5° of sky, giving it extremely low surface brightness. That makes it exquisitely sensitive to sky background brightness, changing from obvious to invisible over just a few Bortle classes.
 
-{{< nbas-image src="bortle-comparison.jpg" fullwidth="true"
+{{< nbas-image src="bortle-comparison.webp" fullwidth="true"
 caption="The same patch of sky across the Bortle range, from Class 1 (left) to Class 8/9 (right). The Milky Way's structure — vivid and textured at far left — is gone entirely by Class 7. ESO/P. Horálek, M. Wallner, CC BY 4.0, via Wikimedia Commons." >}}
 
 | Class | Name | Key visual benchmarks |
@@ -58,7 +58,7 @@ The instrument that gave Bortle classes their numeric backbone is the Sky Qualit
 
 The unit inherits the counterintuitive direction of the astronomical magnitude scale: *larger numbers mean darker skies*. A reading of 22.0 mag/arcsec² is a very dark, pristine sky. A reading of 18.0 is a city. Below 17 means you're somewhere that only the brightest stars are visible overhead.
 
-{{< nbas-image src="sqm-meter.jpg" width="300" align="right"
+{{< nbas-image src="sqm-meter.webp" width="300" align="right"
 caption="A Sky Quality Meter (SQM) from Unihedron. Point it at the zenith, press the button. The reading is in mag/arcsec² — larger numbers are darker." >}}
 
 A natural sky with no artificial lighting whatsoever would read approximately 22.0–22.5 mag/arcsec². Our best sites in the Berkshires typically read 20.5–21.3, depending on the night and conditions. Each magnitude per square arcsecond represents about a 2.5× change in sky brightness — so a site that reads 21.0 has a sky background roughly six times brighter than a site reading 22.8.
@@ -135,7 +135,7 @@ Here is the point that almost never gets stated plainly: **a single Bortle numbe
 
 The Bortle scale was originally intended to characterize the sky at the zenith, or the overall quality of the sky above roughly 45° altitude. But an all-sky map tells a very different story. Look at the polar projection view for any of our Berkshire observing sites, with zenith at center and horizon at the rim. The zenith reads one thing; the horizon reads something completely different.
 
-{{< nbas-image src="lightpollution-regional.jpg" fullwidth="true"
+{{< nbas-image src="lightpollution-regional.webp" fullwidth="true"
 caption="Light pollution across western New England and eastern New York (lightpollutionmap.info, VIIRS data). Albany dominates the west; Springfield anchors the southeast; Pittsfield is a significant local source in the center. The dark green corridor through the Berkshire highlands and southern Vermont is the territory our sites occupy." >}}
 
 The regional picture explains the all-sky patterns. Three major sources — Albany to the west, Pittsfield in the center, Springfield to the southeast — hem in the entire region. What varies from site to site is how much terrain shielding each location gets from each source.
@@ -150,7 +150,7 @@ The practical result: terrain shielding can reduce a dome by 30–50% and may ma
 
 Windsor Peak sits at modest elevation with nearly 360° of open horizon. With no terrain to intercept any direction, the map shows the underlying pollution field unmodified.
 
-{{< nbas-image src="allsky-windsor-peak.jpg"
+{{< nbas-image src="allsky-windsor-peak.webp"
 caption="Windsor Peak, Windsor, MA. Zenith: 21.61 mag/arcsec² (VIIRS model). Source: lightpollutionmap.info, 2024." >}}
 
 The result is a smooth radial gradient — uniformly dark at zenith, uniformly compromised at every point on the horizon. Pittsfield is the worst direction (SSW, Az 205°). The zenith may say 21.61, but the horizon in that direction is reading several magnitudes brighter. Anyone pointing a telescope toward Sagittarius or toward the southwest is observing in a much worse sky than the zenith number implies.
@@ -159,7 +159,7 @@ The result is a smooth radial gradient — uniformly dark at zenith, uniformly c
 
 Arunah Hill in Cummington has a nearly identical zenith reading to Windsor Peak (21.64 vs. 21.61) but a completely different all-sky pattern.
 
-{{< nbas-image src="allsky-arunah-hill.jpg"
+{{< nbas-image src="allsky-arunah-hill.webp"
 caption="Arunah Hill, Cummington, MA. Zenith: 21.64 mag/arcsec² (VIIRS model). Source: lightpollutionmap.info, 2024." >}}
 
 The southeastern horizon collapses to around 18.96 mag/arcsec² — Springfield's direction — but that spike is tightly localized. Hills to the south and southeast intercept the direct component of Springfield's dome before it reaches the observing field. The asymmetry is the terrain shielding made visible. Without it, the all-sky mean would be dramatically worse; with it, the mean is 21.46 — nearly three magnitudes better than the rim alone would predict.
@@ -168,7 +168,7 @@ The same zenith reading, very different usable sky.
 
 The Readsboro site in southern Vermont adds distance to the shielding equation.
 
-{{< nbas-image src="allsky-readsboro-vt.jpg"
+{{< nbas-image src="allsky-readsboro-vt.webp"
 caption="NBAS site near Readsboro, VT. Zenith: 21.77 mag/arcsec² (VIIRS model). Source: lightpollutionmap.info, 2024." >}}
 
 The map is almost entirely in the blue-green band — the best of the group. Even the worst direction (SE horizon, ~20.38 mag/arcsec²) stays in the green range. Springfield is visible as a slight warm patch at 90 miles out but cannot dominate from that distance.
@@ -179,7 +179,7 @@ The map is almost entirely in the blue-green band — the best of the group. Eve
 
 It's one of the most common questions we hear, and it makes intuitive sense: Greylock is the highest point in Massachusetts at 1,062 meters. Higher means darker, right?
 
-{{< nbas-image src="allsky-north-adams-williamstown.jpg"
+{{< nbas-image src="allsky-north-adams-williamstown.webp"
 caption="North Adams / Williamstown area (186 m). Zenith: 21.20 mag/arcsec² (VIIRS model). Albany's dome dominates the western horizon. Source: lightpollutionmap.info, 2025." >}}
 
 Start with the baseline. North Adams and Williamstown, at the base of Greylock, sit at about 186 meters. The all-sky map is uniformly yellow-orange from horizon to horizon.
@@ -188,7 +188,7 @@ There is no green in that map. Albany — only about 50 km to the west — domin
 
 Now drive up to the summit.
 
-{{< nbas-image src="allsky-mt-greylock.jpg"
+{{< nbas-image src="allsky-mt-greylock.webp"
 caption="Mt. Greylock summit (1,062 m). Zenith: 21.46 mag/arcsec². The summit gains 0.26 mag/arcsec² over the base — but loses all terrain shielding. Source: lightpollutionmap.info, 2025." >}}
 
 The summit map shows a perfectly smooth, radial gradient — the same signature as an open site with no terrain help at all. From 1,062 meters, Albany, Springfield, Pittsfield, Worcester, and the Route 2 corridor all have a direct line of sight to the observer. *There is no terrain to block any of them, because you are above the terrain.*
@@ -211,7 +211,7 @@ Even at a fixed location pointing in a fixed direction, your effective Bortle cl
 
 The Moon is the most dramatic short-term variable. A full Moon raises the sky background by approximately three magnitudes per square arcsecond — enough to shift a Bortle 4 sky to something resembling Bortle 7. That's not "the Moon is annoying." That's "your semi-rural observing site just became, for tonight, approximately equivalent to a suburban back yard."
 
-{{< nbas-image src="moon-rising.jpg" width="400" align="right"
+{{< nbas-image src="moon-rising.webp" width="400" align="right"
 caption="A nearly full Moon rising — and visibly brightening the sky in the process. Credit: Dave Hitchborne, \"...and the moon at night,\" CC BY-SA 2.0." >}}
 
 Even a half Moon is bright enough to wash out faint nebulae and galaxies. The practical consequence is that serious deep-sky observing centers on the two weeks bracketing new Moon, from last quarter through first quarter. A full Moon night is excellent for planets, double stars, and the Moon itself — none of which need a dark sky — but it is not an opportunity for the kind of work a Bortle 4 site is supposed to enable.
@@ -224,7 +224,7 @@ Transparency — how well the atmosphere transmits light — affects sky brightn
 
 Seasonally, our Berkshire sites consistently read darker in summer than in winter by roughly half a magnitude — a real, measurable shift driven mostly by snow cover. Snow has high reflectivity (albedo around 0.8, compared to 0.1 for bare soil or pavement). Streetlights and fixtures that normally send downward light into dark asphalt suddenly find that light bouncing back upward into the sky. A city that produces a certain amount of skyglow in October produces significantly more in January, with no change to the fixtures themselves.
 
-{{< nbas-image src="ts-windsor-peak.jpg" fullwidth="true"
+{{< nbas-image src="ts-windsor-peak.webp" fullwidth="true"
 caption="The author's SQM measurements from Windsor Peak: red ×'s are when the Moon was above the horizon; the dashed line near the bottom is the VIIRS satellite prediction — which the instrument never reaches, reflecting the consistent 0.3–0.5 mag/arcsec² offset between model and ground measurement. Seasonal variation is apparent in the dark-sky readings." >}}
 
 The gap between the dashed line and the actual readings is the satellite-vs-ground offset discussed above — visible here in three years of real data.

@@ -6,7 +6,7 @@ byline: "A two-thousand-year-old ranking system, one very good fix in 1856, and 
 authors: ["nbas-staff"]
 series: ["astronomical-frameworks"]
 knowledgetopics: ["observing-guides"]
-thumbnail: "star-icon.png"
+thumbnail: "star-icon.webp"
 banner: "banner.webp"
 ---
 
@@ -26,7 +26,7 @@ stars he could see into six bins: the brightest as "first magnitude," the fainte
 could pick out as "sixth." It was a ranking, not a measurement — closer to a spice-heat scale
 than a thermometer.
 
-{{< nbas-image src="hp_trans.png" width="300" align="right" >}}
+{{< nbas-image src="hp_trans.webp" width="300" align="right" >}}
 Hipparchus's own catalogue didn't survive. What did survive is Claudius Ptolemy's *Almagest*,
 written about three centuries later, which preserved and extended the same six-class system to
 over a thousand stars. So when you read "the ancient

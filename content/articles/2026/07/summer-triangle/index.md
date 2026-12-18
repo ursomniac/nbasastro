@@ -5,8 +5,8 @@ description: "Vega, Deneb, and Altair look like three equally bright points of l
 byline: "Comparing the bright stars Vega, Deneb, and Altair"
 tags: ["summer triangle"]
 series: ["wider-view"]
-thumbnail: "icon.png"
-banner: "map.png"
+thumbnail: "icon.webp"
+banner: "map.webp"
 stars_bright: ["Vega", "Deneb", "Altair"]
 stars_nearby: ["Vega", "Altair"]
 ---
@@ -33,7 +33,7 @@ You don't need a telescope, a degree, or much more than five minutes and a dark-
 
 ## Finding the Triangle
 
-{{< nbas-image src="map.png" fullwidth="true" >}}
+{{< nbas-image src="map.webp" fullwidth="true" >}}
 
 The Summer Triangle isn't a constellation — it's an _asterism_, an
 easy-to-recognize pattern made of stars from three different
@@ -49,7 +49,7 @@ No binoculars required for any of this. A pair of 7x50s or 10x50s will deepen th
 
 ## A Trio of Arabic Names
 
-{{< nbas-image src="nasa-esa-st-photo.jpg" >}}
+{{< nbas-image src="nasa-esa-st-photo.webp" >}}
 
 Before getting into the science, it's worth a quick pause on the
 names themselves, since they tell their own small story.  None of
@@ -95,7 +95,7 @@ we use now.
 | Main-sequence lifetime | ~1 billion years total | ~2–3 billion years total | Already over — Deneb left the main sequence after only a few million years as a massive O-type star |
 | Notable feature | Smooth disk with 60 AU gap; near pole-on viewing geometry | ~20–24% oblate from rapid rotation; first star besides the Sun to be directly imaged | Extreme luminosity at extreme distance; uncertain next evolutionary step |
 
-{{< nbas-image src="stellar-scale-diagram.png" 
+{{< nbas-image src="stellar-scale-diagram.webp" 
 caption="Comparative sizes of the three stars in the Summer Triangle" >}}
 
 A few things the numbers don't say outright but are worth sitting
@@ -131,7 +131,7 @@ of its poles.  (As an aside, this would make Vega a very poor target for
 searching for exoplanets using the transit method - that only works for
 stars whose orientation is with the equator pointing towards us.)
 
-{{< nbas-image src="vega-pole-on.jpeg" >}}
+{{< nbas-image src="vega-pole-on.webp" >}}
 
 A common trait among hot young stars like Vega is rapid rotation: 
 Vega itself is spinning so fast — close to 90% of the speed at 
@@ -177,7 +177,7 @@ So: a familiar, nearby, brilliant star — and also a 700-million-year-old natur
 
 ## Deneb: So Far Away We Genuinely Don't Know How Far
 
-{{< nbas-image src="deneb-c20.jpg" align="left" width="550"
+{{< nbas-image src="deneb-c20.webp" align="left" width="550"
 caption="In the sky, Deneb is surrounded by nebulosity" >}}
 
 Now contrast that with Deneb. Where Vega is bright because it's
@@ -257,7 +257,7 @@ polar radius, a long way from spherical. Picture an egg, gently
 squashed at the poles and bulging at the equator, and you have a
 reasonable mental model of Altair's true shape.
 
-{{< nbas-image src="altair-chara.jpg" >}}
+{{< nbas-image src="altair-chara.webp" >}}
 
 That distortion has a second visible consequence: gravity darkening,
 the same effect at work in Vega, but here we can see it directly

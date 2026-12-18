@@ -39,7 +39,7 @@ Quick orientation before the details: here's the shape of the season.
 - **Taurids** — low rates, but famous slow fireballs riding a real 7-year swarm cycle
 - **Leonids** — modest most years, carrying a historic storm reputation
 
-{{< nbas-image src="fall-meteor-season-zhr-dark.png" fullwidth="true"
+{{< nbas-image src="fall-meteor-season-zhr-dark.webp" fullwidth="true"
    caption="Activity profiles for all four fall showers, modeled from IMO's published peak ZHR, solar longitude, and rise/decline parameters." >}}
 
 ---

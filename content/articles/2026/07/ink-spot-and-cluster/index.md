@@ -4,8 +4,8 @@ date: 2026-07-13
 description: "NGC 6520 and Barnard 86 sit side by side in Sagittarius, long assumed related. A newer measurement says maybe not."
 byline: "A cluster, a shadow, and an argument that isn't settled"
 series: ["closer-look"]
-thumbnail: "icon.jpg"
-banner: "banner.jpg"
+thumbnail: "icon.webp"
+banner: "banner.webp"
 dso_ngc: ["6520"]
 dso_other: ["Barnard 86"]
 
@@ -51,8 +51,8 @@ galaxy that isn't a hole at all.
 
 ## Two Names, One Field
 
-{{< nbas-image src="ee-barnard.jpg" width="200" align="right" caption="Edward Emerson Barnard (1857-1923)" >}}
-{{< nbas-image src="herschel.jpg" width="200" align="right" caption="Wm. Herschel (1738-1822)" >}}
+{{< nbas-image src="ee-barnard.webp" width="200" align="right" caption="Edward Emerson Barnard (1857-1923)" >}}
+{{< nbas-image src="herschel.webp" width="200" align="right" caption="Wm. Herschel (1738-1822)" >}}
 
 NGC 6520 was catalogued by William Herschel in 1784 — a modest, compact
 gathering of a few hundred stars, easy to dismiss at a glance. Barnard 86
@@ -70,7 +70,7 @@ luminous sky." Neither name is official. Both have stuck.
 
 ## Finding the Pair
 
-{{< nbas-image src="stel-view.png" caption="Stellarium rendering" >}}
+{{< nbas-image src="stel-view.webp" caption="Stellarium rendering" >}}
 
 It's easy to pinpoint the rough location of these two objects: they're
 located just above the "spout" of the Teapot asterism of Sagittarius.
@@ -96,7 +96,7 @@ less crisp.
 
 ## What You're Actually Seeing
 
-{{< nbas-image src="ngc_6520-93S-PIXRCAGRAXGHS-full-rotated.jpg" fullwidth="true"
+{{< nbas-image src="ngc_6520-93S-PIXRCAGRAXGHS-full-rotated.webp" fullwidth="true"
 caption="NGC 6520 and Barnard 86, Bob Donahue, NBAS, Seestar S50, 17 min" >}}
 
 That "gap" is the whole point of this object, and it's worth being
@@ -130,7 +130,7 @@ name *Bok globule* stuck well before anyone could prove the idea.
 
 {{< clear >}}
 
-{{< nbas-image src="bart-bok.jpg" align="right" width="200" 
+{{< nbas-image src="bart-bok.webp" align="right" width="200" 
 caption="Bart Bok (1906-1983)" >}}
 Proof came decades later, when infrared surveys found stars genuinely
 being born inside these clouds, hidden from ordinary telescopes by the
@@ -204,7 +204,7 @@ galaxy's architecture.
 
 ## Hiding in Plain Sight
 
-{{< nbas-image src="mwg-template.jpg" fullwidth="true"
+{{< nbas-image src="mwg-template.webp" fullwidth="true"
 caption="Base image: NASA/JPL-Caltech/R. Hurt (2008), public domain." >}}
 
 There's one more thing worth knowing before you go looking for this pair

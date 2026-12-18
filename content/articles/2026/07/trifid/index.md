@@ -4,8 +4,8 @@ date: 2026-07-20
 description: "The Trifid Nebula is the only bright showpiece object that displays all three types of nebulosity: emission, reflection, and dark, each for a different reason."
 byline: "Most nebulae are one thing. The Trifid is three — and each happens for a completely different reason."
 series: ["closer-look"]
-thumbnail: "icon.jpg"
-banner: "banner.jpg"
+thumbnail: "icon.webp"
+banner: "banner.webp"
 dso_messier: ["20"]
 
 object_info:
@@ -33,8 +33,8 @@ In this "[A Closer Look](/series/closer-look)" article, we showcase one particul
 
 ## History
 
-{{< nbas-image src="john-herschel.jpg" align="right" width="200" caption="John Herschel (1792-1871)" >}}
-{{< nbas-image src="messier.jpg" align="right" width="200" caption="Charles Messier (1730-1817)" >}}
+{{< nbas-image src="john-herschel.webp" align="right" width="200" caption="John Herschel (1792-1871)" >}}
+{{< nbas-image src="messier.webp" align="right" width="200" caption="Charles Messier (1730-1817)" >}}
 
 Charles Messier catalogued this nebula in June 1764 — the same productive sweep through Sagittarius that added a dozen entries to his running list of comet impostors. His notes describe a cluster of stars "enveloped in nebulosity," which was accurate enough for what was visible through 18th-century optics: a glow, a bright center, and not much structure beyond that.
 
@@ -50,7 +50,7 @@ That is unusual. It is worth understanding why.
 
 ## What You're Actually Seeing
 
-{{< nbas-image src="m_20-93S-63m.jpg" fullwidth="true"
+{{< nbas-image src="m_20-93S-63m.webp" fullwidth="true"
 caption="Messier 20 — The Trifid Nebula. Bob Donahue, NBAS, Seestar S50, 63 min" >}}
 
 This image holds all three components at once. The pink lobe filling the lower portion is the emission nebula — ionized hydrogen glowing in H-alpha, lit from within by the central star system HD 164492A. The dark lanes cross through it in a roughly Y-shaped pattern; a bright cluster blazes at their intersection, the apparent origin point of all three divisions. Those divisions are not gaps: they are cold filaments of dust threading in front of the glowing gas.
@@ -87,7 +87,7 @@ The three dark lanes that give the Trifid its name are not holes. They are dense
 
 But the lanes are not passive.
 
-{{< nbas-image src="esa-hst-trifid.jpg" align="right" width="460"
+{{< nbas-image src="esa-hst-trifid.webp" align="right" width="460"
 caption="HST WFC3/UVIS image of the Trifid's dark lane region. HH 399 — a protostellar jet visible only in narrow emission-line filters — marks a star forming inside the pillar. A possible counter-jet runs in the opposite direction. NASA/ESA/STScI." >}}
 
 Embedded within one of those dark pillars is a forming star — completely hidden behind the same dust that makes the lane look dark, invisible in ordinary light. What gives it away is a jet. Young stars in the early stages of formation often produce bipolar jets: narrow beams of material launched outward at hundreds of kilometers per second, perpendicular to the disk of gas surrounding the protostar. When those jets collide with surrounding material, they create glowing bow shocks — Herbig-Haro objects — detectable in specific emission lines.
@@ -106,7 +106,7 @@ The European Southern Observatory produced a short three-dimensional visualizati
 
 ## The Neighborhood
 
-{{< nbas-image src="rubin-lagoon-trifid.jpg" fullwidth="true"
+{{< nbas-image src="rubin-lagoon-trifid.webp" fullwidth="true"
 caption="M8 (the Lagoon Nebula, lower) and M20 (the Trifid Nebula, upper right) captured by the NSF-DOE Vera C. Rubin Observatory — a composite of 678 exposures taken in just over seven hours. The orange-brown material threading between the bright nebulae is the molecular cloud that connects them. Credit: NSF-DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA, CC BY 4.0." >}}
 
 The Trifid does not sit in isolation. M8 — the Lagoon Nebula, one of the showpieces of the summer sky — lies only 1.5° to the south. M21, a loose open cluster, is barely 40 arcminutes to the northeast. And the distances tell the same story as the positions: M8 and the cluster embedded within it (NGC 6530) sit at roughly 4,000–4,350 light-years; M20 at about 4,100 light-years; M21 at around 4,250 light-years. These are not independent objects at different distances that happen to line up along our line of sight. They are lit corners of the same enormous molecular cloud — the Sagittarius OB1 star-forming complex — and the orange-brown haze threading between the bright nebulae in the Rubin image above is that cloud: cold, dark, and connecting everything in the frame.
@@ -115,7 +115,7 @@ This is the same situation as Orion. The Trapezium cluster, M42, M43, the Horseh
 
 ## Observing M20
 
-{{< nbas-image src="freestarchart.png" width="500" align="right" caption="freestarchart.com" >}}
+{{< nbas-image src="freestarchart.webp" width="500" align="right" caption="freestarchart.com" >}}
 
 At magnitude 6.3 and 28 arcminutes across, M20 is accessible on any dark summer night. It rides low for northern observers — at declination −23°, it barely clears 30° altitude at culmination from mid-northern latitudes — but it is bright enough to work through moderate atmospheric extinction when the sky is steady.
 
@@ -127,7 +127,7 @@ The reflection nebula, at visual magnifications, tends to appear as a grayish ex
 
 M8 fits in the same wide binocular field as M20, and a slow sweep between them on a dark night is one of the better ways to spend fifteen minutes in Sagittarius.
 
-{{< nbas-image src="S30-mosaic-fov.png" width="400" align="left"
+{{< nbas-image src="S30-mosaic-fov.webp" width="400" align="left"
 caption="A Seestar S30 in mosaic mode covers M20, M8, M21, and NGC 6559 in a single stitched frame." >}}
 
 M20 is also an excellent smart scope target. At 28 arcminutes it fills the field comfortably in any current instrument — the image above was taken with a Seestar S50, and the S30 or Pro produce comparable results, just slightly smaller in scale. Brightness is not the limiting factor here: even a few minutes of integration is enough to record the emission lobe, the dark lane Y-pattern, and the blue reflection component. Longer sessions — 30 to 60 minutes or more — start to pull in the surrounding molecular cloud, the same orange-brown haze visible in the Rubin image above, and the object begins to reveal its larger context. On an S30 or similar scope with mosaic mode, a 2×2 panel can capture M20, M8, M21, and NGC 6559 in a single stitched frame: the whole Sagittarius OB1 complex in one shot, with the connecting dust threading between all of them.

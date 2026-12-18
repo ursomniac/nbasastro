@@ -4,8 +4,8 @@ date: 2026-07-06
 description: "Too faint to see by eye, Barnard's Star holds a speed record, a century of false planet claims, and a payoff for anyone patient enough to wait."
 byline: "A faint red dwarf with the most famous wobble in astronomy"
 series: ["closer-look"]
-thumbnail: "icon.png"
-banner: "banner.png"
+thumbnail: "icon.webp"
+banner: "banner.webp"
 stars_nearby: ["Barnard's Star"]
 
 object_info:
@@ -34,7 +34,7 @@ And yet it may be more *famous* among astronomers than almost any star you can a
 
 ## A Star That Doesn't Sit Still
 
-{{< nbas-image src="barnard-portrait.jpg" align="left" width="250"
+{{< nbas-image src="barnard-portrait.webp" align="left" width="250"
 caption="E.E. Barnard (1857-1923)" >}}
 
 In 1916, American astronomer E.E. Barnard was comparing photographic plates of the same patch of sky in Ophiuchus, taken decades apart. One faint star had moved — an unmistakable, real shift, season after season. Tracing it back through Harvard College Observatory plates, he found the same drift going back to 1888.
@@ -47,11 +47,11 @@ Ten arcseconds is invisible on a single night, but add it up over a human lifeti
 
 That same motion has one more consequence: Barnard's Star is genuinely getting closer. Around 11,800 CE it will reach its closest point to the Sun at roughly 3.8 light years — by complete coincidence at almost exactly the same moment Alpha Centauri arrives at that same distance from the opposite direction. For a brief window ten thousand years from now, our two nearest stellar neighbors will be running neck and neck. Proxima, for what it's worth, holds the title of closest star throughout — it passes even closer, around 3 light years, but not for another 15,000 years beyond that.
 
-{{< nbas-image src="near-stars-past-future.png" caption="Distances of nearby stars, past and future. By FrancescoA — CC BY-SA 3.0, via Wikimedia Commons" >}}
+{{< nbas-image src="near-stars-past-future.webp" caption="Distances of nearby stars, past and future. By FrancescoA — CC BY-SA 3.0, via Wikimedia Commons" >}}
 
 ## A Century of Phantom Planets
 
-{{< nbas-image src="van-de-kamp.jpg" align="right" width="250"
+{{< nbas-image src="van-de-kamp.webp" align="right" width="250"
 caption="Peter van de Kamp (1901-1995)" >}}
 
 A star with that much measurable motion is an obvious place to look for something extra: the subtle wobble a planet's gravity would impose on top of the star's drift. Astronomers have been trying for over sixty years, and the story is as good a lesson in scientific humility as you'll find anywhere in astronomy.
@@ -74,12 +74,12 @@ A star with that much measurable motion is an obvious place to look for somethin
 
 None are remotely habitable — the star's habitable zone corresponds to orbital periods of 10 to 42 days — but they're real, confirmed, and some of the smallest planets ever found by the radial-velocity method. It took sixty years, two false starts, and four instruments to get there. That's not a story about this star being uniquely tricky. It's a story about exoplanet science having to grow up before a signal this small could be trusted.
 
-{{< nbas-image src="barnard-system.png" fullwidth="true" >}}
+{{< nbas-image src="barnard-system.webp" fullwidth="true" >}}
 
 
 ## What Kind of Star Is It, Actually?
 
-{{< nbas-image src="barnard-comparison.jpg"
+{{< nbas-image src="barnard-comparison.webp"
 caption="By Poppy Marskell, CC BY-SA 4.0, via Wikimedia Commons" >}}
 
 Set the records and drama aside, and Barnard's Star is almost defiantly unremarkable. A red dwarf of spectral type M4V, with 16% of the Sun's mass and 19% of its radius — smaller than some gas giants, just vastly denser. At roughly 10 billion years old it was already middle-aged before our Sun formed. It spins once every 130 days, a sign of a star that has had a very long time to wind down. And despite its quiet appearance, it does occasionally flare — it has its own variable star designation, V2500 Ophiuchi.
@@ -90,13 +90,13 @@ It's the calm, ancient counterpoint to almost every other star this site covers 
 
 Barnard's Star sits in Ophiuchus with no bright naked-eye star nearby. You'll want a finder chart and a telescope with at least 6″ aperture under dark skies — or a smart scope, which makes a magnitude 9.5 target far easier than star-hopping by eye. Plate-solving software will put you on the field directly.
 
-{{< nbas-image src="barnard_finder_raw.png" width="350" align="right"
-expand="barnard_finder.png"
+{{< nbas-image src="barnard_finder_raw.webp" width="350" align="right"
+expand="barnard_finder.webp"
 caption="Finding chart for Barnard's Star in Ophiuchus." >}}
 
 <div class="sm-buttons">
   <a href="barnard_finder.pdf" class="starmap-btn" target="_blank">📥 Download Finder Chart PDF</a>
-  <a href="barnard_finder.png" class="starmap-link-alt" target="_blank">View Full PNG</a>
+  <a href="barnard_finder.webp" class="starmap-link-alt" target="_blank">View Full PNG</a>
 </div>
 
 Once you have it framed, there's nothing dramatic to see — just an unremarkable reddish point among many others. That's the whole joke: the interesting part isn't what it looks like tonight. It's what it will look like compared to tonight.
@@ -129,7 +129,7 @@ The reason it matters comes down to one thing: mass. We've never measured Barnar
 
 The 2035 event changes that. As Barnard's Star sweeps past the background star, its gravity will bend spacetime enough to deflect the background star's apparent position by 2.43 milliarcseconds — a shift called astrometric microlensing. The size of that deflection is a direct function of the lensing star's mass. Measure it, and you have a roughly one-percent-precision mass for Barnard's Star: the most accurate determination of any single M-dwarf mass by a direct method.
 
-{{< nbas-image src="microlensing-diagram.png" caption="How astrometric microlensing works: Barnard's Star's gravity deflects the apparent position of the background star. The size of the shift reveals the lensing star's mass." >}}
+{{< nbas-image src="microlensing-diagram.webp" caption="How astrometric microlensing works: Barnard's Star's gravity deflects the apparent position of the background star. The size of the shift reveals the lensing star's mass." >}}
 
 That number will do real work. Red dwarfs are the most common stars in the galaxy, but our mass-luminosity calibrations for them remain poorly constrained at old ages and low metallicities. A model-independent mass for one of the nearest and best-studied examples will tighten those calibrations across the board. It will also sharpen what we know about the four confirmed planets: planetary masses from radial-velocity measurements scale directly with stellar mass, so cutting the uncertainty on the host star cuts the uncertainty on the planets. And if any longer-period bodies exist in the system beyond what ESPRESSO and MAROON-X can see, an undetected companion would leave a subtle asymmetry in how the background star's position shifts and recovers — a signature that could betray something hidden. The four known planets (all within 7-day orbits, hugging the star) are far too close-in to affect the lensing signal; any perturbation would come from something further out.
 
@@ -137,13 +137,13 @@ The catch is angular resolution. Barnard's Star shines at magnitude 9.5; the bac
 
 We've produced a close-up finder chart for the encounter region showing the background star in its current position, along with Barnard's Star's projected track through 2040. If you're imaging this field over the next few years, you'll be watching that gap close in real time.
 
-{{< nbas-image src="barnard_deep_raw.png" width="300" align="right"
-expand="barnard_deep.png"
+{{< nbas-image src="barnard_deep_raw.webp" width="300" align="right"
+expand="barnard_deep.webp"
 caption="Close-up field (15′, V ≤ 16.5) showing the 2035 encounter region." >}}
 
 <div class="sm-buttons">
   <a href="barnard_deep.pdf" class="starmap-btn" target="_blank">📥 Download Deep Chart PDF</a>
-  <a href="barnard_deep.png" class="starmap-link-alt" target="_blank">View Full PNG</a>
+  <a href="barnard_deep.webp" class="starmap-link-alt" target="_blank">View Full PNG</a>
 </div>
 
 For now, the invitation is simple. Point a telescope at Barnard's Star, take a plate-solved image, and note the date. You're not just recording a star in motion. You're building a baseline for one of the most precisely timed mass measurements in the recent history of nearby stellar astronomy — and watching, frame by frame, as something genuinely rare draws into view.
