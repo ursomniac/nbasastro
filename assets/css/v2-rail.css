@@ -1,5 +1,6 @@
 /* v2.0 article sidebar frame (task 1.10): layouts/partials/v2/rail.html and v2/cells/ */
-.v2-article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 32px; align-items: start; }
+.v2-article-layout { display: grid; grid-template-columns: minmax(0, 800px) 300px; justify-content: center; gap: 40px; align-items: start; }
+.v2-article-col article { max-width: 800px; } /* task 2.1: every article 800 px, text and sidebar centered together */
 @media (max-width: 1100px) { .v2-article-layout { grid-template-columns: minmax(0, 1fr); } }
 .v2-rail { display: flex; flex-direction: column; gap: 16px; font-family: Barlow, system-ui, sans-serif; }
 .v2-cell, .v2-rail .v2nav-box { background: #111a2c; border: 1px solid #2e3c58; border-radius: 8px; padding: 16px 18px 18px; margin: 0; }

@@ -37,18 +37,22 @@
 
   {{/* v2.0 (task 1.11): no bottom series navigation; the Series cell in the article sidebar has it. */}}
 
-  {{/* 4. RESTORED RELATED CONTENT (Rule #2 Retention) */}}
+  {{/* 4. RESTORED RELATED CONTENT (Rule #2 Retention). v2.0 (task 2.2): the section renders only when another page shares this constellation. */}}
+  {{ $term := .Title | lower }}
+  {{ $others := slice }}
+  {{ with index .Site.Taxonomies.constellations $term }}
+    {{ range .Pages }}{{ if ne .RelPermalink $.RelPermalink }}{{ $others = $others | append . }}{{ end }}{{ end }}
+  {{ end }}
+  {{ with $others }}
   <section class="related-articles">
     <h3>Related Content & Observations</h3>
     <div class="article-list">
-      {{ $term := .Title | lower }}
-      {{ range (index .Site.Taxonomies.constellations $term).Pages }}
-        {{ if ne .RelPermalink $.RelPermalink }}
-          {{ partial "article-card.html" (dict "context" . "catalogPage" false) }}
-        {{ end }}
+      {{ range . }}
+        {{ partial "article-card.html" (dict "context" . "catalogPage" false) }}
       {{ end }}
     </div>
   </section>
+  {{ end }}
 
 </article>
 </div>{{ partial "v2/rail.html" . }}</div>
