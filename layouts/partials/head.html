@@ -49,8 +49,11 @@
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}Northern Berkshire's home for amateur astronomy — whatever your experience, you belong under our skies.{{ end }}{{ end }}">
 
-{{ if .Params.banner }}
-  <meta property="og:image" content="{{ printf "%s%s" .Permalink .Params.banner }}">
+{{/* v2.0 (task 2.7, Bob): a Constellation Highlights banner is the sharing image only; it is used
+     only when the file is in the page bundle, otherwise the thumbnail or the default applies. */}}
+{{ $banner := false }}{{ with .Params.banner }}{{ $banner = $.Resources.GetMatch . }}{{ end }}
+{{ with $banner }}
+  <meta property="og:image" content="{{ .Permalink }}">
 {{ else if .Params.thumbnail }}
   {{ with .Resources.Get .Params.thumbnail }}
   <meta property="og:image" content="{{ .Permalink }}">
