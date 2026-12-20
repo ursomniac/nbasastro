@@ -74,13 +74,44 @@
     </div>
   </div>
 
-  {{/* EXPLORE (interim until 1.5) */}}
+  {{/* EXPLORE (task 1.5): the three domains and 15 facets of the v1.2 Explore page (layouts/explorer/list.html),
+       with the same taxonomy keys, labels, order and counts, plus the latest Constellation Highlight. */}}
   <div class="v2nav-panel" id="v2nav-explore" hidden>
-    <div class="v2nav-grid">
+    <div class="v2nav-grid v2nav-grid-explore">
+      <a class="v2nav-link v2nav-explore-head" href="/explorer/"><span class="t">Astro Explorer · All objects</span><span class="d">Observational targets by catalog and type</span></a>
+      {{- $cols := slice
+          (dict "h" "Solar System" "keys" (slice "sso_asteroids" "sso_comets" "sso_meteors" "sso_moons" "sso_planets") "labels" (dict "sso_planets" "Planets" "sso_comets" "Comets" "sso_asteroids" "Asteroids" "sso_meteors" "Meteors" "sso_moons" "Moons"))
+          (dict "h" "Stars & Systems" "keys" (slice "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_bright" "stars_exotic") "labels" dict)
+          (dict "h" "DSO Catalogs" "keys" (slice "dso_caldwell" "dso_messier" "dso_ngc" "dso_other") "labels" (dict "dso_messier" "MESSIER" "dso_caldwell" "CALDWELL" "dso_ngc" "NGC" "dso_other" "OTHER")) }}
+      {{- range $cols }}
+      {{- $labels := .labels }}
       <div>
-        <div class="v2nav-label">Explore</div>
-        <a class="v2nav-link" href="/explorer/"><span class="t">Astro Explorer</span><span class="d">Observational targets by catalog and type</span></a>
-        <a class="v2nav-link" href="/constellations/"><span class="t">Constellations</span><span class="d">All 88, with Constellation Highlights</span></a>
+        <div class="v2nav-label">{{ .h }}</div>
+        {{- range $key := .keys }}
+        {{- $count := 0 }}{{ with index site.Taxonomies $key }}{{ $count = len . }}{{ end }}
+        {{- $label := index $labels $key }}
+        {{- if not $label }}{{ with site.GetPage $key }}{{ $label = .LinkTitle }}{{ else }}{{ $label = humanize $key }}{{ end }}{{ end }}
+        {{- if gt $count 0 }}
+        <a class="v2nav-facet" href="/{{ $key | urlize }}/"><span>{{ $label }}</span><span class="n">{{ $count }}</span></a>
+        {{- else }}
+        <span class="v2nav-facet is-soon"><span>{{ $label }}</span><span class="n">0</span></span>
+        {{- end }}
+        {{- end }}
+      </div>
+      {{- end }}
+      <div class="v2nav-box v2nav-ch">
+        <span class="v2nav-label">Constellations</span>
+        {{- with index site.Taxonomies.series "constellation-highlights" }}
+        {{- $chs := .Pages.ByPublishDate.Reverse }}
+        {{- with index $chs 0 }}
+        <a class="v2nav-ch-latest" href="{{ .RelPermalink }}">
+          {{- $ch := . }}{{ with .Params.thumbnail }}{{ with $ch.Resources.GetMatch . }}{{ with .Fill "120x120 Center webp" }}<img src="{{ .RelPermalink }}" width="60" height="60" alt="">{{ end }}{{ end }}{{ end }}
+          <span><span class="v2nav-boxmeta">Latest highlight</span><span class="v2nav-boxtitle">{{ .Title }}</span></span>
+        </a>
+        {{- end }}
+        <a class="v2nav-link" href="/constellations/"><span class="t">All 88 constellations</span><span class="d">Constellations table</span></a>
+        <a class="v2nav-link" href="/series/constellation-highlights/"><span class="t">Constellation Highlights</span><span class="d">{{ len $chs }} articles</span></a>
+        {{- end }}
       </div>
     </div>
   </div>
