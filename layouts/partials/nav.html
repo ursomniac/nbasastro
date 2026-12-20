@@ -60,7 +60,7 @@
       </div>
       <div class="v2nav-map">
         <div class="v2nav-label">This week's star map</div>
-        {{- with index site.Data.starmap_slots.slots 0 }}
+        {{- with index hugo.Data.starmap_slots.slots 0 }}
         <a href="/starmap/" class="v2nav-mapimg"><img src="/starmap/{{ .jpg }}" alt="Star map for North Adams, {{ .label }}, {{ .time }}" width="200" height="200" loading="lazy"></a>
         <span class="v2nav-mapcap">{{ .label }}, {{ .time }} · North Adams</span>
         {{- end }}
