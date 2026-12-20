@@ -1,3 +1,5 @@
+{{/* astronomia.js (window.SolarSystem) loads only on pages that use it, once per page (task 1.11). */}}
+{{ if not (.Page.Store.Get "astronomia") }}{{ .Page.Store.Set "astronomia" true }}<script src="{{ "js/astronomia.js" | relURL }}" defer></script>{{ end }}
 {{/* ssd-widget.html — Solar System Dashboard Sidebar Widget */}}
 <style>
 .ssd-widget {

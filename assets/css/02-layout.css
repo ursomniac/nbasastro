@@ -423,7 +423,7 @@ a:hover {
 
 /* --- 7. THE "SANDWICH" RESPONSIVE FIX --- */
 @media (min-width: 992px) {
-    .nbas-columns {
+    .nbas-columns.has-menu {
         display: grid;
         grid-template-columns: 300px 1fr;
         gap: 40px;

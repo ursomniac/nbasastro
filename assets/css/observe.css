@@ -115,6 +115,3 @@
     .obs-links { grid-template-columns: 1fr; }
 }
 
-/* version2 interim: the Observe page has no v1.2 sidebar, so its column takes the full width
-   (02-layout.css sets a 300px sidebar column at 992px and up). Goes away with the sidebar in 1.11. */
-@media (min-width: 992px) { .nbas-columns.no-sidebar { display: block; } }
