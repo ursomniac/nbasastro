@@ -1,0 +1,30 @@
+{{/* NBAS calendar cell: NBAS-tagged rows of assets/calendar/calendar_nbas.txt after the next
+     meeting, up to 3. js/v2-nav.js hides rows at or before the meeting the Next meeting box shows. */}}
+{{- $rows := slice }}{{ $first := 0 }}
+{{- with resources.Get "calendar/calendar_nbas.txt" }}
+  {{- range split (trim .Content "\n") "\n" }}
+    {{- $p := split . " | " }}
+    {{- if and (ge (len $p) 4) (eq (trim (index $p 2) " ") "NBAS") }}
+      {{- $hm := index $p 1 }}{{ if eq $hm "--:--" }}{{ $hm = "00:00" }}{{ end }}
+      {{- $t := time.AsTime (printf "%sT%s:00" (index $p 0) $hm) "America/New_York" }}
+      {{- if $t.After now }}
+        {{- $place := "" }}{{ if ge (len $p) 5 }}{{ $place = index (split (index $p 4) ",") 0 }}{{ end }}
+        {{- $rows = $rows | append (dict "t" $t "u" $t.Unix "title" (trim (index $p 3) " ") "place" $place "allday" (eq (index $p 1) "--:--")) }}
+        {{- if and (eq $first 0) (eq (trim (index $p 3) " ") "NBAS Meeting") (ne (index $p 1) "--:--") }}{{ $first = $t.Unix }}{{ end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- $after := where (sort $rows "u") "u" "gt" $first }}
+{{- with first 6 $after }}
+<section class="v2-cell v2-nbascal">
+  <h2 class="v2-cell-label">NBAS calendar <span class="v2-cell-labelnote">after the next meeting</span></h2>
+  {{- range $i, $r := . }}
+  <div class="v2-cal" data-end="{{ $r.u }}"{{ if ge $i 3 }} hidden{{ end }}>
+    <span class="v2-calday"><span class="m">{{ $r.t.Format "Jan" }}</span><span class="d">{{ $r.t.Format "2" }}</span></span>
+    <span><span class="v2-itemtitle">{{ $r.title }}</span><span class="v2-itemnote">{{ if $r.allday }}All day{{ else }}{{ $r.t.Format "3:04 PM" }}{{ end }}{{ with $r.place }} · {{ . }}{{ end }}</span></span>
+  </div>
+  {{- end }}
+  <a class="v2-cell-more" href="/series/nbas-events/">All NBAS events</a>
+</section>
+{{- end }}

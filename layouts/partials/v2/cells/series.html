@@ -1,0 +1,20 @@
+{{/* Series cell: one block per series the article is in, with the previous and next
+     article in reading order (oldest first, as on the series pages). */}}
+{{- $page := . }}
+{{- range $page.Params.series }}
+{{- $s := . }}
+{{- $term := site.GetPage (printf "series/%s" ($s | urlize)) }}
+{{- $all := (where site.RegularPages "Params.series" "intersect" (slice $s)).ByDate }}
+{{- $i := 0 }}{{ range $k, $p := $all }}{{ if eq $p $page }}{{ $i = $k }}{{ end }}{{ end }}
+{{- $prev := false }}{{ if gt $i 0 }}{{ $prev = index $all (sub $i 1) }}{{ end }}
+{{- $next := false }}{{ if lt (add $i 1) (len $all) }}{{ $next = index $all (add $i 1) }}{{ end }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">Series</h2>
+  {{ with $term }}<a class="v2-cell-title" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ else }}<span class="v2-cell-title">{{ $s | humanize }}</span>{{ end }}
+  <p class="v2-cell-meta">{{ add $i 1 }} of {{ len $all }} in reading order</p>
+  {{ with $prev }}<a class="v2-item" href="{{ .RelPermalink }}"><span class="v2-num">←</span><span><span class="v2-itemtitle">{{ .Title }}</span><span class="v2-itemnote">Previous in this series</span></span></a>{{ end }}
+  <span class="v2-item is-here" aria-current="page"><span class="v2-num">{{ add $i 1 }}</span><span class="v2-itemtitle">{{ $page.Title }}</span></span>
+  {{ with $next }}<a class="v2-item" href="{{ .RelPermalink }}"><span class="v2-num">→</span><span><span class="v2-itemtitle">{{ .Title }}</span><span class="v2-itemnote">Next in this series</span></span></a>{{ end }}
+  {{ with $term }}<a class="v2-cell-more" href="{{ .RelPermalink }}">All {{ len $all }} in {{ .LinkTitle }}</a>{{ end }}
+</section>
+{{- end }}

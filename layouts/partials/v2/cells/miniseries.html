@@ -1,0 +1,29 @@
+{{/* Miniseries cell: the parts of this article's miniseries, this part marked. */}}
+{{- $page := . }}
+{{- with $page.Params.miniseries }}
+{{- $slug := . }}
+{{- $ms := index hugo.Data.miniseries $slug }}
+{{- $msPage := site.GetPage (printf "miniseries/%s" $slug) }}
+{{- $parts := partial "miniseries-parts.html" $slug }}
+{{- $n := index $page.Params "miniseries-sequence" }}
+{{- $total := len $parts }}{{ with $ms }}{{ with .total }}{{ $total = . }}{{ end }}{{ end }}
+{{- $title := $slug | humanize }}{{ with $ms }}{{ with .title }}{{ $title = . }}{{ end }}{{ end }}
+{{- $live := 0 }}{{ range $parts }}{{ if .page }}{{ $live = add $live 1 }}{{ end }}{{ end }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">Miniseries</h2>
+  {{ with $msPage }}<a class="v2-cell-title" href="{{ .RelPermalink }}">{{ $title }}</a>{{ else }}<span class="v2-cell-title">{{ $title }}</span>{{ end }}
+  <p class="v2-cell-meta">Part {{ $n }} of {{ $total }} · {{ $live }} published so far</p>
+  <div class="v2-strip" aria-hidden="true">{{ range $parts }}<span class="{{ if eq .n $n }}is-here{{ else if .page }}is-live{{ end }}"></span>{{ end }}</div>
+  {{- $shownNext := false }}
+  {{- range $parts }}
+    {{- if eq .n $n }}
+  <span class="v2-item is-here" aria-current="page"><span class="v2-num">{{ .n }}</span><span class="v2-itemtitle">{{ .title }}</span></span>
+    {{- else if .page }}
+  <a class="v2-item" href="{{ .page.RelPermalink }}"><span class="v2-num">{{ .n }}</span><span class="v2-itemtitle">{{ .title }}</span></a>
+    {{- else if not $shownNext }}{{ $shownNext = true }}
+  <span class="v2-item is-soon"><span class="v2-num">{{ .n }}</span><span><span class="v2-itemtitle">{{ .title }}</span><span class="v2-itemnote">Coming soon</span></span></span>
+    {{- end }}
+  {{- end }}
+  {{ with $msPage }}<a class="v2-cell-more" href="{{ .RelPermalink }}">All {{ $total }} parts and what is coming</a>{{ end }}
+</section>
+{{- end }}

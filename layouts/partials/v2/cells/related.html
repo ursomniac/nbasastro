@@ -1,0 +1,20 @@
+{{/* Related cell: Hugo's related content (hugo.toml [related]), up to 3, leaving out
+     anything that shares a series or miniseries with this article, since those cells show them. */}}
+{{- $page := . }}
+{{- $out := slice }}
+{{- range site.RegularPages.Related $page }}
+  {{- if lt (len $out) 3 }}
+    {{- $dup := false }}
+    {{- if and $page.Params.miniseries (eq (string $page.Params.miniseries) (string .Params.miniseries)) }}{{ $dup = true }}{{ end }}
+    {{- if and $page.Params.series .Params.series (intersect $page.Params.series .Params.series) }}{{ $dup = true }}{{ end }}
+    {{- if not $dup }}{{ $out = $out | append . }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- with $out }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">Related</h2>
+  {{- range . }}
+  <a class="v2-item" href="{{ .RelPermalink }}"><span><span class="v2-itemtitle">{{ .Title }}</span><span class="v2-itemnote">{{ .PublishDate.Format "Jan 2, 2006" }}</span></span></a>
+  {{- end }}
+</section>
+{{- end }}

@@ -78,3 +78,4 @@
 .v2nav-meeting { align-self: start; }
 .v2nav-meeting .v2nav-boxmeta { display: block; margin-top: 10px; }
 @media (max-width: 1024px) { .v2nav-grid-club { grid-template-columns: 1fr; } }
+.v2nav-row[hidden] { display: none; }

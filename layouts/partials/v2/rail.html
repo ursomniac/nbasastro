@@ -1,0 +1,20 @@
+{{/* v2.0 article sidebar frame (task 1.10). One slot on the right of article pages.
+     Each cell is its own partial in v2/cells/ and returns nothing when it has nothing to show,
+     so an empty cell never renders. Order (approved): Miniseries, Series, Objects, Related,
+     Next meeting, NBAS calendar, On this page. No repeats: Related skips anything already in
+     the Miniseries or Series cells, and the calendar starts after the next meeting.
+     The sidebar scrolls with the page (no sticky positioning for now). */}}
+{{- $cells := slice
+    (partial "v2/cells/miniseries.html" .)
+    (partial "v2/cells/series.html" .)
+    (partial "v2/cells/objects.html" .)
+    (partial "v2/cells/related.html" .)
+    (partial "v2/next-meeting.html" .)
+    (partial "v2/cells/nbas-calendar.html" .)
+    (partial "v2/cells/on-this-page.html" .) }}
+{{- $out := "" }}{{ range $cells }}{{ $out = printf "%s%s" $out (trim . " \n\t") }}{{ end }}
+{{- with $out }}
+<aside class="v2-rail" aria-label="Article sidebar" data-pagefind-ignore>
+{{ . | safeHTML }}
+</aside>
+{{- end }}

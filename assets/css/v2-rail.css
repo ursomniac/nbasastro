@@ -1,0 +1,42 @@
+/* v2.0 article sidebar frame (task 1.10): layouts/partials/v2/rail.html and v2/cells/ */
+.v2-article-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 32px; align-items: start; }
+@media (max-width: 1100px) { .v2-article-layout { grid-template-columns: minmax(0, 1fr); } }
+.v2-rail { display: flex; flex-direction: column; gap: 16px; font-family: Barlow, system-ui, sans-serif; }
+.v2-cell, .v2-rail .v2nav-box { background: #111a2c; border: 1px solid #2e3c58; border-radius: 8px; padding: 16px 18px 18px; margin: 0; }
+.v2-cell-label { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; line-height: 16px; letter-spacing: 0.09em; text-transform: uppercase; color: #e2bd57; margin: 0 0 12px; padding: 0; border: 0; }
+.v2-cell-labelnote { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.09em; text-transform: uppercase; color: #9aa6bb; margin-left: 6px; }
+.v2-cell-title { display: block; font-family: Marcellus, Georgia, serif; font-size: 21px; line-height: 26px; color: #f3f5f9; margin-bottom: 4px; text-decoration: none !important; }
+.v2-cell-meta { font-size: 14px; line-height: 20px; color: #9aa6bb; margin: 0 0 8px; }
+.v2-strip { display: flex; gap: 3px; margin: 2px 0 12px; }
+.v2-strip span { flex: 1; height: 6px; border-radius: 3px; background: #3e4f70; }
+.v2-strip .is-live { background: #c9a54a; }
+.v2-strip .is-here { background: #f3d35a; }
+.v2-item { display: flex; gap: 6px; padding: 7px 0; font-size: 16px; line-height: 21px; border-bottom: 1px solid #2e3c58; text-decoration: none !important; }
+.v2-item.is-here { background: #24324f; margin: 0 -8px; padding-left: 8px; padding-right: 8px; border-radius: 6px; }
+.v2-num { flex: 0 0 22px; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 15px; color: #9aa6bb; }
+.v2-item.is-here .v2-num { color: #e2bd57; }
+.v2-itemtitle { display: block; font-weight: 600; color: #f3f5f9; }
+.v2-item.is-here .v2-itemtitle { color: #f3d35a; }
+.v2-item.is-soon .v2-itemtitle { color: #9aa6bb; }
+a.v2-item:hover .v2-itemtitle { color: #e2bd57; }
+.v2-itemnote { display: block; font-size: 14px; line-height: 19px; color: #9aa6bb; margin-top: 1px; }
+.v2-cell-more { display: inline-block; margin-top: 12px; font-size: 15px; line-height: 20px; color: #f3f5f9; text-decoration: underline; text-decoration-color: #c9a54a; text-underline-offset: 3px; }
+.v2-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.v2-chip { font-size: 14px; line-height: 20px; padding: 3px 10px; border-radius: 999px; background: #1f3356; color: #f3f5f9; text-decoration: none !important; }
+.v2-chip:hover { color: #e2bd57; }
+.v2-cal { display: flex; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid #2e3c58; font-size: 16px; line-height: 21px; }
+.v2-calday { flex: 0 0 44px; text-align: center; border: 1px solid #3e4f70; border-radius: 6px; padding: 3px 0; }
+.v2-calday .m { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 12px; line-height: 14px; letter-spacing: 0.09em; text-transform: uppercase; color: #e2bd57; }
+.v2-calday .d { display: block; font-family: Marcellus, Georgia, serif; font-size: 20px; line-height: 22px; color: #f3f5f9; }
+.v2-toc summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; }
+.v2-toc summary::-webkit-details-marker { display: none; }
+.v2-toc summary .v2-cell-label { margin: 0; }
+.v2-toc summary::after { content: "▾"; margin-left: auto; color: #cfd6e3; }
+.v2-toc[open] summary::after { content: "▴"; }
+.v2-toc ul { list-style: none; margin: 10px 0 0; padding: 0; font-size: 15px; line-height: 21px; }
+.v2-toc ul ul { padding-left: 14px; margin: 0; }
+.v2-toc li a { display: block; padding: 4px 0; color: #cfd6e3; text-decoration: none !important; }
+.v2-toc li a:hover { color: #e2bd57; }
+.v2-rail h2.v2-cell-label { border: 0 !important; padding: 0 !important; margin: 0 0 12px !important; }
+.v2-rail .v2nav-meeting { align-self: stretch; }
+.v2-cal[hidden] { display: none; }

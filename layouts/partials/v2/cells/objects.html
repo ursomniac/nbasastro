@@ -1,0 +1,17 @@
+{{/* Objects cell: the sky objects this article is tagged with, from the same 15 taxonomy keys
+     as the Explore card. Each links to its term page; Messier, Caldwell and NGC numbers get the
+     same prefix their term pages use in their headings. */}}
+{{- $page := . }}
+{{- $keys := slice "sso_planets" "sso_moons" "sso_comets" "sso_asteroids" "sso_meteors" "stars_bright" "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_exotic" "dso_messier" "dso_caldwell" "dso_ngc" "dso_other" }}
+{{- $items := slice }}
+{{- range $keys }}{{ $k := . }}{{ range index $page.Params $k }}
+  {{- $t := site.GetPage (printf "/%s/%s" $k (urlize .)) }}
+  {{- $pre := index (dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC ") $k | default "" }}
+  {{- with $t }}{{ $items = $items | append (dict "url" .RelPermalink "label" (printf "%s%s" $pre .LinkTitle)) }}{{ end }}
+{{- end }}{{ end }}
+{{- with $items }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">Objects in this article</h2>
+  <div class="v2-chips">{{ range . }}<a class="v2-chip" href="{{ .url }}">{{ .label }}</a>{{ end }}</div>
+</section>
+{{- end }}

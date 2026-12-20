@@ -93,3 +93,21 @@
     });
   });
 })();
+
+/* NBAS calendar cell (task 1.10): drop rows that have passed or that are not after the meeting
+   the Next meeting box now shows, then show the first three left. */
+(function () {
+  var cal = document.querySelector('.v2-nbascal');
+  if (!cal) return;
+  var now = Date.now() / 1000, meet = 0;
+  var shown = document.querySelector('.v2nav-meeting .v2nav-meet:not([hidden])');
+  if (shown) meet = Number(shown.getAttribute('data-end'));
+  var left = 0;
+  cal.querySelectorAll('.v2-cal[data-end]').forEach(function (r) {
+    var t = Number(r.getAttribute('data-end'));
+    var keep = t > now && t > meet && left < 3;
+    r.hidden = !keep;
+    if (keep) left++;
+  });
+  if (left === 0) cal.hidden = true;
+})();
