@@ -59,3 +59,15 @@
   .v2nav-grid-explore { grid-template-columns: 1fr; }
   .v2nav-explore-head, .v2nav-grid-explore .v2nav-ch { grid-column: auto; grid-row: auto; }
 }
+
+/* Events card (task 1.6) */
+.v2nav-grid-events { grid-template-columns: 1fr 1fr; }
+.v2nav-sub { font-size: 14px; line-height: 20px; color: #9aa6bb; margin-bottom: 8px; }
+.v2nav-row { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 10px 0 11px; border-bottom: 1px solid #3e4f70; text-decoration: none !important; }
+.v2nav-rowdate { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 15px; line-height: 24px; letter-spacing: 0.06em; color: #e2bd57; }
+.v2nav-rowtitle { display: block; font-weight: 600; font-size: 17px; line-height: 24px; color: #f3f5f9; }
+.v2nav-row:hover .v2nav-rowtitle, .v2nav-row:focus-visible .v2nav-rowtitle { color: #e2bd57; }
+.v2nav-rowmeta { display: block; font-size: 14px; line-height: 20px; color: #9aa6bb; }
+.v2nav-empty { font-size: 15px; color: #9aa6bb; margin: 10px 0 0; }
+.v2nav-more { display: inline-block; margin-top: 12px; font-size: 15px; color: #f3f5f9; text-decoration: underline; text-decoration-color: #c9a54a; text-underline-offset: 3px; }
+@media (max-width: 1024px) { .v2nav-grid-events { grid-template-columns: 1fr; } }

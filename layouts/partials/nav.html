@@ -116,14 +116,43 @@
     </div>
   </div>
 
-  {{/* EVENTS (interim until 1.6) */}}
+  {{/* EVENTS (task 1.6). Left: every upcoming NBAS Event (series nbas-events) by event_date, soonest first.
+       Right: NBAS Events and Announcements published in the last 30 days, newest first, up to 10.
+       "Upcoming" is decided at build time; js/v2-nav.js also hides any row whose event_date has passed
+       since the build, using data-end. */}}
+  {{- $evAll := slice }}{{ with index site.Taxonomies.series "nbas-events" }}{{ $evAll = .Pages }}{{ end }}
+  {{- $anAll := slice }}{{ with index site.Taxonomies.series "nbas-announcements" }}{{ $anAll = .Pages }}{{ end }}
   <div class="v2nav-panel" id="v2nav-events" hidden>
-    <div class="v2nav-grid">
+    <div class="v2nav-grid v2nav-grid-events">
       <div>
-        <div class="v2nav-label">Events and news</div>
-        <a class="v2nav-link" href="/series/nbas-events/"><span class="t">NBAS Events</span><span class="d">Every NBAS event</span></a>
-        <a class="v2nav-link" href="/series/nbas-announcements/"><span class="t">Announcements</span><span class="d">News from the club</span></a>
-        <a class="v2nav-link" href="/series/nbas-newsletter/"><span class="t">Newsletters</span><span class="d">The monthly newsletter</span></a>
+        <div class="v2nav-label">Upcoming NBAS events</div>
+        <div class="v2nav-sub">Every upcoming event, by event date</div>
+        {{- $up := slice }}
+        {{- range $p := $evAll }}{{ with $p.Params.event_date }}{{ $t := time . }}{{ if $t.After now }}{{ $up = $up | append (dict "p" $p "t" $t "u" $t.Unix) }}{{ end }}{{ end }}{{ end }}
+        {{- $up = sort $up "u" }}
+        {{- range $up }}{{ $t := .t }}{{ with .p }}
+        <a class="v2nav-row" href="{{ .RelPermalink }}" data-end="{{ $t.Unix }}">
+          <span class="v2nav-rowdate">{{ $t.Format "Jan 2" }}</span>
+          <span><span class="v2nav-rowtitle">{{ .Title }}</span><span class="v2nav-rowmeta">{{ $t.Format "3:04 PM" }}{{ with .Params.event_location }} · {{ . }}{{ end }}</span></span>
+        </a>
+        {{- end }}{{ end }}
+        <p class="v2nav-empty"{{ if $up }} hidden{{ end }}>No upcoming events are posted yet.</p>
+        <a class="v2nav-more" href="/series/nbas-events/">All NBAS Events</a>
+      </div>
+      <div>
+        <div class="v2nav-label">Recent news</div>
+        <div class="v2nav-sub">Events and Announcements from the last 30 days</div>
+        {{- $since := now.AddDate 0 0 -30 }}
+        {{- $recent := where ($evAll | union $anAll) "PublishDate" "ge" $since }}
+        {{- range first 10 $recent.ByPublishDate.Reverse }}
+        <a class="v2nav-row" href="{{ .RelPermalink }}">
+          <span class="v2nav-rowdate">{{ .PublishDate.Format "Jan 2" }}</span>
+          <span><span class="v2nav-rowtitle">{{ .Title }}</span><span class="v2nav-rowmeta">{{ if in .Params.series "nbas-events" }}NBAS Event{{ else }}Announcement{{ end }}</span></span>
+        </a>
+        {{- else }}
+        <p class="v2nav-empty">Nothing new in the last 30 days.</p>
+        {{- end }}
+        <a class="v2nav-more" href="/series/nbas-announcements/">All Announcements</a>
       </div>
     </div>
   </div>

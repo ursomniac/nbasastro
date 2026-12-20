@@ -65,3 +65,19 @@
   }
   btn.addEventListener('click', fill);
 })();
+
+/* Events card (task 1.6): hide upcoming rows whose event time has passed since the site was built. */
+(function () {
+  var panel = document.getElementById('v2nav-events');
+  if (!panel) return;
+  var rows = panel.querySelectorAll('.v2nav-row[data-end]');
+  if (!rows.length) return;
+  var now = Date.now() / 1000, left = 0;
+  rows.forEach(function (r) {
+    if (Number(r.getAttribute('data-end')) < now) r.hidden = true; else left++;
+  });
+  if (left === 0) {
+    var empty = rows[0].parentNode.querySelector('.v2nav-empty');
+    if (empty) empty.hidden = false;
+  }
+})();
