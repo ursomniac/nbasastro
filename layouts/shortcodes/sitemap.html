@@ -1,5 +1,6 @@
 <ul>
-  {{ range .Site.RegularPages.ByTitle }}
+  {{/* Newsflash items are not pages (build.render "link"), so leave them out. */}}
+  {{ range (where .Site.RegularPages "Section" "ne" "newsflash").ByTitle }}
     <li><a href="{{ .Permalink }}">{{ .Title }}</a></li>
   {{ end }}
 </ul>
