@@ -19,8 +19,9 @@
       <img src="/images/logo-grey.png" class="nbas-logo" alt="NBAS Logo">
     </a>
     <div class="branding">
-      <h1>{{ .Site.Title }}</h1>
-      <p>{{ .Site.Params.tagline }}</p>
+      {{/* v2.0: the site title is the page's h1 only on the homepage; every other page has its own h1 below the nav. */}}
+      {{ if .IsHome }}<h1 class="nbas-site-title">{{ .Site.Title }}</h1>{{ else }}<p class="nbas-site-title">{{ .Site.Title }}</p>{{ end }}
+      <p class="nbas-site-tagline">{{ .Site.Params.tagline }}</p>
     </div>
   </div>
 

@@ -109,7 +109,7 @@
  	margin 0 auto; !important;
 	display: block;
   }
-  .branding h1 {
+  .branding .nbas-site-title {
 	font-size: 1.5rem !important;
         line-height 1.2;
         margin 10px 0 !important;

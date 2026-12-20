@@ -7,7 +7,7 @@
 .nbas-header {
     display: flex;
     align-items: stretch;
-    height: 180px;
+    height: 150px; /* v2.0: about 150 px (was 180) */
     overflow: hidden;
     position: relative;
 }
@@ -54,7 +54,7 @@
 /* --- LOGO --- */
 .nbas-logo {
     height: auto;
-    max-height: 145px;
+    max-height: 112px; /* v2.0: fits the 150 px header (was 145) */
     width: auto;
     flex-shrink: 0;
     margin-right: 20px;
@@ -67,14 +67,16 @@
     justify-content: center;
 }
 
-.nbas-header .branding h1 {
+.nbas-header .branding .nbas-site-title {
     font-family: 'Marcellus', serif;
-    margin: 0 0 6px 0;
+    color: #ffffff;
+    border-bottom: 0 !important;
+    margin: 0 0 6px 0 !important;
     font-size: 1.8rem;
     line-height: 1.1;
 }
 
-.nbas-header .branding p {
+.nbas-header .branding .nbas-site-tagline {
     margin: 0;
     font-size: 1rem;
     color: #8a9cb3;
@@ -104,17 +106,17 @@
         margin-right: 12px;
     }
 
-    .nbas-header .branding h1 {
+    .nbas-header .branding .nbas-site-title {
         font-size: 1.3rem;
     }
 
-    .nbas-header .branding p {
+    .nbas-header .branding .nbas-site-tagline {
         font-size: 0.85rem;
     }
 }
 
 @media (max-width: 480px) {
-    .nbas-header .branding h1 {
+    .nbas-header .branding .nbas-site-title {
         font-size: 1.1rem;
     }
 }
