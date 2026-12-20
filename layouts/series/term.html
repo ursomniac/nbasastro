@@ -34,7 +34,7 @@
   {{/* Article list */}}
   <div class="article-list">
     {{ $currentTerm := .Data.Term }}
-    {{ $pages := where .Pages "Params.layout" "ne" "guide_child" }}
+    {{ $pages := where .Pages "Layout" "ne" "guide_child" }}
     {{ $sorted := $pages.ByPublishDate.Reverse }}
 
     {{/* Separate pinned from normal */}}

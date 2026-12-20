@@ -10,7 +10,7 @@
             {{ .Title }}
           {{ end }}
         </h1>
-        {{ with .Params.description }}
+        {{ with .Description }}
         <p class="page-subtitle">{{ . }}</p>
         {{ end }}
     </header>
@@ -34,7 +34,7 @@
     <div class="article-list">
       {{ $pages := .Pages }}
       {{ if eq .Section "articles" }}
-        {{ $guides := where .Site.Pages "Params.layout" "guide" }}
+        {{ $guides := where .Site.Pages "Layout" "guide" }}
         {{ $pages = union (where .Site.RegularPages "Section" "in" (slice "articles" "constellations" "quizzes")) $guides }}
       {{ end }}
 

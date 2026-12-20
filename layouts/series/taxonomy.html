@@ -18,7 +18,7 @@
               <div class="hub-summary">{{ . }}</div>
             {{ end }}
           </div>
-          <span class="hub-count">{{ len (where .Pages "Params.layout" "ne" "guide_child") }} Articles</span>
+          <span class="hub-count">{{ len (where .Pages "Layout" "ne" "guide_child") }} Articles</span>
         </div>
       {{ end }}
     </div>

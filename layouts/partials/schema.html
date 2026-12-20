@@ -90,7 +90,7 @@
 {{ end }}
 
 {{ $description := .Plain | truncate 200 }}
-{{ with .Params.description }}{{ $description = . }}{{ end }}
+{{ with .Description }}{{ $description = . }}{{ end }}
 
 {{ $keywords := slice "astronomy" "stargazing" "Berkshires" }}
 {{ with .Params.tags }}{{ $keywords = . }}{{ end }}
@@ -156,7 +156,7 @@
 {{ end }}
 
 {{ $description := .Plain | truncate 200 }}
-{{ with .Params.description }}{{ $description = . }}{{ end }}
+{{ with .Description }}{{ $description = . }}{{ end }}
 
 {{ $startDate := .Params.event_date }}
 {{ $endDate := .Params.event_date }}

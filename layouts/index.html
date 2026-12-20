@@ -11,7 +11,7 @@
 <h2 class="section-title">Latest from the NBAS</h2>
 <div class="article-list">
 
-{{ $guides := where .Site.Pages "Params.layout" "guide" }}
+{{ $guides := where .Site.Pages "Layout" "guide" }}
 {{ $all_posts := union (where .Site.RegularPages "Section" "in" (slice "articles" "constellations" "quizzes")) $guides }}
 
 {{/* Sort by date descending first */}}
