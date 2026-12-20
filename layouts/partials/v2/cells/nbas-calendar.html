@@ -22,7 +22,7 @@
   {{- range $i, $r := . }}
   <div class="v2-cal" data-end="{{ $r.u }}"{{ if ge $i 3 }} hidden{{ end }}>
     <span class="v2-calday"><span class="m">{{ $r.t.Format "Jan" }}</span><span class="d">{{ $r.t.Format "2" }}</span></span>
-    <span><span class="v2-itemtitle">{{ $r.title }}</span><span class="v2-itemnote">{{ if $r.allday }}All day{{ else }}{{ $r.t.Format "3:04 PM" }}{{ end }}{{ with $r.place }} · {{ . }}{{ end }}</span></span>
+    <span><span class="v2-itemtitle">{{ $r.title }}</span><span class="v2-itemnote">{{ if $r.allday }}All day{{ else }}{{ $r.t.Format "3:04 PM MST" }}{{ end }}{{ with $r.place }} · {{ . }}{{ end }}</span></span>
   </div>
   {{- end }}
   <a class="v2-cell-more" href="/series/nbas-events/">All NBAS events</a>

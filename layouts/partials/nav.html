@@ -130,12 +130,12 @@
         <div class="v2nav-label">Upcoming NBAS events</div>
         <div class="v2nav-sub">Every upcoming event, by event date</div>
         {{- $up := slice }}
-        {{- range $p := $evAll }}{{ with $p.Params.event_date }}{{ $t := time . }}{{ if $t.After now }}{{ $up = $up | append (dict "p" $p "t" $t "u" $t.Unix) }}{{ end }}{{ end }}{{ end }}
+        {{- range $p := $evAll }}{{ with $p.Params.event_date }}{{ $t0 := time . }}{{ $t := time.AsTime ($t0.Format "2006-01-02T15:04:05") "America/New_York" }}{{ if ne $t.Unix $t0.Unix }}{{ $t = $t0 }}{{ end }}{{ if $t.After now }}{{ $up = $up | append (dict "p" $p "t" $t "u" $t.Unix) }}{{ end }}{{ end }}{{ end }}
         {{- $up = sort $up "u" }}
         {{- range $up }}{{ $t := .t }}{{ with .p }}
         <a class="v2nav-row" href="{{ .RelPermalink }}" data-end="{{ $t.Unix }}">
           <span class="v2nav-rowdate">{{ $t.Format "Jan 2" }}</span>
-          <span><span class="v2nav-rowtitle">{{ .Title }}</span><span class="v2nav-rowmeta">{{ $t.Format "3:04 PM" }}{{ with .Params.event_location }} · {{ . }}{{ end }}</span></span>
+          <span><span class="v2nav-rowtitle">{{ .Title }}</span><span class="v2nav-rowmeta">{{ $t.Format "3:04 PM MST" }}{{ with .Params.event_location }} · {{ . }}{{ end }}</span></span>
         </a>
         {{- end }}{{ end }}
         <p class="v2nav-empty"{{ if $up }} hidden{{ end }}>No upcoming events are posted yet.</p>

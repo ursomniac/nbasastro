@@ -1,6 +1,6 @@
 {{/* v2.0 Next meeting box (task 1.7; reused by the article sidebar in 1.10).
      Reads the "NBAS Meeting" rows of assets/calendar/calendar_nbas.txt
-     (date | HH:MM | NBAS | NBAS Meeting | address). It writes the next three meetings after build time,
+     (date | HH:MM | NBAS | NBAS Meeting | address). Renders nothing when no meeting is listed (task 2.6). It writes the next three meetings after build time,
      showing the first; js/v2-nav.js moves on to the next one once a meeting's time has passed. */}}
 {{- $rows := slice }}
 {{- with resources.Get "calendar/calendar_nbas.txt" }}
@@ -15,13 +15,15 @@
     {{- end }}
   {{- end }}
 {{- end }}
+{{- with first 3 (sort $rows "u") }}
 <div class="v2nav-box v2nav-meeting">
   <span class="v2nav-label">Next meeting</span>
-  {{- range $i, $m := first 3 (sort $rows "u") }}
+  {{- range $i, $m := . }}
   <div class="v2nav-meet" data-end="{{ $m.u }}"{{ if gt $i 0 }} hidden{{ end }}>
     <span class="v2nav-meetdate">{{ $m.t.Format "Monday, January 2" }}</span>
-    <span class="v2nav-boxtext">{{ $m.t.Format "3:04 PM" }}{{ with $m.place }} · {{ . }}{{ end }}</span>
+    <span class="v2nav-boxtext">{{ $m.t.Format "3:04 PM MST" }}{{ with $m.place }} · {{ . }}{{ end }}</span>
   </div>
   {{- end }}
   <span class="v2nav-boxmeta">First Wednesday of each month</span>
 </div>
+{{- end }}
