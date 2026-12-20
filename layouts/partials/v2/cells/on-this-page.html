@@ -1,8 +1,9 @@
 {{/* On this page cell: the article's headings (Hugo's .TableOfContents, h2 and h3 by default),
-     folded. Renders only when the article has at least 3 headings. */}}
+     folded. Renders only on long articles: over 2,000 words (.WordCount) with at least 3 headings
+     (Bob, December 20, task 2.6). */}}
 {{- $toc := .TableOfContents }}
 {{- $n := len (findRE `<li>` $toc) }}
-{{- if ge $n 3 }}
+{{- if and (gt .WordCount 2000) (ge $n 3) }}
 <details class="v2-cell v2-toc">
   <summary><span class="v2-cell-label">On this page</span> <span class="v2-cell-labelnote">{{ $n }} headings</span></summary>
   {{ $toc }}
