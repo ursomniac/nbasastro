@@ -1,39 +1,94 @@
-<nav class="nbas-topnav">
-  <div class="nav-item"><a href="/">Home</a></div>
+{{/* v2.0 top nav bar (task 1.3). Home, Read, Observe, Explore, Events, Club, then NBAS Store and New here?.
+     Each menu opens a full-width panel below the bar. Read is final. Observe, Explore, Events and Club
+     hold interim links (the v1.2 nav links) until their own tasks build them: 1.4, 1.5, 1.6 and 1.7.
+     Search moves into the bar with the search task; until then it stays in the v1.2 sidebar. */}}
+{{- $sec := .Section -}}
+<nav class="v2nav" aria-label="Main" data-pagefind-ignore="all">
+  <div class="v2nav-bar">
+    <a class="v2nav-item{{ if .IsHome }} is-current{{ end }}" href="/"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a>
+    {{- range slice "Read" "Observe" "Explore" "Events" "Club" }}
+    <button class="v2nav-item" type="button" aria-expanded="false" aria-controls="v2nav-{{ lower . }}">{{ . }}<svg aria-hidden="true" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    {{- end }}
+    <span class="v2nav-spacer"></span>
+    <a class="v2nav-store" href="https://nbas-shop.fourthwall.com/"><svg aria-hidden="true" width="30" height="22" viewBox="0 0 30 22"><path d="M6 9l1.45 3.00 3.30 0.50-2.40 2.30 0.60 3.30-2.95-1.55-2.95 1.55 0.60-3.30-2.40-2.30 3.30-0.50z"/><path d="M15 1l1.74 3.60 3.96 0.60-2.88 2.76 0.72 3.96-3.54-1.86-3.54 1.86 0.72-3.96-2.88-2.76 3.96-0.60z"/><path d="M25 10l1.16 2.40 2.64 0.40-1.92 1.84 0.48 2.64-2.36-1.24-2.36 1.24 0.48-2.64-1.92-1.84 2.64-0.40z"/></svg>NBAS Store</a>
+    <a class="v2nav-newhere" href="/invitation/">New here?</a>
+  </div>
 
-  <!-- CLUB DROPDOWN -->
-  <div class="nav-item nbas-dropdown">
-    <button class="dropbtn">Club ▾</button>
-    <div class="dropdown-content">
-      {{ $newsletters := 0 }}{{ with index .Site.Taxonomies.series "nbas-newsletter" }}{{ $newsletters = .Count }}{{ end }}
-      <a href="{{ if gt $newsletters 0 }}/series/nbas-newsletter/{{ else }}#{{ end }}" class="{{ if eq $newsletters 0 }}nav-disabled{{ end }}">Newsletters</a>
-
-      {{ $events := 0 }}{{ with index .Site.Taxonomies.series "nbas-events" }}{{ $events = .Count }}{{ end }}
-      <a href="{{ if gt $events 0 }}/series/nbas-events/{{ else }}#{{ end }}" class="{{ if eq $events 0 }}nav-disabled{{ end }}">Events</a>
-
-      {{ $announcements := 0 }}{{ with index .Site.Taxonomies.series "nbas-announcements" }}{{ $announcements = .Count }}{{ end }}
-      <a href="{{ if gt $announcements 0 }}/series/nbas-announcements/{{ else }}#{{ end }}" class="{{ if eq $announcements 0 }}nav-disabled{{ end }}">Announcements</a>
-      <a href="/outreach/">Outreach</a>
-      <a href="/about/">About Us</a>
-      <a href="/faq/">FAQ</a>
+  {{/* READ (final) */}}
+  <div class="v2nav-panel" id="v2nav-read" hidden>
+    <div class="v2nav-grid v2nav-grid-read">
+      <div>
+        <div class="v2nav-label">Read</div>
+        <a class="v2nav-link" href="/articles/"><span class="t">All Articles</span><span class="d">Everything, newest first</span></a>
+        <a class="v2nav-link" href="/series/"><span class="t">Series</span><span class="d">{{ len site.Taxonomies.series }} series, each in reading order</span></a>
+        <a class="v2nav-link" href="/miniseries/"><span class="t">Miniseries</span><span class="d">Multi-part runs on one subject</span></a>
+      </div>
+      <div>
+        <div class="v2nav-label">More ways in</div>
+        <a class="v2nav-link" href="/quizzes/"><span class="t">Quizzes</span><span class="d">Test what you know</span></a>
+        <a class="v2nav-link" href="/tags/"><span class="t">Tags</span><span class="d">Topics across every series</span></a>
+      </div>
+      {{- with first 1 (where site.RegularPages "Section" "articles").ByPublishDate.Reverse }}{{ with index . 0 }}
+      <a class="v2nav-box" href="{{ .RelPermalink }}">
+        <span class="v2nav-label">Newest article</span>
+        <span class="v2nav-boxtitle">{{ .Title }}</span>
+        {{ with .Params.byline }}<span class="v2nav-boxtext">{{ . }}</span>{{ end }}
+        <span class="v2nav-boxmeta">{{ .PublishDate.Format "Jan 2, 2006" }}</span>
+      </a>
+      {{- end }}{{ end }}
     </div>
   </div>
 
-  <div class="nav-item"><a href="/articles/">All Articles</a></div>
-
-  <!-- BROWSE DROPDOWN (replaces standalone Series + Tags) -->
-  <div class="nav-item nbas-dropdown">
-    <button class="dropbtn">Browse ▾</button>
-    <div class="dropdown-content">
-      <a href="/series/">Series</a>
-      <a href="/miniseries/">Miniseries</a>
-      <a href="/tags/">Tags</a>
+  {{/* OBSERVE (interim until 1.4) */}}
+  <div class="v2nav-panel" id="v2nav-observe" hidden>
+    <div class="v2nav-grid">
+      <div>
+        <div class="v2nav-label">Observe</div>
+        <a class="v2nav-link" href="/starmap/"><span class="t">Star Maps</span><span class="d">This week's map for North Adams</span></a>
+        <a class="v2nav-link" href="/solar-system-dashboard/"><span class="t">Solar System Dashboard</span><span class="d">Where the planets and Moon are</span></a>
+      </div>
     </div>
   </div>
 
-  <div class="nav-item"><a href="/constellations/">Constellations</a></div>
-  <!-- HUB LINKS (Replacement for Dropdowns) -->
-  <div class="nav-item"><a href="/explorer/">Astro Explorer</a></div>
-  <div class="nav-item"><a href="/knowledge-hub/">Knowledge Hub</a></div>
-  <div class="nav-item"><a href="/starmap/">Starmap</a></div>
+  {{/* EXPLORE (interim until 1.5) */}}
+  <div class="v2nav-panel" id="v2nav-explore" hidden>
+    <div class="v2nav-grid">
+      <div>
+        <div class="v2nav-label">Explore</div>
+        <a class="v2nav-link" href="/explorer/"><span class="t">Astro Explorer</span><span class="d">Observational targets by catalog and type</span></a>
+        <a class="v2nav-link" href="/constellations/"><span class="t">Constellations</span><span class="d">All 88, with Constellation Highlights</span></a>
+      </div>
+    </div>
+  </div>
+
+  {{/* EVENTS (interim until 1.6) */}}
+  <div class="v2nav-panel" id="v2nav-events" hidden>
+    <div class="v2nav-grid">
+      <div>
+        <div class="v2nav-label">Events and news</div>
+        <a class="v2nav-link" href="/series/nbas-events/"><span class="t">NBAS Events</span><span class="d">Every NBAS event</span></a>
+        <a class="v2nav-link" href="/series/nbas-announcements/"><span class="t">Announcements</span><span class="d">News from the club</span></a>
+        <a class="v2nav-link" href="/series/nbas-newsletter/"><span class="t">Newsletters</span><span class="d">The monthly newsletter</span></a>
+      </div>
+    </div>
+  </div>
+
+  {{/* CLUB (interim until 1.7; Members removed, Bob, Dec 20) */}}
+  <div class="v2nav-panel" id="v2nav-club" hidden>
+    <div class="v2nav-grid">
+      <div>
+        <div class="v2nav-label">The club</div>
+        <a class="v2nav-link" href="/about/"><span class="t">About</span><span class="d">Who we are and how the club runs</span></a>
+        <a class="v2nav-link" href="/faq/"><span class="t">FAQ</span><span class="d">Common questions</span></a>
+        <a class="v2nav-link" href="/contact/"><span class="t">Contact</span><span class="d">Reach the NBAS</span></a>
+      </div>
+      <div>
+        <div class="v2nav-label">Get involved</div>
+        <a class="v2nav-link" href="/outreach/"><span class="t">Outreach</span><span class="d">Public observing and talks</span></a>
+        <a class="v2nav-link" href="/outreach/event-rules/"><span class="t">Event Rules</span><span class="d">What to know before a public event</span></a>
+        <a class="v2nav-link" href="/invitation/"><span class="t">Invitation</span><span class="d">New to the NBAS? Start here</span></a>
+      </div>
+    </div>
+  </div>
 </nav>
+{{ with resources.Get "js/v2-nav.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
