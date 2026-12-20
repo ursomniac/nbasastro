@@ -1,152 +1,71 @@
-{{/* ----------------------------------------------------------
-     Determine pin/event state for badge and border
-     ---------------------------------------------------------- */}}
-{{ $now := now }}
-{{ $isPinned := and .context.Params.pin_until (gt (.context.Params.pin_until | time) $now) }}
-{{ $isEvent := .context.Params.event_date }}
+{{/* v2.0 article card (task 2.8): one partial, two layouts from the 0.8d mockups.
+     Call: partial "article-card.html" (dict "context" PAGE "layout" "row"|"tile")
+     "row" (mockup A, default): 220 px square thumbnail left, blurb in full, up to 6 object chips.
+     "tile" (mockup B): thumbnail band on top, for a three-across grid, up to 3 object chips.
+     The list template picks the layout; a container with class v2-cards-tile makes the grid.
+     Keeps all v1.2 card data: Featured / Upcoming Event state, series labels, title, blurb
+     (byline), author and date, miniseries line, object chips (each to its Astro Explorer
+     term page, +N to the article's Objects cell) and tags. Other dict keys from v1.2 callers
+     (catalogPage, listContext, currentTerm) are accepted and ignored. */}}
+{{- $p := .context }}
+{{- $layout := .layout | default "row" }}
+{{- $isPinned := and $p.Params.pin_until (gt ($p.Params.pin_until | time) now) }}
+{{- $isEvent := $p.Params.event_date }}
 
-{{ $cardClass := "article-card" }}
-{{ if and $isPinned $isEvent }}
-  {{ $cardClass = "article-card card-pinned card-event" }}
-{{ else if $isPinned }}
-  {{ $cardClass = "article-card card-pinned card-featured" }}
-{{ end }}
+{{- /* Thumbnail: the article's own thumbnail, else the series icon (as v1.2) */}}
+{{- $img := false }}{{ with $p.Params.thumbnail }}{{ $img = $p.Resources.GetMatch . }}{{ end }}
+{{- $thumb := false }}
+{{- with $img }}
+  {{- if eq $layout "tile" }}{{ $thumb = .Fill "720x440 Center" }}
+  {{- else if and (ge .Width 440) (ge .Height 440) }}{{ $thumb = .Fill "440x440 Center" }}
+  {{- else }}{{ $thumb = .Fill "220x220 Center" }}{{ end }}
+{{- end }}
 
-<div class="{{ $cardClass }}">
+{{- /* Object chips, from the same 15 taxonomy keys and prefixes as the sidebar Objects cell */}}
+{{- $keys := slice "sso_planets" "sso_moons" "sso_comets" "sso_asteroids" "sso_meteors" "stars_bright" "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_exotic" "dso_messier" "dso_caldwell" "dso_ngc" "dso_other" }}
+{{- $pre := dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC " }}
+{{- $chips := slice }}
+{{- range $keys }}{{ $k := . }}{{ range index $p.Params $k }}
+  {{- with site.GetPage (printf "/%s/%s" $k (urlize .)) }}{{ $chips = $chips | append (dict "url" .RelPermalink "label" (printf "%s%s" (index $pre $k | default "") .LinkTitle)) }}{{ end }}
+{{- end }}{{ end }}
+{{- $max := cond (eq $layout "tile") 3 6 }}
 
-  {{/* Pin strip: badge only — event meta moved into card-content */}}
-  {{ if and $isPinned $isEvent }}
-  <div class="pin-strip">
-    <span class="pin-badge pin-badge-event">Upcoming Event</span>
+{{- /* Miniseries line: slug and part from front matter, title and total from data/miniseries.yaml */}}
+{{- $ms := false }}{{ $msPage := false }}{{ $msPart := index $p.Params "miniseries-sequence" }}
+{{- with $p.Params.miniseries }}{{ $msPage = site.GetPage (printf "miniseries/%s" .) }}{{ $slug := . }}{{ with hugo.Data.miniseries }}{{ with index . $slug }}{{ $ms = . }}{{ end }}{{ end }}{{ end }}
+
+<article class="v2card v2card-{{ $layout }}{{ if $isPinned }} is-pinned{{ end }}">
+  <a class="v2card-thumb" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{- with $thumb }}<img src="{{ .RelPermalink }}" width="{{ if eq $layout "tile" }}360{{ else }}220{{ end }}" height="220" alt="" loading="lazy">
+    {{- else }}<span class="v2card-icon">{{ partial "feature-icon.html" $p }}</span>{{ end -}}
+  </a>
+  <div class="v2card-body">
+    <div class="v2card-kicker">
+      {{- if and $isPinned $isEvent }}<span class="v2card-badge">Upcoming event</span>{{ else if $isPinned }}<span class="v2card-badge">Featured</span>{{ end }}
+      {{- range $p.Params.series }}{{ $s := . }}{{ with site.GetPage (printf "series/%s" ($s | urlize)) }}<a class="v2card-series" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ else }}<span class="v2card-series">{{ $s | humanize }}</span>{{ end }}{{ end -}}
+    </div>
+    <h2 class="v2card-title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
+    {{- if and $isPinned $isEvent }}
+    {{- $t0 := time $isEvent }}{{ $t := time.AsTime ($t0.Format "2006-01-02T15:04:05") "America/New_York" }}{{ if ne $t.Unix $t0.Unix }}{{ $t = $t0 }}{{ end }}
+    <p class="v2card-event">{{ $t.Format "Monday, January 2, 2006 · 3:04 PM MST" }}{{ with $p.Params.event_location }} · {{ . }}{{ end }}</p>
+    {{- end }}
+    {{- with $p.Params.byline }}<p class="v2card-blurb">{{ . }}</p>{{ end }}
+    <p class="v2card-meta">By
+      {{- with $p.Params.authors }}{{ range $i, $a := . }}{{ if $i }},{{ end }}
+        {{ with site.GetPage (printf "authors/%s" ($a | urlize)) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}<span>{{ $a | replaceRE "-" " " | title | replaceRE "Nbas" "NBAS" }}</span>{{ end }}
+      {{- end }}{{ else }} <span>NBAS</span>{{ end }} · {{ $p.PublishDate.Format "Jan 2, 2006" }}</p>
+    {{- with $ms }}
+    <p class="v2card-mini"><span class="v2card-minilabel">Miniseries</span>
+      {{ with $msPage }}<a href="{{ .RelPermalink }}">{{ end }}{{ with $msPart }}Part {{ . }}{{ with $ms.total }} of {{ . }}{{ end }} · {{ end }}{{ $ms.title }}{{ with $msPage }}</a>{{ end }}</p>
+    {{- end }}
+    {{- with $chips }}
+    <div class="v2card-chips">
+      {{- range first $max . }}<a class="v2-chip" href="{{ .url }}">{{ .label }}</a>{{ end }}
+      {{- if gt (len .) $max }}<a class="v2-chip v2-chip-more" href="{{ $p.RelPermalink }}#objects" aria-label="{{ sub (len .) $max }} more objects">+{{ sub (len .) $max }}</a>{{ end -}}
+    </div>
+    {{- end }}
+    {{- with $p.Params.tags }}
+    <div class="v2card-tags">{{ range . }}<a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}/">#{{ . }}</a>{{ end }}</div>
+    {{- end }}
   </div>
-  {{ else if $isPinned }}
-  <div class="pin-strip">
-    <span class="pin-badge pin-badge-featured">Featured</span>
-  </div>
-  {{ end }}
-
-  <div class="card-feature-icon">
-    {{ partial "feature-icon.html" .context }}
-  </div>
-  <div class="card-content">
-
-    {{/* Event meta: location + date, sits inside content column */}}
-    {{ if and $isPinned $isEvent }}
-    <div class="card-event-meta">
-      {{ with .context.Params.event_location }}<span class="pin-strip-meta">📍 {{ . }}</span>{{ end }}
-      {{ with .context.Params.event_date }}<span class="pin-strip-meta">🗓 {{ . | time | time.Format "January 2, 2006 · 3:04 PM" }}</span>{{ end }}
-    </div>
-    {{ end }}
-
-    {{/* Miniseries lookup: slug and part number come from front matter
-         (miniseries, miniseries-sequence); title and total come from
-         data/miniseries.yaml. Every step is guarded, so a missing data file,
-         a missing entry, or a non-series article just renders no line. */}}
-    {{ $ms := false }}
-    {{ $msPage := false }}
-    {{ $msPart := index .context.Params "miniseries-sequence" }}
-    {{ with .context.Params.miniseries }}
-      {{ $msSlug := . }}
-      {{ $msPage = site.GetPage (printf "miniseries/%s" $msSlug) }}
-      {{ with hugo.Data.miniseries }}
-        {{ with index . $msSlug }}{{ $ms = . }}{{ end }}
-      {{ end }}
-    {{ end }}
-
-    {{/* 1. SERIES BADGES */}}
-    {{ with .context.Params.series }}
-    <div class="card-facets">
-      {{ range . }}
-      {{ $termPage := site.GetPage (printf "series/%s" (. | urlize)) }}
-      <a href="{{ if $termPage }}{{ $termPage.RelPermalink }}{{ else }}#{{ end }}" class="facet-badge series-badge {{ . | urlize }}">
-        {{ if $termPage }}{{ $termPage.LinkTitle }}{{ else }}{{ . | humanize }}{{ end }}
-      </a>
-      {{ end }}
-    </div>
-    {{ end }}
-
-    <a href="{{ .context.RelPermalink }}" class="card-title-link">
-      <h2 class="card-title">{{ .context.Title }}</h2>
-    </a>
-
-    {{/* 2. OBJECT DATA - only render if there is something to show */}}
-    {{ $starKeys := slice "stars_variable" "stars_nearby" "stars_bright" "stars_multiple" "stars_exotic" "stars_exoplanet" }}
-    {{ $allStars := slice }}
-    {{ range $starKeys }}
-      {{ with index $.context.Params . }}{{ $allStars = $allStars | append . }}{{ end }}
-    {{ end }}
-    {{ $allStars = uniq $allStars }}
-
-    {{ $objKeys := dict "sso_planets" "PLANETS" "sso_moons" "MOONS" "sso_meteors" "METEORS" "sso_comets" "COMETS" "sso_asteroids" "ASTEROIDS" "dso_messier" "MESSIER" "dso_caldwell" "CALDWELL" "dso_ngc" "NGC" "dso_other" "OTHER" }}
-    {{ $hasObjects := gt (len $allStars) 0 }}
-    {{ if not $hasObjects }}
-      {{ range $key, $label := $objKeys }}
-        {{ with index $.context.Params $key }}{{ $hasObjects = true }}{{ end }}
-      {{ end }}
-    {{ end }}
-
-    {{ if $hasObjects }}
-    <div class="card-object-matches {{ with .context }}{{ if ne .Kind "term" }}non-explorer-hidden{{ end }}{{ end }}">
-      {{ with $allStars }}
-        <div class="match-row">
-          <span class="match-label">STARS:</span>
-          <span class="match-value">{{ delimit . ", " }}</span>
-        </div>
-      {{ end }}
-      {{ range $key, $label := $objKeys }}
-        {{ with index $.context.Params $key }}
-          <div class="match-row">
-            <span class="match-label">{{ $label }}:</span>
-            <span class="match-value">{{ delimit . ", " }}</span>
-          </div>
-        {{ end }}
-      {{ end }}
-    </div>
-    {{ end }}
-
-    {{/* 3. METADATA */}}
-    <div class="card-metadata">
-      By&nbsp;
-      {{- if .context.Params.authors -}}
-        {{- range $i, $a := .context.Params.authors -}}
-          {{- if $i }}, {{ end -}}
-          {{- $p := site.GetPage (printf "authors/%s" ($a | urlize)) -}}
-          {{- if $p -}}
-            <a href="{{ $p.RelPermalink }}" class="author-link">{{ $p.Title }}</a>
-          {{- else -}}
-            <span class="author-plain">{{ $a | replaceRE "-" " " | title | replaceRE "Nbas" "NBAS" }}</span>
-          {{- end -}}
-        {{- end -}}
-      {{- else -}}
-        <span class="author-plain">NBAS</span>
-      {{- end }} | {{ .context.PublishDate.Format "Jan 2, 2006" }}
-    </div>
-
-    {{ with .context.Params.byline }}
-    <p class="card-byline">{{ . }}</p>
-    {{ end }}
-
-    {{/* MINISERIES: own line below the byline (only on miniseries articles) */}}
-    {{ with $ms }}
-    <div class="card-miniseries">
-      <span class="miniseries-label">
-        {{- with $msPart -}}
-          Part {{ . }} of the {{ with $ms.total }}{{ . }}-part {{ end }}Miniseries:
-        {{- else -}}
-          Part of the Miniseries:
-        {{- end -}}
-      </span>
-      {{ if $msPage }}<a href="{{ $msPage.RelPermalink }}" class="miniseries-badge">{{ .title }}</a>{{ else }}<span class="miniseries-badge">{{ .title }}</span>{{ end }}
-    </div>
-    {{ end }}
-
-    {{/* 4. TAGS */}}
-    {{ with .context.Params.tags }}
-    <div class="card-tags">
-      {{ range . }}
-      <a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}" class="tag-link">#{{ . }}</a>
-      {{ end }}
-    </div>
-    {{ end }}
-  </div>
-</div>
+</article>

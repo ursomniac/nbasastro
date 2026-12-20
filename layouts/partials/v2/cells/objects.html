@@ -10,7 +10,7 @@
   {{- with $t }}{{ $items = $items | append (dict "url" .RelPermalink "label" (printf "%s%s" $pre .LinkTitle)) }}{{ end }}
 {{- end }}{{ end }}
 {{- with $items }}
-<section class="v2-cell">
+<section class="v2-cell" id="objects">
   <h2 class="v2-cell-label">Objects in this article</h2>
   <div class="v2-chips">{{ range . }}<a class="v2-chip" href="{{ .url }}">{{ .label }}</a>{{ end }}</div>
 </section>
