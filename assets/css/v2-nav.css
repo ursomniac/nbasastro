@@ -33,3 +33,12 @@
   .v2nav-grid, .v2nav-grid-read { grid-template-columns: 1fr; row-gap: 20px; padding: 20px; }
   .v2nav-panel { position: static; }
 }
+/* Observe card (task 1.4) */
+.v2nav-grid-observe { grid-template-columns: 1fr 280px 340px; }
+.v2nav-link.is-soon .t { color: #cfd6e3; }
+.v2nav-map { text-align: center; }
+.v2nav-mapimg { display: inline-block; width: 200px; height: 200px; border-radius: 50%; overflow: hidden; border: 3px solid #2e3c58; }
+.v2nav-mapimg img { width: 200px; height: 200px; object-fit: cover; display: block; }
+.v2nav-mapcap { display: block; font-size: 14px; line-height: 20px; color: #9aa6bb; margin-top: 10px; }
+.v2nav-tonight .v2nav-tomorrow { margin-top: 18px; padding-top: 14px; border-top: 1px solid #2e3c58; }
+@media (max-width: 1024px) { .v2nav-grid-observe { grid-template-columns: 1fr; } }

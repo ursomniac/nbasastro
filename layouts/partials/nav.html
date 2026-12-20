@@ -39,13 +39,37 @@
     </div>
   </div>
 
-  {{/* OBSERVE (interim until 1.4) */}}
+  {{/* OBSERVE (task 1.4): four links, this week's star map (slot 1), Tonight/Tomorrow box.
+       Observe (/observe/, task 1.9) and Almanac (/almanac/, task 2.9) link once their pages exist.
+       The Tonight/Tomorrow times are worked out in the browser by js/v2-nav.js with astronomy.js. */}}
   <div class="v2nav-panel" id="v2nav-observe" hidden>
-    <div class="v2nav-grid">
+    <div class="v2nav-grid v2nav-grid-observe">
       <div>
         <div class="v2nav-label">Observe</div>
-        <a class="v2nav-link" href="/starmap/"><span class="t">Star Maps</span><span class="d">This week's map for North Adams</span></a>
-        <a class="v2nav-link" href="/solar-system-dashboard/"><span class="t">Solar System Dashboard</span><span class="d">Where the planets and Moon are</span></a>
+        {{- /* GetPage takes content paths: the dashboard is content/solar_system_dashboard.md, served at /solar-system-dashboard/. */}}
+        {{- range slice (slice "/observe" "Observe" "Tonight's conditions, forecasts and sky") (slice "/almanac" "Almanac" "Sun, Moon and sky events by date") (slice "/solar_system_dashboard" "Solar System Dashboard" "Where the planets and Moon are") (slice "/starmap" "Star Maps" "This week's map for North Adams") }}
+        {{- $p := site.GetPage (index . 0) }}
+        {{- if $p }}
+        <a class="v2nav-link" href="{{ $p.RelPermalink }}"><span class="t">{{ index . 1 }}</span><span class="d">{{ index . 2 }}</span></a>
+        {{- else }}
+        <span class="v2nav-link is-soon"><span class="t">{{ index . 1 }}</span><span class="d">{{ index . 2 }}</span></span>
+        {{- end }}
+        {{- end }}
+      </div>
+      <div class="v2nav-map">
+        <div class="v2nav-label">This week's star map</div>
+        {{- with index site.Data.starmap_slots.slots 0 }}
+        <a href="/starmap/" class="v2nav-mapimg"><img src="/starmap/{{ .jpg }}" alt="Star map for North Adams, {{ .label }}, {{ .time }}" width="200" height="200" loading="lazy"></a>
+        <span class="v2nav-mapcap">{{ .label }}, {{ .time }} · North Adams</span>
+        {{- end }}
+      </div>
+      <div class="v2nav-box v2nav-tonight" id="v2nav-tonight">
+        <span class="v2nav-label">Tonight</span>
+        <span class="v2nav-boxtitle" data-t="dark0">Dark at …</span>
+        <span class="v2nav-boxtext" data-t="line0">&nbsp;</span>
+        <span class="v2nav-label v2nav-tomorrow">Tomorrow</span>
+        <span class="v2nav-boxtext" data-t="line1">&nbsp;</span>
+        <span class="v2nav-boxmeta">North Adams, MA · “Dark” is the end of astronomical twilight</span>
       </div>
     </div>
   </div>

@@ -30,3 +30,38 @@
     if (!nav.contains(e.target)) closeAll();
   });
 })();
+
+// Observe card (task 1.4): Tonight / Tomorrow for North Adams, worked out in the browser with
+// astronomy.js (Astronomy Engine, loaded site-wide by head.html). "Dark" = the Sun reaching -18 degrees
+// (end of astronomical twilight). Times show in America/New_York with a zone label.
+(function () {
+  var box = document.getElementById('v2nav-tonight');
+  var btn = document.querySelector('.v2nav-bar button[aria-controls="v2nav-observe"]');
+  if (!box || !btn) return;
+  var done = false;
+  function fmt(t) {
+    if (!t) return null;
+    return t.date.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York', timeZoneName: 'short' });
+  }
+  function day(offset) {
+    var A = window.Astronomy, obs = new A.Observer(42.70, -73.11, 215);
+    var noon = new Date(); noon.setHours(12, 0, 0, 0); noon.setDate(noon.getDate() + offset);
+    var sunset = A.SearchRiseSet(A.Body.Sun, obs, -1, noon, 1);
+    var dark = A.SearchAltitude(A.Body.Sun, obs, -1, noon, 1, -18);
+    var at = dark ? dark.date : noon;
+    var lit = Math.round(A.Illumination(A.Body.Moon, at).phase_fraction * 100);
+    var waxing = A.MoonPhase(at) < 180;
+    return { sunset: fmt(sunset), dark: fmt(dark), moon: 'Moon ' + lit + '% lit, ' + (waxing ? 'waxing' : 'waning') };
+  }
+  function fill() {
+    if (done || !window.Astronomy) return;
+    done = true;
+    try {
+      var d0 = day(0), d1 = day(1);
+      box.querySelector('[data-t="dark0"]').textContent = d0.dark ? 'Dark at ' + d0.dark : 'No full darkness tonight';
+      box.querySelector('[data-t="line0"]').textContent = 'Sunset ' + d0.sunset + ' · ' + d0.moon;
+      box.querySelector('[data-t="line1"]').textContent = (d1.dark ? 'Dark at ' + d1.dark : 'No full darkness') + ' · Sunset ' + d1.sunset + ' · ' + d1.moon;
+    } catch (e) { done = false; }
+  }
+  btn.addEventListener('click', fill);
+})();
