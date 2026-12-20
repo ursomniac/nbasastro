@@ -5,7 +5,8 @@
      The list template picks the layout; a container with class v2-cards-tile makes the grid.
      Keeps all v1.2 card data: Featured / Upcoming Event state, series labels, title, blurb
      (byline), author and date, miniseries line, object chips (each to its Astro Explorer
-     term page, +N to the article's Objects cell) and tags. Other dict keys from v1.2 callers
+     term page, +N to the article's Objects cell) and tags. Quizzes use it too (quiz-card.html
+     calls it), with their description as the blurb and their skill level after the date. Other dict keys from v1.2 callers
      (catalogPage, listContext, currentTerm) are accepted and ignored. */}}
 {{- $p := .context }}
 {{- $layout := .layout | default "row" }}
@@ -16,9 +17,8 @@
 {{- $img := false }}{{ with $p.Params.thumbnail }}{{ $img = $p.Resources.GetMatch . }}{{ end }}
 {{- $thumb := false }}
 {{- with $img }}
-  {{- if eq $layout "tile" }}{{ $thumb = .Fill "720x440 Center" }}
-  {{- else if and (ge .Width 440) (ge .Height 440) }}{{ $thumb = .Fill "440x440 Center" }}
-  {{- else }}{{ $thumb = .Fill "220x220 Center" }}{{ end }}
+  {{- /* Fit, not Fill: the whole picture shows (CH thumbnails carry the name near the edge) */}}
+  {{- if eq $layout "tile" }}{{ $thumb = .Fit "720x440" }}{{ else }}{{ $thumb = .Fit "440x440" }}{{ end }}
 {{- end }}
 
 {{- /* Object chips, from the same 15 taxonomy keys and prefixes as the sidebar Objects cell */}}
@@ -49,11 +49,11 @@
     {{- $t0 := time $isEvent }}{{ $t := time.AsTime ($t0.Format "2006-01-02T15:04:05") "America/New_York" }}{{ if ne $t.Unix $t0.Unix }}{{ $t = $t0 }}{{ end }}
     <p class="v2card-event">{{ $t.Format "Monday, January 2, 2006 · 3:04 PM MST" }}{{ with $p.Params.event_location }} · {{ . }}{{ end }}</p>
     {{- end }}
-    {{- with $p.Params.byline }}<p class="v2card-blurb">{{ . }}</p>{{ end }}
+    {{- with $p.Params.byline }}<p class="v2card-blurb">{{ . }}</p>{{ else }}{{ if eq $p.Section "quizzes" }}{{ with $p.Description }}<p class="v2card-blurb">{{ . }}</p>{{ end }}{{ end }}{{ end }}
     <p class="v2card-meta">By
       {{- with $p.Params.authors }}{{ range $i, $a := . }}{{ if $i }},{{ end }}
         {{ with site.GetPage (printf "authors/%s" ($a | urlize)) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}<span>{{ $a | replaceRE "-" " " | title | replaceRE "Nbas" "NBAS" }}</span>{{ end }}
-      {{- end }}{{ else }} <span>NBAS</span>{{ end }} · {{ $p.PublishDate.Format "Jan 2, 2006" }}</p>
+      {{- end }}{{ else }} <span>NBAS</span>{{ end }} · {{ $p.PublishDate.Format "Jan 2, 2006" }}{{ with $p.Params.level }} · <span class="v2card-level v2card-level-{{ . | urlize }}">{{ . | title }}</span>{{ end }}</p>
     {{- with $ms }}
     <p class="v2card-mini"><span class="v2card-minilabel">Miniseries</span>
       {{ with $msPage }}<a href="{{ .RelPermalink }}">{{ end }}{{ with $msPart }}Part {{ . }}{{ with $ms.total }} of {{ . }}{{ end }} · {{ end }}{{ $ms.title }}{{ with $msPage }}</a>{{ end }}</p>

@@ -24,7 +24,7 @@
   <div class="quiz-list" id="quiz-list">
     {{ range (.Pages.ByPublishDate.Reverse) }}
       <div class="quiz-list-item" data-level="{{ .Params.level | default "" }}">
-        {{ partial "quiz-card.html" (dict "context" .) }}
+        {{ partial "quiz-card.html" (dict "context" . "layout" "tile") }}
       </div>
     {{ else }}
       <p class="no-articles-msg">No quizzes found.</p>

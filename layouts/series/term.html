@@ -32,10 +32,13 @@
   </div>
 
   {{/* Article list */}}
-  <div class="article-list">
+  {{/* v2.0 (task 2.8, Bob): Constellation Highlights reads A to Z as tiles; other series keep rows, newest first, until 3.7 */}}
+  {{ $isCH := eq .RelPermalink "/series/constellation-highlights/" }}
+  <div class="article-list{{ if $isCH }} v2-cards-tile{{ end }}">
     {{ $currentTerm := .Data.Term }}
     {{ $pages := where .Pages "Layout" "ne" "guide_child" }}
     {{ $sorted := $pages.ByPublishDate.Reverse }}
+    {{ if $isCH }}{{ $sorted = $pages.ByTitle }}{{ end }}
 
     {{/* Separate pinned from normal */}}
     {{ $combined := partial "sort-pinned.html" $sorted }}
@@ -44,7 +47,7 @@
       {{ if eq .Section "quizzes" }}
         {{ partial "quiz-card.html" (dict "context" .) }}
       {{ else }}
-        {{ partial "article-card.html" (dict "context" . "currentTerm" $currentTerm "catalogPage" false) }}
+        {{ partial "article-card.html" (dict "context" . "layout" (cond $isCH "tile" "row")) }}
       {{ end }}
     {{ else }}
       <p class="no-articles-msg">No articles found in this series.</p>

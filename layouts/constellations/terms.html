@@ -24,6 +24,10 @@ document.getElementById('toggle-constellations').addEventListener('click', funct
     const isHidden = table.classList.toggle('show-empty-rows');
     this.textContent = isHidden ? "Show Only Active Constellations" : "Show All 88 Constellations";
 });
+/* v2.0: /constellations/#all (the nav's "All 88 constellations" link) opens with every row shown */
+document.addEventListener('DOMContentLoaded', function () {
+  if (location.hash === '#all') document.getElementById('toggle-constellations').click();
+});
 </script>
 <!-- end toggle -->
     
