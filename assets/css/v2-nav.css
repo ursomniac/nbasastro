@@ -71,3 +71,10 @@
 .v2nav-empty { font-size: 15px; color: #9aa6bb; margin: 10px 0 0; }
 .v2nav-more { display: inline-block; margin-top: 12px; font-size: 15px; color: #f3f5f9; text-decoration: underline; text-decoration-color: #c9a54a; text-underline-offset: 3px; }
 @media (max-width: 1024px) { .v2nav-grid-events { grid-template-columns: 1fr; } }
+
+/* Club card (task 1.7) */
+.v2nav-grid-club { grid-template-columns: 1fr 1fr 340px; }
+.v2nav-meetdate { display: block; font-family: Marcellus, Georgia, serif; font-size: 24px; line-height: 30px; color: #f3f5f9; margin: 10px 0 6px; }
+.v2nav-meeting { align-self: start; }
+.v2nav-meeting .v2nav-boxmeta { display: block; margin-top: 10px; }
+@media (max-width: 1024px) { .v2nav-grid-club { grid-template-columns: 1fr; } }

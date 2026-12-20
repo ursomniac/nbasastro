@@ -1,0 +1,27 @@
+{{/* v2.0 Next meeting box (task 1.7; reused by the article sidebar in 1.10).
+     Reads the "NBAS Meeting" rows of assets/calendar/calendar_nbas.txt
+     (date | HH:MM | NBAS | NBAS Meeting | address). It writes the next three meetings after build time,
+     showing the first; js/v2-nav.js moves on to the next one once a meeting's time has passed. */}}
+{{- $rows := slice }}
+{{- with resources.Get "calendar/calendar_nbas.txt" }}
+  {{- range split (trim .Content "\n") "\n" }}
+    {{- $p := split . " | " }}
+    {{- if and (ge (len $p) 4) (eq (trim (index $p 3) " ") "NBAS Meeting") (ne (index $p 1) "--:--") }}
+      {{- $t := time.AsTime (printf "%sT%s:00" (index $p 0) (index $p 1)) "America/New_York" }}
+      {{- if $t.After now }}
+        {{- $place := "" }}{{ if ge (len $p) 5 }}{{ $place = index (split (index $p 4) ",") 0 }}{{ end }}
+        {{- $rows = $rows | append (dict "t" $t "u" $t.Unix "place" $place) }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+<div class="v2nav-box v2nav-meeting">
+  <span class="v2nav-label">Next meeting</span>
+  {{- range $i, $m := first 3 (sort $rows "u") }}
+  <div class="v2nav-meet" data-end="{{ $m.u }}"{{ if gt $i 0 }} hidden{{ end }}>
+    <span class="v2nav-meetdate">{{ $m.t.Format "Monday, January 2" }}</span>
+    <span class="v2nav-boxtext">{{ $m.t.Format "3:04 PM" }}{{ with $m.place }} · {{ . }}{{ end }}</span>
+  </div>
+  {{- end }}
+  <span class="v2nav-boxmeta">First Wednesday of each month</span>
+</div>

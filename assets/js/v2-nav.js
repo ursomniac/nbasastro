@@ -81,3 +81,15 @@
     if (empty) empty.hidden = false;
   }
 })();
+
+/* Next meeting box (task 1.7): show the first meeting whose time has not passed. */
+(function () {
+  document.querySelectorAll('.v2nav-meeting').forEach(function (box) {
+    var now = Date.now() / 1000, shown = false;
+    box.querySelectorAll('.v2nav-meet[data-end]').forEach(function (m) {
+      var future = Number(m.getAttribute('data-end')) > now;
+      m.hidden = !(future && !shown);
+      if (future && !shown) shown = true;
+    });
+  });
+})();

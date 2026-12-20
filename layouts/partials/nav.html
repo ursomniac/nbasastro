@@ -157,9 +157,10 @@
     </div>
   </div>
 
-  {{/* CLUB (interim until 1.7; Members removed, Bob, Dec 20) */}}
+  {{/* CLUB (task 1.7): The club, Get involved, and the next meeting. Members is removed (Bob, Dec 20).
+       The next meeting comes from the "NBAS Meeting" rows of assets/calendar/calendar_nbas.txt. */}}
   <div class="v2nav-panel" id="v2nav-club" hidden>
-    <div class="v2nav-grid">
+    <div class="v2nav-grid v2nav-grid-club">
       <div>
         <div class="v2nav-label">The club</div>
         <a class="v2nav-link" href="/about/"><span class="t">About</span><span class="d">Who we are and how the club runs</span></a>
@@ -172,6 +173,7 @@
         <a class="v2nav-link" href="/outreach/event-rules/"><span class="t">Event Rules</span><span class="d">What to know before a public event</span></a>
         <a class="v2nav-link" href="/invitation/"><span class="t">Invitation</span><span class="d">New to the NBAS? Start here</span></a>
       </div>
+      {{ partial "v2/next-meeting.html" . }}
     </div>
   </div>
 </nav>
