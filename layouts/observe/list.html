@@ -1,0 +1,90 @@
+{{/* OBSERVE (/observe/): every observing tool from the old sidebar, on one page.
+     The widget partials use fixed element ids, so each can appear once per page. */}}
+{{ define "main" }}
+{{ range slice "css/weather-widget.css" "css/observe.css" }}
+  {{ with resources.Get . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+{{ end }}
+
+<header class="obs-head">
+  <h1 class="obs-title">{{ .Title }}</h1>
+  <p class="obs-sub">Tonight in North Adams <span id="obs-date"></span></p>
+</header>
+
+<div class="obs-grid" data-pagefind-ignore>
+
+  <section class="obs-card obs-sky">
+    <h2>Tonight's Sky</h2>
+    {{ partial "sky-widget.html" . }}
+  </section>
+
+  <div class="obs-side">
+    <section class="obs-card">
+      <h2>Sun and Moon</h2>
+      <div class="obs-moon">{{ partial "moon-widget.html" . }}</div>
+      {{ partial "observe-almanac.html" . }}
+    </section>
+
+    <section class="obs-card">
+      <h2>Local Weather</h2>
+      <div id="weather-container"></div>
+    </section>
+  </div>
+
+  <section class="obs-card obs-full">
+    <h2>Clear Dark Sky: Arunah Hill</h2>
+    <div class="obs-scroll"><img src="/cds/arunah-hill.gif" alt="Clear Dark Sky forecast chart for Arunah Hill" width="1228" height="292"></div>
+    <p class="obs-more"><a href="https://cleardarksky.com/c/ArunahHMAkey.html" target="_blank" rel="noopener">Key and full chart at ClearDarkSky.com ↗</a></p>
+  </section>
+
+  <div class="obs-half obs-side">
+    <section class="obs-card">
+      <h2>3-Day Sky Forecast</h2>
+      <img class="obs-7timer" src="https://www.7timer.info/bin/astro.php?lon=-73.11&lat=42.70&ac=0&lang=en&unit=british&output=internal&tzshift=0" alt="7Timer three-day forecast of cloud, seeing and transparency for North Adams" width="580" height="230" loading="lazy">
+      <p class="obs-more"><a href="https://www.7timer.info/" target="_blank" rel="noopener">Forecast by 7Timer ↗</a></p>
+    </section>
+    <section class="obs-card">
+      <h2>Solar System</h2>
+      {{ partial "ssd-widget.html" . }}
+    </section>
+  </div>
+
+  <section class="obs-card obs-half">
+    <h2>Seeing Forecast</h2>
+    <iframe class="obs-seeing" title="meteoblue seeing forecast for North Adams" loading="lazy" referrerpolicy="no-referrer" src="https://www.meteoblue.com/en/weather/widget/seeing?geoloc=fixed&lat=42.7001&lon=-73.1112&asl=215&tz=America%2FNew_York&tempunit=FAHRENHEIT&windunit=MILE_PER_HOUR&layout=dark"></iframe>
+  </section>
+
+  <section class="obs-card obs-half">
+    <h2>Sky Calendar</h2>
+    {{ partial "observe-calendar.html" . }}
+    <p class="obs-more"><a href="/series/nbas-events/">NBAS meetings and events →</a></p>
+  </section>
+
+  <section class="obs-card obs-half">
+    <h2>Aurora Activity</h2>
+    <a href="https://www.swpc.noaa.gov/products/aurora-30-minute-forecast" target="_blank" rel="noopener"><img class="obs-aurora" src="https://services.swpc.noaa.gov/images/animations/ovation/north/latest.jpg" alt="NOAA aurora forecast map, northern hemisphere" loading="lazy"></a>
+    <p class="obs-more"><a href="https://www.swpc.noaa.gov/products/aurora-30-minute-forecast" target="_blank" rel="noopener">NOAA 30-minute forecast ↗</a></p>
+  </section>
+
+  <section class="obs-card obs-third">
+    <h2>ISS Passes</h2>
+    {{ partial "observe-iss.html" . }}
+  </section>
+  <section class="obs-card obs-third">
+    <h2>Members' Skies</h2>
+    {{ partial "observe-members-skies.html" . }}
+  </section>
+  <div class="obs-third">{{ partial "apod-widget.html" . }}</div>
+
+  <nav class="obs-links obs-full" aria-label="More observing tools">
+    <a href="/solar-system-dashboard/"><strong>Solar System Dashboard</strong><span>Planets, moons, comets and asteroids →</span></a>
+    <a href="/starmap/"><strong>Star Maps</strong><span>This week's sky, ready to print →</span></a>
+    <a href="/explorer/"><strong>Astro Explorer</strong><span>Articles by object →</span></a>
+  </nav>
+</div>
+
+<script>
+document.getElementById('obs-date').textContent = '· ' + new Date().toLocaleDateString('en-US',
+  { timeZone: 'America/New_York', weekday: 'long', month: 'long', day: 'numeric' });
+</script>
+{{ with resources.Get "js/weather.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}
+{{ end }}

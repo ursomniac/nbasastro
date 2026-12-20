@@ -1,0 +1,44 @@
+{{/* ISS passes for the Observe page. Data: /data/iss-passes.json, fetched nightly
+     from N2YO. Times are when the station can first be seen (startVisibility):
+     on many passes it rises in Earth's shadow and lights up minutes later. */}}
+<p class="obs-best" id="iss-best" hidden></p>
+<table class="obs-table" id="iss-table" hidden>
+  <thead><tr><th>Day</th><th>Visible from</th><th>For</th><th>Highest</th><th>Mag.</th></tr></thead>
+  <tbody></tbody>
+</table>
+<p id="iss-note">Loading…</p>
+<p class="obs-more"><a href="https://www.n2yo.com/satellite/?s=25544" target="_blank" rel="noopener">Live tracking at N2YO ↗</a></p>
+<script>
+(async () => {
+  const SHOWN = 10, TZ = 'America/New_York';
+  const el = id => document.getElementById(id);
+  const fmt = (utc, options) => new Date(utc * 1000).toLocaleString('en-US', { timeZone: TZ, ...options });
+  const day = p => fmt(p.startVisibility, { weekday: 'short', month: 'short', day: 'numeric' });
+  const clock = p => fmt(p.startVisibility, { hour: 'numeric', minute: '2-digit' });
+  const length = p => p.duration < 60 ? p.duration + ' s' : Math.round(p.duration / 60) + ' min';
+  /* If the high point comes before it lights up, it is seen lower than that */
+  const height = p => (p.maxUTC < p.startVisibility ? '<' : '') + Math.round(p.maxEl) + '° ' + p.maxAzCompass;
+  const mag = p => p.mag.toFixed(1).replace('-', '−');
+  try {
+    const res = await fetch('/data/iss-passes.json');
+    const data = await res.json();
+    if (!res.ok || data.error) throw new Error('ISS data');
+    const passes = (data.passes || []).filter(p => p.endUTC * 1000 > Date.now());
+    if (!passes.length) { el('iss-note').textContent = 'No visible passes in the next 10 days.'; return; }
+
+    const best = passes.reduce((a, b) => b.mag < a.mag ? b : a);
+    el('iss-best').textContent = 'Brightest: ' + day(best) + ', ' + clock(best) + ', magnitude ' + mag(best);
+    let last = '';
+    passes.slice(0, SHOWN).forEach(p => {
+      const row = el('iss-table').tBodies[0].insertRow();
+      if (p === best) row.className = 'obs-on';
+      [day(p) === last ? '' : day(p), clock(p), length(p), height(p), mag(p)].forEach(t => { row.insertCell().textContent = t; });
+      last = day(p);
+    });
+    el('iss-best').hidden = el('iss-table').hidden = false;
+    el('iss-note').remove();
+  } catch (err) {
+    el('iss-note').textContent = 'Pass data is unavailable right now.';
+  }
+})();
+</script>

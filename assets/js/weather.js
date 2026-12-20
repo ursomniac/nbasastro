@@ -4,7 +4,7 @@
               + '?latitude=42.698&longitude=-73.109'
               + '&current=temperature_2m,relative_humidity_2m,dew_point_2m,wind_speed_10m,wind_direction_10m,cloud_cover'
               + '&hourly=cloud_cover'
-              + '&temperature_unit=fahrenheit&wind_speed_unit=mph&forecast_days=1';
+              + '&temperature_unit=fahrenheit&wind_speed_unit=mph&forecast_days=2&timezone=America%2FNew_York';
 
     const getDir = (deg) => ['N','NE','E','SE','S','SW','W','NW'][Math.round(deg/45)%8];
 
@@ -17,10 +17,9 @@
             const hours = data.hourly;
 
             // Next 8 hours of cloud cover
-            const now = new Date();
-            const currentHour = now.getHours();
-            const sliceStart = currentHour;
-            const sliceEnd = currentHour + 8;
+            // (hourly times start at midnight today in North Adams, as does current.time)
+            const sliceStart = Number(c.time.slice(11, 13));
+            const sliceEnd = sliceStart + 8;
             const cloudSlice = hours.cloud_cover.slice(sliceStart, sliceEnd);
             const timeSlice = hours.time.slice(sliceStart, sliceEnd);
 

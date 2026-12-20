@@ -12,6 +12,7 @@ function getNextMeeting() {
         meetingDate = findFirstWednesday(nextMonth);
     }
     const options = { weekday: 'long', month: 'long', day: 'numeric' };
-    document.getElementById('next-meeting-text').innerText = meetingDate.toLocaleDateString('en-US', options);
+    const el = document.getElementById('next-meeting-text');
+    if (el) el.innerText = meetingDate.toLocaleDateString('en-US', options);
 }
 getNextMeeting();

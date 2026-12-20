@@ -1,0 +1,13 @@
+{{/* Newest Members' Skies article, with up to four of its pictures */}}
+{{ with index (first 1 (where site.RegularPages.ByDate.Reverse "Params.series" "intersect" (slice "members-skies"))) 0 }}
+  {{ $pics := slice }}
+  {{ range .Resources.ByType "image" }}{{ if not (in .Name "thumbnail") }}{{ $pics = $pics | append . }}{{ end }}{{ end }}
+  {{/* The first and the last three, because neighbors are often near-duplicates */}}
+  {{ if lt (len $pics) 4 }}{{ $pics = first 1 $pics }}{{ else }}{{ $pics = first 1 $pics | append (last 3 $pics) }}{{ end }}
+  <a class="obs-pics{{ if eq (len $pics) 1 }} obs-pics-one{{ end }}" href="{{ .RelPermalink }}" aria-label="{{ .Title }}">
+    {{ range $pics }}{{ $s := .Fill "340x340 Center webp" }}<img src="{{ $s.RelPermalink }}" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="" loading="lazy">{{ end }}
+  </a>
+  <p class="obs-lead"><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+  {{ with .Description }}<p class="obs-text">{{ . }}</p>{{ end }}
+  <p class="obs-more"><a href="/series/members-skies/">All Members' Skies →</a></p>
+{{ end }}

@@ -1,0 +1,30 @@
+{{/* Sun and moon times for tonight, worked out in the browser with
+     /js/astronomy.js (loaded in head.html). "Tonight" runs noon to noon Eastern
+     time, so after midnight it is still the night in progress. Dark sky means
+     the Sun is more than 18 degrees below the horizon. */}}
+<table class="obs-times">
+  {{ range slice (slice "sunset" "Sunset") (slice "dark" "Dark sky begins") (slice "dawn" "Dark sky ends") (slice "sunrise" "Sunrise") (slice "moonrise" "Moonrise") (slice "moonset" "Moonset") }}
+  <tr><th scope="row">{{ index . 1 }}</th><td data-time="{{ index . 0 }}">—</td></tr>
+  {{ end }}
+</table>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var A = window.Astronomy;
+  if (!A || !A.SearchRiseSet) return;
+  var TZ = 'America/New_York', HOUR = 3600000, now = new Date();
+  var here = new A.Observer(42.70, -73.11, 215);
+  var hour = Number(new Intl.DateTimeFormat('en-US', { timeZone: TZ, hour: 'numeric', hourCycle: 'h23' }).format(now));
+  var noon = new Date(now - (hour < 12 ? hour + 12 : hour - 12) * HOUR - now % HOUR);
+
+  function show(name, found) {
+    if (found) document.querySelector('[data-time="' + name + '"]').textContent =
+      found.date.toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
+  }
+  show('sunset', A.SearchRiseSet('Sun', here, -1, noon, 1));
+  show('dark', A.SearchAltitude('Sun', here, -1, noon, 1, -18));
+  show('dawn', A.SearchAltitude('Sun', here, +1, noon, 1, -18));
+  show('sunrise', A.SearchRiseSet('Sun', here, +1, noon, 1));
+  show('moonrise', A.SearchRiseSet('Moon', here, +1, noon, 1));
+  show('moonset', A.SearchRiseSet('Moon', here, -1, noon, 1));
+});
+</script>

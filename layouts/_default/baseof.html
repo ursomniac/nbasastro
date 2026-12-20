@@ -3,9 +3,11 @@
 {{ partial "head.html" . }}
 <body>
   {{ partial "baseof_header.html" . }}{{ partial "nav.html" . }}<div class="nbas-container">
-    <div class="nbas-columns">
+    <div class="nbas-columns{{ if eq .Section "observe" }} no-sidebar{{ end }}">
       {{ if eq .Section "members" }}
         {{ partial "baseof_sidebar_members.html" . }}
+      {{ else if eq .Section "observe" }}
+        {{/* The Observe page holds the observing widgets itself, and they use fixed element ids. */}}
       {{ else }}
         {{ partialCached "baseof_sidebar_public.html" . }}
       {{ end }}

@@ -1,0 +1,52 @@
+{{/* Sky calendar for the Observe page: the next events from
+     assets/calendar/calendar_events.txt (date | time | event), and sun and moon
+     times for ten days, worked out in the browser with astronomy.js. */}}
+{{ $today := (now.UTC.Add (time.ParseDuration "-5h")).Format "2006-01-02" }}
+{{ $events := slice }}
+{{ with resources.Get "calendar/calendar_events.txt" }}
+  {{ range split (trim .Content "\n") "\n" }}
+    {{ $p := split . " | " }}
+    {{ if and (ge (len $p) 3) (ge (index $p 0) $today) }}{{ $events = $events | append (dict "date" (index $p 0) "time" (index $p 1) "text" (index $p 2)) }}{{ end }}
+  {{ end }}
+{{ end }}
+<div class="obs-tabs" role="group" aria-label="Sky calendar">
+  <button type="button" aria-pressed="true" data-show="obs-events">Astro</button>
+  <button type="button" aria-pressed="false" data-show="obs-tenday">Almanac</button>
+</div>
+<table class="obs-table" id="obs-events">
+  <tbody>
+  {{ $last := "" }}
+  {{ range first 11 $events }}
+    {{ $day := (time .date).Format "Mon, Jan 2" }}
+    <tr><td>{{ if ne $day $last }}{{ $day }}{{ end }}</td><td>{{ if ne .time "--:--" }}{{ .time }}{{ end }}</td><td>{{ .text }}</td></tr>
+    {{ $last = $day }}
+  {{ end }}
+  </tbody>
+</table>
+<table class="obs-table" id="obs-tenday" hidden>
+  <thead><tr><th>Day</th><th>Sunset</th><th>Dark</th><th>Moonrise</th><th>Moonset</th></tr></thead>
+  <tbody></tbody>
+</table>
+<script>
+document.querySelectorAll('.obs-tabs button').forEach((b, i, all) => b.addEventListener('click', () => all.forEach(x => {
+  x.setAttribute('aria-pressed', x === b);
+  document.getElementById(x.dataset.show).hidden = x !== b;
+})));
+document.addEventListener('DOMContentLoaded', () => {
+  const A = window.Astronomy, TZ = 'America/New_York', DAY = 86400000;
+  if (!A || !A.SearchRiseSet) return;
+  const here = new A.Observer(42.70, -73.11, 215), now = Date.now();
+  const at = (t, o) => new Intl.DateTimeFormat('en-US', { timeZone: TZ, ...o }).format(t);
+  const midnight = now - Number(at(now, { hour: 'numeric', hourCycle: 'h23' })) * 3600000 - now % 3600000;
+  const clock = f => f ? at(f.date, { hour: 'numeric', minute: '2-digit' }) : '—';
+  const body = document.getElementById('obs-tenday').tBodies[0];
+  for (let i = 0; i < 10; i++) {
+    const t = new Date(midnight + i * DAY), row = body.insertRow();
+    [at(t.getTime() + DAY / 2, { weekday: 'short', month: 'short', day: 'numeric' }),
+     clock(A.SearchRiseSet('Sun', here, -1, new Date(t.getTime() + DAY / 2), 1)),
+     clock(A.SearchAltitude('Sun', here, -1, new Date(t.getTime() + DAY / 2), 1, -18)),
+     clock(A.SearchRiseSet('Moon', here, +1, t, 1)),
+     clock(A.SearchRiseSet('Moon', here, -1, t, 1))].forEach(x => { row.insertCell().textContent = x; });
+  }
+});
+</script>

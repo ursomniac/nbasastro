@@ -1,0 +1,120 @@
+/* OBSERVE PAGE (layouts/observe/list.html). The !important flags beat the
+   sidebar widget rules in 02-layout.css, which use !important themselves. */
+
+.obs-head { margin: 24px 0 20px; }
+.obs-title { margin: 0 !important; border: 0 !important; font-size: 2.4rem; line-height: 1.1; }
+.obs-sub { margin: 6px 0 0; color: var(--text-muted); font-size: 1.1rem; }
+
+.obs-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; margin-bottom: 40px; }
+.obs-sky { grid-column: span 4; }
+.obs-side > :last-child { flex: 1; }
+.obs-side { display: flex; flex-direction: column; gap: 20px; grid-column: span 2; }
+.obs-half, .obs-side.obs-half { grid-column: span 3; }
+.obs-third { grid-column: span 2; }
+.obs-full { grid-column: 1 / -1; }
+
+.obs-card,
+.obs-grid .widget-box {
+    margin: 0 !important;
+    padding: 16px 20px 20px;
+    box-sizing: border-box;
+    background: var(--deep-bg) !important;
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    box-shadow: none;
+    text-align: left;
+    font-size: 1rem;
+}
+.obs-third > .widget-box { height: 100%; }
+
+.obs-card > h2,
+.obs-grid .widget-box .sidebar-heading {
+    margin: 0 0 12px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: none !important;
+    color: var(--gold-base) !important;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: left;
+    text-transform: uppercase;
+}
+.obs-more { margin: 10px 0 0; font-size: 0.9rem; }
+
+/* Sky map, sun and moon, weather */
+.obs-sky { display: flex; flex-direction: column; }
+.obs-sky .widget-footer { margin-top: 10px; }
+.obs-moon { display: flex; align-items: center; gap: 20px; margin-bottom: 14px; }
+.obs-moon #moon-container { margin: 0; flex: none; }
+.obs-moon .moon-phase-label { text-align: left; color: var(--text-pure); }
+.obs-moon .moon-meta { color: var(--text-muted); font-size: 0.9rem; }
+.obs-times { width: 100%; border-collapse: collapse; }
+.obs-times th,
+.obs-times td { padding: 5px 0; border: 0; border-bottom: 1px solid var(--border-soft); background: none; }
+.obs-times tr:last-child > * { border-bottom: 0; }
+.obs-times th { color: var(--text-muted); font-weight: normal; text-align: left; }
+.obs-times td { color: var(--text-pure); text-align: right; }
+
+/* Forecast images */
+.obs-scroll { overflow-x: auto; }
+.obs-scroll img { display: block; width: 100%; min-width: 760px; height: auto; border-radius: 4px; }
+.obs-7timer { display: block; width: 100%; height: auto; border-radius: 4px; }
+.obs-aurora { display: block; width: 100%; max-width: 420px; margin: 0 auto; border-radius: 4px; }
+.obs-seeing { display: block; width: 100%; height: 690px !important; border: 0; }
+
+/* Solar system */
+.obs-grid .ssd-widget { padding: 0; }
+.obs-grid .ssd-table { font-size: 0.95rem; }
+.obs-grid .ssd-table th,
+.obs-grid .ssd-radec,
+.obs-grid .ssd-updated { font-size: 0.8rem; }
+.obs-grid .ssd-updated { color: var(--text-muted); }
+
+/* Tables: ISS passes, sky calendar. Nothing here scrolls; the lists are capped. */
+.obs-table { width: 100%; margin: 0; border-collapse: collapse; font-size: 0.9rem; }
+.obs-table[hidden] { display: none; }
+.obs-table th, .obs-table td { padding: 7px 8px 7px 0; border: 0; border-bottom: 1px solid var(--border-soft); background: none; text-align: left; white-space: nowrap; }
+.obs-table th { color: var(--text-muted); font-size: 0.8rem; font-weight: normal; }
+.obs-table td { color: var(--text-main); font-variant-numeric: tabular-nums; }
+.obs-table td:first-child { color: var(--text-pure); font-weight: bold; }
+.obs-table .obs-on td { color: var(--gold-base); }
+#obs-events td:last-child { width: 100%; white-space: normal; }
+.obs-best { margin: 0 0 10px; color: var(--gold-base); font-size: 0.95rem; }
+.obs-tabs { display: flex; gap: 8px; margin-bottom: 10px; }
+.obs-tabs button { padding: 6px 14px; border: 1px solid var(--border-soft); border-radius: 4px; background: none; color: var(--text-muted); font-weight: bold; cursor: pointer; }
+.obs-tabs [aria-pressed="true"] { border-color: var(--gold-base); color: var(--gold-base); }
+
+/* Members' Skies */
+.obs-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.obs-pics-one { grid-template-columns: 1fr; }
+.obs-pics img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.obs-lead { margin: 12px 0 4px; }
+.obs-text { margin: 0; color: var(--text-muted); font-size: 0.9rem; line-height: 1.5; }
+
+/* Links to the other tools */
+.obs-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.obs-links a {
+    padding: 16px 20px;
+    background: var(--deep-bg);
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    text-decoration: none !important;
+}
+.obs-links a:hover, .obs-links a:focus-visible { border-color: var(--gold-base); }
+.obs-links strong { display: block; color: var(--text-pure); }
+.obs-links span { color: var(--text-muted); font-size: 0.9rem; font-weight: normal; }
+
+@media (max-width: 991px) {
+    .obs-sky, .obs-side, .obs-half, .obs-side.obs-half, .obs-third { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+    .obs-grid { gap: 14px; }
+    .obs-card, .obs-grid .widget-box { padding: 12px; }
+    .obs-links { grid-template-columns: 1fr; }
+}
+
+/* version2 interim: the Observe page has no v1.2 sidebar, so its column takes the full width
+   (02-layout.css sets a 300px sidebar column at 992px and up). Goes away with the sidebar in 1.11. */
+@media (min-width: 992px) { .nbas-columns.no-sidebar { display: block; } }

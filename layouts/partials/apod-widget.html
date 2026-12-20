@@ -1,40 +1,57 @@
+{{/* Astronomy Picture of the Day, read by the visitor's browser from NASA's
+     apod-basic feed, which replaced api.nasa.gov/planetary/apod in December 2026
+     and needs no key. Address: .../apod-basic/YYMMDD */}}
 {{ $css := resources.Get "css/apod-widget.css" | minify }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
-{{ $apiKey := "UHun6M4CraicZWON3gaoSBg1996dh5938lpbJXLC" }}
 
 <div class="widget-box">
   <div class="sidebar-heading">Astronomy Picture of the Day</div>
-  <div id="apod-content" class="apod-content">
-    <div class="apod-skeleton apod-img-placeholder"></div>
-    <div class="apod-skeleton apod-text-placeholder"></div>
-  </div>
+  <div id="apod-content" class="apod-content"><p class="apod-error">Loading…</p></div>
 </div>
 
 <script>
 (async () => {
-  const el = document.getElementById('apod-content');
+  const box = document.getElementById('apod-content');
+  const add = (parent, tag, cls, text) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text) el.textContent = text;
+    parent.append(el);
+    return el;
+  };
+  /* The feed's text fields are HTML; keep only the words */
+  const words = html => new DOMParser().parseFromString(html || '', 'text/html').body.textContent.replace(/\s+/g, ' ').trim();
+  /* Today's picture by Eastern time, or yesterday's if today's isn't out yet */
+  const load = async daysBack => {
+    const day = new Date(Date.now() - daysBack * 86400000).toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+    const res = await fetch('https://science.nasa.gov/wp-json/wp/v2/apod-basic/' + day.slice(2).replaceAll('-', ''));
+    if (!res.ok) throw new Error('APOD ' + res.status);
+    return res.json();
+  };
   try {
-    const res = await fetch('https://api.nasa.gov/planetary/apod?api_key={{ $apiKey }}');
-    if (!res.ok) throw new Error();
-    const d = await res.json();
-    const words = d.explanation.split(' ');
-    const excerpt = words.slice(0, 40).join(' ') + (words.length > 40 ? '…' : '');
-    const date = new Date(d.date).toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
-    const isVideo = d.media_type === 'video';
-    const mediaHtml = isVideo
-      ? `<a class="apod-video-link" href="${d.url}" target="_blank">▶ Watch on NASA</a>`
-      : `<img class="apod-img" src="${d.url}" alt="${d.title}" loading="lazy" />`;
-    el.innerHTML = `
-      <div class="apod-img-wrap">${mediaHtml}</div>
-      <div class="apod-title">${d.title}</div>
-      <div class="apod-date">${date}</div>
-      <p class="apod-excerpt">${excerpt}</p>
-      <div class="apod-footer">
-        <span class="apod-copy">${d.copyright ? '© ' + d.copyright.trim() : ''}</span>
-        <a class="apod-link" href="https://apod.nasa.gov/apod/astropix.html" target="_blank">Full explanation ↗</a>
-      </div>`;
-  } catch {
-    el.innerHTML = '<p class="apod-error">APOD unavailable.</p>';
+    const d = await load(0).catch(() => load(1));
+    const page = d.permalink;
+    if (!page.startsWith('https://') || !d.hdurl.startsWith('https://')) throw new Error('APOD address');
+    const text = words(d.explanation).replace(/^Explanation:\s*/, '').split(' ');
+
+    box.textContent = '';
+    const link = add(box, 'a', 'apod-img-wrap');
+    link.href = page; link.target = '_blank'; link.rel = 'noopener';
+    const img = add(link, 'img', 'apod-img');
+    img.alt = d.title; img.loading = 'lazy';
+    /* Same picture scaled to 800 px; the full-size file is the fallback */
+    img.onerror = () => { img.onerror = null; img.src = d.hdurl; };
+    img.src = d.hdurl.replace('/content/dam/science/', '/dynamicimage/assets/science/') + '?w=800';
+    add(box, 'div', 'apod-title', d.title);
+    add(box, 'div', 'apod-date', new Date(d.date + 'T12:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }));
+    add(box, 'p', 'apod-excerpt', text.slice(0, 40).join(' ') + (text.length > 40 ? '…' : ''));
+    const foot = add(box, 'div', 'apod-footer');
+    add(foot, 'span', 'apod-copy', d.credit ? 'Credit: ' + words(d.credit) : '');
+    const more = add(foot, 'a', 'apod-link', d.media_type === 'video' ? 'Watch at NASA ↗' : 'Full explanation ↗');
+    more.href = page; more.target = '_blank'; more.rel = 'noopener';
+  } catch (err) {
+    box.textContent = '';
+    add(box, 'p', 'apod-error', 'APOD unavailable.');
   }
 })();
 </script>
