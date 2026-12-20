@@ -1,31 +1,207 @@
+{{/* v2.0 homepage (M3 tasks 3.2 to 3.5), from the homepage comp (December 20).
+     Top: Tonight/Tomorrow row, one-line Newsflash, h1, four doors.
+     Middle: Also new (4 latest, small pictures), Next at the NBAS (next event, else next meeting),
+     NBAS calendar cell, Store; Getting Started; Members' Skies.
+     Bottom: Knowledge Hub, Authors, Beginner's Telescope Guide.
+     The homepage does not use the article card (pre-plan 3.3). */}}
 {{ define "main" }}
-{{ partial "shop-banner" . }}
-{{/* 1. IDENTITY SECTION */}}
-<h2 class="section-title">Welcome to the NBAS Website</h2>
-<div class="welcome-panel2">
-    {{ partial "social-share.html" . }}
+{{ with resources.Get "css/v2-home.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{- $articles := where site.RegularPages "Section" "in" (slice "articles" "quizzes") }}
+<div class="v2home">
+
+{{/* TONIGHT / TOMORROW: worked out in the browser with astronomy.js; today's astronomy events from calendar_events.txt (UT) */}}
+{{- $base := now.UTC.Add (time.ParseDuration "-5h") }}
+{{- $from := ($base.AddDate 0 0 -1).Format "2006-01-02" }}{{ $to := ($base.AddDate 0 0 3).Format "2006-01-02" }}
+{{- $evs := slice }}
+{{- with resources.Get "calendar/calendar_events.txt" }}{{ range split (trim .Content "\n") "\n" }}{{ $p := split . " | " }}{{ if and (ge (len $p) 3) (ge (index $p 0) $from) (le (index $p 0) $to) }}{{ $evs = $evs | append (dict "d" (index $p 0) "t" (index $p 1) "x" (index $p 2)) }}{{ end }}{{ end }}{{ end }}
+<script type="application/json" id="v2home-events">{{ $evs | jsonify | safeJS }}</script>
+<section class="v2home-tonight" aria-label="Tonight and tomorrow">
+  <span class="v2home-label">Tonight</span>
+  <span data-h="t0">Sunset and dark times for North Adams</span>
+  <span class="v2home-ev" data-h="e0"></span>
+  <span class="v2home-sep" aria-hidden="true"></span>
+  <span class="v2home-label v2home-label-dim">Tomorrow</span>
+  <span data-h="t1"></span>
+  <a class="v2home-more" href="/observe/">Observe</a>
+</section>
+
+{{/* NEWSFLASH: one line, only items inside their time box */}}
+{{- $today := now.Format "2006-01-02" }}
+{{- $flash := slice }}
+{{- range (where site.RegularPages "Section" "newsflash").ByWeight }}{{ if and (ge $today (substr .Params.start_date 0 10)) (le $today (substr .Params.end_date 0 10)) }}{{ $flash = $flash | append . }}{{ end }}{{ end }}
+{{- with $flash }}
+<section class="v2home-flash" aria-label="Newsflash">
+  <span class="v2home-flashlabel">Newsflash</span>
+  {{- range $i, $f := . }}<span class="v2home-flashtext"{{ if $i }} hidden{{ end }}>{{ $f.Plain | htmlUnescape | truncate 160 }}</span>{{ end }}
+  {{- if gt (len .) 1 }}<span class="v2home-flashcount">{{ len . }} notices</span>{{ end }}
+</section>
+{{- end }}
+
+<div class="v2home-hello">
+  <h1>Welcome to the NBAS</h1>
+  <p>A club of neighbors who look up, and a library about the night sky.</p>
 </div>
-{{/* 2. NEWSFLASH SECTION */}}
-{{ partial "news_logic.html" . }}
-{{/* 3. ARTICLE LIST SECTION */}}
-<h2 class="section-title">Latest from the NBAS</h2>
-<div class="article-list">
 
-{{ $guides := where .Site.Pages "Layout" "guide" }}
-{{ $all_posts := union (where .Site.RegularPages "Section" "in" (slice "articles" "constellations" "quizzes")) $guides }}
-
-{{/* Sort by date descending first */}}
-{{ $sorted := $all_posts.ByPublishDate.Reverse }}
-
-{{/* Split into pinned and normal preserving date order */}}
-{{ $combined := partial "sort-pinned.html" $sorted }}
-
-{{ range first 20 $combined }}
-    {{ if eq .Section "quizzes" }}
-        {{ partial "quiz-card.html" (dict "context" .) }}
-    {{ else }}
-        {{ partial "article-card.html" (dict "context" . "catalogPage" false) }}
-    {{ end }}
-{{ end }}
+{{/* FOUR DOORS */}}
+{{- $nSeries := len site.Taxonomies.series }}{{ $nMini := len site.Taxonomies.miniseries }}
+{{- $doors := slice
+  (dict "k" "Read" "t" "The library" "u" "/articles/" "d" (printf "%d articles in %d series and %d miniseries, plus quizzes and newsletters." (len $articles) $nSeries $nMini) "l" (slice (slice "Series" "/series/") (slice "Miniseries" "/miniseries/") (slice "All articles" "/articles/")))
+  (dict "k" "Observe" "t" "Tonight's sky" "u" "/observe/" "d" "Conditions, forecasts, the Almanac and this week's star map for North Adams." "l" (slice (slice "Observe" "/observe/") (slice "Almanac" "/almanac/") (slice "Star maps" "/starmap/")))
+  (dict "k" "Explore" "t" "Sky objects" "u" "/explorer/" "d" "Astro Explorer: the Solar System, Stars & Systems and DSO catalogs, plus the constellations." "l" (slice (slice "Astro Explorer" "/explorer/") (slice "Constellations" "/constellations/#all") (slice "Messier" "/dso_messier/")))
+  (dict "k" "Club" "t" "The NBAS" "u" "/about/" "d" "Meetings, public observing, outreach and how to join." "l" (slice (slice "Events" "/series/nbas-events/") (slice "Members' Skies" "/series/members-skies/") (slice "Invitation" "/invitation/"))) }}
+<div class="v2home-doors">
+  {{- range $doors }}
+  <section class="v2home-door">
+    <div class="v2home-label">{{ .k }}</div>
+    <a class="v2home-doortitle" href="{{ .u }}">{{ .t }}</a>
+    <p>{{ .d }}</p>
+    {{- range .l }}<a class="v2home-doorlink" href="{{ index . 1 }}">{{ index . 0 }}</a>{{ end }}
+  </section>
+  {{- end }}
 </div>
+
+<div class="v2home-mid">
+  {{/* ALSO NEW: the 4 most recent articles, small pictures */}}
+  <section class="v2home-new" aria-label="Also new">
+    <div class="v2home-h2row"><h2>Also new</h2><a class="v2home-more" href="/articles/">All articles</a></div>
+    <div class="v2home-newgrid">
+      {{- range first 4 $articles.ByPublishDate.Reverse }}
+      {{- $t := false }}
+      {{- $p := . }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $t = .Fit "640x340" }}{{ end }}{{ end }}
+      <a class="v2home-newitem" href="{{ .RelPermalink }}">
+        <span class="v2home-newpic">{{ with $t }}<img src="{{ .RelPermalink }}" alt="" loading="lazy">{{ else }}{{ partial "feature-icon.html" $p }}{{ end }}</span>
+        {{- with index .Params.series 0 }}{{ $s := . }}<span class="v2home-label">{{ with site.GetPage (printf "series/%s" ($s | urlize)) }}{{ .LinkTitle }}{{ else }}{{ $s | humanize }}{{ end }}</span>{{ end }}
+        <span class="v2home-newtitle">{{ .Title }}</span>
+        <span class="v2home-newmeta">{{ with .Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (printf "authors/%s" ($a | urlize)) }}{{ .Title }}{{ else }}{{ $a | humanize }}{{ end }}{{ end }}{{ else }}NBAS{{ end }} · {{ .PublishDate.Format "Jan 2" }}</span>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+
+  <aside class="v2home-club" aria-label="Club">
+    {{/* NEXT AT THE NBAS: the next listed event, else the next meeting */}}
+    {{- $next := false }}
+    {{- range $ep := (where site.RegularPages "Params.series" "intersect" (slice "nbas-events")) }}{{ with $ep.Params.event_date }}{{ $t0 := time . }}{{ if $t0.After now }}{{ if or (not $next) ($t0.Before (time $next.Params.event_date)) }}{{ $next = $ep }}{{ end }}{{ end }}{{ end }}{{ end }}
+    <section class="v2home-box v2home-next">
+      <div class="v2home-label">Next at the NBAS</div>
+      {{- with $next }}
+      {{- $t0 := time .Params.event_date }}{{ $t := time.AsTime ($t0.Format "2006-01-02T15:04:05") "America/New_York" }}{{ if ne $t.Unix $t0.Unix }}{{ $t = $t0 }}{{ end }}
+      <div class="v2home-nexthead">
+        <span class="v2home-cal"><span>{{ $t.Format "Mon" }}</span><b>{{ $t.Format "2" }}</b><span>{{ $t.Format "Jan" }}</span></span>
+        <a class="v2home-nexttitle" href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </div>
+      <p class="v2home-nexttext">{{ $t.Format "3:04 PM MST" }}{{ with .Params.event_location }} · {{ . }}{{ end }}{{ with .Params.byline }}. {{ . }}{{ end }}</p>
+      <a class="v2home-cta" href="{{ .RelPermalink }}">Come observe with us</a>
+      {{- else }}
+      {{ partial "v2/next-meeting.html" . }}
+      <a class="v2home-cta" href="/series/nbas-events/">See NBAS events</a>
+      {{- end }}
+    </section>
+    {{ partial "v2/cells/nbas-calendar.html" . }}
+    <a class="v2home-store" href="https://nbas-shop.fourthwall.com/" aria-label="NBAS Store: shirts, mugs, hats">
+      <span><span class="v2home-label">NBAS Store</span><span class="v2home-storetext">Shirts, mugs and hats with the club logo</span></span>
+      <svg aria-hidden="true" width="18" height="12" viewBox="0 0 18 12"><path d="M1 6h15M11 1l5 5-5 5" fill="none" stroke="#c9a54a" stroke-width="1.6"/></svg>
+    </a>
+  </aside>
+</div>
+
+{{/* GETTING STARTED: the series in reading order (oldest first) */}}
+{{- with site.GetPage "/series/getting-started" }}
+<section class="v2home-box v2home-start" aria-label="Getting started">
+  <div>
+    <div class="v2home-label">Getting Started</div>
+    <h2>New to the night sky?</h2>
+    <p>Short, friendly articles for anyone just starting out, no telescope needed.</p>
+    <p><a class="v2home-more" href="{{ .RelPermalink }}">The whole Getting Started series</a></p>
+    <p><a class="v2home-more" href="/invitation/">New to the club? Read the Invitation</a></p>
+  </div>
+  <div class="v2home-startlist">
+    {{- range $i, $p := first 4 .Pages.ByDate }}<a href="{{ $p.RelPermalink }}"><b>{{ add $i 1 }}</b><span>{{ $p.Title }}</span></a>{{ end }}
+  </div>
+</section>
+{{- end }}
+
+{{/* MEMBERS' SKIES: random pictures, weighted to newer articles, picked again on each build */}}
+{{- $ms := (where site.RegularPages "Params.series" "intersect" (slice "members-skies")).ByDate.Reverse }}
+{{- $pool := slice }}
+{{- range $i, $a := $ms }}{{ range $a.Resources.ByType "image" }}{{ if not (in .Name "thumbnail") }}{{ $e := dict "img" . "page" $a }}{{ $pool = $pool | append $e }}{{ if lt $i 3 }}{{ $pool = $pool | append $e | append $e }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- $picked := slice }}{{ $seen := slice }}
+{{- range shuffle $pool }}{{ if and (lt (len $picked) 4) (not (in $seen .img.RelPermalink)) }}{{ $picked = $picked | append . }}{{ $seen = $seen | append .img.RelPermalink }}{{ end }}{{ end }}
+{{- with $picked }}
+<section class="v2home-box v2home-skies" aria-label="Members' Skies">
+  <div class="v2home-h2row"><h2>Members' Skies</h2><a class="v2home-more" href="/series/members-skies/">See all members' images</a></div>
+  <p>What our members have been photographing lately, from backyards across the Berkshires.</p>
+  <div class="v2home-skygrid">
+    {{- range . }}{{ $s := .img.Fill "480x360 Center webp" }}
+    <figure><a href="{{ .page.RelPermalink }}"><img src="{{ $s.RelPermalink }}" width="480" height="360" alt="" loading="lazy"></a>
+      <figcaption>{{ .page.Title }}{{ with .page.Params.authors }} · <span>{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (printf "authors/%s" ($a | urlize)) }}{{ .Title }}{{ else }}{{ $a | humanize }}{{ end }}{{ end }}</span>{{ end }}</figcaption></figure>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+
+{{/* EVERYTHING ON THE SITE: Knowledge Hub, Authors, Beginner's Telescope Guide */}}
+<div class="v2home-all">
+  <h2>Everything on the site</h2>
+  <div class="v2home-allgrid">
+    <section class="v2home-box">
+      <div class="v2home-label">Knowledge Hub</div>
+      <div class="v2home-boxtitle">Topic shelves</div>
+      <div class="v2home-shelves">
+        {{- range site.Taxonomies.knowledgetopics.ByCount }}{{ with .Page }}<a href="{{ .RelPermalink }}"><b>{{ .LinkTitle }}</b><span>{{ len .Pages }} articles</span></a>{{ end }}{{ end }}
+      </div>
+      <a class="v2home-more" href="/knowledge-hub/">Knowledge Hub</a>
+    </section>
+    <section class="v2home-box">
+      <div class="v2home-label">Authors</div>
+      <div class="v2home-boxtitle">Who writes here</div>
+      {{- $staff := false }}{{ $n := 0 }}
+      {{- range site.Taxonomies.authors.ByCount }}{{ if eq .Page.RelPermalink "/authors/nbas-staff/" }}{{ $staff = . }}{{ else if lt $n 3 }}{{ $n = add $n 1 }}<a class="v2home-row" href="{{ .Page.RelPermalink }}"><b>{{ .Page.Title }}</b><span>{{ .Count }} items</span></a>{{ end }}{{ end }}
+      {{- with $staff }}<a class="v2home-row" href="{{ .Page.RelPermalink }}"><b>{{ .Page.Title }}</b><span>{{ .Count }} items</span></a>{{ end }}
+      <a class="v2home-more" href="/authors/">All authors and contributors</a>
+    </section>
+    {{- with site.GetPage "/guides/telescopes-beginner" }}
+    <section class="v2home-box">
+      <div class="v2home-label">Guide</div>
+      <div class="v2home-boxtitle">{{ .Title }}</div>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+      <a class="v2home-more" href="{{ .RelPermalink }}">Start the guide</a>
+    </section>
+    {{- end }}
+  </div>
+</div>
+
+</div>
+
+<script>
+(function () {
+  var TZ = 'America/New_York';
+  var ev = []; try { ev = JSON.parse(document.getElementById('v2home-events').textContent) || []; } catch (e) {}
+  var ymd = function (t) { return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(t); };
+  var hm = function (t) { return t.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: TZ, timeZoneName: 'short' }); };
+  function events(dayStr) {
+    return ev.map(function (e) {
+      var t = e.t === '--:--' ? null : new Date(e.d + 'T' + e.t + ':00Z');
+      return { day: t ? ymd(t) : e.d, txt: (t ? hm(t) + ' ' : '') + e.x };
+    }).filter(function (e) { return e.day === dayStr; }).map(function (e) { return e.txt; });
+  }
+  function fill() {
+    var A = window.Astronomy; if (!A || !A.Observer) return false;
+    var obs = new A.Observer(42.70, -73.11, 215);
+    function day(off) {
+      var noon = new Date(); noon.setHours(12, 0, 0, 0); noon.setDate(noon.getDate() + off);
+      var ss = A.SearchRiseSet(A.Body.Sun, obs, -1, noon, 1), dk = A.SearchAltitude(A.Body.Sun, obs, -1, noon, 1, -18);
+      var at = dk ? dk.date : noon, lit = Math.round(A.Illumination(A.Body.Moon, at).phase_fraction * 100);
+      return { line: 'Sunset ' + (ss ? hm(ss.date) : '—') + ' · ' + (dk ? 'Dark ' + hm(dk.date) : 'No full darkness') + ' · Moon ' + lit + '% lit', day: ymd(noon) };
+    }
+    var d0 = day(0), d1 = day(1);
+    document.querySelector('[data-h="t0"]').textContent = d0.line;
+    document.querySelector('[data-h="t1"]').textContent = d1.line;
+    var e0 = events(d0.day); document.querySelector('[data-h="e0"]').textContent = e0.length ? e0.join(' · ') : '';
+    return true;
+  }
+  /* astronomy.js loads with defer, so it is ready by DOMContentLoaded */
+  document.addEventListener('DOMContentLoaded', function () { try { if (!fill()) window.addEventListener('load', fill); } catch (e) {} });
+})();
+</script>
 {{ end }}
