@@ -1,0 +1,145 @@
+{{/* CALENDAR AND ALMANAC (/almanac/). A grid of the next 30 days, Sunday to Saturday.
+     Sun, Moon and dark-sky times and the Moon's phase are worked out in the browser
+     with /js/astronomy.js (loaded in head.html), so they cover any date.
+     Astronomy events come from assets/calendar/calendar_events.txt (date | time | event),
+     whose times are UT; the browser shows them in Eastern time, on their Eastern date.
+     The small number in each day is the Julian Day at Eastern midnight, as in SkyTour.
+     Each day's background goes from #000 at New Moon to #666 at Full Moon.
+     NBAS dates stay on the Events page. */}}
+{{ define "main" }}
+{{ with resources.Get "css/almanac.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+
+<header class="alm-head">
+  <h1 class="page-title">{{ .Title }}</h1>
+  {{ with .Description }}<p class="alm-sub">{{ . }}</p>{{ end }}
+</header>
+
+{{/* Events from a week back to 75 days ahead of the build, so the grid still fills
+     if the site is not rebuilt every day. The browser picks the 30 days it shows. */}}
+{{ $base := now.UTC.Add (time.ParseDuration "-5h") }}
+{{ $from := ($base.AddDate 0 0 -7).Format "2006-01-02" }}
+{{ $to := ($base.AddDate 0 0 75).Format "2006-01-02" }}
+{{ $events := slice }}
+{{ with resources.Get "calendar/calendar_events.txt" }}
+  {{ range split (trim .Content "\n") "\n" }}
+    {{ $p := split . " | " }}
+    {{ if and (ge (len $p) 3) (ge (index $p 0) $from) (le (index $p 0) $to) }}
+      {{ $events = $events | append (dict "d" (index $p 0) "t" (index $p 1) "x" (index $p 2)) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+<script type="application/json" id="alm-events-data">{{ $events | jsonify | safeJS }}</script>
+
+<section class="alm-section" aria-labelledby="alm-grid-h">
+  <h2 id="alm-grid-h" class="section-title">The next 30 days</h2>
+  <p class="alm-note">Times are Eastern, 24-hour, for North Adams. Dark sky means the Sun is more than 18° below the horizon. Each day is shaded by how much of the Moon is lit, from black at New Moon to grey at Full Moon. R is rise, S is set, and JD is the Julian Day at midnight Eastern.</p>
+  <div class="alm-grid" id="alm-grid">
+    <div class="alm-dow" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+    <div class="alm-days" id="alm-days"><p class="alm-loading">Loading…</p></div>
+  </div>
+</section>
+
+<p class="alm-more">NBAS meetings and public events are on the <a href="/series/nbas-events/">Events page</a>.</p>
+
+<script>
+(function () {
+  var A = window.Astronomy, TZ = 'America/New_York', DAYS = 30, HOUR = 3600000;
+  var at = function (t, o) { return new Intl.DateTimeFormat('en-US', Object.assign({ timeZone: TZ }, o)).format(t); };
+
+  var hm = function (t) { return at(t, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }); };
+  var clock = function (f) { return f ? hm(f.date) : '—'; };
+  var riseSet = function (body, here, start) {
+    return '<span>R ' + clock(A.SearchRiseSet(body, here, +1, start, 1)) + '</span> <span>S ' + clock(A.SearchRiseSet(body, here, -1, start, 1)) + '</span>';
+  };
+
+  /* Local midnight in Eastern time for a calendar day */
+  function midnight(y, m, d) {
+    var guess = Date.UTC(y, m - 1, d, 5);
+    var h = Number(at(new Date(guess), { hour: 'numeric', hourCycle: 'h23' }));
+    return new Date(guess - h * HOUR);
+  }
+  /* Eastern calendar date of an instant, as YYYY-MM-DD */
+  function eastDate(t) {
+    var p = {}; new Intl.DateTimeFormat('en-US', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' })
+      .formatToParts(t).forEach(function (x) { p[x.type] = x.value; });
+    return p.year + '-' + p.month + '-' + p.day;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  /* Moon glyph as SVG. angle: 0 New, 90 First Quarter, 180 Full, 270 Last Quarter.
+     Lit on the right while waxing, on the left while waning (northern sky). */
+  function moonSVG(angle) {
+    var R = 10, c = 12, k = Math.cos(angle * Math.PI / 180), rx = Math.abs(k) * R, wax = angle < 180, path;
+    if (wax) path = 'M' + c + ',' + (c - R) + ' A' + R + ',' + R + ' 0 0 1 ' + c + ',' + (c + R) + ' A' + rx + ',' + R + ' 0 0 ' + (k > 0 ? 0 : 1) + ' ' + c + ',' + (c - R) + 'Z';
+    else path = 'M' + c + ',' + (c - R) + ' A' + R + ',' + R + ' 0 0 0 ' + c + ',' + (c + R) + ' A' + rx + ',' + R + ' 0 0 ' + (k > 0 ? 1 : 0) + ' ' + c + ',' + (c - R) + 'Z';
+    return '<svg class="alm-moon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">' +
+      '<circle cx="12" cy="12" r="10" fill="#1b1b1b" stroke="#777" stroke-width="0.75"/>' +
+      '<path d="' + path + '" fill="#f2efe2"/></svg>';
+  }
+
+  /* Events grouped by their Eastern date; untimed events keep their listed date */
+  function eventsByDay() {
+    var out = {}, list = [];
+    try { list = JSON.parse(document.getElementById('alm-events-data').textContent) || []; } catch (e) {}
+    list.forEach(function (e) {
+      var key = e.d, time = '', text = e.x;
+      if (e.t && e.t !== '--:--') {
+        var when = new Date(e.d + 'T' + e.t + ':00Z');
+        if (!isNaN(when)) {
+          key = eastDate(when); time = hm(when);
+          /* An end time in the text, "until 09:28", is UT as well; earlier than the start means the next day */
+          text = text.replace(/until (\d{1,2}):(\d{2})/, function (all, h, min) {
+            var end = new Date(e.d + 'T' + h.padStart(2, '0') + ':' + min + ':00Z');
+            if (isNaN(end)) return all;
+            if (end < when) end = new Date(end.getTime() + 86400000);
+            return 'until ' + hm(end);
+          });
+        }
+      }
+      (out[key] = out[key] || []).push({ time: time, text: text });
+    });
+    return out;
+  }
+
+  function build() {
+    var box = document.getElementById('alm-days');
+    if (!A || !A.SearchRiseSet) { box.innerHTML = '<p>Sun and Moon times need the browser to load the astronomy library.</p>'; return; }
+    var here = new A.Observer(42.70, -73.11, 215), events = eventsByDay();
+    var p = eastDate(new Date()).split('-').map(Number);
+    var first = new Date(Date.UTC(p[0], p[1] - 1, p[2], 12));
+    var lead = first.getUTCDay(), total = Math.ceil((lead + DAYS) / 7) * 7, html = '';
+
+    for (var i = 0; i < total; i++) {
+      var n = i - lead;
+      if (n < 0 || n >= DAYS) { html += '<div class="alm-day alm-blank" aria-hidden="true"></div>'; continue; }
+      var day = new Date(first.getTime() + n * 86400000);
+      var y = day.getUTCFullYear(), m = day.getUTCMonth() + 1, d = day.getUTCDate();
+      var start = midnight(y, m, d), noon = new Date(start.getTime() + 12 * HOUR);
+      var key = y + '-' + String(m).padStart(2, '0') + '-' + String(d).padStart(2, '0');
+      var angle = A.MoonPhase(noon), frac = A.Illumination('Moon', noon).phase_fraction;
+      var shade = Math.round(0x66 * frac), bg = 'rgb(' + shade + ',' + shade + ',' + shade + ')';
+      var jd = Math.floor(start.getTime() / 86400000 + 2440587.5);
+      var label = (n === 0 || d === 1) ? day.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric' }) : String(d);
+      var full = day.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
+      var ev = (events[key] || []).map(function (e) {
+        return '<li>' + (e.time ? '<span class="alm-ev-time">' + e.time + '</span> ' : '') + '<span class="alm-ev-text">' + esc(e.text) + '</span></li>';
+      }).join('');
+
+      html += '<article class="alm-day' + (n === 0 ? ' alm-today' : '') + '" style="background:' + bg + '" aria-label="' + full + '">' +
+        '<header class="alm-day-head"><span class="alm-date">' + label + '</span>' +
+        '<span class="alm-wkday">' + day.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short' }) + '</span>' +
+        '<span class="alm-jd">JD ' + jd + '</span>' +
+        '<span class="alm-phase">' + moonSVG(angle) + Math.round(frac * 100) + '%</span></header>' +
+        '<dl class="alm-times">' +
+        '<dt>Sun</dt><dd>' + riseSet('Sun', here, start) + '</dd>' +
+        '<dt>Moon</dt><dd>' + riseSet('Moon', here, start) + '</dd>' +
+        '<dt>Dark</dt><dd><span>' + clock(A.SearchAltitude('Sun', here, -1, noon, 1, -18)) + ' – ' + clock(A.SearchAltitude('Sun', here, +1, noon, 1, -18)) + '</span></dd>' +
+        '</dl>' + (ev ? '<ul class="alm-ev">' + ev + '</ul>' : '') + '</article>';
+    }
+    box.innerHTML = html;
+  }
+
+  document.addEventListener('DOMContentLoaded', build);
+})();
+</script>
+{{ end }}

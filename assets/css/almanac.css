@@ -1,0 +1,54 @@
+/* CALENDAR AND ALMANAC (layouts/almanac/list.html): a 30-day grid, Sunday to Saturday */
+.alm-head { margin: 24px 0 20px; }
+.alm-sub { color: var(--text-muted); font-style: italic; margin: 6px 0 0; }
+.alm-section { margin-bottom: 36px; }
+.alm-note { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 12px; }
+.alm-loading { color: var(--text-muted); }
+.alm-more { color: var(--text-muted); }
+
+.alm-grid { border: 1px solid var(--border-soft); background: var(--deep-bg); }
+.alm-dow, .alm-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.alm-dow span { padding: 6px 8px; color: var(--gold-base); font-size: 0.8rem; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; text-align: center; border-bottom: 1px solid var(--border-soft); }
+.alm-days { gap: 1px; background: var(--border-soft); }
+.alm-day { min-width: 0; min-height: 150px; padding: 6px 8px 8px; color: #e8e8e8; font-size: 0.8rem; line-height: 1.35; }
+.alm-blank { background: #000; }
+.alm-today { outline: 2px solid var(--gold-base); outline-offset: -2px; }
+.alm-day-head { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 6px; margin-bottom: 4px; }
+.alm-date { color: #fff; font-weight: bold; font-size: 1rem; white-space: nowrap; }
+.alm-wkday { display: none; color: var(--text-muted); }
+.alm-jd { color: #cfd8dc; font-size: 0.7rem; white-space: nowrap; }
+.alm-phase { margin-left: auto; display: inline-flex; align-items: center; gap: 4px; color: #fff; }
+.alm-moon { flex: none; }
+.alm-times { font-variant-numeric: tabular-nums; display: grid; grid-template-columns: auto 1fr; gap: 0 6px; margin: 0; }
+.alm-times dt { color: var(--gold-base); }
+.alm-times dd { margin: 0; display: flex; flex-wrap: wrap; column-gap: 8px; }
+.alm-times dd span { white-space: nowrap; }
+.alm-ev { font-size: 0.75rem; list-style: none; margin: 6px 0 0; padding: 4px 0 0; border-top: 1px solid rgba(255,255,255,0.18); }
+/* An event's text stays whole: if it does not fit beside its time, it drops to the line below */
+.alm-ev li { margin: 2px 0; color: #fff; }
+.alm-ev-text { display: inline-block; max-width: 100%; vertical-align: top; }
+.alm-ev-time { color: #cfd8dc; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+/* v2.0 (task 2.9): the grid stays inside the standard page width, so days always use the
+   tighter spacing that lets the date, JD, Moon and times fit on their lines */
+@media (min-width: 1000px) {
+  .alm-day { padding: 5px 5px 7px; }
+  .alm-day-head { column-gap: 4px; }
+  .alm-date { font-size: 0.9rem; }
+  .alm-jd { font-size: 0.62rem; }
+  .alm-phase { gap: 2px; font-size: 0.7rem; }
+  .alm-moon { width: 18px; height: 18px; }
+  .alm-times { font-size: 0.7rem; column-gap: 4px; }
+  .alm-times dd { column-gap: 4px; }
+  .alm-ev { font-size: 0.68rem; }
+}
+
+/* Narrow screens: one day per row, no weekday header or blank cells */
+@media (max-width: 999.98px) {
+  .alm-dow { display: none; }
+  .alm-days { grid-template-columns: 1fr; }
+  .alm-blank { display: none; }
+  .alm-day { min-height: 0; font-size: 0.9rem; }
+  .alm-ev { font-size: 0.85rem; }
+  .alm-wkday { display: inline; }
+}
