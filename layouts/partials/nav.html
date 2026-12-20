@@ -91,4 +91,4 @@
     </div>
   </div>
 </nav>
-{{ with resources.Get "js/v2-nav.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
+{{ with resources.Get "js/v2-nav.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}
