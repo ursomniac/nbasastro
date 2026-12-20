@@ -5,7 +5,7 @@ description: "Get answers to your astronomy questions: learn about membership, e
 date: 2026-04-01
 ---
 
-# NBAS: Frequently Asked Questions
+## NBAS: Frequently Asked Questions
 
 1. _I don't have a telescope, but I love astronomy.  Is this group for me?_
     Absolutely!  We welcome members of all backgrounds.   Members are more

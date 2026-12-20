@@ -13,7 +13,7 @@ Welcome to the Northern Berkshire Astronomical Society Star Party!
 
 If you'd like to attend one of our public events, we'd love to share our passion for astronomy with you!
 
-# Event Rules & Etiquette
+## Event Rules & Etiquette
 
 Since our events are usually held at night - and in the dark - to
 ensure everyone has the best possible viewing experience and to protect sensitive equipment, 

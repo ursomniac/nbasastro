@@ -11,9 +11,9 @@ sso_planets: ["Venus"]
 ---
 
 
-# Moon Occults Venus — June 17, 2026
+## Moon Occults Venus — June 17, 2026
 
-## The Event
+$## The Event
 
 On the afternoon of **June 17, 2026**, the crescent Moon will pass directly in front of Venus in a rare daytime celestial event known as an **occultation**. Beginning at approximately **2:47 PM**, Venus will slip behind the Moon's dark (unlit) limb — disappearing almost instantaneously, as the Moon has no atmosphere to cause a gradual fade. The planet will remain hidden for just over two and a half hours before reappearing from behind the Moon's bright limb at approximately **5:14 PM**, popping back into view just as sharply as it vanished.
 

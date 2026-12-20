@@ -5,7 +5,7 @@ description: "Learn about our mission, goals, and services as an amateur astrono
 date: 2026-04-01
 ---
 
-# The Northern Berkshire Astronomical Society
+## The Northern Berkshire Astronomical Society
 
 * Founded 2023
 

@@ -11,7 +11,7 @@ thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 ---
 
-# Sep. 12: Public Observing Event at Williamstown Historical Museum
+## Sep. 12: Public Observing Event at Williamstown Historical Museum
 
 {{< nbas-image src="banner.webp" fullwidth="true" >}}
 

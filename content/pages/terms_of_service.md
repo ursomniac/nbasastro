@@ -5,7 +5,7 @@ description: "Understand our website's rules and guidelines, including intellect
 date: 2026-04-01
 ---
 
-# NBAS Website Terms of Service 
+## NBAS Website Terms of Service 
 
 **Effective Date**: 2026 April 1
 
