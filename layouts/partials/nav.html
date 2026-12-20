@@ -82,7 +82,7 @@
       {{- $cols := slice
           (dict "h" "Solar System" "keys" (slice "sso_asteroids" "sso_comets" "sso_meteors" "sso_moons" "sso_planets") "labels" (dict "sso_planets" "Planets" "sso_comets" "Comets" "sso_asteroids" "Asteroids" "sso_meteors" "Meteors" "sso_moons" "Moons"))
           (dict "h" "Stars & Systems" "keys" (slice "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_bright" "stars_exotic") "labels" dict)
-          (dict "h" "DSO Catalogs" "keys" (slice "dso_caldwell" "dso_messier" "dso_ngc" "dso_other") "labels" (dict "dso_messier" "MESSIER" "dso_caldwell" "CALDWELL" "dso_ngc" "NGC" "dso_other" "OTHER")) }}
+          (dict "h" "DSO Catalogs" "keys" (slice "dso_caldwell" "dso_messier" "dso_ngc" "dso_other") "labels" (dict "dso_messier" "Messier" "dso_caldwell" "Caldwell" "dso_ngc" "NGC" "dso_other" "Other")) }}
       {{- range $cols }}
       {{- $labels := .labels }}
       <div>
