@@ -1,27 +1,36 @@
-{{/* layouts/series/taxonomy.html
-     Handles: /series/
-     Shows each series as a card: title, description (from front matter), article count.
-     Uses .Page.Params.description per Hugo taxonomy metadata docs.
-     Safe — does NOT affect tags, authors, or any other taxonomy.
-*/}}
+{{/* layouts/series/taxonomy.html: /series/ (v2.0 task 3.6)
+     One tile per series: a picture from its newest article (banner, else thumbnail), the
+     series name and description from content/series/<slug>/_index.md, the article count
+     (guide children left out, as on the series pages) and the newest article. A to Z by name.
+     Safe: does not affect tags, authors or any other taxonomy. */}}
 {{ define "main" }}
-<section class="nbas-series-list">
-  <h1>Article Series</h1>
-  <hr class="section-divider">
-  <div class="list-container">
-    <div class="hub-grid">
-      {{ range .Data.Terms }}
-        <div class="hub-card">
-          <div class="hub-info">
-            <a href="{{ .Page.RelPermalink }}" class="hub-link">{{ .Page.Title }}</a>
-            {{ with .Page.Description }}
-              <div class="hub-summary">{{ . }}</div>
-            {{ end }}
-          </div>
-          <span class="hub-count">{{ len (where .Pages "Layout" "ne" "guide_child") }} Articles</span>
-        </div>
-      {{ end }}
-    </div>
+{{ with resources.Get "css/v2-series.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
+{{- $terms := slice }}
+{{- range .Data.Terms }}{{ $pages := where .Pages "Layout" "ne" "guide_child" }}{{ if $pages }}{{ $terms = $terms | append (dict "page" .Page "pages" $pages "key" (lower (replaceRE "^(A|The) " "" .Page.LinkTitle))) }}{{ end }}{{ end }}
+{{- $total := 0 }}{{ range $terms }}{{ $total = add $total (len .pages) }}{{ end }}
+<section class="v2series">
+  <header class="v2series-head">
+    <h1>Article Series</h1>
+    <p>{{ len $terms }} series. Each one gathers articles on one theme, newest first.</p>
+  </header>
+  <div class="v2series-grid">
+    {{- range sort $terms "key" }}
+    {{- $t := .page }}{{ $latest := index .pages.ByPublishDate.Reverse 0 }}
+    {{- $img := false }}{{ $fit := false }}
+    {{- range first 6 .pages.ByPublishDate.Reverse }}{{ if not $img }}{{ $p := . }}
+      {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fill "600x315 Center webp" }}{{ end }}{{ end }}
+      {{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fit "600x315 webp" }}{{ $fit = true }}{{ end }}{{ end }}{{ end }}
+    {{- end }}{{ end }}
+    <article class="v2series-tile">
+      <a class="v2series-pic{{ if $fit }} is-fit{{ end }}" href="{{ $t.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}</a>
+      <div class="v2series-body">
+        <h2><a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a></h2>
+        <span class="v2series-count">{{ len .pages }} {{ cond (eq (len .pages) 1) "article" "articles" }}</span>
+        {{ with $t.Description }}<p class="v2series-desc">{{ . }}</p>{{ end }}
+        {{ with $latest }}<a class="v2series-latest" href="{{ .RelPermalink }}"><span>Newest</span> {{ .Title }} <span class="v2series-date">· {{ .PublishDate.Format "Jan 2, 2006" }}</span></a>{{ end }}
+      </div>
+    </article>
+    {{- end }}
   </div>
 </section>
 {{ end }}

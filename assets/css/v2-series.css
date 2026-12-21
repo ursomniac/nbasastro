@@ -1,0 +1,21 @@
+/* v2.0 Series index (/series/, task 3.6). Site colors, not the homepage's. */
+.v2series-head { margin: 8px 0 22px; }
+.v2series-head h1 { margin: 0 0 4px; }
+.v2series-head p { margin: 0; color: var(--text-muted, #b0bec5); }
+.v2series-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.v2series-tile { display: flex; flex-direction: column; background: var(--space-blue, #1a2a44); border: 1px solid var(--border-soft, #3a4a64); border-radius: 12px; overflow: hidden; }
+.v2series-pic { display: block; flex: none; overflow: hidden; aspect-ratio: 1200 / 630; background: #0d1421; }
+.v2series-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.v2series-pic.is-fit img { object-fit: contain; }
+.v2series-body { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; flex: 1 1 auto; }
+.v2series-body h2 { margin: 0 !important; padding: 0 !important; border: 0 !important; font-size: 1.3rem; line-height: 1.25; }
+.v2series-body h2 a { color: var(--text-pure, #fff) !important; text-decoration: none !important; }
+.v2series-body h2 a:hover { color: var(--gold-base, #f8d44e) !important; }
+.v2series-count { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold-dim, #d4af37); }
+.v2series-desc { margin: 0; font-size: 15px; line-height: 1.45; color: var(--text-main, #d1d1d1); }
+.v2series-latest { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border-soft, #3a4a64); font-size: 14px; line-height: 1.4; color: var(--text-main, #d1d1d1) !important; text-decoration: none !important; }
+.v2series-latest > span:first-child { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold-dim, #d4af37); margin-right: 4px; }
+.v2series-latest:hover { color: var(--gold-base, #f8d44e) !important; }
+.v2series-date { color: var(--text-muted, #b0bec5); }
+@media (max-width: 1000px) { .v2series-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .v2series-grid { grid-template-columns: 1fr; } }
