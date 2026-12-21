@@ -1,6 +1,7 @@
 {{/* v2.0 tag page (Tags review, M3): the tag, its count, every article as the v2 card, newest first,
      and a row of the other tags. */}}
 {{ define "main" }}
+{{- /* Paginate only so the v1.2 /page/1/ redirect URL still exists (build comparison, 3.12); one pager page, every page shows the full list. */}}{{ $_ := .Paginate .Pages 10000 }}
 {{- with resources.Get "css/v2-tags.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
 {{- $pages := .Pages.ByPublishDate.Reverse }}
 <section class="v2tags">

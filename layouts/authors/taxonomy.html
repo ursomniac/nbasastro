@@ -1,6 +1,7 @@
 {{/* v2.0 /authors/ listing (task 3.9): authors and contributors together, A to Z by last name,
      NBAS Staff at the end. A name in both shows once, at its author page, with both counts added. */}}
 {{ define "main" }}
+{{- /* Paginate only so the v1.2 /page/1/ redirect URL still exists (build comparison, 3.12); one pager page, every page shows the full list. */}}{{ $_ := .Paginate .Pages 10000 }}
 {{- with resources.Get "css/v2-person.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
 {{- $byName := dict }}{{ $order := slice }}
 {{- range $tax := slice "authors" "contributors" }}

@@ -1,2 +1,3 @@
 {{/* v2.0 contributor page (task 3.9): the same person template as authors */}}
-{{ define "main" }}{{ partial "v2/person.html" . }}{{ end }}
+{{ define "main" }}{{- /* Paginate only so the v1.2 /page/1/ redirect URL still exists (build comparison, 3.12); one pager page, every page shows the full list. */}}{{ $_ := .Paginate .Pages 10000 }}
+{{ partial "v2/person.html" . }}{{ end }}
