@@ -1,0 +1,11 @@
+/* v2.0 Tags pages (/tags/ and /tags/<tag>/). Site colors. */
+.v2tags-head { margin: 8px 0 20px; }
+.v2tags-head h1 { margin: 0 0 4px; }
+.v2tags-head p { margin: 0; color: var(--text-muted, #b0bec5); }
+.v2tags-kicker a { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold-dim, #d4af37) !important; text-decoration: none !important; }
+.v2tags-cloud { display: flex; flex-wrap: wrap; gap: 10px; }
+.v2tags-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; box-sizing: border-box; padding: 6px 14px; border: 1px solid var(--border-soft, #3a4a64); border-radius: 20px; background: var(--space-blue, #1a2a44); color: var(--text-pure, #fff) !important; font-weight: 600; text-decoration: none !important; }
+.v2tags-chip:hover { border-color: var(--gold-base, #f8d44e); color: var(--gold-base, #f8d44e) !important; }
+.v2tags-chip span { font-weight: 400; font-size: 14px; color: var(--text-muted, #b0bec5); }
+.v2tags-more { margin-top: 22px; color: var(--text-muted, #b0bec5); }
+.v2tags-h2 { margin-top: 32px !important; font-size: 1.2rem; }

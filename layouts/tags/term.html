@@ -1,0 +1,21 @@
+{{/* v2.0 tag page (Tags review, M3): the tag, its count, every article as the v2 card, newest first,
+     and a row of the other tags. */}}
+{{ define "main" }}
+{{- with resources.Get "css/v2-tags.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
+{{- $pages := .Pages.ByPublishDate.Reverse }}
+<section class="v2tags">
+  <header class="v2tags-head">
+    <span class="v2tags-kicker"><a href="/tags/">Tags</a></span>
+    <h1>{{ .Title }}</h1>
+    <p>{{ len $pages }} {{ cond (eq (len $pages) 1) "article" "articles" }} tagged “{{ .Title }}”.</p>
+  </header>
+  <div class="article-list">
+    {{- range $pages }}{{ partial "article-card.html" (dict "context" .) }}{{ end }}
+  </div>
+  <h2 class="v2tags-h2">Other tags</h2>
+  <div class="v2tags-cloud">
+    {{- $here := .RelPermalink }}
+    {{- range site.Taxonomies.tags.Alphabetical }}{{ if ne .Page.RelPermalink $here }}<a class="v2tags-chip" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}<span>{{ .Count }}</span></a>{{ end }}{{ end }}
+  </div>
+</section>
+{{ end }}

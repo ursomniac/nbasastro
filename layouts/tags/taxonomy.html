@@ -1,0 +1,19 @@
+{{/* v2.0 /tags/ (Tags review, M3): every tag A to Z as a chip with its count. Replaces the
+     generic list, which drew each tag as an article card. */}}
+{{ define "main" }}
+{{- /* Paginate only so /tags/page/N/ URLs from v1.2 still exist; every page shows the full list. */}}
+{{- $_ := .Paginate .Pages }}
+{{- with resources.Get "css/v2-tags.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
+<section class="v2tags">
+  <header class="v2tags-head">
+    <h1>Tags</h1>
+    <p>{{ len .Data.Terms }} tags across the library. Pick one to see every article that carries it.</p>
+  </header>
+  <div class="v2tags-cloud">
+    {{- range .Data.Terms.Alphabetical }}
+    <a class="v2tags-chip" href="{{ .Page.RelPermalink }}">{{ .Page.LinkTitle }}<span>{{ .Count }}</span></a>
+    {{- end }}
+  </div>
+  <p class="v2tags-more">Looking for something broader? Try the <a href="/series/">series</a>, the <a href="/knowledge-hub/">Knowledge Hub</a> or the search box above.</p>
+</section>
+{{ end }}
