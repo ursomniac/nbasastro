@@ -1,0 +1,38 @@
+/* v2.0 phone pass (task 3.11). Loaded last in the main bundle so it wins over the v1.2 rules.
+   Goal: article text starts on the first phone screen (390 x 844). */
+@media (max-width: 600px) {
+  /* Header: one compact line, logo and site name; the tagline is left out on phones */
+  .nbas-header { height: auto !important; }
+  .nbas-header-left { padding: 8px 12px !important; justify-content: flex-start !important; text-align: left !important; box-sizing: border-box; }
+  .nbas-header-left a { flex: none; }
+  .nbas-logo { max-height: 48px !important; width: auto; margin-right: 10px !important; }
+  .nbas-header .branding { min-width: 0; }
+  .nbas-header .branding .nbas-site-title { font-size: 1.05rem !important; line-height: 1.2; margin: 0; }
+  .nbas-header .branding .nbas-site-tagline { display: none; }
+  /* Nav: smaller items, so the six menus fit on one or two lines */
+  .v2nav-bar { padding: 4px 6px 6px; gap: 0; min-height: 0; }
+  .v2nav-item { font-size: 14px; padding: 9px 5px 7px; letter-spacing: 0.02em; }
+  .v2nav-store, .v2nav-newhere { font-size: 15px; height: 36px; padding: 0 10px; margin: 2px 6px 2px 0; }
+  .v2nav-search { margin: 4px 0 2px; }
+  .v2nav-search input { height: 38px; }
+  /* Article header: tighter spacing, share buttons on one short line */
+  .article-header { padding-top: 0 !important; margin-top: 4px !important; }
+  .v2-rail-acc { margin: 0 0 10px !important; }
+  .social-share-container { gap: 8px; margin: 8px 0 12px; padding: 6px 0; }
+  .share-title { display: none; }
+  .share-btn { padding: 6px 10px; }
+  /* Article body: the accordion sits closer to the article; pictures stay inside the screen
+     (the 2px gold border was drawn outside a 100% width) */
+  .v2-article-layout { gap: 12px; }
+  .nbas-media-container { margin: 1.25rem 0 !important; }
+  .nbas-media-img { box-sizing: border-box; }
+  /* Constellation pages: the profile box spans the column instead of floating with empty space beside it */
+  .nbas-constellation-profile { float: none !important; width: auto !important; margin: 0 0 16px !important; }
+  /* Wide tables scroll sideways inside themselves instead of widening the page */
+  .article-body table { display: block; max-width: 100%; overflow-x: auto; }
+  /* Newsletter PDF card: stack the cover and the buttons, and let the buttons wrap */
+  .newsletter-card { flex-direction: column !important; align-items: stretch !important; }
+  .newsletter-actions { flex-wrap: wrap !important; }
+  /* Lists: pagination wraps instead of pushing the page sideways */
+  .pagination { flex-wrap: wrap; justify-content: center; row-gap: 6px; }
+}

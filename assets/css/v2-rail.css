@@ -41,3 +41,14 @@ a.v2-item:hover .v2-itemtitle { color: #e2bd57; }
 .v2-rail h2.v2-cell-label { border: 0 !important; padding: 0 !important; margin: 0 0 12px !important; }
 .v2-rail .v2nav-meeting { align-self: stretch; }
 .v2-cal[hidden] { display: none; }
+
+/* Phone (task 3.11): sidebar as a closed accordion above the article */
+.v2-rail-sum { display: none; }
+@media (max-width: 1100px) {
+  .v2-rail-acc { order: -1; margin: 4px 0 6px; background: #111a2c; border: 1px solid #2e3c58; border-radius: 8px; }
+  .v2-rail-sum { display: flex; align-items: center; cursor: pointer; list-style: none; min-height: 44px; padding: 8px 14px; font: 600 15px Barlow, system-ui, sans-serif; color: #f3f5f9; }
+  .v2-rail-sum::-webkit-details-marker { display: none; }
+  .v2-rail-sum::after { content: "\25BE"; margin-left: auto; color: #e2bd57; }
+  .v2-rail-acc[open] .v2-rail-sum::after { content: "\25B4"; }
+  .v2-rail-acc .v2-rail { padding: 0 10px 12px; }
+}

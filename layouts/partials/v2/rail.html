@@ -13,8 +13,15 @@
     (partial "v2/cells/nbas-calendar.html" .)
     (partial "v2/cells/on-this-page.html" .) }}
 {{- $out := "" }}{{ range $cells }}{{ $out = printf "%s%s" $out (trim . " \n\t") }}{{ end }}
+{{- /* Phone (task 3.11): the sidebar sits above the article as a closed accordion, so the article
+     text starts on the first screen. On wide screens it is opened by the script below and the
+     summary line is hidden, so it reads as the usual right-hand sidebar. */}}
 {{- with $out }}
-<aside class="v2-rail" aria-label="Article sidebar" data-pagefind-ignore>
+<details class="v2-rail-acc" data-pagefind-ignore>
+<summary class="v2-rail-sum">Series, objects and more for this article</summary>
+<aside class="v2-rail" aria-label="Article sidebar">
 {{ . | safeHTML }}
 </aside>
+</details>
+<script>(function(){var d=document.currentScript.previousElementSibling,m=window.matchMedia('(min-width: 1101px)');function f(){if(m.matches)d.open=true;}f();if(m.addEventListener)m.addEventListener('change',f);})();</script>
 {{- end }}
