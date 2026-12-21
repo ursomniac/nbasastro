@@ -42,10 +42,12 @@
 <div class="v2home-leadrow">
   {{- with $lead }}
   {{- $img := false }}{{ $p := . }}
-  {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fill "1200x630 Center webp" }}{{ end }}{{ end }}
+  {{- /* A banner much wider than 1200x630 (MAD 14 is 1440x520) is shown whole, not cropped and enlarged */}}
+  {{- $wide := false }}
+  {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ if gt (div (float .Width) .Height) 2.1 }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 1200) 1200 .Width)) }}{{ $wide = true }}{{ else }}{{ $img = .Fill "1200x630 Center webp" }}{{ end }}{{ end }}{{ end }}
   {{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fit "1200x630 webp" }}{{ end }}{{ end }}{{ end }}
   <article class="v2home-lead" aria-labelledby="v2home-lead-h">
-    {{- with $img }}<a href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img class="v2home-leadimg" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt=""></a>{{ end }}
+    {{- with $img }}<a href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img class="v2home-leadimg{{ if $wide }} is-wide{{ end }}" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt=""></a>{{ end }}
     <span class="v2home-kicker">Newest article{{ with $p.Params.series }}{{ $s := index . 0 }} · {{ with site.GetPage (printf "series/%s" ($s | urlize)) }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ else }}{{ $s | humanize }}{{ end }}{{ end }}</span>
     <h2 id="v2home-lead-h" class="v2home-leadtitle"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
     {{ with .Description }}<p class="v2home-leadblurb">{{ . }}</p>{{ end }}
