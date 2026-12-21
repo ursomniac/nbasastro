@@ -28,7 +28,7 @@ jobs:
           cache-dependency-path: .github/workflows/hugo.yml
       - uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.172.4'  # pinned; see the Hugo upgrade policy in the v2.0 launch recipe (move it every 3 months)
           extended: true
       - name: Sync calendar
         run: |
