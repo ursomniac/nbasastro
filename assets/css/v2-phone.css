@@ -33,6 +33,8 @@
   /* Newsletter PDF card: stack the cover and the buttons, and let the buttons wrap */
   .newsletter-card { flex-direction: column !important; align-items: stretch !important; }
   .newsletter-actions { flex-wrap: wrap !important; }
+  /* Galleries: a column never asks for more than the screen (one gallery sets --grid-size: 360px) */
+  .article-body .nbas-gallery-grid { grid-template-columns: repeat(auto-fill, minmax(min(var(--grid-size, 250px), 100%), 1fr)) !important; }
   /* Lists: pagination wraps instead of pushing the page sideways */
   .pagination { flex-wrap: wrap; justify-content: center; row-gap: 6px; }
 }
