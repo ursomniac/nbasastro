@@ -10,8 +10,11 @@
     <button class="v2nav-item" type="button" aria-expanded="false" aria-controls="v2nav-{{ lower . }}">{{ . }}<svg aria-hidden="true" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
     {{- end }}
     <span class="v2nav-spacer"></span>
-    {{/* Search (task 1.11): the existing Pagefind search, moved here from the v1.2 sidebar until the search task. */}}
-    <div id="search" class="v2nav-search" role="search" aria-label="Search the site"></div>
+    {{/* Search (task 3.8): the box opens a full-width results overlay under the bar (js/v2-search.js, Pagefind JS API). */}}
+    <form class="v2nav-search" role="search" action="#" onsubmit="return false">
+      <label class="v2s-vh" for="v2s-q">Search the site</label>
+      <input id="v2s-q" type="search" placeholder="Search articles and objects" autocomplete="off" aria-controls="v2s" aria-expanded="false">
+    </form>
     <a class="v2nav-store" href="https://nbas-shop.fourthwall.com/"><svg aria-hidden="true" width="30" height="22" viewBox="0 0 30 22"><path d="M6 9l1.45 3.00 3.30 0.50-2.40 2.30 0.60 3.30-2.95-1.55-2.95 1.55 0.60-3.30-2.40-2.30 3.30-0.50z"/><path d="M15 1l1.74 3.60 3.96 0.60-2.88 2.76 0.72 3.96-3.54-1.86-3.54 1.86 0.72-3.96-2.88-2.76 3.96-0.60z"/><path d="M25 10l1.16 2.40 2.64 0.40-1.92 1.84 0.48 2.64-2.36-1.24-2.36 1.24 0.48-2.64-1.92-1.84 2.64-0.40z"/></svg>NBAS Store</a>
     <a class="v2nav-newhere" href="/invitation/">New here?</a>
   </div>
@@ -178,5 +181,18 @@
       {{ partial "v2/next-meeting.html" . }}
     </div>
   </div>
+{{/* SEARCH OVERLAY (task 3.8): compact rows, the first 8 then "Show all", type chips */}}
+<div id="v2s" class="v2s" role="region" aria-label="Search results" data-pagefind-ignore="all" hidden>
+  <div class="v2s-inner">
+    <div class="v2s-top">
+      <div class="v2s-chips" role="group" aria-label="Filter by type"></div>
+      <button type="button" class="v2s-close" aria-label="Close search">Close ✕</button>
+    </div>
+    <p class="v2s-status" aria-live="polite"></p>
+    <ol class="v2s-list"></ol>
+    <button type="button" class="v2s-all" hidden></button>
+  </div>
+</div>
 </nav>
+{{ with resources.Get "js/v2-search.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}
 {{ with resources.Get "js/v2-nav.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}

@@ -119,9 +119,15 @@
 {{ end }}
 
 
-  {{/* PAGEFIND UI ASSETS */}}
-  <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
-  <script src="/pagefind/pagefind-ui.js"></script>
+  {{/* SEARCH TYPE (v2.0 task 3.8): one Pagefind filter and meta value per page, for the type chips
+       and row labels in the search overlay (js/v2-search.js). Pagefind reads filters outside
+       data-pagefind-body and inside data-pagefind-ignore (pagefind.app/docs/filtering/). */}}
+  {{- $ptype := "Page" }}{{ $ser := .Params.series | default slice }}{{ $sec := .Section }}
+  {{- if eq $sec "quizzes" }}{{ $ptype = "Quiz" }}
+  {{- else if eq $sec "articles" }}{{ $ptype = "Article" }}{{ if in $ser "nbas-newsletter" }}{{ $ptype = "Newsletter" }}{{ else if intersect $ser (slice "nbas-events" "nbas-announcements" "members-skies") }}{{ $ptype = "Club" }}{{ end }}
+  {{- else if or (hasPrefix $sec "dso_") (hasPrefix $sec "sso_") (hasPrefix $sec "stars_") (eq $sec "explorer") }}{{ $ptype = "Sky object" }}
+  {{- else if eq $sec "guides" }}{{ $ptype = "Guide" }}{{ end }}
+  <meta data-pagefind-filter="type[content]" data-pagefind-meta="type[content]" content="{{ $ptype }}">
 
 {{/* ASTRONOMY */}}
 <script>window.exports = {};</script>
