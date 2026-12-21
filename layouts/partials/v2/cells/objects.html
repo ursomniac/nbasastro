@@ -3,11 +3,12 @@
      same prefix their term pages use in their headings. */}}
 {{- $page := . }}
 {{- $keys := slice "sso_planets" "sso_moons" "sso_comets" "sso_asteroids" "sso_meteors" "stars_bright" "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_exotic" "dso_messier" "dso_caldwell" "dso_ngc" "dso_other" }}
-{{- $items := slice }}
+{{- $items := slice }}{{ $seen := slice }}
 {{- range $keys }}{{ $k := . }}{{ range index $page.Params $k }}
   {{- $t := site.GetPage (printf "/%s/%s" $k (urlize .)) }}
   {{- $pre := index (dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC ") $k | default "" }}
-  {{- with $t }}{{ $items = $items | append (dict "url" .RelPermalink "label" (printf "%s%s" $pre .LinkTitle)) }}{{ end }}
+  {{- /* One chip per name: an object tagged in two lists (Fomalhaut: bright and nearby) shows once, at the first */}}
+  {{- with $t }}{{ $label := printf "%s%s" $pre .LinkTitle }}{{ if not (in $seen $label) }}{{ $items = $items | append (dict "url" .RelPermalink "label" $label) }}{{ $seen = $seen | append $label }}{{ end }}{{ end }}
 {{- end }}{{ end }}
 {{- with $items }}
 <section class="v2-cell" id="objects">

@@ -45,6 +45,10 @@
 <!-- Open Graph / Facebook -->
 <meta property="og:site_name" content="Northern Berkshire Astronomical Society">
 <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}">
+{{- /* v2.0 (M4 step 7): canonical on single pages and the homepage. List pages are left out: page 2 onwards
+     must be its own canonical (https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading),
+     and the head cannot read the page number without starting the paginator. */}}
+{{- if or .IsPage .IsHome }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:title" content="{{ .Title }}">
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}Northern Berkshire's home for amateur astronomy — whatever your experience, you belong under our skies.{{ end }}{{ end }}">
@@ -153,6 +157,9 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Barlow:wght@400;600&family=Barlow+Condensed:wght@300;600&display=swap">
+{{- /* v2.0 (M4 step 8): analytics only in production builds, so hugo server (development) stays out of GA4 and Clarity.
+     https://gohugo.io/functions/hugo/isproduction/ */}}
+{{- if hugo.IsProduction }}
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z1GR5QBJ2R"></script>
 <script>
@@ -170,5 +177,6 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "x200n1m6gx");
 </script>
+{{- end }}
 {{ partial "schema.html" . }}
 </head>
