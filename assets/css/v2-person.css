@@ -1,0 +1,42 @@
+/* v2.0 author and contributor pages and the /authors/ listing (task 3.9). Site colors. */
+.v2person-head { display: flex; gap: 22px; align-items: center; margin: 8px 0 16px; }
+.v2person-photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold-base, #f8d44e); flex: none; }
+.v2person-head h1 { margin: 0 0 4px; }
+.v2person-role { margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold-dim, #d4af37); }
+.v2person-short { margin: 4px 0 0; color: var(--text-main, #d1d1d1); }
+.v2person-links { margin: 4px 0 0; font-size: 15px; }
+.v2person-bio { max-width: 800px; }
+.v2person-glance { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: flex-start; background: var(--space-blue, #1a2a44); border: 1px solid var(--border-soft, #3a4a64); border-radius: 12px; padding: 16px 20px; margin: 22px 0 8px; }
+.v2person-glance > div:not(.v2person-objs) { display: flex; flex-direction: column; }
+.v2person-glance b { font-size: 26px; line-height: 1.1; color: var(--text-pure, #fff); }
+.v2person-glance span { font-size: 14px; color: var(--text-muted, #b0bec5); }
+.v2person-objs { flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px; }
+.v2person-label { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold-dim, #d4af37) !important; }
+.v2person-objs .v2card-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.v2person-h2 { margin-top: 28px !important; }
+.v2person-group { margin-top: 26px; }
+.v2person-grouphead { display: flex; align-items: baseline; gap: 10px; border-bottom: 1px solid var(--border-soft, #3a4a64); padding-bottom: 6px; margin-bottom: 10px; }
+.v2person-grouphead h3 { margin: 0; }
+.v2person-grouphead span { color: var(--text-muted, #b0bec5); font-size: 15px; }
+.v2person-more summary { cursor: pointer; display: inline-block; margin: 6px 0; padding: 8px 14px; border: 1px solid var(--border-soft, #3a4a64); border-radius: 8px; font-weight: 600; color: var(--text-pure, #fff); }
+.v2person-more summary:hover { border-color: var(--gold-base, #f8d44e); }
+.v2person-more[open] summary { margin-bottom: 4px; }
+.v2person-rows { list-style: none; margin: 0; padding: 0; }
+.v2person-rows li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 2px; border-bottom: 1px solid var(--border-soft, #3a4a64); }
+.v2person-rows a { color: var(--text-pure, #fff) !important; font-weight: 600; text-decoration: none !important; }
+.v2person-rows a:hover { color: var(--gold-base, #f8d44e); }
+.v2person-rows span { color: var(--text-muted, #b0bec5); font-size: 14px; white-space: nowrap; }
+.v2people-head { margin: 8px 0 18px; }
+.v2people-head h1 { margin: 0 0 4px; }
+.v2people-head p { margin: 0; color: var(--text-muted, #b0bec5); }
+.v2people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; }
+.v2people-sep { grid-column: 1 / -1; border-top: 1px solid var(--border-soft, #3a4a64); margin: 6px 0 0; }
+.v2people-row { display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: var(--space-blue, #1a2a44); border: 1px solid var(--border-soft, #3a4a64); border-radius: 12px; text-decoration: none !important; }
+.v2people-row:hover { border-color: var(--gold-base, #f8d44e); }
+.v2people-pic { width: 60px; height: 60px; border-radius: 50%; overflow: hidden; flex: none; display: flex; align-items: center; justify-content: center; background: #0d1421; color: var(--gold-base, #f8d44e); font: 600 24px Marcellus, serif; }
+.v2people-pic img { width: 100%; height: 100%; object-fit: cover; }
+.v2people-text { display: flex; flex-direction: column; min-width: 0; }
+.v2people-text b { color: var(--text-pure, #fff); font-size: 18px; }
+.v2people-text span { color: var(--text-muted, #b0bec5); font-size: 14px; }
+.v2people-n { margin-left: auto; color: var(--gold-dim, #d4af37); font-size: 14px; white-space: nowrap; }
+@media (max-width: 700px) { .v2people { grid-template-columns: 1fr; } .v2person-head { flex-direction: column; align-items: flex-start; } }

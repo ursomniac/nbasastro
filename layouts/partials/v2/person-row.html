@@ -1,0 +1,7 @@
+{{- $p := .page }}
+<a class="v2people-row" href="{{ $p.RelPermalink }}">
+  {{- $ph := false }}{{ with $p.Params.photo }}{{ with $p.Resources.GetMatch . }}{{ $ph = .Fill "120x120 Center webp" }}{{ end }}{{ end }}
+  <span class="v2people-pic">{{ with $ph }}<img src="{{ .RelPermalink }}" width="60" height="60" alt="">{{ else }}{{ substr $p.Title 0 1 }}{{ end }}</span>
+  <span class="v2people-text"><b>{{ $p.Title }}</b><span>{{ with $p.Params.role }}{{ . }}{{ else }}{{ .kind }}{{ end }}</span></span>
+  <span class="v2people-n">{{ .n }} {{ cond (eq .n 1) "item" "items" }}</span>
+</a>

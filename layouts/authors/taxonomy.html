@@ -1,0 +1,28 @@
+{{/* v2.0 /authors/ listing (task 3.9): authors and contributors together, A to Z by last name,
+     NBAS Staff at the end. A name in both shows once, at its author page, with both counts added. */}}
+{{ define "main" }}
+{{- with resources.Get "css/v2-person.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
+{{- $byName := dict }}{{ $order := slice }}
+{{- range $tax := slice "authors" "contributors" }}
+  {{- range $k, $t := index site.Taxonomies $tax }}
+    {{- $n := len (where $t.Pages "Layout" "ne" "guide_child") }}
+    {{- $name := lower $t.Page.Title }}
+    {{- if and $n (ne $k "tbd") }}
+      {{- with index $byName $name }}
+        {{- $byName = merge $byName (dict $name (merge . (dict "n" (add .n $n)))) }}
+      {{- else }}
+        {{- $byName = merge $byName (dict $name (dict "page" $t.Page "n" $n "kind" (cond (eq $tax "authors") "Author" "Contributor") "key" (lower (printf "%s %s" (index (last 1 (split $t.Page.Title " ")) 0) $t.Page.Title)))) }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{- $rows := slice }}{{ $staff := false }}
+{{- range $name, $r := $byName }}{{ if eq $name "nbas staff" }}{{ $staff = $r }}{{ else }}{{ $rows = $rows | append $r }}{{ end }}{{ end }}
+<section class="v2person">
+  <header class="v2people-head"><h1>Authors and Contributors</h1><p>The people who write and photograph for the NBAS.</p></header>
+  <div class="v2people">
+    {{- range (sort $rows "key") }}{{ partial "v2/person-row.html" . }}{{ end }}
+    {{- with $staff }}<div class="v2people-sep"></div>{{ partial "v2/person-row.html" . }}{{ end }}
+  </div>
+</section>
+{{ end }}

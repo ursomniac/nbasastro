@@ -1,0 +1,11 @@
+{{/* One series group on a person page (task 3.9): 3 newest as cards, the rest behind "Show all N" as compact rows */}}
+<section class="v2person-group">
+  <div class="v2person-grouphead"><h3>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .title }}{{ with .url }}</a>{{ end }}</h3><span>{{ len .pages }}</span></div>
+  <div class="article-list">{{ range first 3 .pages }}{{ partial "article-card.html" (dict "context" .) }}{{ end }}</div>
+  {{- if gt (len .pages) 3 }}
+  <details class="v2person-more">
+    <summary>Show all {{ len .pages }}</summary>
+    <ol class="v2person-rows">{{ range after 3 .pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span>{{ .PublishDate.Format "Jan 2, 2006" }}</span></li>{{ end }}</ol>
+  </details>
+  {{- end }}
+</section>
