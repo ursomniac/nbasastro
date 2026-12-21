@@ -147,8 +147,28 @@
 
 {{/* MEMBERS' SKIES: random pictures, weighted to the 3 newest articles, picked again on each build */}}
 {{- $ms := (where site.RegularPages "Params.series" "intersect" (slice "members-skies")).ByDate.Reverse }}
+{{- /* Each picture's object and photographer come from its member-image shortcode (title=, author=)
+       in the article text; a picture in a member's folder takes the folder name and the article title. */}}
 {{- $pool := slice }}
-{{- range $i, $a := $ms }}{{ range $a.Resources.ByType "image" }}{{ if not (in .Name "thumbnail") }}{{ $e := dict "img" . "page" $a }}{{ $pool = $pool | append $e }}{{ if lt $i 3 }}{{ $pool = $pool | append $e | append $e }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- range $i, $a := $ms }}
+  {{- $meta := dict }}
+  {{- range findRESubmatch `(?s)\{\{<\s*member-image\b(.*?)>\}\}` $a.RawContent }}{{ $args := index . 1 }}
+    {{- $src := index (index (findRESubmatch `src="([^"]*)"` $args) 0 | default (slice "" "")) 1 }}
+    {{- $t := "" }}{{ with findRESubmatch `title="([^"]*)"` $args }}{{ $t = index (index . 0) 1 }}{{ end }}
+    {{- $who := "" }}{{ with findRESubmatch `author="([^"]*)"` $args }}{{ $who = index (index . 0) 1 }}{{ end }}
+    {{- with $src }}{{ $meta = merge $meta (dict . (dict "t" $t "who" $who)) }}{{ end }}
+  {{- end }}
+  {{- /* Only members' pictures: ones in a member-image shortcode, or in a folder named for the
+       member (Kevin_Marsh/...). Diagrams and screenshots at the top of the bundle are left out. */}}
+  {{- range $a.Resources.ByType "image" }}
+    {{- $m := index $meta .Name }}{{ $dir := path.Dir .Name }}
+    {{- if or $m (ne $dir ".") }}
+    {{- $who := cond (ne $m nil) (index ($m | default dict) "who") (replace $dir "_" " ") }}
+    {{- $e := dict "img" . "page" $a "t" ((index ($m | default dict) "t") | default $a.Title) "who" $who }}
+    {{- $pool = $pool | append $e }}{{ if lt $i 3 }}{{ $pool = $pool | append $e | append $e }}{{ end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
 {{- $picked := slice }}{{ $seen := slice }}
 {{- range shuffle $pool }}{{ if and (lt (len $picked) 4) (not (in $seen .img.RelPermalink)) }}{{ $picked = $picked | append . }}{{ $seen = $seen | append .img.RelPermalink }}{{ end }}{{ end }}
 {{- with $picked }}
@@ -158,7 +178,7 @@
   <div class="v2home-skygrid">
     {{- range . }}{{ $s := .img.Fill "640x480 Center webp" }}
     <figure><a href="{{ .page.RelPermalink }}"><img src="{{ $s.RelPermalink }}" width="640" height="480" alt="" loading="lazy"></a>
-      <figcaption>{{ .page.Title }}{{ with .page.Params.authors }} · {{ partial "v2home-authors.html" .page }}{{ end }}</figcaption></figure>
+      <figcaption>{{ .t }}{{ with .who }} · {{ . }}{{ else }}{{ with .page.Params.contributors }} · {{ delimit . ", " }}{{ end }}{{ end }}</figcaption></figure>
     {{- end }}
   </div>
 </section>
