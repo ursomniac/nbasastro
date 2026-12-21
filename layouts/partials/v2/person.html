@@ -3,7 +3,10 @@
      B. At a glance: items, series, first item date, sky objects (linked chips to Astro Explorer).
      List: up to $limit items, every item as a card. Above it, one group per series, newest series
      activity first, 3 newest items as cards and "Show all N" opening compact rows with dates.
-     Author's picks (C) wait for the "picks" metadata, a content edit on main. */}}
+     C. Author's picks: up to 3 pages named in the person's own front matter, e.g.
+        author_picks: ["/articles/2026/12/eleven-planets", "/articles/2026/12/parallax"]
+        (content paths, the form site.GetPage takes). Contributors with Members' Skies
+        items get a gallery of those pictures instead. */}}
 {{- $limit := 12 }}
 {{- $items := (where .Pages "Layout" "ne" "guide_child").ByPublishDate.Reverse }}
 {{- with resources.Get "css/v2-person.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
@@ -36,6 +39,19 @@
     </div>
     {{- end }}
   </div>
+
+  {{- $picks := slice }}{{ range first 3 (.Params.author_picks | default slice) }}{{ with site.GetPage . }}{{ $picks = $picks | append . }}{{ else }}{{ warnf "author_picks: %q on %s not found" . $.RelPermalink }}{{ end }}{{ end }}
+  {{- with $picks }}
+  <h2 class="v2person-h2">{{ $.Title }}'s picks</h2>
+  <div class="article-list v2-cards-tile v2person-picks">{{ range . }}{{ partial "article-card.html" (dict "context" . "layout" "tile") }}{{ end }}</div>
+  {{- else }}
+  {{- $ms := where $items "Params.series" "intersect" (slice "members-skies") }}
+  {{- $imgs := slice }}{{ range $ms }}{{ $a := . }}{{ range .Resources.ByType "image" }}{{ if and (not (in .Name "thumbnail")) (lt (len $imgs) 8) }}{{ $imgs = $imgs | append (dict "img" . "page" $a) }}{{ end }}{{ end }}{{ end }}
+  {{- if and $imgs (eq .Data.Plural "contributors") }}
+  <h2 class="v2person-h2">From Members' Skies</h2>
+  <div class="v2person-gallery">{{ range $imgs }}{{ $s := .img.Fill "480x360 Center webp" }}<a href="{{ .page.RelPermalink }}"><img src="{{ $s.RelPermalink }}" width="480" height="360" alt="" loading="lazy"><span>{{ .page.Title }}</span></a>{{ end }}</div>
+  {{- end }}
+  {{- end }}
 
   <h2 class="v2person-h2">Everything by {{ .Title }}</h2>
   {{- if le (len $items) $limit }}

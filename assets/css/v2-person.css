@@ -40,3 +40,7 @@
 .v2people-text span { color: var(--text-muted, #b0bec5); font-size: 14px; }
 .v2people-n { margin-left: auto; color: var(--gold-dim, #d4af37); font-size: 14px; white-space: nowrap; }
 @media (max-width: 700px) { .v2people { grid-template-columns: 1fr; } .v2person-head { flex-direction: column; align-items: flex-start; } }
+.v2person-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.v2person-gallery a { display: block; text-decoration: none !important; color: var(--text-main, #d1d1d1) !important; font-size: 14px; }
+.v2person-gallery img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 6px; }
+@media (max-width: 700px) { .v2person-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
