@@ -3,10 +3,11 @@
 {{ partial "head.html" . }}
 <body>
   {{ partial "baseof_header.html" . }}{{ partial "nav.html" . }}<div class="nbas-container">
-    {{/* v2.0 (task 1.11): the v1.2 sidebar is gone. One column everywhere, except Members pages,
-         which keep their own menu. Article pages add the v2.0 sidebar inside their own layout. */}}
-    <div class="nbas-columns{{ if eq .Section "members" }} has-menu{{ end }}">
-      {{ if eq .Section "members" }}{{ partial "baseof_sidebar_members.html" . }}{{ end }}
+    {{/* v2.0 (task 1.11): the v1.2 sidebar is gone. One column everywhere. Article pages add the v2.0 sidebar inside their own layout.
+         Members menu archived with /members/ (M4 step 3, archive/members/). To bring it back, restore the partial and use:
+         <div class="nbas-columns{{ if eq .Section "members" }} has-menu{{ end }}">
+         {{ if eq .Section "members" }}{{ partial "baseof_sidebar_members.html" . }}{{ end }} */}}
+    <div class="nbas-columns">
 
       <main class="nbas-main" data-pagefind-body>
         {{ block "main" . }}{{ end }}
