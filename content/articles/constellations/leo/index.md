@@ -8,6 +8,7 @@ constellations: ["Leo"]
 byline: "Gateway constellation to Spring"
 description: "Learn about the constellation Leo and its deep-sky objects, including galaxies like the Leo Triplet and Copeland's Septet."
 thumbnail: "icon.webp"
+banner: "banner-leo.webp"
 
 profile_data:
   "Abbreviation": LEO

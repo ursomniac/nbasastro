@@ -8,6 +8,7 @@ constellations: ["Monoceros"]
 byline: "Constellation going back to at least the 17th century"
 description: "Learn about the hidden treasures of the Monoceros constellation, including star clusters and nebulae often overlooked by nearby bright stars."
 thumbnail: "icon.webp"
+banner: "banner-mon.webp"
 
 profile_data:
   "Abbreviation": MON

@@ -8,6 +8,7 @@ constellations: ["Auriga"]
 byline: "Location of the Galactic Anticenter"
 description: "Learn about the history and mythology behind the constellation Auriga, including its association with Erichthonius and St. Jerome."
 thumbnail: "icon.webp"
+banner: "banner-aur.webp"
 
 profile_data:
   "Abbreviation": AUR

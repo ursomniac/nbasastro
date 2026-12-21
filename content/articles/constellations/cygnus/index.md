@@ -8,6 +8,7 @@ constellations: ["Cygnus"]
 byline: "Flying down the Milky Way"
 description: "Learn about the majestic Cygnus constellation, its mythological connections, and the fascinating star Deneb, a blue supergiant 2600 light years away."
 thumbnail: "icon.webp"
+banner: "banner-cyg.webp"
 
 profile_data:
   "Abbreviation": CYG

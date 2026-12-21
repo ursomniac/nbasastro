@@ -8,6 +8,7 @@ constellations: ["Pegasus"]
 byline: "Perseus's Pony"
 description: "Learn about the mythological origins and deep-sky objects in the constellation Pegasus, including its connection to Greek mythology and notable galaxy clusters."
 thumbnail: "icon.webp"
+banner: "banner-peg.webp"
 
 profile_data:
   "Abbreviation": PEG

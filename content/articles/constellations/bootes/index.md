@@ -8,13 +8,14 @@ constellations: ["Boötes"]
 byline: "Follower of the Bear"
 description: "Learn about the mythological stories behind the constellation Boötes, including its various interpretations and connections to ancient Greek gods and goddesses."
 thumbnail: "icon.webp"
+banner: "banner-boo.webp"
 
 profile_data:
   "Abbreviation": BOO
   "Genitive": Boötis
   "Best Viewed": Spring
   "Hemisphere": Northern
-  "Brightest Star": Arcturus (&alpha;)"
+  "Brightest Star": Arcturus (&alpha;)
   "Area": 907 sq degrees (13th)
 
 # Taxonomy refs:

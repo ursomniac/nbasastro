@@ -9,6 +9,7 @@ constellations: ["Leo Minor"]
 byline: "Introduced by Johannes Hevelius in 1687"
 description: "Learn about Leo Minor, one of the lesser-known constellations introduced in 1687 by Hevelius, and its fascinating history as part of defunct constellation Jo..."
 thumbnail: "icon.webp"
+banner: "banner-lmi.webp"
 
 profile_data:
   "Abbreviation": LMI

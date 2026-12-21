@@ -8,6 +8,7 @@ constellations: ["Ophiuchus"]
 byline: "The 13th Ecliptical Constellation"
 description: "Learn about Ophiuchus, an ancient constellation with roots in Greek and Babylonian mythology, featuring a serpent-bearer legend and notable astronomical events."
 thumbnail: "icon.webp"
+banner: "banner-oph.webp"
 
 profile_data:
   "Abbreviation": OPH

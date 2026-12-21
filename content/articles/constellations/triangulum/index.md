@@ -8,6 +8,7 @@ constellations: ["Triangulum"]
 byline: "Deltoton to the Greeks"
 description: "Learn about the history and stars of Triangulum, one of the smallest but most fascinating constellations in the night sky."
 thumbnail: "icon.webp"
+banner: "banner-tri.webp"
 
 profile_data:
   "Abbreviation": TRI

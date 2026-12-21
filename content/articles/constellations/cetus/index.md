@@ -8,6 +8,7 @@ constellations: ["Cetus"]
 byline: "A whale of a constellation"
 description: "Learn about Cetus, the sea monster constellation, and its connections to ancient mythology and astronomy."
 thumbnail: "icon.webp"
+banner: "banner-cet.webp"
 
 profile_data:
   "Abbreviation": CET

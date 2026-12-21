@@ -8,6 +8,7 @@ constellations: ["Aquila"]
 description: "Explore Aquila the Eagle: planetary nebulae like the Snowglobe and Dandelion Puffball, dark nebulae, star clusters, and the galaxy NGC 6814."
 byline: "The Eagle of summer skies, packed with planetary nebulae, dark nebulae, and a face-on spiral galaxy."
 thumbnail: "icon.webp"
+banner: "banner-aql.webp"
 
 profile_data:
   "Abbreviation": AQL

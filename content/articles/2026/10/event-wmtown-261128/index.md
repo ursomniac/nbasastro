@@ -3,7 +3,7 @@ title: "NBAS Public Observing: Williamstown Rural Lands"
 date: 2026-10-30
 pin_until: 2026-11-29
 event_date: 2026-11-28T18:00:00-05:00
-event_location: Adams Free Library
+event_location: Williamstown Rural Lands
 description: "Join NBAS on Nov. 28 for Public Observing at Williamstown Rural Lands"
 byline: "A laser pointer tour of the late Fall sky, and observing with club telescopes"
 series: ["nbas-events"]

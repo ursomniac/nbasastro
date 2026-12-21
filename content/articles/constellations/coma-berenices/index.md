@@ -8,6 +8,7 @@ constellations: ["Coma Berenices"]
 byline: "The only constellation named after an historical figure"
 description: "Learn about Berenice's Hair, a constellation named after an ancient queen's sacrifice, and discover its significance in astronomy and history."
 thumbnail: "icon.webp"
+banner: "banner-com.webp"
 
 profile_data:
   "Abbreviation": COM

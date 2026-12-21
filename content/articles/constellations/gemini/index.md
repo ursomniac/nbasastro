@@ -8,6 +8,7 @@ constellations: ["Gemini"]
 byline: "Anchored by the mythological twins Castor and Pollux"
 description: "Learn about the mythological origins of Gemini, one of Ptolemy's original constellations, and its prominent placement in the March evening sky."
 thumbnail: "icon.webp"
+banner: "banner-gem.webp"
 
 profile_data:
   "Abbreviation": GEM

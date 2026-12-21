@@ -8,6 +8,7 @@ constellations: ["Vulpecula"]
 byline: "Another constellation added by Hevelius in 1690"
 description: "Learn about the history behind the minor constellation Vulpecula, introduced by Hevelius in 1687, and its unique place among the Summer Triangle constellations."
 thumbnail: "icon.webp"
+banner: "banner-vul.webp"
 
 profile_data:
   "Abbreviation": VUL

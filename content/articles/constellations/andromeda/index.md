@@ -9,13 +9,14 @@ constellations: ["Andromeda"]
 byline: "All about this Fall constellation, and the most famous galaxy"
 description: "Learn about the mythological origins of the Andromeda constellation and its connection to ancient Greek legends, as well as its modern-day astronomical signi..."
 thumbnail: "icon.webp"
+banner: "banner-and.webp"
 
 profile_data:
   "Abbreviation": AND
   "Genitive": Andromedae
   "Best Viewed": Fall
   "Hemisphere": Northern
-  "Brighest Star": Alpheratz (&alpha; And)
+  "Brightest Star": Alpheratz (&alpha; And)
   "Area": 722 sq deg (19th)
 
 # Taxonomy refs:

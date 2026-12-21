@@ -8,6 +8,7 @@ constellations: ["Perseus"]
 byline: "Ancient constellation from Greek mythology"
 description: "Learn about the rich history and astronomical wonders of Perseus, including its mythological significance, deep-sky objects, and spectacular meteor showers."
 thumbnail: "icon.webp"
+banner: "banner-per.webp"
 
 profile_data:
   "Abbreviation": PER

@@ -8,6 +8,7 @@ constellations: ["Corvus"]
 byline: "Apollo's raven"
 description: "Learn about the ancient Greek legends behind the constellation Corvus, its history, and fascinating connections to other constellations in our night sky."
 thumbnail: "icon.webp"
+banner: "banner-crv.webp"
 
 profile_data:
   "Abbreviation": CRV

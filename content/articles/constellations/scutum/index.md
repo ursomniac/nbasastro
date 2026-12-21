@@ -8,6 +8,7 @@ constellations: ["Scutum"]
 byline: "The only \"political\" constellation"
 description: "Learn about Scutum, a constellation created in honor of Polish royalty, featuring deep-sky objects like Messier 11 and M 26."
 thumbnail: "icon.webp"
+banner: "banner-sct.webp"
 
 profile_data:
   "Abbreviation": SCT

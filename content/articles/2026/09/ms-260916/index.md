@@ -61,6 +61,7 @@ This close galaxy group is a little misleading because even though they all look
 
 {{< member-image src="hcg_92-equ-82m.webp"
    title="Stephan's Quintet"
+   author="Bob Donahue"
    telescope="eQuinox 2" exposure_time="82 min" frames="1,228 x 4s"
 >}}
 {{< /member-image >}}
@@ -71,6 +72,7 @@ Another compact group (Hickson 79) in Serpens is even more compact though a litt
 
 {{< member-image src="hcg_79-equ-61m.webp"
    title="Seyfert's Sextet"
+   author="Bob Donahue"
    telescope="eQuinox 2" exposure_time="61 min" frames="922 x 4s"
 >}}
 {{< /member-image >}}

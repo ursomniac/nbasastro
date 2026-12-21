@@ -8,6 +8,7 @@ constellations: ["Orion"]
 byline: "One of the most recognized constellations"
 description: "Learn about the mythology and astronomy behind the iconic constellation Orion, its fascinating objects, and its connection to our galaxy's structure."
 thumbnail: "icon.webp"
+banner: "banner-ori.webp"
 
 profile_data:
   "Abbreviation": ORI
