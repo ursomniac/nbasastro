@@ -44,6 +44,14 @@
     {{/* Separate pinned from normal */}}
     {{ $combined := partial "sort-pinned.html" $sorted }}
 
+    {{/* v2.0: pages listed in params.series_first for this series go first, in that order */}}
+    {{ with index (site.Params.series_first | default dict) .Data.Term }}
+      {{ $out := slice }}{{ $firstURLs := slice }}
+      {{ range . }}{{ with site.GetPage . }}{{ $out = $out | append . }}{{ $firstURLs = $firstURLs | append .RelPermalink }}{{ end }}{{ end }}
+      {{ range $combined }}{{ if not (in $firstURLs .RelPermalink) }}{{ $out = $out | append . }}{{ end }}{{ end }}
+      {{ $combined = $out }}
+    {{ end }}
+
     {{ range (.Paginate $combined).Pages }}
       {{ if eq .Section "quizzes" }}
         {{ partial "quiz-card.html" (dict "context" .) }}

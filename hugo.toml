@@ -50,6 +50,11 @@ title = "Northern Berkshire Astronomical Society"
     ["images/banner/whirlpool.jpg",  50, 50, 125],  # zoom in
   ]
 
+# v2.0: pages always listed first in a series, in this order, on the series page
+# and on the homepage "Something to read" shelf. Paths are content paths.
+[params.series_first]
+  getting-started = ["/guides/telescopes-beginner"]
+
 [frontmatter]
   date = ["lastmod", "date", "publishDate"]
 

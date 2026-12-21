@@ -132,7 +132,11 @@
     <div class="v2home-shelf">
       {{- $pages := where $articles "Params.series" "intersect" .series }}
       {{- $pages = cond (eq .order "old") $pages.ByDate $pages.ByDate.Reverse }}
-      {{- range first 6 $pages }}
+      {{- /* Pages listed in params.series_first go first (BTG in Getting Started), then the rest */}}
+      {{- $first := slice }}{{ $firstURLs := slice }}
+      {{- range .series }}{{ range index (site.Params.series_first | default dict) . }}{{ with site.GetPage . }}{{ $first = $first | append . }}{{ $firstURLs = $firstURLs | append .RelPermalink }}{{ end }}{{ end }}{{ end }}
+      {{- range $pages }}{{ if not (in $firstURLs .RelPermalink) }}{{ $first = $first | append . }}{{ end }}{{ end }}
+      {{- range first 6 $first }}
       <a class="v2home-shelfitem" href="{{ .RelPermalink }}">
         {{- with .Params.series }}{{ $s := index . 0 }}<span class="v2home-label">{{ with site.GetPage (printf "series/%s" ($s | urlize)) }}{{ .LinkTitle }}{{ else }}{{ $s | humanize }}{{ end }}</span>{{ end }}
         <span class="v2home-shelftitle">{{ .Title }}</span>
