@@ -18,7 +18,7 @@
     {{- $t := .page }}{{ $latest := index .pages.ByPublishDate.Reverse 0 }}
     {{- $img := false }}{{ $fit := false }}
     {{- range first 6 .pages.ByPublishDate.Reverse }}{{ if not $img }}{{ $p := . }}
-      {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fill "600x315 Center webp" }}{{ end }}{{ end }}
+      {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 600) 600 .Width)) }}{{ $fit = true }}{{ end }}{{ end }}
       {{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fit "600x315 webp" }}{{ $fit = true }}{{ end }}{{ end }}{{ end }}
     {{- end }}{{ end }}
     <article class="v2series-tile">

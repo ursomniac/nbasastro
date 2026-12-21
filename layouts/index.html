@@ -42,9 +42,9 @@
 <div class="v2home-leadrow">
   {{- with $lead }}
   {{- $img := false }}{{ $p := . }}
-  {{- /* A banner much wider than 1200x630 (MAD 14 is 1440x520) is shown whole, not cropped and enlarged */}}
+  {{- /* Banners are shown whole at their own shape, never cropped or enlarged (Bob, Dec 21) */}}
   {{- $wide := false }}
-  {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ if gt (div (float .Width) .Height) 2.1 }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 1200) 1200 .Width)) }}{{ $wide = true }}{{ else }}{{ $img = .Fill "1200x630 Center webp" }}{{ end }}{{ end }}{{ end }}
+  {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 1200) 1200 .Width)) }}{{ $wide = true }}{{ end }}{{ end }}
   {{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fit "1200x630 webp" }}{{ end }}{{ end }}{{ end }}
   <article class="v2home-lead" aria-labelledby="v2home-lead-h">
     {{- with $img }}<a href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img class="v2home-leadimg{{ if $wide }} is-wide{{ end }}" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt=""></a>{{ end }}
@@ -106,7 +106,8 @@
   <div class="v2home-newgrid">
     {{- range first 4 (after 1 $sorted) }}
     {{- $p := . }}{{ $img := false }}{{ $fit := false }}
-    {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fill "600x315 Center webp" }}{{ end }}{{ end }}
+    {{- /* Whole banner, letterboxed in the tile box instead of cropped */}}
+    {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 600) 600 .Width)) }}{{ $fit = true }}{{ end }}{{ end }}
     {{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fit "600x315 webp" }}{{ $fit = true }}{{ end }}{{ end }}{{ end }}
     <div class="v2home-tile">
       <a class="v2home-tilepic{{ if $fit }} is-fit{{ end }}" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ else }}{{ partial "feature-icon.html" $p }}{{ end }}</a>
