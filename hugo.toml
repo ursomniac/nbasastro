@@ -6,6 +6,8 @@ title = "Northern Berkshire Astronomical Society"
   tagline = "Whatever your experience, you belong under our skies."
   logo = "images/nbas-grey.png"
   site_version = "v2.0.0"
+  # Homepage welcome line, under "Welcome to the NBAS." Leave empty for no line.
+  home_welcome = ""
 
   # Astro Hub object pages (e.g. /dso_messier/1/) are indexed by search engines
   # only when at least this many articles are tagged with the object.

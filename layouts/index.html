@@ -24,13 +24,14 @@
   <a class="v2home-more v2home-push" href="/observe/">Conditions and forecasts →</a>
 </section>
 
-{{- $sub := "A club of neighbours who like to look up, and a library about the night sky." }}
+{{- /* The welcome line under "Welcome to the NBAS." comes from params.home_welcome in hugo.toml; empty or missing = no line */}}
+{{- $sub := site.Params.home_welcome | default "" }}
 {{- $today := now.Format "2006-01-02" }}
 {{- $flash := slice }}
 {{- range (where site.RegularPages "Section" "newsflash").ByWeight }}{{ if and (ge $today (substr .Params.start_date 0 10)) (le $today (substr .Params.end_date 0 10)) }}{{ $flash = $flash | append . }}{{ end }}{{ end }}
 <div class="v2home-hello">
   <h1>Welcome to the NBAS.</h1>
-  <span class="v2home-sub">{{ $sub }}</span>
+  {{ with $sub }}<span class="v2home-sub">{{ . }}</span>{{ end }}
   {{- with $flash }}
   <span class="v2home-notice">{{ range $i, $f := . }}<span class="v2home-noticeitem"{{ if $i }} hidden{{ end }}><span class="v2home-noticetag">Notice</span>{{ $f.Plain | htmlUnescape | truncate 140 }}</span>{{ end }}</span>
   {{- end }}
