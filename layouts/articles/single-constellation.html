@@ -13,7 +13,7 @@
     <div class="profile-data">
       {{ range $k, $v := .Params.profile_data }}
       <div class="profile-row">
-        <strong class="profile-label">{{ $k | title }}:</strong> {{ $v }}
+        <strong class="profile-label">{{ $k | title }}:</strong> {{ $v | htmlUnescape }}
       </div>
       {{ end }}
     </div>
