@@ -32,15 +32,14 @@
   </div>
 
   {{/* Article list */}}
-  {{/* v2.0 task 3.7: series pages read in reading order, oldest first (the order the Series sidebar cell counts).
-       Constellation Highlights reads A to Z as tiles (task 2.8, Bob). The club and news series stay newest first. */}}
+  {{/* v2.0: series pages list newest first (Bob, Dec 20, reversing the oldest-first change of 3.7).
+       Constellation Highlights reads A to Z as tiles (task 2.8, Bob). */}}
   {{ $isCH := eq .RelPermalink "/series/constellation-highlights/" }}
-  {{ $newsFirst := in (slice "/series/nbas-events/" "/series/nbas-announcements/" "/series/nbas-newsletter/" "/series/members-skies/") .RelPermalink }}
   <div class="article-list{{ if $isCH }} v2-cards-tile{{ end }}">
     {{ $currentTerm := .Data.Term }}
     {{ $pages := where .Pages "Layout" "ne" "guide_child" }}
-    {{ $sorted := $pages.ByDate }}
-    {{ if $isCH }}{{ $sorted = $pages.ByTitle }}{{ else if $newsFirst }}{{ $sorted = $pages.ByPublishDate.Reverse }}{{ end }}
+    {{ $sorted := $pages.ByPublishDate.Reverse }}
+    {{ if $isCH }}{{ $sorted = $pages.ByTitle }}{{ end }}
 
     {{/* Separate pinned from normal */}}
     {{ $combined := partial "sort-pinned.html" $sorted }}
