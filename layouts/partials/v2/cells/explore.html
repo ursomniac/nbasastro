@@ -1,0 +1,6 @@
+{{/* Explore cell for Astro Explorer object pages: the same links as the nav's Explore panel,
+     with this page's catalog marked. */}}
+<section class="v2-cell v2-explore-cell">
+  <h2 class="v2-cell-label"><a href="/explorer/">Astro Explorer</a></h2>
+  {{ partial "v2/explore-links.html" (dict "current" .Data.Plural) }}
+</section>

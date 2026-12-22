@@ -24,9 +24,11 @@
 {{- /* Object chips, from the same 15 taxonomy keys and prefixes as the sidebar Objects cell */}}
 {{- $keys := slice "sso_planets" "sso_moons" "sso_comets" "sso_asteroids" "sso_meteors" "stars_bright" "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_exotic" "dso_messier" "dso_caldwell" "dso_ngc" "dso_other" }}
 {{- $pre := dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC " }}
-{{- $chips := slice }}
+{{- /* v2.0: a name listed under two keys (Vega in stars_bright and stars_nearby) shows once, with the first
+     key's link, as in the sidebar Objects cell. Different names for one object (Messier 31, NGC 224) both show. */}}
+{{- $chips := slice }}{{ $seen := slice }}
 {{- range $keys }}{{ $k := . }}{{ range index $p.Params $k }}
-  {{- with site.GetPage (printf "/%s/%s" $k (urlize .)) }}{{ $chips = $chips | append (dict "url" .RelPermalink "label" (printf "%s%s" (index $pre $k | default "") .LinkTitle)) }}{{ end }}
+  {{- with site.GetPage (printf "/%s/%s" $k (urlize .)) }}{{ $label := printf "%s%s" (index $pre $k | default "") .LinkTitle }}{{ if not (in $seen $label) }}{{ $chips = $chips | append (dict "url" .RelPermalink "label" $label) }}{{ $seen = $seen | append $label }}{{ end }}{{ end }}
 {{- end }}{{ end }}
 {{- $max := cond (eq $layout "tile") 3 6 }}
 
