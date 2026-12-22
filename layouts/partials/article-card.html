@@ -30,7 +30,7 @@
 {{- end }}{{ end }}
 {{- $max := cond (eq $layout "tile") 3 6 }}
 
-{{- /* Miniseries line: slug and part from front matter, title and total from data/miniseries.yaml */}}
+{{- /* Miniseries line: slug and part from front matter, title and total from data/miniseries/<slug>.yaml */}}
 {{- $ms := false }}{{ $msPage := false }}{{ $msPart := index $p.Params "miniseries-sequence" }}
 {{- with $p.Params.miniseries }}{{ $msPage = site.GetPage (printf "miniseries/%s" .) }}{{ $slug := . }}{{ with hugo.Data.miniseries }}{{ with index . $slug }}{{ $ms = . }}{{ end }}{{ end }}{{ end }}
 
