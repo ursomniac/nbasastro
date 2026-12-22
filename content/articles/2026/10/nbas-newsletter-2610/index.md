@@ -119,7 +119,7 @@ Here are a few upcoming articles to look for in October:
 
 - <span class="yellow">Oct 15, 2026</span>: **[What's Up: Outer Planets](/articles/2026/10/whats-up-outer-planets/)** -- From the easiest planet in the sky to the hardest dwarf planet in the solar system — all in one patch of October sky.
 
-- <span class="yellow">Oct 18, 2026</span>: **[NGC 253: The Silver Coin Caroline Found](/articles/2026/10/ngc-253-the-silver-coin-caroline-found/)** -- Out in the dim southern fall sky, but a bright neighbor worth the hunt
+- <span class="yellow">Oct 18, 2026</span>: **[NGC 253: The Silver Coin Caroline Found](/articles/2026/11/ngc-253-the-silver-coin-caroline-found/)** -- Out in the dim southern fall sky, but a bright neighbor worth the hunt
 
 - <span class="yellow">Oct 20, 2026</span>: **[Why Do Variable Stars Do That?](/quizzes/variable-stars/)** -- An advanced quiz on the mechanisms behind ten kinds of variable stars — not recognizing light curves, but understanding why each one behaves the way it does.
 

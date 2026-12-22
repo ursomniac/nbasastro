@@ -39,6 +39,7 @@ Since 1917, ten confirmed supernovae have been observed within it. Ten. The next
 One of those stars didn't explode at all. It was catalogued, measured, and watched — and then it simply wasn't there anymore. What happened to it is one of the most intriguing unsolved questions in stellar physics.
 
 {{< clear >}}
+
 ---
 
 ## Discovery — and Why Messier Missed It

@@ -2,6 +2,7 @@
     /* --- BLUES --- */
     --space-blue: #1a2a44;
     --deep-bg: #0d1421;
+    --lift-bg: #141f35;   /* v2.0 colours: boxes on the dark page (sidebar cells, Observe cards), halfway between --deep-bg and --space-blue */
     --border-soft: #3a4a64;
 
     /* --- GOLD TIERS (Anchor: #f8d44e) --- */

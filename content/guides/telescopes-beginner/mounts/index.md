@@ -95,7 +95,7 @@ axis is aligned with Earth's rotation, so the image stays fixed.
 This is the primary reason serious astrophotographers use equatorial
 mounts, and why alt-az mounts — however convenient for visual use
 — have limits for imaging. Smart scopes handle field rotation in
-software to varying degrees; see the [Smart Scopes](/guides/telescopes/beginner/smart/) 
+software to varying degrees; see the [Smart Scopes](/guides/telescopes-beginner/smart/) 
 page for more on that.
 
 ## GoTo Mounts

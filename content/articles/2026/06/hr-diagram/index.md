@@ -6,7 +6,7 @@ authors: ["bob-donahue"]
 byline: "Stellar Astronomy's \"Swiss Army Knife\""
 series: ["astronomical-frameworks"]
 knowledgetopics: ["astronomy"]
-tags: ["stellar-evolution", "white-dwarfs", "giant-stars", "main-sequence stars"]
+tags: ["stellar-evolution", "White Dwarfs", "giant-stars", "main-sequence stars"]
 thumbnail: "icon.webp"
 ---
 ## Introduction

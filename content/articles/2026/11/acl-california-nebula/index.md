@@ -37,6 +37,7 @@ plane, with no bright cluster inside it and no obvious reason to be glowing at a
 The reason turns out to be a single star, and the star is not from around here.
 
 {{< clear >}}
+
 ---
 ## Discovery
 
@@ -55,6 +56,7 @@ name from photographs, where its shape resembles the outline of the state. What 
 6-inch lens was a pale trace of what your camera records easily.
 
 {{< clear >}}
+
 ---
 
 ## One Star, Passing Through

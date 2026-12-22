@@ -289,6 +289,7 @@ a nearby, present-day laboratory for a process that mostly played out
 billions of years ago, everywhere else.
 
 {{< clear >}}
+
 ---
 
 ## What You're Looking At

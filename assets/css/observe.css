@@ -18,7 +18,7 @@
     margin: 0 !important;
     padding: 16px 20px 20px;
     box-sizing: border-box;
-    background: var(--deep-bg) !important;
+    background: var(--lift-bg) !important; /* v2.0 colours: was var(--deep-bg), which now matches the page */
     border: 1px solid var(--border-soft);
     border-radius: 8px;
     box-shadow: none;
@@ -97,7 +97,7 @@
 .obs-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .obs-links a {
     padding: 16px 20px;
-    background: var(--deep-bg);
+    background: var(--lift-bg); /* v2.0 colours: was var(--deep-bg) */
     border: 1px solid var(--border-soft);
     border-radius: 8px;
     text-decoration: none !important;

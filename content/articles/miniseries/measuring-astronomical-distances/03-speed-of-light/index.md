@@ -23,6 +23,7 @@ and 1.28 light-seconds from Earth on average, respectively; Voyager 1 is nearly 
 from us.  But of course that conversion requires knowing the fundamental quantity:  the speed of light.
 
 {{< clear >}}
+
 ---
 
 ## The Number

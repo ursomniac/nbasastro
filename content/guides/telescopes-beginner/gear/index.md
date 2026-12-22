@@ -150,7 +150,7 @@ path and shows misalignment immediately. Fast and precise, but
 requires its own calibration to be accurate.
 
 Which you need depends on your scope type and how precise you want
-to be. See the [Features](/guides/telescopes/beginner/features/)
+to be. See the [Features](/guides/telescopes-beginner/features/)
 page for more context on collimation by scope type.
 
 ---
@@ -212,6 +212,7 @@ guide. If that interests you, it warrants its own research; the
 gear involved is a significant additional investment.
 
 {{< clear >}}
+
 ---
 
 ## What to Buy First

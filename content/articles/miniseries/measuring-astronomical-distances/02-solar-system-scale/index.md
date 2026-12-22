@@ -28,6 +28,7 @@ Before we do, though, it's worth noticing the one fact that makes the Solar Syst
 hard to picture: the things in it are small, and the spaces between them are enormous.
 
 {{< clear >}}
+
 ---
 
 ## Small Worlds, Big Gaps
@@ -127,6 +128,7 @@ Of all the "neighborhoods" in the Solar System, the one with the reputation for 
 crowded is, by everyday standards, almost perfectly empty.
 
 {{< clear >}}
+
 ---
 
 ## The Astronomical Unit
@@ -205,6 +207,7 @@ gravity of every giant planet along the way. At this scale, even our fastest mac
 start to feel slow. So let's switch to the fastest vehicle there is.
 
 {{< clear >}}
+
 ---
 
 ## Light as a Ruler
@@ -365,6 +368,7 @@ of its size.  The light-month is the outer wall for this article.
 | Outer Edge | 10,000 to 100,000 AU | 58 days to 1.58 years | ~1.5 trillion to 15 trillion km |
 
 {{< clear >}}
+
 ---
 
 ## Wrapup

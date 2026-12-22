@@ -51,6 +51,7 @@ old still have a few hot blue stars? And what can a few billion
 years' worth of stellar siblings tell us about our own Sun?
 
 {{< clear >}}
+
 ---
 
 ## Discovery
@@ -272,6 +273,7 @@ stars, then compare them with the color-magnitude diagram above.
 
 
 {{< clear >}}
+
 ---
 
 ## Wrapup

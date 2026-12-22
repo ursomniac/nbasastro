@@ -123,6 +123,76 @@ title = "Northern Berkshire Astronomical Society"
     name = "tags"
     weight = 100
 
+  # v2.0: few articles have tags, so related content also matches on the sky objects and
+  # constellations an article is about (the sidebar's Related cell, layouts/partials/v2/cells/related.html).
+  [[related.indices]]
+    name = "dso_messier"
+    weight = 80
+
+  [[related.indices]]
+    name = "dso_caldwell"
+    weight = 80
+
+  [[related.indices]]
+    name = "dso_ngc"
+    weight = 80
+
+  [[related.indices]]
+    name = "dso_other"
+    weight = 80
+
+  [[related.indices]]
+    name = "stars_bright"
+    weight = 80
+
+  [[related.indices]]
+    name = "stars_variable"
+    weight = 80
+
+  [[related.indices]]
+    name = "stars_nearby"
+    weight = 80
+
+  [[related.indices]]
+    name = "stars_multiple"
+    weight = 80
+
+  [[related.indices]]
+    name = "stars_exotic"
+    weight = 80
+
+  [[related.indices]]
+    name = "stars_exoplanet"
+    weight = 80
+
+  [[related.indices]]
+    name = "sso_planets"
+    weight = 80
+
+  [[related.indices]]
+    name = "sso_comets"
+    weight = 80
+
+  [[related.indices]]
+    name = "sso_asteroids"
+    weight = 80
+
+  [[related.indices]]
+    name = "sso_moons"
+    weight = 80
+
+  [[related.indices]]
+    name = "sso_meteors"
+    weight = 80
+
+  [[related.indices]]
+    name = "constellations"
+    weight = 40
+
+  [[related.indices]]
+    name = "knowledgetopics"
+    weight = 40
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]

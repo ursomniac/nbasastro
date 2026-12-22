@@ -163,6 +163,7 @@ Main Sequence with increasing age: for the oldest clusters (like
 Berkeley 17), even stars like the Sun have evolved into red giants.
 
 {{< clear >}}
+
 ---
 
 ### Berkeley 17
@@ -241,6 +242,7 @@ At magnitude 9.5, it is reachable with a small telescope
 under dark skies when it's nearly overhead — a rich, compact patch of stars worth the attention.
 
 {{< clear >}}
+
 ---
 
 ### NGC 188 (Caldwell 1)
@@ -281,6 +283,7 @@ for northern hemisphere observers, and its position near the pole
 makes it findable almost any night of the year.
 
 {{< clear >}}
+
 ---
 
 ### Berkeley 32
@@ -303,6 +306,7 @@ of years in a galactic neighborhood that didn't much bother it.
 
 
 {{< clear >}}
+
 ---
 
 ### King 2
@@ -323,6 +327,7 @@ but its position in the outer galaxy is another data point in the
 same story: old clusters live at the edges.
 
 {{< clear >}}
+
 ---
 
 ### NGC 2243
@@ -355,6 +360,7 @@ just slightly better than the summer clusters of M 6 and M 7 in
 Scorpius, though this cluster is quite a bit fainter!
 
 {{< clear >}}
+
 ---
 
 ### M 67

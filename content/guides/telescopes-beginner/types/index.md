@@ -208,7 +208,7 @@ entirely on their own, controlled via a smartphone app.
 Prices range from a few hundred dollars to ~$4000 depending on the model.
 
 They deserve their own detailed discussion, which you'll find on
-the [Smart Scopes](/articles/telescopes/beginner/smart/) page. If
+the [Smart Scopes](/guides/telescopes-beginner/smart/) page. If
 you're drawn to the idea of a telescope that does the pointing for
 you — or one that produces processed images rather than requiring
 you to look through an eyepiece — that page is worth reading before
@@ -245,5 +245,5 @@ with incredible gear and they'll usually be very eager to let you look through t
 Some clubs also offer access to telescopes to their members.   
 
 When you're ready to think about what to actually buy, 
-the [Buying Guide](/articles/telescopes/beginner/buying/) covers what to 
+the [Buying Guide](/guides/telescopes-beginner/buying/) covers what to 
 look for — and what to avoid.

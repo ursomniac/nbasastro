@@ -1,6 +1,6 @@
 /* --- 1. GLOBAL DEFAULTS --- */
 body {
-    background-color: var(--space-blue);
+    background-color: var(--deep-bg); /* v2.0 colours: the homepage's dark background everywhere (was var(--space-blue)) */
     color: var(--text-main);
     margin: 0;
     font-family: sans-serif;

@@ -70,6 +70,7 @@ father's side of the family, which Moore folded into his own surname later in li
 Caldwell 65: the "nebula" Caroline noticed in 1783, formally patched in 1995.
 
 {{< clear >}}
+
 ---
 
 ## A Galaxy Seen Nearly Edge-On, and Choked With Dust
@@ -151,6 +152,7 @@ That last part matters for what follows, because unlike most of this section, it
 background reading.
 
 {{< clear >}}
+
 ---
 
 ## What You're Looking At

@@ -35,6 +35,7 @@ cluster inside it and no obvious reason to be glowing at all.
 The reason turns out to be a single star, and the star is not from around here.
 
 {{< clear >}}
+
 ---
 ## Discovery
 
@@ -53,6 +54,7 @@ name from photographs, where its shape resembles the state's coastline. What Bar
 6-inch lens was the faintest part of what your camera records easily.
 
 {{< clear >}}
+
 ---
 
 ## One Star, Passing Through

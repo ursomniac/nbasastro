@@ -5,7 +5,7 @@ email: "bob@nbasastro.org"
 photo: "headshot.webp"
 social_links:
   - platform: "LinkedIn"
-    url: "https://linkedin.com + /in/robertdonahue"
+    url: "https://linkedin.com/in/robertdonahue"
 short_bio: "Semi-retired researcher, now smart telescope enthusiast!"
 ---
 

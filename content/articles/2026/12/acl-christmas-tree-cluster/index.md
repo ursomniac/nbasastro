@@ -214,6 +214,7 @@ then recover. The most likely explanation is clumps of dust in the star's own di
 front of it. You're looking at stars dimmed by the raw material of their own planetary systems.
 
 {{< clear >}}
+
 ---
 
 ## Neighbors and Cousins
@@ -257,6 +258,7 @@ caption="Where NGC 2264 lives. Left: the whole Milky Way (artist's concept: NASA
 alt="Two panels. Left: a top-down painting of the spiral Milky Way with the Galactic center marked, a dashed circle for the edge of the stellar disk, the Sun marked about halfway out, and a tiny box around the Sun. Right: an enlargement of that box with rings at 1,000 to 5,000 light-years around the Sun, an arrow toward the Galactic center, and markers for the Orion and Flame nebulae at about 1,300 light-years, NGC 2264 at about 2,400, and the Rosette at about 4,700, all lying in the same direction away from the center." >}}
 
 {{< clear >}}
+
 ---
 
 ## Finding and Observing It

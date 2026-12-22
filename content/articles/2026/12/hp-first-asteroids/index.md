@@ -36,6 +36,7 @@ observatory burned in a war, a metal sold out of a shop window, and a retired po
 who refused to give up. And all four are still up there for you to find.
 
 {{< clear >}}
+
 ---
 
 ## A Hole in the Pattern
@@ -81,6 +82,7 @@ planetary-science journal *Icarus* no longer accepts papers proposing improved v
 {{< nbas-image src="fig-titius-bode.svg" fullwidth="true"
 caption="The Titius–Bode rule (open circles) against the planets' actual mean distances (diamonds), on a logarithmic scale. The rule fit Uranus when it was found in 1781 and pointed to an empty slot at 2.8 AU, where Ceres turned up in 1801. Neptune, found in 1846, broke it."
 alt="Chart of distance from the Sun in AU on a log scale for Mercury through Neptune, with Ceres in the gap between Mars and Jupiter. Open circles mark the Titius–Bode rule and diamonds the actual distances; they match closely from Mercury to Uranus, while Neptune's actual 30.1 AU falls well short of the rule's 38.8." >}}
+
 ---
 
 ## The Celestial Police
@@ -107,6 +109,7 @@ Invitations went out by post, across a continent at war. Some arrived late; some
 never arrived at all. Piazzi was on the list. He wasn't searching. And he got there first.
 
 {{< clear >}}
+
 ---
 
 ## The Star That Wouldn't Stay Put
@@ -284,6 +287,7 @@ from a dark site. If you've ever seen an asteroid without optical help, it was a
 this one.
 
 {{< clear >}}
+
 ---
 
 ## A Shop Window in Soho
@@ -313,6 +317,7 @@ Klaproth in Germany independently, identified a new earth that became the source
 named for the first asteroid.
 
 {{< clear >}}
+
 ---
 
 ## The Observatory That Burned
@@ -368,6 +373,7 @@ Parthenope and more. Counting planets had stopped being a sensible question for 
 lesson.
 
 {{< clear >}}
+
 ---
 
 ## What to Call Them
@@ -428,6 +434,7 @@ a planetarium program such as Stellarium. Then use the trick Piazzi stumbled ont
 night or two apart, and see which "star" has moved.
 
 {{< clear >}}
+
 ---
 
 ## Wrapup

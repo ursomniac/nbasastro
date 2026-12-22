@@ -228,6 +228,7 @@ natural unit for the solar system, and every later measurement inherited it. A f
 early sets the unit for everything that plugs into it later.
 
 {{< clear >}}
+
 ---
 
 ## A Scale Bar for the Parsec
@@ -368,6 +369,7 @@ Voyager 1's speed of 17 kilometers per second, a trip to Proxima would take abou
 Light makes it in a little over four.
 
 {{< clear >}}
+
 ---
 
 ## Two Units, by Design

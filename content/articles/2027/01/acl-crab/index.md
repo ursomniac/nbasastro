@@ -282,6 +282,7 @@ The nebula will have grown by a few pixels -- you'll have measured the expansion
 remnant from your backyard.
 
 {{< clear >}}
+
 ---
 
 ## Wrapup

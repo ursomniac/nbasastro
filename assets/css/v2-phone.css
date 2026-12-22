@@ -37,4 +37,13 @@
   .article-body .nbas-gallery-grid { grid-template-columns: repeat(auto-fill, minmax(min(var(--grid-size, 250px), 100%), 1fr)) !important; }
   /* Lists: pagination wraps instead of pushing the page sideways */
   .pagination { flex-wrap: wrap; justify-content: center; row-gap: 6px; }
+  /* v2.0 colours: slimmer padding on the article panel */
+  .v2-article-col article { padding: 4px 14px 18px; border-radius: 8px; }
+  /* Object specs box: full width above the text instead of a 270 px float that squeezed the text beside it */
+  .article-body .nbas-spec-box { float: none !important; width: 100% !important; margin: 0 0 1.25rem !important; }
+  /* Quiz "More quizzes" box: the previous and next links stack, at full width. They use the class nav-item,
+     which also picks up the old top-nav rules in navbar.css (fixed 44 px height, 50% width), so undo those here */
+  .series-navigation .series-nav-links { flex-direction: column; gap: 10px; margin-top: 1rem; }
+  .series-navigation .nav-item { flex: 1 1 auto !important; width: 100%; height: auto !important; border: 0 !important; text-align: left !important; }
+  .series-navigation .nav-item a { height: auto !important; line-height: 1.35 !important; white-space: normal; text-transform: none !important; }
 }

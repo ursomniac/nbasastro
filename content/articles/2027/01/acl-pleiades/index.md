@@ -100,6 +100,7 @@ And the blue haze in photographs? It isn't left over from the cluster's birth. I
 unrelated cloud of dust that the cluster happens to be passing through. More on that below.
 
 {{< clear >}}
+
 ---
 
 ## How Far Away?
@@ -162,6 +163,7 @@ kilometers per second relative to the stars, an unrelated visitor that happens t
 by.
 
 {{< clear >}}
+
 ---
 
 ## How Old?
@@ -203,6 +205,7 @@ today are only passing through.
 
 
 {{< clear >}}
+
 ---
 
 ## What You're Looking At
@@ -256,6 +259,7 @@ cloud the Pleiades happens to be passing through right now, at about 11 kilomete
 see [A Tour of the Milky Way Galaxy](/articles/2027/01/a-tour-of-the-milky-way-galaxy/)).
 
 {{< clear >}}
+
 ---
 
 ## Finding and Observing It
@@ -359,6 +363,7 @@ This is where a smart scope earns its keep. The dust that eluded the 19th centur
 telescopes shows up in minutes, streaks and all.
 
 {{< clear >}}
+
 ---
 
 ## Wrapup

@@ -66,6 +66,7 @@ example of one, formally cataloged over a century later as Hickson Compact
 Group 92 when Canadian astronomer Paul Hickson surveyed groups like it in 1982.
 
 {{< clear >}}
+
 ---
 
 ## Five (minus one) Galaxies... Plus One?
@@ -225,6 +226,7 @@ drive-by member: not one of the "quintet" by name, but very much a
 participant in the collision that shaped everything else you see here.
 
 {{< clear >}}
+
 ---
 
 ## How They Are Interacting
@@ -293,6 +295,7 @@ a nearby, present-day laboratory for a process that mostly played out
 billions of years ago, everywhere else.
 
 {{< clear >}}
+
 ---
 
 ## What You're Looking At

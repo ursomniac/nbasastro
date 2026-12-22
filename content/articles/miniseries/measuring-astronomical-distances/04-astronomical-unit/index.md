@@ -32,6 +32,7 @@ This article is about that scale bar. The rest of this series – from
 the first distance to a star to the parsec itself – is measured with it.
 
 {{< clear >}}
+
 ---
 
 ## The Number: How Far Away is the Sun?
@@ -70,6 +71,7 @@ Real pairs of observers get a fraction of that maximum value depending on where
 each of them is located.)
 
 {{< clear >}}
+
 ---
 
 ## A Map With No Scale Bar
@@ -184,6 +186,7 @@ needs exactly the number nobody had. The Solar System had a working
 model, but much of its physical detail hung on that one value.
 
 {{< clear >}}
+
 ---
 
 ## What You Can Actually Measure
@@ -261,6 +264,7 @@ astronomers in Europe did the same.[^lacaille] His result, around
 mean a better number – a theme this story will return to.
 
 {{< clear >}}
+
 ---
 
 ## Venus: Halley's Plan
@@ -401,6 +405,7 @@ the modern parallax, 0.286″, puts 61 Cygni about 10% farther away than he foun
 {{< /nbas-callout >}}
 
 {{< clear >}}
+
 ---
 
 ## Borrowing the Speed of Light
@@ -426,6 +431,7 @@ But a value borrowed from the speed of light was only as good as the two measure
 Foucault's and Bradley's. And two more transits of Venus were coming, in 1874 and 1882.
 
 {{< clear >}}
+
 ---
 
 ## Back to Venus: 1874 and 1882
@@ -447,6 +453,7 @@ That failure turned astronomers back to where Cassini had started: Mars, and thi
 (The next transits of Venus weren't due until 2004 and 2012.)
 
 {{< clear >}}
+
 ---
 
 ## Better Targets
@@ -485,6 +492,7 @@ The 1931 approach drew an international campaign. Reducing all of it took ten ye
 Harold Spencer Jones, the Astronomer Royal, announced a solar parallax of 8.790″ ± 0.001″.[^imcce105]
 
 {{< clear >}}
+
 ---
 
 ## Beating Down the Error
