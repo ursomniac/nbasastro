@@ -109,6 +109,11 @@ title = "Northern Berkshire Astronomical Society"
   articles = "/articles/:year/:month/:title/"
   guides = "/guides/:sections[1:]/:contentbasename/"
   pages = "/:contentbasename/"
+  # v2.0: comet designations contain "/" (C/2023 A3, 12P/Pons-Brooks), which made nested folders.
+  # Term pages use only the part after the last "/" in the address; the displayed name keeps the slash.
+  # Old addresses redirect from static/sso_comets/ (https://gohugo.io/configuration/permalinks/).
+  [permalinks.term]
+    sso_comets = "/sso_comets/:contentbasename/"
 
 [related]
   threshold = 1
