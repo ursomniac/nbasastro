@@ -1,0 +1,31 @@
+# FOV 1 outline v1: How a Telescope and Eyepiece Work Together
+(Claude, 2026-12-16; from fov1-notes-v1 + Bob's additions. ~1,500 words. For Bob to reshape.)
+
+1. Introduction (~150)
+   - A telescope is two instruments in a row: one makes an image, one lets you look at it up close.
+
+2. Identifying your telescope (~300)
+   2.1 Three common layouts: refractor, Newtonian/Dobsonian, Cassegrain (SCT/Mak). Figs: fig-refractor, fig-newtonian, fig-cassegrain.
+   2.2 Where to find your numbers (tube label, manual, box): aperture and focal length.
+
+3. The telescope makes an image (~350)
+   3.1 The image is really there (focal plane). Safety callout: never at the Sun.
+   3.2 Why it's upside down (one paragraph; diagonals mentioned only in passing).
+   3.3 Then vs. now (note callout): Kepler 1611, Galileo's 15′ field, Gascoigne's spider line → crosshairs → camera sensor.
+
+4. Two numbers, two jobs (~350)
+   4.1 Aperture: how much light (light grasp vs your eye). Definition callout.
+   4.2 Focal length: how big the image is (Moon image ≈ focal length ÷ 110). Definition callout.
+   4.3 Focal ratio: one sentence + definition; "fast/slow" left for FOV 2.
+   Try it Out (exercise callout + fov-calc). Fig: fig-two-numbers.
+
+5. The eyepiece (~250)
+   5.1 A magnifier for the image; why it's the part you swap. Pointer to FOV 2 for magnification.
+   5.2 Why you have to focus (eyepieces, eyes, distance, accessories; SCTs move the mirror). Optional fig: fig-focus.
+   (Eyepiece designs: one-line pointer to FOV 10 at most.)
+
+6. On a smart scope (smart-scope callout, ~150)
+   - No eyepiece: a sensor sits where the image forms. Fig: fig-smart-scope.
+
+7. Wrapup (~100)
+   - Pointer to FOV 2 (magnification and the Barlow).

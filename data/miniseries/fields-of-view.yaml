@@ -1,0 +1,39 @@
+# One file per miniseries: data/miniseries/<slug>.yaml
+# The file name (without .yaml) is the miniseries slug: it must match each
+# article's `miniseries` front matter and the folder under content/miniseries/.
+#
+# parts: the full plan, in order. Each part is matched to its live
+# article by `miniseries-sequence` (= n). A part with no live article
+# (not written yet, or dated in the future) shows as "Coming soon".
+# Edit this list only when the plan changes, not when a part goes live.
+title: "Fields of View"
+total: 9
+description: "What you actually see when you put your eye, or a camera, behind a telescope: how big things look, how much sky fits in the view, why things drift or rotate out of the frame, and how faint you can go. Each article answers one practical question with a little arithmetic you can do for your own equipment."
+parts:
+  - n: 1
+    title: "How a Telescope and Eyepiece Work Together"
+    blurb: "One part gathers the light and forms an image; the other magnifies it."
+  - n: 2
+    title: "Magnification and the Barlow Lens"
+    blurb: "Where the number comes from, why more isn't always better, and the lens that multiplies it."
+  - n: 3
+    title: "Field of View"
+    blurb: "How much sky fits in your eyepiece, worked out for your own scope."
+  - n: 4
+    title: "Eye Relief and Comfort"
+    blurb: "How far back your eye can sit, and why it matters if you observe in glasses."
+  - n: 5
+    title: "Why Things Drift Out of View"
+    blurb: "The sky keeps turning: how long an object stays in your field."
+  - n: 6
+    title: "Alt-Az vs. Equatorial Mounts"
+    blurb: "Two ways to follow the sky, and where field rotation comes in."
+  - n: 7
+    title: "How Faint Can You See?"
+    blurb: "Limiting magnitude for stars, and why galaxies and nebulae play by different rules."
+  - n: 8
+    title: "Imaging Field of View"
+    blurb: "Sensor size plus focal length: framing targets with a camera or smart scope."
+  - n: 9
+    title: "Field Rotation in Long Exposures"
+    blurb: "Why an alt-az smart scope's frame turns while it stacks, and what helps."
