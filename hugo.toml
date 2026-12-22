@@ -213,3 +213,17 @@ title = "Northern Berkshire Astronomical Society"
   [cascade.target]
     kind = "term"
     path = "{/series/**,/miniseries/**,/sso_planets/**,/sso_meteors/**}"
+
+# v2.0: the nightly star maps live in static/starmap (the deploy workflow writes them there).
+# Mounting that folder into assets as well lets the nav resize them with Hugo image processing.
+# Defining an assets mount removes the default one, so it is added back explicitly
+# (https://gohugo.io/configuration/module/#mounts).
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "static/starmap"
+  target = "assets/starmap"

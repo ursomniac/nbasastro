@@ -64,7 +64,11 @@
       <div class="v2nav-map">
         <div class="v2nav-label">This week's star map</div>
         {{- with index hugo.Data.starmap_slots.slots 0 }}
-        <a href="/starmap/" class="v2nav-mapimg"><img src="/starmap/{{ .jpg }}" alt="Star map for North Adams, {{ .label }}, {{ .time }}" width="200" height="200" loading="lazy"></a>
+        {{- /* v2.0: a 400 px copy (2x the 200 px circle), cropped to the centre like the CSS object-fit: cover; the full map stays on /starmap/.
+       https://gohugo.io/functions/resources/get/ and https://gohugo.io/content-management/image-processing/ */}}
+        {{- $src := printf "/starmap/%s" .jpg }}
+        {{- with resources.Get (printf "starmap/%s" .jpg) }}{{ with .Fill "400x400 Center q85" }}{{ $src = .RelPermalink }}{{ end }}{{ end }}
+        <a href="/starmap/" class="v2nav-mapimg"><img src="{{ $src }}" alt="Star map for North Adams, {{ .label }}, {{ .time }}" width="200" height="200" loading="lazy"></a>
         <span class="v2nav-mapcap">{{ .label }}, {{ .time }} · North Adams</span>
         {{- end }}
       </div>
