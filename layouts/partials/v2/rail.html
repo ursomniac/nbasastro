@@ -11,7 +11,8 @@
     (partial "v2/cells/related.html" .)
     (partial "v2/next-meeting.html" .)
     (partial "v2/cells/nbas-calendar.html" .)
-    (partial "v2/cells/on-this-page.html" .) }}
+    (partial "v2/cells/on-this-page.html" .)
+    (partial "v2/cells/calculators.html" .) }}
 {{- $out := "" }}{{ range $cells }}{{ $out = printf "%s%s" $out (trim . " \n\t") }}{{ end }}
 {{- /* Phone (task 3.11): the sidebar sits above the article as a closed accordion, so the article
      text starts on the first screen. On wide screens it is opened by the script below and the

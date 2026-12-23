@@ -89,25 +89,46 @@
 /* fov-calc -- "Try it Out" calculator for the Fields of View miniseries (layouts/shortcodes/fov-calc.html).
    Palette as above: rules #3a4a64, gold #d4af37, blue #4aa3df, muted #8f9bb0. Added 2026-12-14; not yet
    previewed on localhost. */
-.article-body .fov-calc { margin-top: 0.75em; }
-.article-body .fov-calc-presets { display: flex; flex-wrap: wrap; gap: 0.4em; align-items: center; margin-bottom: 0.8em; }
-.article-body .fov-calc-label { color: #8f9bb0; font-size: 0.9em; margin-right: 0.2em; }
-.article-body .fov-calc-presets button {
+.fov-calc { margin-top: 0.75em; }
+.fov-calc-presets { display: flex; flex-wrap: wrap; gap: 0.4em; align-items: center; margin-bottom: 0.8em; }
+.fov-calc-label { color: #8f9bb0; font-size: 0.9em; margin-right: 0.2em; }
+.fov-calc-presets button {
   background: transparent; color: rgb(212, 175, 55); border: 1px solid rgba(212, 175, 55, 0.45);
   border-radius: 4px; padding: 0.2em 0.6em; font: inherit; font-size: 0.85em; cursor: pointer;
 }
-.article-body .fov-calc-presets button:hover { background: rgba(212, 175, 55, 0.12); }
-.article-body .fov-calc-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(10em, 1fr)); gap: 0.6em 1em; }
-.article-body .fov-calc-inputs label { display: flex; flex-direction: column; font-size: 0.85em; color: #8f9bb0; gap: 0.25em; }
-.article-body .fov-calc-field { display: flex; align-items: center; gap: 0.3em; color: #d1d1d1; font-size: 1.1em; }
-.article-body .fov-calc input, .article-body .fov-calc select {
+.fov-calc-presets button:hover { background: rgba(212, 175, 55, 0.12); }
+.fov-calc-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(10em, 1fr)); gap: 0.6em 1em; }
+.fov-calc-inputs label { display: flex; flex-direction: column; font-size: 0.85em; color: #8f9bb0; gap: 0.25em; }
+.fov-calc-field { display: flex; align-items: center; gap: 0.3em; color: #d1d1d1; font-size: 1.1em; }
+.fov-calc input, .fov-calc select {
   background: rgba(10, 18, 34, 0.6); color: #ffffff; border: 1px solid rgb(58, 74, 100); border-radius: 4px;
   padding: 0.25em 0.4em; font: inherit; width: 100%; min-width: 0;
 }
-.article-body .fov-calc select { width: auto; }
-.article-body .fov-calc-hint { font-size: 0.8em; color: #8f9bb0; margin: 0.6em 0 0.4em; }
-.article-body .fov-calc-out { display: grid; grid-template-columns: max-content 1fr; gap: 0.35em 1em; margin: 0.4em 0 0; }
-.article-body .fov-calc-out dt { color: #8f9bb0; }
-.article-body .fov-calc-out dd { margin: 0; }
-.article-body .fov-calc-out dd strong { color: rgb(74, 163, 223); }
-.article-body .fov-calc-out dd span { color: #8f9bb0; font-size: 0.9em; }
+.fov-calc select { width: auto; }
+.fov-calc-hint { font-size: 0.8em; color: #8f9bb0; margin: 0.6em 0 0.4em; }
+.fov-calc-out { display: grid; grid-template-columns: max-content 1fr; gap: 0.35em 1em; margin: 0.4em 0 0; }
+.fov-calc-out dt { color: #8f9bb0; }
+.fov-calc-out dd { margin: 0; }
+.fov-calc-out dd strong { color: rgb(74, 163, 223); }
+.fov-calc-out dd span { color: #8f9bb0; font-size: 0.9em; }
+
+/* fov-calc placement (2026-12-22): sidebar on wide screens, inline on phones (sidebar folded).
+   Breakpoint matches v2-rail.css (sidebar column from 1101px). */
+.fov-calc-pointer { display: none; color: #8f9bb0; font-style: italic; margin: 0.4em 0 0; }
+.v2-rail .fov-calc-inputs { grid-template-columns: 1fr; }
+@media (min-width: 1101px) {
+  .fov-calc-inline.has-rail { display: none; }
+  .fov-calc-pointer { display: block; }
+}
+@media (max-width: 1100px) {
+  .fov-calc-cell { display: none; }
+}
+
+/* Number boxes sized for 6 digits (Bob, 2026-12-22): nobody types a 10-digit aperture. */
+.fov-calc input[type="number"] { width: calc(6ch + 2.2em); flex: 0 0 auto; }
+
+/* The pointer jumps to its sidebar cell, which flashes gold so you can see where you landed. */
+.fov-calc-pointer a { color: rgb(212, 175, 55); }
+.fov-calc-cell { scroll-margin-top: 90px; }
+.fov-calc-cell:target { animation: fov-calc-flash 1.6s ease-out; }
+@keyframes fov-calc-flash { 0% { box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.9); } 100% { box-shadow: 0 0 0 3px rgba(212, 175, 55, 0); } }

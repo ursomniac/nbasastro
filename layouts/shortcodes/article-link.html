@@ -1,0 +1,24 @@
+{{- /*
+article-link -- link to another article that may not be published yet (forward links in a miniseries).
+
+  {{< article-link path="/articles/miniseries/fields-of-view/02-magnification" title="Magnification and the Barlow Lens" >}}
+
+path  = the article's content path (its folder under content/, leading slash).
+title = text to show (optional once the page exists: defaults to the page's own title).
+
+If the page is built AND its publish date has passed, this renders a normal link.
+Otherwise (folder not written yet, or dated in the future) it renders the title in italics
+with "(coming soon)", so nothing dead ever goes live. Local previews with `hugo server -F`
+show the same thing the live site will, because the date is checked too.
+Because the site is rebuilt to publish an article, links fill in on the build that
+publishes the target. Added 2026-12-22 (Claude) for FOV forward links.
+*/ -}}
+{{- $p := site.GetPage (.Get "path") -}}
+{{- $title := .Get "title" -}}
+{{- $live := false -}}
+{{- with $p }}{{ if not (.PublishDate.After now) }}{{ $live = true }}{{ end }}{{ end -}}
+{{- if $live -}}
+<a href="{{ $p.RelPermalink }}">{{ $title | default $p.Title }}</a>
+{{- else -}}
+<em>{{ $title | default (.Get "path") }}</em> (coming soon)
+{{- end -}}
