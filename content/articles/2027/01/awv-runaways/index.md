@@ -20,14 +20,6 @@ stars_exotic: ["Mu Col", "PSR J1932+1059", "PSR B1706−16"]
 stars_other: ["HD 254577"]
 
 ---
-<!--
-RUN v2 (2026-12-13, Claude): editorial pass on v1 (see run-v2-changes in thread). v1: first top-down draft from runaway-stars-notes-v2.md, runaway-stars-fact-pass-2.md,
-runaway-stars-media-plan.md. Folder: content/articles/2027/01/awv-runaways.
-Title is a proposal (others: "Runaway Stars", "Thrown from the Trapezium").
-TODO (Bob): thumbnail (Tier A); finder charts (AE Aur, mu Col); title; Mike Fraietta permission. Banner built: runaway-stars-figures/banner.webp.
-LINK placeholders filled 2026-12-12 (parsecs uses the dotted slug as in d12; neither linked article is live yet).
-COMPUTED values are from claude/runaway-stars-compute/ and claude/runaway-stars-figures/tracks.py (astropy).
--->
 
 ## Introduction
 
@@ -36,7 +28,7 @@ COMPUTED values are from claude/runaway-stars-compute/ and claude/runaway-stars-
 {{< nbas-image src="m_42-fraietta.webp" fullwidth="true"
 caption="The Orion Nebula, where AE Aurigae and Mu Columbae started out about 2.5 million years ago. The Trapezium stars sit in the bright core. The brightest star in the picture, at right, is Iota Orionis, which may be the third star in the story. North is to the left. Image: Mike Fraietta."
 alt="The Orion Nebula in red and white, with the smaller nebula M 43 just left of the bright core and the Running Man Nebula at far left. A bright star with a small double star above it sits on the right side." >}}
-<!-- Mike Fraietta image: permission requested by Bob 2026-12-12. Orientation checked against Gaia DR3: north left; Iota Ori (G 2.7) is the brightest star in the frame. -->
+<!-- Mike Fraietta image: permission granted 2026-12-23. Orientation checked against Gaia DR3: north left; Iota Ori (G 2.7) is the brightest star in the frame. -->
 
 On a January evening, two faint stars sit on opposite sides of Orion. One, AE Aurigae, is high overhead
 in Auriga. The other, Mu Columbae, hugs the southern horizon in the small constellation of the Dove. Each
