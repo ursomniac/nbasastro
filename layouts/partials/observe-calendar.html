@@ -1,14 +1,33 @@
 {{/* Sky calendar for the Observe page: the next events from
      assets/calendar/calendar_events.txt (date | time | event), and sun and moon
-     times for ten days, worked out in the browser with astronomy.js. */}}
-{{ $today := (now.UTC.Add (time.ParseDuration "-5h")).Format "2006-01-02" }}
+     times for ten days, worked out in the browser with astronomy.js.
+     Times in the file are UT. They are shown here in Eastern time, on their Eastern
+     date, as on the Almanac page. Untimed events keep their listed date. */}}
+{{ $tz := "America/New_York" }}
+{{ $today := (now | time.In $tz).Format "2006-01-02" }}
 {{ $events := slice }}
 {{ with resources.Get "calendar/calendar_events.txt" }}
   {{ range split (trim .Content "\n") "\n" }}
     {{ $p := split . " | " }}
-    {{ if and (ge (len $p) 3) (ge (index $p 0) $today) }}{{ $events = $events | append (dict "date" (index $p 0) "time" (index $p 1) "text" (index $p 2)) }}{{ end }}
+    {{ if and (ge (len $p) 3) (ge (index $p 0) $today) }}
+      {{ $date := index $p 0 }}{{ $clock := "" }}{{ $sort := "" }}{{ $text := index $p 2 }}
+      {{ if ne (index $p 1) "--:--" }}
+        {{ $ut := time.AsTime (printf "%sT%s:00Z" (index $p 0) (index $p 1)) }}
+        {{ $t := $ut | time.In $tz }}
+        {{ $date = $t.Format "2006-01-02" }}{{ $clock = $t.Format "3:04 PM" }}{{ $sort = $t.Format "15:04" }}
+        {{/* An end time in the text, "until 09:28", is UT as well; earlier than the start means the next day */}}
+        {{ range findRESubmatch `until (\d{1,2}):(\d{2})` $text }}
+          {{ $h := index . 1 }}{{ if eq (len $h) 1 }}{{ $h = printf "0%s" $h }}{{ end }}
+          {{ $end := time.AsTime (printf "%sT%s:%s:00Z" (index $p 0) $h (index . 2)) }}
+          {{ if $end.Before $ut }}{{ $end = $end.AddDate 0 0 1 }}{{ end }}
+          {{ $text = replace $text (index . 0) (printf "until %s" (($end | time.In $tz).Format "3:04 PM")) }}
+        {{ end }}
+      {{ end }}
+      {{ if ge $date $today }}{{ $events = $events | append (dict "date" $date "time" $clock "text" $text "key" (printf "%s %s" $date $sort)) }}{{ end }}
+    {{ end }}
   {{ end }}
 {{ end }}
+{{ $events = sort $events "key" }}
 <div class="obs-tabs" role="group" aria-label="Sky calendar">
   <button type="button" aria-pressed="true" data-show="obs-events">Astro</button>
   <button type="button" aria-pressed="false" data-show="obs-tenday">Almanac</button>
@@ -18,7 +37,7 @@
   {{ $last := "" }}
   {{ range first 11 $events }}
     {{ $day := (time .date).Format "Mon, Jan 2" }}
-    <tr><td>{{ if ne $day $last }}{{ $day }}{{ end }}</td><td>{{ if ne .time "--:--" }}{{ .time }}{{ end }}</td><td>{{ .text }}</td></tr>
+    <tr><td>{{ if ne $day $last }}{{ $day }}{{ end }}</td><td>{{ .time }}</td><td>{{ .text }}</td></tr>
     {{ $last = $day }}
   {{ end }}
   </tbody>
