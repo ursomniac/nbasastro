@@ -232,20 +232,20 @@
 2027-02-03 | 05:11 | ⇔ Mercury (E, PM) 18.3°
 2027-02-03 | --:-- | ⤼ 2P/Encke (0.62AU)
 2027-02-03 | 13:30 | ⤽ Moon at apogee
-2027-02-03 | 00:42 | ☿ Mercury at Dichotomy
 2027-02-04 | --:-- | ⬆️ Mercury (PM)
+2027-02-04 | 00:42 | ☿ Mercury at Dichotomy
 2027-02-06 | 15:57 | 🌑 New Moon
-2027-02-07 | 03:55 | ⁑ Moon + Mercury = 0°19.1'
-2027-02-08 | 02:22 | ☍ 27 Euterpe at Opposition
+2027-02-08 | 03:55 | ⁑ Moon + Mercury = 0°19.1'
+2027-02-09 | 02:22 | ☍ 27 Euterpe at Opposition
 2027-02-10 | --:-- | ⤼ 2P/Encke at Perihelion (0.34AU)
-2027-02-10 | 00:21 | ☍ Jupiter at Opposition
+2027-02-11 | 00:21 | ☍ Jupiter at Opposition
 2027-02-14 | 07:58 | 🌓 Moon: FQ
 2027-02-14 | 16:39 | ⁑ Moon + M 45 = 1°09'
 2027-02-17 | 11:58 | ☍ 6 Hebe at Opposition
 2027-02-19 | 07:30 | ⤼ Moon at Perigee
 2027-02-19 | 07:56 | ⁑ Moon + M 44 = 0°06.2'
 2027-02-19 | 15:44 | ☍ Mars at Opposition
-2027-02-19 | 04:56 | ⁑ Moon + Jupiter = 1°05'
+2027-02-20 | 04:56 | ⁑ Moon + Jupiter = 1°05'
 2027-02-20 | 19:42 | ⁑ Moon + Mars = 5°19'
 2027-02-20 | 21:13 | 🔴 Penumbral Lunar Eclipse
 2027-02-20 | 23:23 | 🌕 Full Moon
@@ -253,7 +253,7 @@
 2027-03-03 | 05:40 | ⤽ Moon at Apogee
 2027-03-04 | 20:33 | ⁑ Moon + Venus = 1°59'
 2027-03-04 | 21:34 | ☍ 10 Hygiea at opposition
-2027-03-04 | 01:12 | ⤽ Mars at Aphelion
+2027-03-05 | 01:12 | ⤽ Mars at Aphelion
 2027-03-06 | 06:32 | ⁑ Moon + Mercury = 1°06'
 2027-03-07 | 15:13 | ☌ Venus + Pluto = 4°52'
 2027-03-08 | 09:30 | 🌑 New Moon
@@ -269,19 +269,19 @@
 2027-03-19 | 15:42 | ⁑ Moon + Mars = 3°53'
 2027-03-20 | 20:29 | x Vernal Equinox
 2027-03-22 | 07:33 | ⤽ Mercury at Aphelion
-2027-03-22 | 10:43 | 🌕 Full Moon (Wolf)
-2027-03-29 | 00:54 | 🌗 Moon: LQ
-2027-03-30 | 01:32 | ⤽ Moon at Apogee
+2027-03-22 | 10:43 | 🌕 Full Moon (Worm)
+2027-03-30 | 00:54 | 🌗 Moon: LQ
+2027-03-31 | 01:32 | ⤽ Moon at Apogee
 2027-03-31 | 05:22 | ⤽ Jupiter + Mars = 4°17'
 2027-04-01 | 14:07 | ♂ Mars ends Retro. Motion
 2027-04-02 | 16:27 | ☍ Makemake at Opposition
-2027-04-03 | 03:33 | ⁑ Moon + Venus = 2°55'
+2027-04-04 | 03:33 | ⁑ Moon + Venus = 2°55'
 2027-04-06 | 23:52 | 🌑 New Moon
 2027-04-10 | 04:02 | ⁑ Moon + M 45 = 0°54.4'
 2027-04-11 | 12:02 | ☌ Mercury + Neptune = 1°03'
-2027-04-12 | 02:24 | ♃ Jupiter ends retro motion
+2027-04-13 | 02:24 | ♃ Jupiter ends retro motion
 2027-04-13 | 22:57 | 🌓 Moon: FQ
-2027-04-13 | 00:35 | ⤼ Moon at Perigee
+2027-04-14 | 00:35 | ⤼ Moon at Perigee
 2027-04-14 | 22:35 | ⁑ Moon + M 44 = 0°21.2'
 2027-04-15 | 14:18 | ⁑ Moon + Jupiter = 0°55.0'
 2027-04-15 | 22:43 | ⁑ Moon + Mars = 2°58'
@@ -300,12 +300,12 @@
 2027-05-09 | --:-- | 🌠 η Lyrids
 2027-05-09 | 20:08 | ⤼ Moon at Perigee
 2027-05-11 | 17:21 | ☌ Mercury + Uranus = 1°55'
-2027-05-11 | 03:57 | ⁑ Moon + M 44 = 0°36.3'
+2027-05-12 | 03:57 | ⁑ Moon + M 44 = 0°36.3'
 2027-05-12 | 21:52 | ⁑ Moon + Jupiter = 1°14'
 2027-05-13 | 04:44 | 🌓 Moon: FQ
 2027-05-13 | 17:04 | ⁑ Moon + Mars = 2°58'
-2027-05-13 | 03:13 | ☌ Venus + Eris = 9°10'
-2027-05-14 | 10:58 | ⤽ Maris + Regulus = 1.1°N
+2027-05-14 | 03:13 | ☌ Venus + Eris = 9°10'
+2027-05-15 | 10:26 | ⁑ Mars + Regulus = 1°14'
 2027-05-18 | 16:46 | ⊗ 40 Harmonia at Opposition
 2027-05-20 | 10:58 | 🌕 Full Moon (Flower)
 2027-05-22 | 20:35 | ☿ Mercury at Dichotomy
@@ -325,36 +325,36 @@
 2027-06-10 | 19:34 | ⁑ Moon + Mars = 3°31'
 2027-06-11 | --:-- | 🌠 Daytime Arietids
 2027-06-11 | 10:56 | 🌓 Moon: FQ
-2027-06-13 | 19:45 | ☌ Venus + Uranus = 0°43'
-2027-06-18 | 00:44 | 🌕 Full Moon (Strawberry)
+2027-06-13 | 23:45 | ☌ Venus + Uranus = 0°43'
+2027-06-19 | 00:44 | 🌕 Full Moon (Strawberry)
 2027-06-20 | 05:36 | ⊗ Moon / σ Sgr
 2027-06-21 | 14:15 | x Summer Solstice
 2027-06-22 | 05:07 | ⤽ Moon at Apogee
 2027-06-27 | 04:54 | 🌗 Moon: LQ
 2027-06-27 | --:-- | 🌠 June Boötids
-2027-06-28 | 01:33 | ☌ Moon + Saturn = 8°01'
+2027-06-29 | 01:33 | ☌ Moon + Saturn = 8°01'
 2027-07-01 | 07:37 | ⁑ Moon + M 45 = 0°53.1'
 2027-07-01 | 09:34 | ⊗ 11 Parthenope at Opposition
 2027-07-03 | 04:21 | ☌ Moon + Mercury = 8°15'
-2027-07-03 | 03:03 | 🌑 New Moon
+2027-07-04 | 03:03 | 🌑 New Moon
 2027-07-04 | 20:55 | ⤼ Moon at Perigee
 2027-07-05 | 05:05 | ⤽ Earth at Aphelion
-2027-07-06 | 01:20 | ⁑ Moon + Jupiter = 2°13'
+2027-07-07 | 01:20 | ⁑ Moon + Jupiter = 2°13'
 2027-07-09 | 04:00 | ⁑ Moon + Mars = 4°12'
 2027-07-09 | 23:30 | ♆ Neptune begin Ret. Motion
 2027-07-10 | 18:39 | 🌓 Moon: FQ
-2027-07-13 | 11:23 | ⊗ Ceres at Opposition
-2027-07-15 | 03:31 | ⇔ Mercury (W, AM) 20.7°
+2027-07-12 | 07:39 | ⤼ Ceres at Perihelion
+2027-07-16 | 03:31 | ⇔ Mercury (W, AM) 20.7°
 2027-07-18 | 15:44 | 🌕 Full Moon (Buck)
 2027-07-19 | --:-- | ⬆️ Mercury max alt (AM, 14°)
 2027-07-19 | 11:52 | ⤽ Moon at Apogee
-2027-07-19 | 01:34 | ☿ Mercury at Dichotomy
+2027-07-20 | 01:34 | ☿ Mercury at Dichotomy
 2027-07-26 | 11:40 | ☌ Moon + Saturn = 8°16'
 2027-07-26 | 16:55 | 🌗 Moon: LQ
-2027-07-26 | 23:42 | ☌ Jupiter + Ceres = 7‡10'
+2027-07-26 | 23:42 | ☌ Jupiter + Ceres = 7°10'
 2027-07-28 | 16:52 | ⁑ Moon + M 45 = 0°57.5'
 2027-07-29 | 06:43 | ⊗ Pluto at Opposition
-2027-07-29 | --:-- | 🌠 Piscis Autrinids
+2027-07-29 | --:-- | 🌠 Piscis Austrinids
 2027-07-30 | --:-- | 🌠 S. δ Aquarids
 2027-07-30 | --:-- | 🌠 α Capricornids
 2027-08-01 | 06:39 | ⤼ Mercury at Perihelion
@@ -371,10 +371,10 @@
 2027-08-17 | 05:25 | 🔴 Penumbral Lunar Eclipse
 2027-08-17 | 07:28 | 🌕 Full Moon (Sturgeon)
 2027-08-18 | --:-- | 🌠 κ Cygnids
-2027-08-22 | 17:53 | ☌ Moon + Saturb = 8°22'
+2027-08-22 | 17:53 | ☌ Moon + Saturn = 8°22'
 2027-08-24 | 07:01 | ☌ Mercury + Ceres = 6°55'
-2027-08-24 | 00:10 | ⁑ Moon + M 45 = 0°55.2'
-2027-08-24 | 02:27 | 🌗 Moon: LQ
+2027-08-25 | 00:10 | ⁑ Moon + M 45 = 0°55.2'
+2027-08-25 | 02:27 | 🌗 Moon: LQ
 2027-08-29 | 17:01 | ⁑ Moon + M 44 = 0°56.5'
 2027-08-30 | 15:41 | ⤼ Moon at Perigee
 2027-08-31 | 17:42 | 🌑 New Moon
@@ -382,8 +382,8 @@
 2027-09-02 | 04:46 | ☌ Moon + Mercury = 4°30'
 2027-09-04 | 10:18 | ⁑ Moon + Mars = 4°50'
 2027-09-07 | 18:31 | 🌓 Moon: FQ
-2027-09-09 | 00:26 | ⊗ Moon + σ Sgr
 2027-09-10 | --:-- | 🌠 ε Perseids
+2027-09-10 | 00:26 | ⊗ Moon + σ Sgr
 2027-09-11 | 23:37 | ⤽ Moon at Apogee
 2027-09-14 | 06:04 | ⤽ Mercury at Aphelion
 2027-09-14 | --:-- | ⬆️ Mercury Max Alt (7°, PM)
@@ -395,13 +395,13 @@
 2027-09-23 | 06:06 | x Autumnal Equinox
 2027-09-23 | 10:20 | 🌗 Moon: LQ
 2027-09-24 | 15:59 | ⇔ Mercury (E, PM) 26.3°
-2027-09-25 | 01:43 | ⁑ Moon + M 44 = 1°03'
+2027-09-26 | 01:43 | ⁑ Moon + M 44 = 1°03'
 2027-09-27 | 20:10 | ⤼ Moon at Perigee
 2027-09-28 | --:-- | 🌠 Daytime Sextantids
 2027-09-28 | 14:10 | ☍ Neptune at Opposition
 2027-09-28 | 15:36 | ☌ Moon + Jupiter = 4°13'
 2027-09-29 | 14:06 | ☿ Mercury at Dichotomy
-2027-09-29 | 02:37 | 🌑 New Moon
+2027-09-30 | 02:37 | 🌑 New Moon
 2027-10-01 | 07:11 | ☌ Moon + Venus = 6°13'
 2027-10-01 | 23:21 | ⁑ Moon + Mercury = 1°38'
 2027-10-03 | 06:52 | ⁑ Moon + Mars = 4°21'
@@ -413,8 +413,8 @@
 2027-10-10 | --:-- | 🌠 S. Taurids
 2027-10-11 | --:-- | 🌠 δ Aurigids
 2027-10-15 | 13:46 | 🌕 Full Moon (Hunter)
-2027-10-15 | 00:10 | ☌ Moon + Saturn = 8°17'
-2027-10-17 | 00:27 | ⊗ Saturn at Opposition
+2027-10-16 | 00:10 | ☌ Moon + Saturn = 8°17'
+2027-10-18 | 00:27 | ⊗ Saturn at Opposition
 2027-10-18 | 11:29 | ⁑ Moon + M 45 = 0°35.6'
 2027-10-19 | --:-- | 🌠 ε Geminids
 2027-10-19 | 06:09 | ⊗ Eris at Opposition
@@ -423,7 +423,7 @@
 2027-10-23 | 08:01 | ⁑ Moon + M 44 = 1°16'
 2027-10-25 | --:-- | 🌠 Leonis Minorids
 2027-10-25 | 05:34 | ⤼ Moon at Perigee
-2027-10-26 | 05:46 | ⁑ Mon + Jupiter = 4°20'
+2027-10-26 | 05:46 | ⁑ Moon + Jupiter = 4°20'
 2027-10-27 | 21:34 | ☍ 37 Fides at Opposition
 2027-10-28 | 05:24 | ⤼ Mercury at Perihelion
 2027-10-28 | 13:24 | ☌ Moon + Mercury = 6°42'
@@ -435,19 +435,19 @@
 2027-11-04 | 07:58 | ⇔ Mercury (W, AM) 18.8°
 2027-11-06 | 08:00 | 🌓 Moon: FQ
 2027-11-06 | 11:37 | ⤽ Moon at Apogee
-2027-11-11 | 04:53 | ☌ Moon + Saturn = 8°16'
 2027-11-12 | --:-- | 🌠 N. Taurids
-2027-11-13 | 03:25 | 🌕 Full Moon (Beaver)
+2027-11-12 | 04:53 | ☌ Moon + Saturn = 8°16'
+2027-11-14 | 03:25 | 🌕 Full Moon (Beaver)
 2027-11-14 | 18:56 | ⁑ Moon + M 45 = 0°29.8'
-2027-11-14 | 04:46 | ☍ 216 Kleopatra at Opposition
+2027-11-15 | 04:46 | ☍ 216 Kleopatra at Opposition
 2027-11-18 | --:-- | 🌠 Leonids
-2027-11-18 | 00:09 | ⤼ Moon at Perigee
-2027-11-20 | 00:48 | 🌗 Moon: LQ
+2027-11-19 | 00:09 | ⤼ Moon at Perigee
+2027-11-21 | 00:48 | 🌗 Moon: LQ
 2027-11-22 | --:-- | 🌠 α Monocerotids
 2027-11-22 | 19:35 | ⁑ Moon + Jupiter = 4°55'
-2027-11-24 | 00:39 | ⁑ Venus + Mars = 0°18.6'
-2027-11-27 | 03:25 | 🌑 New Moon
-2027-11-28 | 19:46 | ⤽ Venus at Aphelion
+2027-11-25 | 00:39 | ⁑ Venus + Mars = 0°18.6'
+2027-11-27 | 19:46 | ⤽ Venus at Aphelion
+2027-11-28 | 03:25 | 🌑 New Moon
 2027-11-28 | --:-- | 🌠 Nov. Orionids
 2027-11-30 | 08:14 | ⁑ Moon + Mars = 1°32'
 2027-11-30 | 09:13 | ☍ Uranus at Opposition
@@ -461,20 +461,20 @@
 2027-12-09 | 12:05 | ☌ Moon + Saturn = 8°20'
 2027-12-09 | --:-- | 🌠 Monocerotids
 2027-12-11 | 05:06 | ⤽ Mercury at Aphelion
-2027-12-11 | 04:36 | ⁑ Moon + M 45 = 0°31.7'
 2027-12-12 | --:-- | 🌠 σ Hydrids
+2027-12-12 | 04:36 | ⁑ Moon + M 45 = 0°31.7'
 2027-12-13 | 16:08 | 🌕 Full Moon (Cold)
 2027-12-14 | --:-- | 🌠 Geminids
 2027-12-15 | 11:13 | ♆ Neptune ends Ret. Motion
-2027-12-15 | 02:25 | ⤼ Moon at Perigee
+2027-12-16 | 02:25 | ⤼ Moon at Perigee
 2027-12-20 | 05:58 | ⁑ Moon + Jupiter = 5°24'
 2027-12-20 | 09:11 | 🌗 Moon: LQ
 2027-12-20 | --:-- | 🌠 Dec. Leonis Minorids
-2027-12-21 | 02:47 | x Winter Solstice
+2027-12-22 | 02:47 | x Winter Solstice
 2027-12-23 | --:-- | 🌠 Ursids
-2027-12-23 | 03:04 | ♄ Saturn ends Ret. Motion
-2027-12-24 | 01:47 | ☌ Venus + Pluto = 2°57'
+2027-12-24 | 03:04 | ♄ Saturn ends Ret. Motion
+2027-12-25 | 01:47 | ☌ Venus + Pluto = 2°57'
 2027-12-27 | 20:13 | 🌑 New Moon
 2027-12-29 | 12:11 | ☌ Moon + Mars = 0°32'
 2027-12-30 | 23:13 | ⁑ Moon + Venus = 2°52'
-2027-12-31 | 03:51 | ⤽ Moon at Apogee
+2028-01-01 | 03:51 | ⤽ Moon at Apogee
