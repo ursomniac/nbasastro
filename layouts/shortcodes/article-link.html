@@ -1,22 +1,32 @@
 {{- /*
-article-link -- link to another article that may not be published yet (forward links in a miniseries).
+article-link -- link to another article that may not be published yet (links within a miniseries).
 
-  {{< article-link path="/articles/miniseries/fields-of-view/02-magnification" title="Magnification and the Barlow Lens" >}}
+  {{< article-link path="/articles/miniseries/fields-of-view/01-telescopes-and-eyepieces" title="part 1 of this miniseries" >}}
 
 path  = the article's content path (its folder under content/, leading slash).
-title = text to show (optional once the page exists: defaults to the page's own title).
+title = text to show (optional: defaults to the page's own title).
 
-If the page is built AND its publish date has passed, this renders a normal link.
-Otherwise (folder not written yet, or dated in the future) it renders the title in italics
-with "(coming soon)", so nothing dead ever goes live. Local previews with `hugo server -F`
-show the same thing the live site will, because the date is checked too.
-Because the site is rebuilt to publish an article, links fill in on the build that
-publishes the target. Added 2026-12-22 (Claude) for FOV forward links.
+Renders a normal link when the target page is in this build AND either
+  (a) its publish date has passed, or
+  (b) it publishes on or before the article that contains the link
+      (a backward link: by the time this article is live, the target is too).
+Otherwise (folder not written yet, or a forward link to a later article) it renders the title in
+italics with "(coming soon)".
+Dates: .PublishDate. hugo.toml sets only [frontmatter] date, so publishDate keeps Hugo's default
+lookup (publishdate, pubdate, published, date): with just `date:` in front matter, it is that date.
+https://gohugo.io/configuration/front-matter/#dates . (.Date is NOT used: this site's .Date reads lastmod first.)
+Why (b) can't make a dead link: the containing article is only rendered once it is live (or with -F,
+when every page is built), and by then a target dated earlier is live too.
+Added 2026-12-22 (Claude); backward-link rule (b) added 2026-12-23 after Bob saw "part 1 (coming soon)" in FOV 2.
 */ -}}
 {{- $p := site.GetPage (.Get "path") -}}
 {{- $title := .Get "title" -}}
+{{- $here := .Page.PublishDate -}}
 {{- $live := false -}}
-{{- with $p }}{{ if not (.PublishDate.After now) }}{{ $live = true }}{{ end }}{{ end -}}
+{{- with $p -}}
+  {{- if not (.PublishDate.After now) }}{{ $live = true }}{{ end -}}
+  {{- if not (.PublishDate.After $here) }}{{ $live = true }}{{ end -}}
+{{- end -}}
 {{- if $live -}}
 <a href="{{ $p.RelPermalink }}">{{ $title | default $p.Title }}</a>
 {{- else -}}

@@ -14,10 +14,10 @@ parts:
     title: "How a Telescope and Eyepiece Work Together"
     blurb: "One part gathers the light and forms an image; the other magnifies it."
   - n: 2
-    title: "Magnification and the Barlow Lens"
+    title: "Magnification and Eyepieces"
     blurb: "Where the number comes from, why more isn't always better, and the lens that multiplies it."
   - n: 3
-    title: "Field of View"
+    title: "Eyepiece Field of View"
     blurb: "How much sky fits in your eyepiece, worked out for your own scope."
   - n: 4
     title: "Eye Relief and Comfort"
@@ -29,8 +29,8 @@ parts:
     title: "Alt-Az vs. Equatorial Mounts"
     blurb: "Two ways to follow the sky, and where field rotation comes in."
   - n: 7
-    title: "How Faint Can You See?"
-    blurb: "Limiting magnitude for stars, and why galaxies and nebulae play by different rules."
+    title: "Limitations: Faintness and Resolution"
+    blurb: "How faint a star you can see, why galaxies and nebulae play by different rules, and how much detail your aperture can show."
   - n: 8
     title: "Imaging Field of View"
     blurb: "Sensor size plus focal length: framing targets with a camera or smart scope."

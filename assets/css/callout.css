@@ -126,6 +126,7 @@
 
 /* Number boxes sized for 6 digits (Bob, 2026-12-22): nobody types a 10-digit aperture. */
 .fov-calc input[type="number"] { width: calc(6ch + 2.2em); flex: 0 0 auto; }
+.fov-calc input[type="text"] { width: calc(10ch + 2.2em); flex: 0 0 auto; }
 
 /* The pointer jumps to its sidebar cell, which flashes gold so you can see where you landed. */
 .fov-calc-pointer a { color: rgb(212, 175, 55); }

@@ -285,6 +285,6 @@ right where the image forms.
 
 A telescope makes an image; an eyepiece lets you look at it. Aperture decides how much light
 goes into that image, and focal length decides how big the image is. Next time, in
-{{< article-link path="/articles/miniseries/fields-of-view/02-magnification" title="Magnification and the Barlow Lens" >}}, we'll put an eyepiece in and work out the magnification, 
+{{< article-link path="/articles/miniseries/fields-of-view/02-magnification" title="Magnification and Eyepieces" >}}, we'll put an eyepiece in and work out the magnification, 
 and see what a Barlow lens does to it.
 
