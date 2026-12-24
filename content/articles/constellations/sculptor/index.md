@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Sculptor"]
 byline: "Home to the South Galactic Pole"
 description: "Learn about the history and hidden gems of Sculptor, one of 14 constellations added by Nicolas Louis de Lacaille in 1751, including many galaxies to spot."
-thumbnail: "icon.webp"
+thumbnail: "thumb-scl.webp"
 banner: "banner-scl.webp"
 
 profile_data:

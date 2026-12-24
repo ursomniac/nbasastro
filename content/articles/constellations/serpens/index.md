@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Serpens"]
 byline: "The only non-contiguous constellation"
 description: "Learn about Serpens, the only constellation split into two parts, its mythological significance and how it's associated with rebirth and healthcare."
-thumbnail: "icon.webp"
+thumbnail: "thumb-ser.webp"
 banner: "banner-ser.webp"
 
 profile_data:

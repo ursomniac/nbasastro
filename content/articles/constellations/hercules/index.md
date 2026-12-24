@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Hercules"]
 byline: "The mythical strongman in the sky"
 description: "Learn about Hercules, one of the 48 constellations, and its mythological origins, including its association with Greek hero Heracles and the story behind its..."
-thumbnail: "icon.webp"
+thumbnail: "thumb-her.webp"
 banner: "banner-her.webp"
 
 profile_data:

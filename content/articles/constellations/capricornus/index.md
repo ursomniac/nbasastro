@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Capricornus"]
 byline: "A Zodiacal constellation with deep roots."
 description: "The zodiac's smallest, dimmest constellation carries millennia-old Sumerian roots and hides a captured cluster, a collapsed core, and colliding galaxies."
-thumbnail: "icon.webp"
+thumbnail: "thumb-cap.webp"
 banner: "banner.webp"
 
 profile_data:

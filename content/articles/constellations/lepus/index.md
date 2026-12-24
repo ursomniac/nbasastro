@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Lepus"]
 byline: "The hare at Orion's feet: an old constellation with almost no myth, two look-alike stars that aren't, and a globular cluster in the wrong part of the sky."
 description: "Lepus the Hare sits just below Orion. Its history, how to find it from New England, and six objects to observe, from the globular cluster M 79 to Hind's Crimson Star."
-thumbnail: "lepus-icon.webp"
+thumbnail: "thumb-lep.webp"
 banner: "banner.webp"
 
 profile_data:

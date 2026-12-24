@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Libra"]
 byline: "The only Ecliptic constellation that's an inanimate object"
 description: "Learn about the mysterious history and significance of Libra, the only zodiac constellation representing an object, not a creature or person."
-thumbnail: "icon.webp"
+thumbnail: "thumb-lib.webp"
 banner: "banner-lib.webp"
 
 profile_data:

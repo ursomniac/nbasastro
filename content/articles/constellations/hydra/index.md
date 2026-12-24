@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Hydra"]
 byline: "The longest constellation in the sky, a lost Messier, a neighbor that left the family, and Tombaugh's other discovery"
 description: "Hydra the Water Snake is the largest constellation. How to follow it from North Adams, with M 48, NGC 3109, NGC 3242, M 68, M 83 and Caldwell 66."
-thumbnail: "thumbnail.webp"
+thumbnail: "thumb-hya.webp"
 banner: "banner-hya.webp"
 
 profile_data:

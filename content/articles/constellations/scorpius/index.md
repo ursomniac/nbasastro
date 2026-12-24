@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Scorpius"]
 byline: "The celestial arachnid holding the Milky Way’s heart in its sting."
 description: "Learn about the ancient constellation Scorpius, its mythological origins and how to spot it in the night sky with bright red Antares as your guide."
-thumbnail: "icon.webp"
+thumbnail: "thumb-sco.webp"
 banner: "banner-sco.webp"
 
 profile_data:

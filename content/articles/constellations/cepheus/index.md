@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Cepheus"]
 byline: "King of his own house!"
 description: "Learn about Cepheus, one of the oldest constellations, and its fascinating history, including its connections to other now-defunct constellations."
-thumbnail: "icon.webp"
+thumbnail: "thumb-cep.webp"
 banner: "banner-cep.webp"
 
 profile_data:

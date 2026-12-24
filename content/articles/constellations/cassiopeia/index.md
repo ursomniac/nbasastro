@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Cassiopeia"]
 byline: "The queen who never sets, presiding over one of the richest star-forming stretches of the Milky Way."
 description: "Explore Cassiopeia the Queen: the Pac-Man, Soul, Bubble and Fish-Head nebulae, a shocked planetary nebula, a stellar rose, and a galaxy bursting with new stars."
-thumbnail: "icon.webp"
+thumbnail: "thumb-cas.webp"
 banner: "cassiopeia-banner.webp"
 
 profile_data:

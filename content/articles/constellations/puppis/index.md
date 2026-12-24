@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Puppis"]
 byline: "The stern of the Argo, a lost Messier, and a star at 200,000 degrees"
 description: "Puppis is the stern of Jason's ship Argo. From North Adams it rides low in the winter sky, with M 46, M 47, M 93, NGC 2525, NGC 2440 and NGC 2477."
-thumbnail: "puppis-noir.webp"
+thumbnail: "thumb-pup.webp"
 banner: "banner.webp"
 
 profile_data:

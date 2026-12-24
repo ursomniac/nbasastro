@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Aries"]
 byline: "A quiet field of far-off galaxies, guarded by a golden ram and one invisible, very nearby neighbor."
 description: "A guide to Aries the Ram: the Fiddlehead Galaxy's tidal arm, a galaxy pair caught mid-collision, the isolated dwarf NGC 1156, the compact Hickson 20 group, reflection nebula vdB 16, and nearby Teegarden's Star and its Earth-mass planets."
-thumbnail: "icon.webp"
+thumbnail: "thumb-ari.webp"
 banner: "banner-ari.webp"
 
 profile_data:

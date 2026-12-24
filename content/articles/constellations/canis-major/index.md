@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Canis Major"]
 byline: "Hosts the brightest star in the sky"
 description: "Learn about the ancient mythologies and astronomical significance of Canis Major, one of Ptolemy's original constellations."
-thumbnail: "icon.webp"
+thumbnail: "thumb-cma.webp"
 banner: "banner-cma.webp"
 
 profile_data:

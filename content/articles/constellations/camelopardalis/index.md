@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Camelopardalis"]
 byline: "A faint circumpolar constellation from the 17th century"
 description: "Learn about Camelopardalis, one of eight constellations introduced by Petrus Plancius in 1612, and discover its unique history and characteristics."
-thumbnail: "icon.webp"
+thumbnail: "thumb-cam.webp"
 banner: "banner-cam.webp"
 
 profile_data:

@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Sagittarius"]
 byline: "Looking to the center of our Galaxy"
 description: "Learn about the origins and mythology behind the constellation Sagittarius, including its connection to Greek heroes and ancient astronomical traditions."
-thumbnail: "icon.webp"
+thumbnail: "thumb-sgr.webp"
 banner: "banner-sgr.webp"
 
 profile_data:

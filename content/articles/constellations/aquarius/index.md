@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Aquarius"]
 byline: "One of the \"Water\" constellations."
 description: "Learn about the ancient associations and mythology behind the constellation Aquarius, including its connection to floods and the Nile River."
-thumbnail: "icon.webp"
+thumbnail: "thumb-aqr.webp"
 banner: "banner-aqr.webp"
 
 profile_data:

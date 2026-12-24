@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Draco"]
 byline: "Separator of the Bears"
 description: "Learn about the ancient mythology behind the constellation Draco, including its various dragon interpretations from Greek to Egyptian cultures."
-thumbnail: "icon.webp"
+thumbnail: "thumb-dra.webp"
 banner: "banner-dra.webp"
 
 profile_data:

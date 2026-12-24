@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Boötes"]
 byline: "Follower of the Bear"
 description: "Learn about the mythological stories behind the constellation Boötes, including its various interpretations and connections to ancient Greek gods and goddesses."
-thumbnail: "icon.webp"
+thumbnail: "thumb-boo.webp"
 banner: "banner-boo.webp"
 
 profile_data:

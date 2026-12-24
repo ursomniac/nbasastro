@@ -8,7 +8,7 @@ series: ["constellation-highlights"]
 constellations: ["Taurus"]
 byline: "Painted, perhaps, 17,000 years ago: a bull carrying two star clusters, a stellar nursery, and the wreck of a star seen exploding in 1054."
 description: "A guide to Taurus the Bull: possible Ice Age star art at Lascaux, the Hyades and Aldebaran, the Pleiades, the Taurus Molecular Cloud and T Tauri, the Crab Nebula, NGC 1514, and a 'double cluster' that isn't."
-thumbnail: "taurus-icon.webp"
+thumbnail: "thumb-tau.webp"
 banner: "banner.webp"
 
 profile_data:

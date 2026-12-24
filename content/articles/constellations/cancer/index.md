@@ -7,7 +7,7 @@ series: ["constellation-highlights"]
 constellations: ["Cancer"]
 byline: "The dimmest constellation in the Zodiac"
 description: "Learn about the constellation Cancer, its mythological significance and notable star clusters like the Beehive and Golden-Eye."
-thumbnail: "icon.webp"
+thumbnail: "thumb-cnc.webp"
 banner: "banner-cnc.webp"
 
 profile_data:
