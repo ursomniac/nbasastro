@@ -21,16 +21,19 @@ quiz:
     - id: 1
       image: "fig-planets-between-earth-moon-dark.webp"
       text: >-
-        Drawn this way, the planets put the Moon about 396,000 km from
-        Earth. The Moon's real distance runs from about 363,300 km to
-        405,500 km, and averages 384,400 km. When would they actually fit?
+        Lined up like this, the planets fit between Earth and the Moon
+        only if the Moon is at least 396,000 km away. Its real distance
+        runs from about 363,300 km to 405,500 km, and averages
+        384,400 km. When would the planets actually fit?
       answers:
         - text: >-
             Only when the Moon is near its farthest point (apogee).
           correct: true
           explanation: >-
-            Drawn this way, they need about 396,000 km, and only the far
-            part of the Moon's orbit has that much room. More in
+            Lined up like this, the planets fit only if the Moon is at
+            least 396,000 km away. On average it's 384,400 km away, which
+            is too close. Near apogee it gets out to about 405,500 km,
+            and then there's room. More in
             [Measuring Distance](/articles/2026/10/measuring-distance/).
         - text: >-
             On any night at all.
