@@ -2,10 +2,11 @@
 partials/fov-calc/widget.html -- the Fields of View calculators, used two ways:
   * inline in an article, by the fov-calc shortcode;
   * in the article sidebar, by partials/v2/cells/calculators.html (front matter: calculators = [...]).
-Input: dict "id" (unique element id) "show" ("scope" | "compare" | "magnification").
+Input: dict "id" (unique element id) "show" ("scope" | "compare" | "magnification" | "field").
   scope   (FOV 1): focal ratio, light grasp vs your eye, Moon's image size at the focal plane.
   compare (FOV 1): how much more light one aperture collects than another: (D1 / D2)^2.
   magnification (FOV 2): magnification and exit pupil for a list of eyepieces, with an optional Barlow.
+  field   (FOV 3): true field, Moons across and star-crossing time for a list of eyepieces.
 Formulas: fov1-fact-pass-1.md. Styles: assets/css/callout.css, "fov-calc" block.
 Moved here from the shortcode 2026-12-22 (Claude) so the sidebar can reuse it.
 */ -}}
@@ -103,6 +104,65 @@ Moved here from the shortcode 2026-12-22 (Claude) so the sidebar can reuse it.
   B.addEventListener("change", render);
   root.querySelectorAll(".fov-calc-presets button").forEach(function (btn) {
     btn.addEventListener("click", function () { D.value = btn.dataset.d; F.value = btn.dataset.f; render(); });
+  });
+  render();
+})();
+</script>
+{{- else if eq $show "field" }}
+<div class="fov-calc fov-calc-field-mode" id="{{ $id }}" data-show="field">
+  <div class="fov-calc-presets" role="group" aria-label="Example telescopes">
+    <span class="fov-calc-label">Examples:</span>
+    <button type="button" data-f="660">4-inch refractor</button>
+    <button type="button" data-f="750">6-inch reflector</button>
+    <button type="button" data-f="1200">8-inch Dobsonian</button>
+    <button type="button" data-f="1500">5-inch Maksutov</button>
+  </div>
+  <div class="fov-calc-inputs">
+    <label>Focal length
+      <span class="fov-calc-field"><input type="number" min="0" max="999999" step="any" inputmode="decimal" data-k="f"> mm</span>
+    </label>
+    <label>Eyepieces
+      <span class="fov-calc-field"><input type="text" inputmode="decimal" maxlength="40" data-k="eps" value="25, 10"> mm</span>
+    </label>
+    <label>Apparent field
+      <span class="fov-calc-field"><input type="number" min="10" max="120" step="any" inputmode="decimal" data-k="af" value="50"> &deg;</span>
+    </label>
+    <label>Barlow
+      <span class="fov-calc-field"><select data-k="barlow" aria-label="Barlow lens"><option value="1">none</option><option value="2">2&times;</option><option value="3">3&times;</option></select></span>
+    </label>
+  </div>
+  <p class="fov-calc-hint">The apparent field is on the eyepiece maker's product page. If your eyepieces have different ones, enter them one at a time.</p>
+  <dl class="fov-calc-out" aria-live="polite"></dl>
+</div>
+<script>
+(function () {
+  var root = document.getElementById("{{ $id }}");
+  if (!root) return;
+  var q = function (k) { return root.querySelector('[data-k="' + k + '"]'); };
+  var F = q("f"), E = q("eps"), A = q("af"), B = q("barlow"), out = root.querySelector(".fov-calc-out");
+  function num(el) { var v = parseFloat(el.value); return isFinite(v) && v > 0 ? v : null; }
+  function fmt(v, dp) { return v.toLocaleString(undefined, { maximumFractionDigits: dp, minimumFractionDigits: 0 }); }
+  function deg(v) { return fmt(v, v < 1 ? 2 : 1); }
+  function render() {
+    // FOV 3 formulas (fov3-notes): true field = apparent field / magnification (approximate, S&T);
+    // Moon = 0.5 deg; a star on the celestial equator crosses 1 deg in 4 minutes.
+    // Flag: ring size = eyepiece focal length x apparent field / 57.3; a 1.25-inch barrel has room for about 27 mm.
+    // The flag waits until 29 mm because the label formula runs a few percent high.
+    var f = num(F), a = num(A), b = parseFloat(B.value) || 1, html = "";
+    var eps = E.value.split(/[,;\s]+/).map(parseFloat).filter(function (v) { return isFinite(v) && v > 0; }).slice(0, 8);
+    if (!f || !a || !eps.length) { out.innerHTML = "<dt></dt><dd>Enter your telescope's focal length and your eyepieces, or pick an example.</dd>"; return; }
+    eps.forEach(function (e) {
+      var m = f * b / e, t = a / m;
+      var note = "at " + fmt(m, 0) + "&times; &middot; " + fmt(t / 0.5, 1) + " Moons wide &middot; a star crosses in about " + fmt(t * 4, 1) + " min";
+      if (e * a / 57.3 > 29) note += " &middot; in a 1.25-inch barrel, about " + deg(57.3 * 27 / (f * b)) + "&deg; at most";
+      html += "<dt>" + fmt(e, 1) + " mm" + (b > 1 ? " + " + b + "&times;" : "") + "</dt><dd><strong>" + deg(t) + "&deg;</strong> <span>" + note + "</span></dd>";
+    });
+    out.innerHTML = html;
+  }
+  [F, E, A].forEach(function (el) { el.addEventListener("input", render); });
+  B.addEventListener("change", render);
+  root.querySelectorAll(".fov-calc-presets button").forEach(function (btn) {
+    btn.addEventListener("click", function () { F.value = btn.dataset.f; render(); });
   });
   render();
 })();

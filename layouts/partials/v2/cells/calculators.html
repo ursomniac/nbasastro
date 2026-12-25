@@ -1,7 +1,7 @@
 {{/* Calculators cell (FOV, 2026-12-22): one block per calculator listed in front matter,
      e.g. calculators: ["scope", "compare"]. Shown on wide screens only; on phones the
      article's inline copy (fov-calc shortcode) is used instead (assets/css/callout.css). */}}
-{{- $titles := dict "scope" "Your telescope's numbers" "compare" "Compare two apertures" "magnification" "Magnification for your eyepieces" }}
+{{- $titles := dict "scope" "Your telescope's numbers" "compare" "Compare two apertures" "magnification" "Magnification for your eyepieces" "field" "How much sky your eyepieces show" }}
 {{- range .Params.calculators }}
 <section class="v2-cell fov-calc-cell" id="calc-{{ . }}">
   <h2 class="v2-cell-label">Try it out</h2>
