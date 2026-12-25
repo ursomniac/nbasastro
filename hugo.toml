@@ -5,7 +5,7 @@ title = "Northern Berkshire Astronomical Society"
 [params]
   tagline = "Whatever your experience, you belong under our skies."
   logo = "images/nbas-grey.png"
-  site_version = "v2.0.0"
+  site_version = "v2.0.1"
   # Homepage welcome line, under "Welcome to the NBAS." Leave empty for no line.
   home_welcome = ""
 

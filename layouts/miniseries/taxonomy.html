@@ -1,40 +1,48 @@
-{{/* layouts/miniseries/taxonomy.html
-     Handles: /miniseries/
-     One card per miniseries: title, description, progress, the series
-     its parts belong to, and a link to Part 1 if it's live. */}}
+{{/* layouts/miniseries/taxonomy.html: /miniseries/ (v2.0.1 trial)
+     Same tile design as /series/ (css/v2-series.css). One tile per miniseries: a picture, the
+     title and description, "N of M parts published", the series its parts belong to, and links
+     to Part 1 and the newest part. Picture: an image named banner.* in content/miniseries/<slug>/
+     if there is one (none yet), else Part 1's banner, else Part 1's thumbnail. A to Z by title. */}}
 {{ define "main" }}
-<section class="nbas-series-list">
-  <h1>Miniseries</h1>
-  <hr class="section-divider">
-  <div class="list-container">
-    <div class="hub-grid">
-      {{ range $slug, $term := .Data.Terms }}
-        {{ $ms := index hugo.Data.miniseries $slug }}
-        {{ $parts := partial "miniseries-parts.html" $slug }}
-        {{ $live := slice }}{{ range $parts }}{{ if .page }}{{ $live = $live | append . }}{{ end }}{{ end }}
-        {{ $total := len $parts }}{{ with $ms }}{{ with .total }}{{ $total = . }}{{ end }}{{ end }}
-        {{ $series := slice }}
-        {{ range $live }}{{ range .page.Params.series }}{{ $series = $series | append . }}{{ end }}{{ end }}
-        <div class="hub-card ms-card">
-          <div class="hub-info">
-            <a href="{{ $term.Page.RelPermalink }}" class="hub-link">{{ $term.Page.Title }}</a>
-            {{ with $term.Page.Description }}<div class="hub-summary">{{ . }}</div>{{ end }}
-            {{ with uniq $series }}
-            <div class="card-facets">
-              {{ range . }}
-              {{ $termPage := site.GetPage (printf "series/%s" (. | urlize)) }}
-              <a href="{{ if $termPage }}{{ $termPage.RelPermalink }}{{ else }}#{{ end }}" class="facet-badge series-badge {{ . | urlize }}">{{ if $termPage }}{{ $termPage.LinkTitle }}{{ else }}{{ . | humanize }}{{ end }}</a>
-              {{ end }}
-            </div>
-            {{ end }}
-            {{ with index $parts 0 }}{{ with .page }}
-            <a href="{{ .RelPermalink }}" class="ms-start">Start with Part 1: {{ .Title }} →</a>
-            {{ end }}{{ end }}
-          </div>
-          <span class="hub-count">{{ len $live }} of {{ $total }} parts published</span>
-        </div>
-      {{ end }}
-    </div>
+{{ with resources.Get "css/v2-series.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
+{{- $tiles := slice }}
+{{- range $slug, $term := .Data.Terms }}
+  {{- $parts := partial "miniseries-parts.html" $slug }}
+  {{- $live := slice }}{{ range $parts }}{{ if .page }}{{ $live = $live | append . }}{{ end }}{{ end }}
+  {{- $tiles = $tiles | append (dict "slug" $slug "page" $term.Page "parts" $parts "live" $live "key" (lower (replaceRE "^(A|The) " "" $term.Page.LinkTitle))) }}
+{{- end }}
+<section class="v2series">
+  <header class="v2series-head">
+    <h1>Miniseries</h1>
+    <p>{{ len $tiles }} miniseries. Each one is a set of articles meant to be read in order.</p>
+  </header>
+  <div class="v2series-grid">
+    {{- range sort $tiles "key" }}
+    {{- $t := .page }}{{ $live := .live }}
+    {{- $total := len .parts }}{{ with index hugo.Data.miniseries .slug }}{{ with .total }}{{ $total = . }}{{ end }}{{ end }}
+    {{- $first := false }}{{ with index .parts 0 }}{{ $first = .page }}{{ end }}
+    {{- $newest := false }}{{ with $live }}{{ $newest = (index (last 1 .) 0).page }}{{ end }}
+    {{- $img := false }}{{ $fit := false }}
+    {{- with $t.Resources.GetMatch "banner.*" }}{{ $img = .Fill "1200x630 Center webp" }}{{ end }}
+    {{- if not $img }}{{ with $first }}{{ $p := . }}
+      {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 600) 600 .Width)) }}{{ $fit = true }}{{ end }}{{ end }}
+      {{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fit "600x315 webp" }}{{ $fit = true }}{{ end }}{{ end }}{{ end }}
+    {{- end }}{{ end }}
+    {{- $series := slice }}{{ range $live }}{{ range .page.Params.series }}{{ $series = $series | append . }}{{ end }}{{ end }}
+    <article class="v2series-tile">
+      <a class="v2series-pic{{ if $fit }} is-fit{{ end }}" href="{{ $t.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}</a>
+      <div class="v2series-body">
+        <h2><a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a></h2>
+        <span class="v2series-count">{{ len $live }} of {{ $total }} parts published</span>
+        {{- with uniq $series }}
+        <p class="v2series-in">In {{ range $i, $s := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (printf "series/%s" ($s | urlize)) }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ else }}{{ $s | humanize }}{{ end }}{{ end }}</p>
+        {{- end }}
+        {{ with $t.Description }}<p class="v2series-desc">{{ . }}</p>{{ end }}
+        {{- with $first }}<a class="v2series-latest" href="{{ .RelPermalink }}"><span>Start</span> Part 1: {{ .Title }}</a>{{ end }}
+        {{- if and $newest (ne $newest $first) }}<a class="v2series-latest v2series-newest" href="{{ $newest.RelPermalink }}"><span>Newest</span> Part {{ index $newest.Params "miniseries-sequence" }}: {{ $newest.Title }} <span class="v2series-date">· {{ $newest.PublishDate.Format "Jan 2, 2006" }}</span></a>{{ end }}
+      </div>
+    </article>
+    {{- end }}
   </div>
 </section>
 {{ end }}

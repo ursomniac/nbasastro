@@ -1,5 +1,8 @@
-<table class="astro-data-table" style="width:100%; border-collapse: collapse;">
-    <thead><tr><th style="padding: 12px; text-align: left;">Catalog Item</th><th style="padding: 12px; text-align: left;">Articles</th></tr></thead>
+{{/* v2.0.1: v2 catalog table (assets/css/v2-rail.css) beside the Astro Explorer rail */}}
+<div class="v2-article-layout v2-ae-layout">
+<div class="v2-article-col v2cat-col">
+<table class="astro-data-table v2cat-table">
+    <thead><tr><th>Catalog Item</th><th class="v2cat-n">Articles</th></tr></thead>
     <tbody>
         {{ $data := .Data.Terms }}
         {{ $sorted := slice }}
@@ -9,11 +12,13 @@
         {{ end }}
         {{ range sort $sorted "Num" "asc" }}
             {{ $tp := $.Site.GetPage (printf "/%s/%s" $.Data.Plural .Term) }}
-            <tr style="border-bottom: 1px solid #333;">
-                <td style="padding: 10px;"><a href="{{ $tp.RelPermalink }}">{{ $tp.Title }}</a></td>
-                <td style="padding: 10px;">{{ len .Pages }} Article(s)</td>
+            <tr>
+                <td><a href="{{ $tp.RelPermalink }}">{{ $tp.Title }}</a></td>
+                <td class="v2cat-n">{{ len .Pages }} {{ cond (eq (len .Pages) 1) "article" "articles" }}</td>
             </tr>
         {{ end }}
     </tbody>
 </table>
-
+</div>
+{{ partial "v2/ae-rail.html" . }}
+</div>

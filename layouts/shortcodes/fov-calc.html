@@ -18,5 +18,10 @@ copy is replaced by a one-line pointer to the sidebar; on phones (sidebar folded
 {{- with .Page.Params.calculators }}{{ $inRail = in . $show }}{{ end -}}
 {{- if $inRail }}<p class="fov-calc-pointer"><a href="#calc-{{ $show }}">Use the calculator in the sidebar &rarr;</a></p>{{ end }}
 <div class="fov-calc-inline{{ if $inRail }} has-rail{{ end }}">
-{{ partial "fov-calc/widget.html" (dict "id" (printf "fovcalc-%d" .Ordinal) "show" $show) }}
+{{- /* v2.0.1: each in-article copy gets a page-wide number from a counter in .Page.Store, not .Ordinal.
+     .Ordinal counts within the parent shortcode, so two calculators each inside a Try-it-Out callout
+     both got "fovcalc-0" and the second script found the first box. "fovcalc-in-" keeps these apart
+     from the sidebar copies ("fovcalc-rail-"). https://gohugo.io/methods/page/store/ */}}
+{{- .Page.Store.Add "fovcalc-n" 1 }}
+{{ partial "fov-calc/widget.html" (dict "id" (printf "fovcalc-in-%d" (.Page.Store.Get "fovcalc-n")) "show" $show) }}
 </div>

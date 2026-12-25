@@ -26,9 +26,11 @@
 {{- $pre := dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC " }}
 {{- /* v2.0: a name listed under two keys (Vega in stars_bright and stars_nearby) shows once, with the first
      key's link, as in the sidebar Objects cell. Different names for one object (Messier 31, NGC 224) both show. */}}
+{{- /* v2.0.1: terms come from .GetTerms, in front-matter order (https://gohugo.io/methods/page/getterms/).
+     Building the address with urlize missed names with brackets, e.g. "C/2023 A3 (Tsuchinshan-ATLAS)". */}}
 {{- $chips := slice }}{{ $seen := slice }}
-{{- range $keys }}{{ $k := . }}{{ range index $p.Params $k }}
-  {{- with site.GetPage (printf "/%s/%s" $k (urlize .)) }}{{ $label := printf "%s%s" (index $pre $k | default "") .LinkTitle }}{{ if not (in $seen $label) }}{{ $chips = $chips | append (dict "url" .RelPermalink "label" $label) }}{{ $seen = $seen | append $label }}{{ end }}{{ end }}
+{{- range $keys }}{{ $k := . }}{{ range $p.GetTerms $k }}
+  {{- with . }}{{ $label := printf "%s%s" (index $pre $k | default "") .LinkTitle }}{{ if not (in $seen $label) }}{{ $chips = $chips | append (dict "url" .RelPermalink "label" $label) }}{{ $seen = $seen | append $label }}{{ end }}{{ end }}
 {{- end }}{{ end }}
 {{- $max := cond (eq $layout "tile") 3 6 }}
 

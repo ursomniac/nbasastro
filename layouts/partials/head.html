@@ -31,10 +31,14 @@
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="manifest" href="/site.webmanifest">
 {{/* RSS discovery: main feed on every page, plus this page's own feed if it has one */}}
+  {{- /* v2.0.1: Messier, Caldwell and NGC object pages are titled by number only ("31"); the tab and
+       sharing titles get the catalog name, as the page heading does ("Messier 31"). */}}
+  {{- $title := .Title }}
+  {{- if eq .Kind "term" }}{{ with index (dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC ") .Data.Plural }}{{ $title = printf "%s%s" . $title }}{{ end }}{{ end }}
 {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
-{{ if not .IsHome }}{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $.Title }} | {{ site.Title }}">{{ end }}{{ end }}
+{{ if not .IsHome }}{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $title }} | {{ site.Title }}">{{ end }}{{ end }}
 
-  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $title }} | {{ .Site.Title }}{{ end }}</title>
 
   {{ with .Description }}
   <meta name="description" content="{{ . }}" data-pagefind-meta="excerpt[content]">
@@ -50,7 +54,7 @@
      and the head cannot read the page number without starting the paginator. */}}
 {{- if or .IsPage .IsHome }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:title" content="{{ .Title }}">
+<meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsPage }}{{ .Summary }}{{ else }}Northern Berkshire's home for amateur astronomy — whatever your experience, you belong under our skies.{{ end }}{{ end }}">
 
 {{/* v2.0 (task 2.7, Bob): a Constellation Highlights banner is the sharing image only; it is used

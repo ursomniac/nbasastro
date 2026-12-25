@@ -19,3 +19,7 @@
 .v2series-date { color: var(--text-muted, #b0bec5); }
 @media (max-width: 1000px) { .v2series-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .v2series-grid { grid-template-columns: 1fr; } }
+/* v2.0.1 /miniseries/ uses the same tiles: the series line and a second link row */
+.v2series-in { margin: 0; font-size: 14px; color: var(--text-muted, #b0bec5); }
+.v2series-in a { color: var(--text-main, #d1d1d1) !important; }
+.v2series-latest + .v2series-newest { margin-top: 0; }

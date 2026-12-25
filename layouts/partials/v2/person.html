@@ -28,7 +28,7 @@
   {{- $keys := slice "sso_planets" "sso_moons" "sso_comets" "sso_asteroids" "sso_meteors" "stars_bright" "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_exotic" "dso_messier" "dso_caldwell" "dso_ngc" "dso_other" }}
   {{- $pre := dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC " }}
   {{- $chips := slice }}{{ $seen := slice }}
-  {{- range $items }}{{ $p := . }}{{ range $keys }}{{ $k := . }}{{ range index $p.Params $k }}{{ with site.GetPage (printf "/%s/%s" $k (urlize .)) }}{{ if not (in $seen .RelPermalink) }}{{ $seen = $seen | append .RelPermalink }}{{ $chips = $chips | append (dict "url" .RelPermalink "label" (printf "%s%s" (index $pre $k | default "") .LinkTitle)) }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{- range $items }}{{ $p := . }}{{ range $keys }}{{ $k := . }}{{ range $p.GetTerms $k }}{{ with . }}{{ if not (in $seen .RelPermalink) }}{{ $seen = $seen | append .RelPermalink }}{{ $chips = $chips | append (dict "url" .RelPermalink "label" (printf "%s%s" (index $pre $k | default "") .LinkTitle)) }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end }}
   <div class="v2person-glance" aria-label="At a glance">
     <div><b>{{ len $items }}</b><span>{{ cond (eq (len $items) 1) "item" "items" }}</span></div>
     <div><b>{{ len $series }}</b><span>{{ cond (eq (len $series) 1) "series" "series" }}</span></div>

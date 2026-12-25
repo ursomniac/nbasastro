@@ -8,11 +8,5 @@
     <p class="no-articles-msg">No articles found for this object.</p>
     {{- end }}
   </div>
-  <details class="v2-rail-acc" data-pagefind-ignore>
-    <summary class="v2-rail-sum">Astro Explorer catalogs</summary>
-    <aside class="v2-rail" aria-label="Astro Explorer">
-      {{ partial "v2/cells/explore.html" . }}
-    </aside>
-  </details>
-  <script>(function(){var d=document.currentScript.previousElementSibling,m=window.matchMedia('(min-width: 1101px)');function f(){if(m.matches)d.open=true;}f();if(m.addEventListener)m.addEventListener('change',f);})();</script>
+  {{ partial "v2/ae-rail.html" . }}
 </div>

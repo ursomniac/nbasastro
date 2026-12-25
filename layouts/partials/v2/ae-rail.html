@@ -1,0 +1,10 @@
+{{/* v2.0.1: the Astro Explorer rail (Explore cell, this catalog marked) in the article sidebar's frame
+     and phone accordion. Used by object pages (astro-articles.html) and catalog lists (astro-numeric,
+     astro-alpha, astro-custom). */}}
+<details class="v2-rail-acc" data-pagefind-ignore>
+  <summary class="v2-rail-sum">Astro Explorer catalogs</summary>
+  <aside class="v2-rail" aria-label="Astro Explorer">
+    {{ partial "v2/cells/explore.html" . }}
+  </aside>
+</details>
+<script>(function(){var d=document.currentScript.previousElementSibling,m=window.matchMedia('(min-width: 1101px)');function f(){if(m.matches)d.open=true;}f();if(m.addEventListener)m.addEventListener('change',f);})();</script>

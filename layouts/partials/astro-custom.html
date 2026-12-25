@@ -1,5 +1,8 @@
-<table class="astro-data-table" style="width:100%; border-collapse: collapse;">
-    <thead><tr><th style="padding: 12px; text-align: left;">Catalog Item</th><th style="padding: 12px; text-align: left;">Article Count</th></tr></thead>
+{{/* v2.0.1: v2 catalog table (assets/css/v2-rail.css) beside the Astro Explorer rail */}}
+<div class="v2-article-layout v2-ae-layout">
+<div class="v2-article-col v2cat-col">
+<table class="astro-data-table v2cat-table">
+    <thead><tr><th>Catalog Item</th><th class="v2cat-n">Articles</th></tr></thead>
     <tbody>
         {{/* v2.0: rows go in a slice sorted on a padded key such as "00000012-12p/pons-brooks", so the order
              is the same on every build (number first, then name). The old version sorted a map on "_key_",
@@ -14,10 +17,13 @@
         {{ end }}
         {{ range sort $rows "SortKey" "asc" }}
             {{ $tp := $.Site.GetPage (printf "/%s/%s" $.Data.Plural .Term) }}
-            <tr style="border-bottom: 1px solid #333;">
-                <td style="padding: 10px;"><strong><a href="{{ $tp.RelPermalink }}">{{ $tp.Title | default .Term }}</a></strong></td>
-                <td style="padding: 10px;">{{ .Count }} Article(s)</td>
+            <tr>
+                <td><a href="{{ $tp.RelPermalink }}">{{ $tp.Title | default .Term }}</a></td>
+                <td class="v2cat-n">{{ .Count }} {{ cond (eq .Count 1) "article" "articles" }}</td>
             </tr>
         {{ end }}
     </tbody>
 </table>
+</div>
+{{ partial "v2/ae-rail.html" . }}
+</div>

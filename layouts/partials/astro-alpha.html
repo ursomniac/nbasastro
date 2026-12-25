@@ -1,8 +1,11 @@
-<table class="astro-data-table" style="width:100%; border-collapse: collapse; margin-top: 20px;">
+{{/* v2.0.1: v2 catalog table (assets/css/v2-rail.css) beside the Astro Explorer rail */}}
+<div class="v2-article-layout v2-ae-layout">
+<div class="v2-article-col v2cat-col">
+<table class="astro-data-table v2cat-table">
     <thead>
         <tr>
-            <th style="padding: 12px; text-align: left;">Catalog Item</th>
-            <th style="padding: 12px; text-align: left;">Article Count</th>
+            <th>Catalog Item</th>
+            <th class="v2cat-n">Articles</th>
         </tr>
     </thead>
     <tbody>
@@ -12,11 +15,13 @@
             {{ $sorted = $sorted | append (dict "Title" ($tp.Title | default $term) "Link" $tp.RelPermalink "Count" (len $pages)) }}
         {{ end }}
         {{ range sort $sorted "Title" "asc" }}
-            <tr style="border-bottom: 1px solid #333;">
-                <td style="padding: 10px;"><strong><a href="{{ .Link }}">{{ .Title }}</a></strong></td>
-                <td style="padding: 10px;">{{ .Count }} Article(s)</td>
+            <tr>
+                <td><a href="{{ .Link }}">{{ .Title }}</a></td>
+                <td class="v2cat-n">{{ .Count }} {{ cond (eq .Count 1) "article" "articles" }}</td>
             </tr>
         {{ end }}
     </tbody>
 </table>
-
+</div>
+{{ partial "v2/ae-rail.html" . }}
+</div>

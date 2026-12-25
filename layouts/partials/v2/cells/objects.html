@@ -3,9 +3,11 @@
      same prefix their term pages use in their headings. */}}
 {{- $page := . }}
 {{- $keys := slice "sso_planets" "sso_moons" "sso_comets" "sso_asteroids" "sso_meteors" "stars_bright" "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_exotic" "dso_messier" "dso_caldwell" "dso_ngc" "dso_other" }}
+{{- /* v2.0.1: terms come from .GetTerms, in front-matter order (https://gohugo.io/methods/page/getterms/).
+     Building the address with urlize missed names with brackets, e.g. "C/2023 A3 (Tsuchinshan-ATLAS)". */}}
 {{- $items := slice }}{{ $seen := slice }}
-{{- range $keys }}{{ $k := . }}{{ range index $page.Params $k }}
-  {{- $t := site.GetPage (printf "/%s/%s" $k (urlize .)) }}
+{{- range $keys }}{{ $k := . }}{{ range $page.GetTerms $k }}
+  {{- $t := . }}
   {{- $pre := index (dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC ") $k | default "" }}
   {{- /* One chip per name: an object tagged in two lists (Fomalhaut: bright and nearby) shows once, at the first */}}
   {{- with $t }}{{ $label := printf "%s%s" $pre .LinkTitle }}{{ if not (in $seen $label) }}{{ $items = $items | append (dict "url" .RelPermalink "label" $label) }}{{ $seen = $seen | append $label }}{{ end }}{{ end }}

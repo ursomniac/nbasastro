@@ -64,3 +64,22 @@ a.v2-item:hover .v2-itemtitle { color: #e2bd57; }
 .v2-explore-cell .v2nav-box { padding: 12px 0 0; border: 0; border-top: 1px solid #24324f; border-radius: 0; background: none; }
 .v2nav-facet.is-current { color: #f3d35a; font-weight: 600; }
 .v2nav-facet.is-current .n { color: #f3d35a; }
+
+/* v2.0.1 "Up next" at the end of an article (layouts/partials/v2/end-nav.html): phones and narrow screens only */
+.v2-endnav { display: none; }
+@media (max-width: 1100px) {
+  .v2-endnav { display: flex; flex-direction: column; gap: 10px; margin: 24px 0 4px; }
+  .v2-endnav-item { display: block; background: var(--lift-bg); border: 1px solid #2e3c58; border-radius: 8px; padding: 12px 14px; text-decoration: none !important; }
+  .v2-endnav-label { display: block; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.09em; text-transform: uppercase; color: #e2bd57; margin-bottom: 4px; }
+  .v2-endnav-title { display: block; font-family: Marcellus, Georgia, serif; font-size: 19px; line-height: 24px; color: #f3f5f9; }
+}
+
+/* v2.0.1 Astro Explorer catalog lists (astro-numeric, astro-alpha, astro-custom): v2 table beside the rail */
+h1:has(+ .v2-ae-layout) { max-width: 1140px; margin-left: auto; margin-right: auto; }
+.v2cat-table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--lift-bg); border: 1px solid #2e3c58; border-radius: 8px; overflow: hidden; font-family: Barlow, system-ui, sans-serif; }
+.v2cat-table th { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.09em; text-transform: uppercase; color: #e2bd57; text-align: left; padding: 12px 16px; border-bottom: 1px solid #2e3c58; }
+.v2cat-table td { padding: 9px 16px; border-bottom: 1px solid #24324f; font-size: 16px; }
+.v2cat-table tr:last-child td { border-bottom: 0; }
+.v2cat-table td a { color: #f3f5f9 !important; text-decoration: none !important; }
+.v2cat-table td a:hover, .v2cat-table td a:focus-visible { color: #f3d35a !important; }
+.v2cat-table .v2cat-n { text-align: right; color: #9aa6bb; white-space: nowrap; font-variant-numeric: tabular-nums; }
