@@ -11,8 +11,6 @@ miniseries: "as-the-sky-turns"
 miniseries-sequence: 3
 ---
 
-<!-- DRAFT 1 (Claude, 2026-12-27) for Bob to rewrite. Checking notes are at the bottom. -->
-
 ## The Clock in the North
 
 {{< nbas-image src="banner.webp" fullwidth="true"
@@ -165,6 +163,10 @@ Nothing has happened to Gacrux. It's us again: Earth's axis is slowly wobbling. 
 
 ## Stars Before Clocks
 
+{{< nbas-image src="star-table.webp" width="180" align="right"
+caption="Part of an Egyptian star table. Each column is a ten-day week, and each box names a star."
+alt="A worn strip of wood, painted with columns of small boxes. Each box holds a few hieroglyphs in dark ink, several of them birds." >}}
+
 People have been putting this to work for a very long time.
 
 Around 2100 BCE, some Egyptians were buried with the sky inside their coffins. Painted on the underside of the lid, where
@@ -228,6 +230,10 @@ anybody does by eye.
 
 (In winter, start here instead: around the first day of winter, the hand points straight *down* at about 9 PM, standard time.)
 
+{{< nbas-image src="nocturnal.webp" width="300" align="right"
+caption="A nocturnal made by Erasmus Habermel in Prague around 1600. On this one the months are on the inner rings and the hours run around the edge, with a small knob at each one."
+alt="A round, golden instrument hanging from a ring. Its face is engraved with the names of the months, the signs of the zodiac, and leafy scrollwork. An outer ring carries the hours in Roman numerals. A jointed pointer turns around a hole in the center." >}}
+
 People built a tool to do that arithmetic. It's called a **nocturnal**, and sailors, astronomers, and
 mathematicians used them from about 1400 to 1800.
 
@@ -263,19 +269,4 @@ written on it. That's next.
 
 - Egyptian star tables: Symons, ["Decoding the Star Charts of Ancient Egypt"](https://www.scientificamerican.com/article/decoding-the-star-charts-of-ancient-egypt/), *Scientific American*; [Ancient Egyptian Astronomy](https://aea.mcmaster.ca/index.php/en/database/diagonal-star-tables) database, McMaster University
 - Nocturnals: Devoy, ["What is a nocturnal?"](https://www.rmg.co.uk/stories/time/astronomy/what-nocturnal), Royal Museums Greenwich
-
-<!-- NOTE: CHECKING NOTES (remove before publishing)
-CHECKED 2026-12-27:
-- COMPUTED with astropy for North Adams (42.7 N, 73.117 W), no refraction, level horizon. Kochab's hand on Aug 6, 2027, degrees counterclockwise from straight up: 49 at 10 PM EDT, 79 at midnight, 139 at 4 AM. Straight up at 10:00 PM EDT on June 17 and 9:44 PM on June 21, so the rule of thumb in Reading the Clock runs about 20 minutes late on Aug 6.
-- COMPUTED: Vega crosses at 10:29 PM on Aug 6 and 10:25 on Aug 7. Orion's Belt (Alnilam) rises 3:36 AM Aug 6, 1:35 AM Sep 6, 11:33 PM Oct 6, 9:31 PM Nov 6 (all EDT), 6:33 PM Dec 6, 4:31 PM Jan 6 (EST). Daylight time ends Nov 7, 2027. At 4:15 AM on Aug 7 the Belt is 8 degrees up.
-- COMPUTED: the Sun is in Cancer from July 21 to Aug 10, 2027 (modern boundaries).
-- COMPUTED: Sargas crosses at 9:30 PM on Aug 6, 4.3 degrees up, and is up from 7:29 to 11:33 PM. Sunset is 8:07 PM.
-- Straight down on Dec 21: sidereal time at 9 PM EST is about 3.2 h, Kochab is lowest at 2.8 h, so good to about 20 minutes.
-- Banner: star positions computed for Aug 6 and 7, 2027 (astropy); the ring's ticks are one hour apart.
-- Star tables: Scientific American (about 2100 BCE, 27 tables, weeks of ten days, twelve rows, the diagonal, slippage, "star tables" rather than "star clocks"). McMaster says "around 2000 BCE" and lists 28 tables; one is on a temple ceiling, not a coffin.
-- Nocturnal: Royal Museums Greenwich (1400 to 1800, how it's used, teeth, 15 minutes, Little Bear scales).
-FROM THE DECEMBER FACT PASS, not rechecked: time up for Sargas and Gacrux, Gacrux's drift.
-STILL NEEDED: a coffin-lid star table for Stars Before Clocks; a nocturnal for Reading the Clock.
-- Gacrux: Bob gives the date as about 1988 (Dec 27).
-OUR WORDING: grandfather and grandson; "half an hour is about as well as anybody does by eye" is our estimate.
--->
+- Pictures: star table, [Los Angeles County Museum of Art](https://collections.lacma.org/node/245385), gift of Jerome F. Snyder; nocturnal, Mathematisch-Physikalischer Salon, Dresden, photo by Daderot. Both public domain, via Wikimedia Commons

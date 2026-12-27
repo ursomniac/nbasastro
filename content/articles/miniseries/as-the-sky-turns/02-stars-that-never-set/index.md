@@ -11,8 +11,6 @@ miniseries: "as-the-sky-turns"
 miniseries-sequence: 2
 ---
 
-<!-- DRAFT 1 (Claude, 2026-12-27) for Bob to rewrite. Built from Circumpolar v15. Checking notes are at the bottom. -->
-
 ## Keep the Bear on Your Left
 
 {{< nbas-image src="banner.webp" fullwidth="true"
@@ -350,22 +348,3 @@ rise and set, it's the one you'd ask anyway before going outside: *when is it up
 
 [^posidonius]: Posidonius's own writings are lost too. This account also comes from Cleomedes.
 
-<!-- NOTE: CHECKING NOTES (remove before publishing)
-CHECKED 2026-12-27:
-- Sun on July 23, 2027: declination +20.0, highest 67.3 degrees at 12:59 PM EDT from North Adams (astropy).
-- July 23, 10 PM EDT: Dipper going down in the northwest, Cassiopeia coming up in the northeast (astropy).
-- Antares: 90 - (43 + 26) = 21 from North Adams; 90 - (26 + 26) = 38 from Miami.
-- Portuguese ships crossed the equator in 1473-4 and lost the North Star: Oxford page. Declination tables: same page.
-- Vizinho sent to Guinea in 1485; four or five degree errors at sea; da Gama ashore with a large astrolabe on a tripod: Ravenstein 1908, chapter VI.
-- North Pole paragraph: Betelgeuse 7.4 degrees up, Arcturus 19, Enif 10. Arcturus reaches Betelgeuse's direction after 8.3 hours, Enif 7.5 hours later. In 24 hours a star goes around slightly more than once (361 degrees).
-- Midnight Sun figure, declination +23.4: noon height 46.8 degrees at the Circle and 70.7 at North Adams, where the Sun is up 15.2 hours. No refraction.
-- Canopus view, 90 BCE: declination -52.7; highest at 0.9 degrees from Rhodes (36.44 N) and 6.1 from Alexandria (31.20 N), or 1.3 and 6.3 with refraction. Proper motion and long-term precession included (erfa ltpb).
-- Portraits: the captions are read off the plates: "Ex Dactylioth. Lippert" (Lippert's collection of gems) and "Apud Card. Farnesium in marmore" (in marble, at Cardinal Farnese's). Commons: Eratosthenes.webp, Posidonius2.jpg.
-- Shadow of a 36-inch stick at 7.2 degrees: 4.5 inches. The bowl sundial is in Cleomedes (translation in Sources).
-- Eratosthenes: treatise lost, 250,000 stadia, stadion of 157.2 m (39,300 km) or 166.7 m (41,675 km): MacTutor. Other sources say 252,000 stadia, and some scholars use a longer stadion.
-- Cleomedes simplified for students: Sidoli. The translation page also quotes the Oxford Classical Dictionary calling his account "mostly fictitious".
-- Posidonius: 7.5 degrees, 5,000 stadia, 240,000; correct angle 5 degrees 15 minutes, two errors that cancel: MacTutor.
-FROM CIRCUMPOLAR v15, not rechecked: Odyssey quotation, the circumpolar constellation list, Homer's Bear numbers, Polaris 0.6 degrees from the pole, Canopus from Mount Wilson and Las Cruces.
-NOT DONE: nobody has built and tested the protractor and straw yet.
-CUT, still in _archive: Sigma Octantis and the Southern Cross pointer, the mural quadrant, refraction, and the five "what can I see from here" sections.
--->

@@ -313,16 +313,3 @@ list: *where am I?*
 [^sidereal]: More precisely, about 15.04° per hour: the stars come around in about 23 hours
 56 minutes, not 24 hours. Where the missing four minutes go is the story of part 3.
 
-<!-- NOTE: CHECKING NOTES (remove before publishing)
-CHECKED 2026-12-27:
-- Sky positions, July 9, 2027, 10 and 11 PM EDT, North Adams: computed with astropy. Antares is due south about 10:12 PM.
-- Three fists in the west: 30 degrees up on the celestial equator takes 2.9 hours to set at 42.7 N (computed).
-- One hour of motion: Antares 13 degrees, Kochab 4 degrees. Ground speed at 42.7 N: about 1,230 km/h, 765 mph (computed).
-- Heraclides (about 387 to 312 BCE): MacTutor biography, University of St Andrews. mathshistory.st-andrews.ac.uk/Biographies/Heraclides.html
-- Aryabhata (born 476 CE), boat, verse 9 of the astronomy chapter: arxiv.org/pdf/0802.3884
-- Ptolemy, Almagest I.7, "perhaps nothing in the celestial phenomena which would count against that hypothesis": quoted at mprl-series.mpg.de/studies/8/6/index.html. Flying and thrown objects are in that page's summary; "bird" and "stone" are our wording. The 1,400 years runs from about 150 CE to Copernicus in 1543.
-- Foucault, 1851, 67-meter wire, Pantheon: en.wikipedia.org/wiki/Foucault_pendulum. Observatory first, February 1851, then the Pantheon in March: aps.org/apsnews/2007/02/foucault-earth-rotates
-- Portraits: Ptolemy, Thevet 1584 (Commons: Ptolemy Thevet 1584.g.png). Foucault, Bertall & Cie., before 1868 (Commons: Foucault portre crop.jpg). Heraclides, Olgiati 1580, and Aryabhata, statue at IUCAA, Pune, cropped (Commons: 2064 aryabhata-crp.jpg). All four marked public domain there. Commons itself calls the Heraclides an imaginary portrait; the Nero label is read off the engraving.
-FROM THE NOVEMBER 13 FACT PASS, not rechecked: hand measures, Southern Hemisphere directions, satellite altitude (35,786 km), the 1838 parallax date.
-OUR ESTIMATE: every row of the last table.
--->
