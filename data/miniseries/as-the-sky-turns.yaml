@@ -7,27 +7,36 @@
 # (not written yet, or dated in the future) shows as "Coming soon".
 # Edit this list only when the plan changes, not when a part goes live.
 title: "As the Sky Turns"
-total: 7
-description: "One motion, Earth spinning about the celestial pole, explains the nightly turn of the stars, which ones never set, why each season has its own constellations, rotating smart-scope frames, and the changing tilt of the ecliptic and the Milky Way. Then the pole itself moves."
+total: 10
+description: "Where am I? What time is it? What day is it? What happens next? Does any of it last? People answered all five by watching the sky turn. Ten articles on how the sky moves, and how we worked it out."
 parts:
   - n: 1
     title: "The Turning Sky"
-    blurb: "Fifteen degrees an hour, east to west, around Polaris."
+    blurb: "Fifteen degrees an hour, one motion seen through four windows, and the first clue anyone had."
   - n: 2
-    title: "Circumpolar"
-    blurb: "Why some stars never set, others never rise, and how that changes when you travel north or south."
+    title: "The Stars That Never Set"
+    blurb: "Which stars never set depends on where you stand, and one star's height tells you where that is."
   - n: 3
     title: "When Is It Up?"
-    blurb: "Four minutes earlier every night: the sidereal day, the meridian, and why each season has its own stars."
+    blurb: "Four minutes earlier every night: why each season has its own stars, and how to read the clock in the north."
   - n: 4
-    title: "Field Rotation"
-    blurb: "Why your smart scope's frame turns, where it's worst, and what an equatorial mount does about it."
+    title: "The Sky's Clock"
+    blurb: "Every star's address is half time, and telling time by the sky was the key to crossing an ocean."
   - n: 5
-    title: "The Tilted Road"
-    blurb: "The ecliptic's 23.4° tilt, and why the Sun and planets ride high or low with the seasons."
+    title: "The Sun's Road"
+    blurb: "A tilted path through the stars that moves your sunset, makes the seasons, and gave people a calendar."
   - n: 6
-    title: "The Tilted River"
-    blurb: "Why the Milky Way arches overhead on some evenings and hugs the horizon on others."
+    title: "The Moon's Month"
+    blurb: "Follow the Moon for a month: its phase tells the time, its shape keeps a calendar, and its eclipses start to look predictable."
   - n: 7
-    title: "Precession"
-    blurb: "The slowest turn: pole stars change, the equinox drifts, and star charts carry a date."
+    title: "The Wanderers"
+    blurb: "Five lights that wouldn't stay put, and the long argument about why."
+  - n: 8
+    title: "Off the Road"
+    blurb: "Comets, meteor showers, and the day somebody predicted a comet's return."
+  - n: 9
+    title: "The Wobbling Top"
+    blurb: "The North Star is a temporary job: Earth wobbles once in about 26,000 years."
+  - n: 10
+    title: "The Tilted River"
+    blurb: "Why the Milky Way stands upright on some evenings and lies along the horizon on others."
