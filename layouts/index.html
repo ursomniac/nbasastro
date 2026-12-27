@@ -1,6 +1,6 @@
 {{/* v2.0 homepage, rebuilt to the Home-v4 comp ("NBAS V1.3 Layout Ideas" canvas), December 20.
      Tonight row, welcome line with the Newsflash notice, lead story beside Next at the NBAS and
-     Also coming up, Also new (4 tiles), Something to read (shelves switched by radio inputs, no
+     Also coming up, Also new (12 tiles, sideways-scrolling), Something to read (shelves switched by radio inputs, no
      script), Members' Skies, Everything on the site. Header and nav are the shared v2.0 ones.
      Pictures: the article banner (front matter "banner"), else its thumbnail. */}}
 {{ define "main" }}
@@ -100,11 +100,20 @@
   </aside>
 </div>
 
-{{/* ALSO NEW: the next 4 after the lead story */}}
+{{/* ALSO NEW: the next 12 after the lead story, in a row that scrolls sideways (4 in view on desktop).
+     The scrolling is plain CSS; the script below only runs the arrow buttons, which stay hidden without it. */}}
 <section class="v2home-section" aria-labelledby="v2home-new-h">
-  <div class="v2home-h2row"><h2 id="v2home-new-h">Also new</h2><a class="v2home-more" href="/articles/">All articles →</a></div>
-  <div class="v2home-newgrid">
-    {{- range first 4 (after 1 $sorted) }}
+  <div class="v2home-h2row"><h2 id="v2home-new-h">Also new</h2>
+    <div class="v2home-newnav">
+      <div class="v2home-arrows" hidden>
+        <button type="button" class="v2home-arrow" data-dir="-1" aria-controls="v2home-newrow" aria-label="Previous articles" aria-disabled="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v2home-arrow" data-dir="1" aria-controls="v2home-newrow" aria-label="Next articles" aria-disabled="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <a class="v2home-more" href="/articles/">All articles →</a>
+    </div>
+  </div>
+  <div class="v2home-newrow" id="v2home-newrow" role="group" aria-label="More new articles, scrolls sideways" tabindex="0">
+    {{- range first 12 (after 1 $sorted) }}
     {{- $p := . }}{{ $img := false }}{{ $fit := false }}
     {{- /* Whole banner, letterboxed in the tile box instead of cropped */}}
     {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 600) 600 .Width)) }}{{ $fit = true }}{{ end }}{{ end }}
@@ -118,6 +127,32 @@
     {{- end }}
   </div>
 </section>
+<script>
+(function () {
+  var row = document.getElementById('v2home-newrow'), nav = document.querySelector('.v2home-arrows');
+  if (!row || !nav || row.children.length < 2) return;
+  var btns = nav.querySelectorAll('.v2home-arrow');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function update() {
+    var max = row.scrollWidth - row.clientWidth;
+    nav.hidden = max <= 1;
+    btns[0].setAttribute('aria-disabled', row.scrollLeft <= 1);
+    btns[1].setAttribute('aria-disabled', row.scrollLeft >= max - 1);
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (b.getAttribute('aria-disabled') === 'true') return;
+      /* one screenful: as many whole cards as fit in the row */
+      var step = row.children[1].offsetLeft - row.children[0].offsetLeft;
+      var n = Math.max(1, Math.floor((row.clientWidth + 12) / step));
+      row.scrollBy({ left: b.dataset.dir * n * step, behavior: calm.matches ? 'instant' : 'smooth' });
+    });
+  });
+  row.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
 
 {{/* SOMETHING TO READ: shelves picked from series, switched with radio inputs (no script) */}}
 {{- $shelves := slice

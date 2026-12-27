@@ -22,3 +22,22 @@
 .series-intro-box p:last-child {
     margin-bottom: 0;
 }
+
+/* Constellation Highlights: series select and the link to the full 88 table, in two boxes side by side.
+   !important is needed to beat the site-wide link rule in 02-layout.css. */
+.series-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+.series-tools .nbas-filter-bar { margin-bottom: 0; }
+.series-table-link {
+    color: var(--gold-link) !important;
+    text-decoration: none !important;
+    font-size: 0.95rem;
+    transition: border-color 0.2s ease;
+}
+.series-table-link:hover,
+.series-table-link:focus-visible { border-color: var(--gold-base); }

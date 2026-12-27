@@ -6,6 +6,7 @@
 */}}
 {{ define "main" }}
 <div class="archive-container">
+  {{ $isCH := eq .RelPermalink "/series/constellation-highlights/" }}
   <header class="archive-header">
     <h1 class="page-title">{{ .Title }}</h1>
 
@@ -16,7 +17,9 @@
   <div class="series-intro-box">{{ . }}</div>
   {{ end }}
 
-  {{/* Series filter dropdown */}}
+  {{/* Series filter dropdown. Constellation Highlights also gets a box beside it linking to the
+       full 88-constellation table, on every page of the list. */}}
+  {{ if $isCH }}<div class="series-tools">{{ end }}
   <div class="nbas-filter-bar" data-pagefind-ignore>
     <span class="filter-label">Explore Series:</span>
     <select id="series-select" class="series-dropdown" onchange="window.location.href=this.value;">
@@ -30,11 +33,14 @@
       {{ end }}
     </select>
   </div>
+  {{ if $isCH }}
+  <a class="nbas-filter-bar series-table-link" href="/constellations/#all" data-pagefind-ignore>See the full table of all 88 constellations &rarr;</a>
+  </div>
+  {{ end }}
 
   {{/* Article list */}}
   {{/* v2.0: series pages list newest first (Bob, Dec 20, reversing the oldest-first change of 3.7).
        Constellation Highlights reads A to Z as tiles (task 2.8, Bob). */}}
-  {{ $isCH := eq .RelPermalink "/series/constellation-highlights/" }}
   <div class="article-list{{ if $isCH }} v2-cards-tile{{ end }}">
     {{ $currentTerm := .Data.Term }}
     {{ $pages := where .Pages "Layout" "ne" "guide_child" }}
