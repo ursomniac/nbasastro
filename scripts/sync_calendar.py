@@ -1,5 +1,6 @@
 import requests
 import os
+import time
 from icalendar import Calendar
 import recurring_ical_events
 from datetime import datetime, date, timedelta
@@ -15,6 +16,51 @@ ICS_SOURCES = [
     }
 ]
 
+CALENDAR_FILE = "assets/calendar/calendar_nbas.txt"
+# Copy published with the site by the last build, used when Google is unreachable.
+PUBLISHED_URL = "https://nbasastro.org/data/calendar-nbas.txt"
+# The deploy workflow sets this so each build publishes that copy.
+PUBLISH_PATH = os.environ.get("CALENDAR_PUBLISH_PATH")
+ATTEMPTS = 3
+RETRY_WAIT_S = 10
+
+
+def fetch_calendar(url):
+    """Download and parse one calendar, retrying. Raises if every try fails."""
+    for attempt in range(1, ATTEMPTS + 1):
+        try:
+            response = requests.get(url, timeout=20)
+            response.raise_for_status()
+            return Calendar.from_ical(response.content)
+        except Exception:
+            if attempt == ATTEMPTS:
+                raise
+            time.sleep(RETRY_WAIT_S)
+
+
+def previous_entries(tag, start_date):
+    """Upcoming entries for one calendar from the newest copy we have: the
+    published one, else the one in the repo."""
+    text = ""
+    try:
+        response = requests.get(PUBLISHED_URL, timeout=20)
+        response.raise_for_status()
+        response.encoding = "utf-8"
+        if " | " in response.text and "<html" not in response.text.lower():
+            text = response.text
+    except Exception as e:
+        print(f"Published calendar copy unavailable: {e}")
+    if not text and os.path.exists(CALENDAR_FILE):
+        with open(CALENDAR_FILE, encoding="utf-8") as f:
+            text = f.read()
+    entries = []
+    for line in text.splitlines():
+        parts = line.split(" | ")
+        if len(parts) >= 4 and parts[2] == tag and parts[0] >= start_date.isoformat():
+            entries.append(line)
+    return entries
+
+
 def sync():
     start_date = date.today()
     end_date = start_date + timedelta(days=366)
@@ -22,14 +68,15 @@ def sync():
 
     for source in ICS_SOURCES:
         try:
-            response = requests.get(source["url"], timeout=10)
-            response.raise_for_status()
+            calendar = fetch_calendar(source["url"])
+            events = recurring_ical_events.of(calendar).between(start_date, end_date)
         except Exception as e:
             print(f"CONNECTION ERROR ({source['tag']}): {e}")
+            kept = previous_entries(source["tag"], start_date)
+            all_entries.extend(kept)
+            print(f"::warning title={source['tag']} calendar not updated::Google Calendar "
+                  f"could not be read. Keeping {len(kept)} events from the last good copy.")
             continue
-
-        calendar = Calendar.from_ical(response.content)
-        events = recurring_ical_events.of(calendar).between(start_date, end_date)
 
         for event in events:
             dtstart = event.get('dtstart').dt
@@ -45,9 +92,10 @@ def sync():
     # Sort all events by date
     all_entries.sort()
 
-    os.makedirs("assets/calendar", exist_ok=True)
-    with open("assets/calendar/calendar_nbas.txt", "w") as f:
-        f.write("\n".join(all_entries))
+    for path in filter(None, (CALENDAR_FILE, PUBLISH_PATH)):
+        os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write("\n".join(all_entries))
 
     print(f"SUCCESS: Generated {len(all_entries)} upcoming events.")
 

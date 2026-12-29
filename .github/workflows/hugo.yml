@@ -30,6 +30,8 @@ jobs:
         with:
           hugo-version: '0.172.4'  # pinned; see the Hugo upgrade policy in the v2.0 launch recipe (move it every 3 months)
       - name: Sync calendar
+        env:
+          CALENDAR_PUBLISH_PATH: static/data/calendar-nbas.txt  # last good copy, read back if Google is down
         run: |
           pip install --prefer-binary requests icalendar recurring_ical_events --break-system-packages
           python scripts/sync_calendar.py
@@ -76,16 +78,29 @@ jobs:
       - name: Fetch CDS charts
         run: |
           mkdir -p static/cds
-          curl -L "https://www.cleardarksky.com/c/ArunahHMAcsk.gif?c=766833" \
-            -H "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36" \
-            -H "Referer: https://www.cleardarksky.com/" \
-            -o static/cds/arunah-hill.gif
-          curl -L "https://www.cleardarksky.com/c/ArunahHMAcs0.gif?1" \
-            -H "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36" \
-            -H "Referer: https://www.cleardarksky.com/" \
-            -o static/cds/arunah-hill-thumb.gif
-          echo "Full: $(wc -c < static/cds/arunah-hill.gif) bytes"
-          echo "Thumb: $(wc -c < static/cds/arunah-hill-thumb.gif) bytes"
+          is_gif() { [ "$(head -c 3 "$1" 2> /dev/null)" = "GIF" ]; }
+          # A cleardarksky.com outage must not stop the site build: fall back to the copy on the live site.
+          fetch_chart() {  # $1 = address on cleardarksky.com, $2 = file name
+            local tmp="$RUNNER_TEMP/$2"
+            curl -sSL --retry 2 --retry-delay 10 --retry-all-errors --max-time 60 "$1" \
+              -H "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36" \
+              -H "Referer: https://www.cleardarksky.com/" \
+              -o "$tmp" || true
+            if is_gif "$tmp"; then
+              cp "$tmp" "static/cds/$2"
+              echo "$2: $(wc -c < "$tmp") bytes"
+              return
+            fi
+            curl -sSL --max-time 60 "https://nbasastro.org/cds/$2" -o "$tmp" || true
+            if is_gif "$tmp"; then
+              cp "$tmp" "static/cds/$2"
+              echo "::warning title=Clear Sky Chart not updated::$2 could not be fetched. Keeping the copy from the live site."
+            else
+              echo "::warning title=Clear Sky Chart not updated::$2 could not be fetched, and the live copy failed too. Using the old copy in the repo."
+            fi
+          }
+          fetch_chart "https://www.cleardarksky.com/c/ArunahHMAcsk.gif?c=766833" arunah-hill.gif
+          fetch_chart "https://www.cleardarksky.com/c/ArunahHMAcs0.gif?1" arunah-hill-thumb.gif
       - name: Cache starplot catalog data
         uses: actions/cache@v4
         with:

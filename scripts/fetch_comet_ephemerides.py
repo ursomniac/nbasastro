@@ -98,6 +98,7 @@ import os
 import re
 import sys
 import time
+import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlencode
@@ -538,11 +539,25 @@ def generate_comets():
 
 # ── Main ───────────────────────────────────────────────────────────────────────
 
+def keep_existing_data(reason):
+    """Nothing new could be fetched: use the newest existing data, say so on
+    the GitHub Actions run page, and end without failing the site build."""
+    print(f"[WARN] {reason} Using the newest existing data", file=sys.stderr)
+    COMET_OUT.mkdir(parents=True, exist_ok=True)
+    kept = restore_published_data()
+    print(f"::warning title=Comet panel not updated::{reason} "
+          f"Panel is showing data from {kept or 'unknown'}.")
+    sys.exit(0)
+
+
 def main():
-    comets = generate_comets()
+    try:
+        comets = generate_comets()
+    except Exception:
+        traceback.print_exc()
+        keep_existing_data("The list of comets could not be built (COBS or MPC problem).")
     if not comets:
-        print("[WARN] No candidates generated this run — nothing to do", file=sys.stderr)
-        sys.exit(0)
+        keep_existing_data("No comets qualified this run.")
 
     print(f"[INFO] Generated {len(comets)} candidate(s) this run")
 
@@ -660,13 +675,7 @@ def main():
         })
 
     if not slugs_written:
-        print("[WARN] No comets successfully fetched — using the newest existing data",
-              file=sys.stderr)
-        kept = restore_published_data()
-        # Workflow command: shows as an annotation on the GitHub Actions run.
-        print("::warning title=Comet panel not updated::No comet data could be "
-              f"fetched from JPL Horizons. Panel is showing data from {kept or 'unknown'}.")
-        sys.exit(0)
+        keep_existing_data("No comet data could be fetched from JPL Horizons.")
 
     # Write index
     index = {

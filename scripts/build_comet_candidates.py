@@ -121,11 +121,14 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import pandas as pd
 from skyfield.api import Loader
 from skyfield.constants import GM_SUN_Pitjeva_2005_km3_s2 as GM_SUN
 from skyfield.data import mpc
 
 COBS_LIST_API = "https://cobs.si/api/comet_list.api"
+COBS_ATTEMPTS = 3
+COBS_RETRY_WAIT_S = 10
 
 # Cache CometEls.txt and de421.bsp here instead of the current working
 # directory, so they're fetched once and reused -- not re-pulled on every
@@ -166,6 +169,20 @@ def normalize_packed(packed):
     return packed
 
 
+def load_mpc_comets(f):
+    """Read CometEls.txt and make sure the numeric columns really are numbers.
+    Found 2026-12-29: MPC's file can start with a placeholder row whose
+    perihelion year is "****". That one row turned the whole year column into
+    text, every orbit calculation then failed quietly, and comets that the
+    crude magnitude filter exists to drop were listed as "mag ?" instead."""
+    comets = mpc.load_comets_dataframe_slow(f)
+    text_columns = ("orbit_type", "designation_packed", "designation", "reference")
+    for column in comets.columns:
+        if column not in text_columns:
+            comets[column] = pd.to_numeric(comets[column], errors="coerce")
+    return comets.dropna(subset=["perihelion_year", "perihelion_month", "perihelion_day"])
+
+
 def fetch_cobs_list(cur_mag=None, is_observed=True, timeout=30, debug=False):
     """Bulk-pull COBS's comet list. cur_mag is optional and defaults to no
     server-side magnitude filter at all: confirmed live that the full
@@ -181,8 +198,17 @@ def fetch_cobs_list(cur_mag=None, is_observed=True, timeout=30, debug=False):
             params.append(f"cur-mag={int(round(cur_mag))}")
         params.append(f"is-observed={'true' if is_observed else 'false'}")
         url = f"{COBS_LIST_API}?{'&'.join(params)}"
-        with urllib.request.urlopen(url, timeout=timeout) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
+        for attempt in range(1, COBS_ATTEMPTS + 1):
+            try:
+                with urllib.request.urlopen(url, timeout=timeout) as resp:
+                    payload = json.loads(resp.read().decode("utf-8"))
+                break
+            except Exception as e:
+                print(f"  [WARN] COBS fetch failed (attempt {attempt}/{COBS_ATTEMPTS}): "
+                      f"{type(e).__name__}: {e}", file=sys.stderr)
+                if attempt == COBS_ATTEMPTS:
+                    raise
+                time.sleep(COBS_RETRY_WAIT_S)
         objects = payload.get("objects", [])
         info = payload.get("info", {})
         if debug:
@@ -345,8 +371,8 @@ def cobs_comet_type(t):
 
 
 def build_mpc_lookup(comets, now):
-    """One MPC row per composite key (packed designation, falling back to
-    free-text designation), choosing whichever apparition's perihelion date
+    """One MPC row per composite key (packed number, else MPC's packed
+    provisional designation, else free-text designation), choosing whichever apparition's perihelion date
     is closest to 'now'. This replicates the fragmentation/stale-apparition
     fix from earlier this session: a single MPC `number` can span multiple
     physically distinct apparitions (e.g. 332P has 8 fragment rows sharing
@@ -360,7 +386,11 @@ def build_mpc_lookup(comets, now):
     best = {}
     for _, row in comets.iterrows():
         packed = mpc_packed_number(row["number"], row["orbit_type"])
-        key = packed or row["designation"]
+        # COBS's mpc_name for an unnumbered comet is MPC's packed provisional
+        # designation ("K20G010" for P/2020 G1). Keying on the free-text name
+        # here never matched it, so such comets were listed twice.
+        provisional = row["designation_packed"]
+        key = packed or (provisional if isinstance(provisional, str) else row["designation"])
         try:
             peri = datetime(int(row["perihelion_year"]), int(row["perihelion_month"]),
                              int(row["perihelion_day"]), tzinfo=timezone.utc)
@@ -589,7 +619,7 @@ def build_candidates(args):
         for attempt in range(1, max_attempts + 1):
             try:
                 with loader.open(mpc.COMET_URL, reload=reload_needed) as f:
-                    comets = mpc.load_comets_dataframe_slow(f)
+                    comets = load_mpc_comets(f)
                 break
             except Exception as e:
                 print(f"  [WARN] MPC CometEls.txt fetch failed (attempt "

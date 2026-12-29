@@ -690,6 +690,39 @@ def fetch_pluto_events(start: datetime, end: datetime):
     return pair_imcce_half_events(half_events)
 
 
+# ── Outage fallback ───────────────────────────────────────────────────────────
+
+PUBLISHED_URL = os.environ.get("PUBLISHED_GALILEAN_URL",
+                               "https://nbasastro.org/data/galilean-events.json")
+PUBLISHED_MAX_AGE_DAYS = 10   # the file covers 15 days
+
+
+def keep_published_data(reason: str) -> bool:
+    """
+    Write the live site's own copy to OUTPUT_PATH if it is recent enough to
+    still cover the coming days. Returns False (writing nothing) if it is not
+    usable, so the caller carries on with what it has.
+    """
+    try:
+        raw = fetch_url(PUBLISHED_URL)
+        published = json.loads(raw)
+        made = datetime.strptime(published["generated_utc"], "%Y-%m-%dT%H:%M:%SZ")
+        age = datetime.now(timezone.utc) - made.replace(tzinfo=timezone.utc)
+        usable = age < timedelta(days=PUBLISHED_MAX_AGE_DAYS) and bool(published["events"])
+    except Exception as exc:
+        print(f"[WARN] No usable published copy: {exc}", file=sys.stderr)
+        usable = False
+    if usable:
+        OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+        OUTPUT_PATH.write_text(json.dumps(published, indent=2, ensure_ascii=False))
+        print(f"::warning title=Jupiter moon events not updated::{reason} "
+              f"Keeping the live site's copy from {published['generated_utc']}.")
+        return True
+    print(f"::warning title=Jupiter moon events incomplete::{reason} "
+          "The live site's copy was not usable either.")
+    return False
+
+
 # ── CLI ───────────────────────────────────────────────────────────────────────
 
 def _parse_cli_date(value: str) -> datetime:
@@ -804,6 +837,17 @@ def main() -> None:
             events = []
 
     print(f"[INFO] Raw events before filter: {len(events)}")
+
+    # Without rise/set data the filter lets everything through, including events
+    # with Jupiter below the horizon, so a recent published copy is better.
+    if not args.no_filter and not args.date_range:
+        problem = None
+        if not events:
+            problem = "No events could be read from IMCCE or Project Pluto."
+        elif not windows:
+            problem = "Jupiter rise/set times were unavailable from Miriade."
+        if problem and keep_published_data(problem):
+            return
 
     # 3. Apply Jupiter visibility filter (unless --no-filter)
     if args.no_filter:
