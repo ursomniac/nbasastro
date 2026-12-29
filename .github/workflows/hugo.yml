@@ -38,9 +38,25 @@ jobs:
           N2YO_API_KEY: ${{ secrets.N2YO_API_KEY }}
         run: |
           mkdir -p static/data
-          curl -s "https://api.n2yo.com/rest/v1/satellite/visualpasses/25544/42.7/-73.11/300/10/40/?apiKey=${N2YO_API_KEY}" \
-            -o static/data/iss-passes.json
-          echo "ISS passes fetched: $(jq '.info.passescount' static/data/iss-passes.json) passes"
+          has_passes() { jq -e '.info.passescount != null' "$1" > /dev/null 2>&1; }
+          new="$RUNNER_TEMP/iss-new.json"
+          live="$RUNNER_TEMP/iss-live.json"
+          # An N2YO outage must not stop the site build: fall back to the copy on the live site.
+          curl -sS --retry 2 --retry-delay 10 --retry-all-errors --max-time 30 \
+            "https://api.n2yo.com/rest/v1/satellite/visualpasses/25544/42.7/-73.11/300/10/40/?apiKey=${N2YO_API_KEY}" \
+            -o "$new" || true
+          if has_passes "$new"; then
+            cp "$new" static/data/iss-passes.json
+            echo "ISS passes fetched: $(jq '.info.passescount' "$new") passes"
+          else
+            curl -sS --max-time 30 https://nbasastro.org/data/iss-passes.json -o "$live" || true
+            if has_passes "$live"; then
+              cp "$live" static/data/iss-passes.json
+              echo "::warning title=ISS passes not updated::N2YO gave no usable data. Keeping the copy from the live site."
+            else
+              echo "::warning title=ISS passes missing::N2YO and the live copy both failed. The panel will say data is unavailable."
+            fi
+          fi
       - name: Fetch Galilean satellite events
         run: |
           mkdir -p static/data
