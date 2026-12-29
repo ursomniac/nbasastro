@@ -25,6 +25,17 @@ the end, but ONLY after all fetches have completed — so a Horizons outage,
 or a COBS/MPC outage that yields zero candidates, leaves existing data
 intact rather than wiping the live panel.
 
+HORIZONS OUTAGES (added 2026-12-29): "existing data" on a GitHub runner is
+the copy committed to the repo, which can be months old. On 2026-12-28 every
+Horizons request timed out, and the nightly build silently replaced two-day-old
+live data with the snapshot committed on 2026-10-31. So:
+  - network failures are retried once after a short wait;
+  - after MAX_CONSECUTIVE_FAILURES comets in a row fail on the network, the run
+    stops asking (19 comets x 30 s of timeouts took 9m39s that night);
+  - if nothing was fetched, the data already published on the live site is
+    copied into the build when it is newer than the committed copy.
+A ::warning:: line makes the outage visible on the GitHub Actions run page.
+
 MAGNITUDE CORRECTION (added 2026-07-19): confirmed live that JPL Horizons'
 own T-mag is frequently very wrong for comets, for the exact same structural
 reason MPC's magnitude_g/magnitude_k are unreliable (see
@@ -78,6 +89,7 @@ Environment variables (all optional):
   ASSETS_DIR            CometEls.txt/de421.bsp cache dir  default: scripts/assets
   ALWAYS_INCLUDE        comma-separated forced designations, optional
   MAG_EST_ROUND_STEP    rounding step for our_mag_est     default: 0.5
+  PUBLISHED_COMETS_URL  live copy used in an outage       default: https://nbasastro.org/data/comets
 """
 
 import json
@@ -85,9 +97,9 @@ import math
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.error import URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -104,6 +116,14 @@ WINDOW_DAYS  = int(os.environ.get("WINDOW_DAYS", "30"))
 STEP_SIZE    = os.environ.get("STEP_SIZE", "1d")
 MAG_EST_ROUND_STEP = float(os.environ.get("MAG_EST_ROUND_STEP", "0.5"))
 
+# Live copy of this script's own output, used when Horizons is unreachable.
+PUBLISHED_COMETS_URL = os.environ.get(
+    "PUBLISHED_COMETS_URL", "https://nbasastro.org/data/comets").rstrip("/")
+
+FETCH_ATTEMPTS = 2
+RETRY_WAIT_S   = 10
+MAX_CONSECUTIVE_FAILURES = 3
+
 HORIZONS_URL = "https://ssd.jpl.nasa.gov/api/horizons.api"
 
 # Quantities:
@@ -116,6 +136,11 @@ HORIZONS_URL = "https://ssd.jpl.nasa.gov/api/horizons.api"
 QUANTITIES = "1,9,19,20,23,24,29"
 
 # ── Horizons API ───────────────────────────────────────────────────────────────
+
+class HorizonsUnreachable(Exception):
+    """Horizons could not be reached or gave no usable reply (as opposed to
+    replying that it has no ephemeris for a comet)."""
+
 
 def build_command(designation, comet_type):
     """
@@ -133,7 +158,8 @@ def build_command(designation, comet_type):
 def fetch_horizons(designation, comet_type, start, stop):
     """
     Fetch an observer ephemeris from JPL Horizons.
-    Returns the raw result string, or None on failure.
+    Returns the raw result string, or None if Horizons has no ephemeris for
+    this comet. Raises HorizonsUnreachable if every attempt failed.
     """
     command = build_command(designation, comet_type)
 
@@ -152,20 +178,73 @@ def fetch_horizons(designation, comet_type, start, stop):
 
     url = HORIZONS_URL + "?" + urlencode(params)
 
-    try:
-        req = Request(url, headers={"User-Agent": "SSO-Dashboard/1.0 (ticket#28)"})
-        with urlopen(req, timeout=30) as resp:
-            data = json.loads(resp.read())
-            result = data.get("result", "")
-            if "$$SOE" not in result:
-                print(f"[WARN] No ephemeris data in Horizons response for {designation}",
-                      file=sys.stderr)
-                print(f"[WARN] Response snippet: {result[:300]}", file=sys.stderr)
-                return None
-            return result
-    except (URLError, json.JSONDecodeError, Exception) as exc:
-        print(f"[WARN] Horizons fetch failed for {designation}: {exc}", file=sys.stderr)
+    data = None
+    for attempt in range(1, FETCH_ATTEMPTS + 1):
+        try:
+            req = Request(url, headers={"User-Agent": "SSO-Dashboard/1.0 (ticket#28)"})
+            with urlopen(req, timeout=30) as resp:
+                data = json.loads(resp.read())
+            break
+        except Exception as exc:
+            print(f"[WARN] Horizons fetch failed for {designation} "
+                  f"(attempt {attempt}/{FETCH_ATTEMPTS}): {exc}", file=sys.stderr)
+            if attempt == FETCH_ATTEMPTS:
+                raise HorizonsUnreachable(str(exc)) from exc
+            time.sleep(RETRY_WAIT_S)
+
+    result = data.get("result", "")
+    if "$$SOE" not in result:
+        print(f"[WARN] No ephemeris data in Horizons response for {designation}",
+              file=sys.stderr)
+        print(f"[WARN] Response snippet: {result[:300]}", file=sys.stderr)
         return None
+    return result
+
+
+# ── Outage fallback ────────────────────────────────────────────────────────────
+
+def restore_published_data():
+    """
+    Copy the comet data already on the live site into COMET_OUT, if it is newer
+    than the copy there now. Everything is downloaded before anything is
+    written, so a failure part-way leaves COMET_OUT untouched. Never raises.
+    Returns the generated_utc of the data now in COMET_OUT, or None if unknown.
+    """
+    index_path = COMET_OUT / "index.json"
+    try:
+        local = json.loads(index_path.read_text()).get("generated_utc")
+    except (OSError, ValueError):
+        local = None
+
+    def get(name):
+        req = Request(f"{PUBLISHED_COMETS_URL}/{name}",
+                      headers={"User-Agent": "SSO-Dashboard/1.0 (ticket#28)"})
+        with urlopen(req, timeout=30) as resp:
+            return json.loads(resp.read())
+
+    try:
+        index = get("index.json")
+        published = index["generated_utc"]
+        # Both are "YYYY-MM-DDTHH:MM:SSZ", so string order is time order.
+        if local and published <= local:
+            print(f"[INFO] Published data ({published}) is not newer than the "
+                  f"local copy ({local}) — keeping the local copy")
+            return local
+        slugs = [designation_to_slug(c["slug"]) for c in index["comets"]]
+        files = {slug: get(f"{slug}.json") for slug in slugs}
+    except Exception as exc:
+        print(f"[WARN] Could not read published comet data: {exc}", file=sys.stderr)
+        return local
+
+    for slug, comet in files.items():
+        (COMET_OUT / f"{slug}.json").write_text(
+            json.dumps(comet, indent=2, ensure_ascii=False))
+    index_path.write_text(json.dumps(index, indent=2, ensure_ascii=False))
+    for existing in COMET_OUT.glob("*.json"):
+        if existing.stem != "index" and existing.stem not in files:
+            existing.unlink()
+    print(f"[INFO] Restored {len(files)} comet(s) from the live site ({published})")
+    return published
 
 
 # ── Ephemeris parser ───────────────────────────────────────────────────────────
@@ -489,6 +568,7 @@ def main():
 
     slugs_written = []
     index_entries = []
+    consecutive_failures = 0
 
     for comet in comets:
         designation  = comet.get("designation", "").strip()
@@ -501,7 +581,17 @@ def main():
             continue
 
         print(f"[INFO] Fetching {designation} ({name}) …")
-        raw = fetch_horizons(designation, comet_type, start, stop)
+        try:
+            raw = fetch_horizons(designation, comet_type, start, stop)
+            consecutive_failures = 0
+        except HorizonsUnreachable:
+            raw = None
+            consecutive_failures += 1
+            if consecutive_failures >= MAX_CONSECUTIVE_FAILURES:
+                print(f"[WARN] {consecutive_failures} comets in a row could not be "
+                      "fetched — Horizons looks down, not trying the rest",
+                      file=sys.stderr)
+                break
 
         if raw is None:
             print(f"[WARN] Skipping {designation} — no data returned", file=sys.stderr)
@@ -570,8 +660,12 @@ def main():
         })
 
     if not slugs_written:
-        print("[WARN] No comets successfully fetched — leaving existing data intact",
+        print("[WARN] No comets successfully fetched — using the newest existing data",
               file=sys.stderr)
+        kept = restore_published_data()
+        # Workflow command: shows as an annotation on the GitHub Actions run.
+        print("::warning title=Comet panel not updated::No comet data could be "
+              f"fetched from JPL Horizons. Panel is showing data from {kept or 'unknown'}.")
         sys.exit(0)
 
     # Write index
