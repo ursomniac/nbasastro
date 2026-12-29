@@ -89,6 +89,7 @@ Environment variables (all optional):
   ASSETS_DIR            CometEls.txt/de421.bsp cache dir  default: scripts/assets
   ALWAYS_INCLUDE        comma-separated forced designations, optional
   MAG_EST_ROUND_STEP    rounding step for our_mag_est     default: 0.5
+  OBSERVER_LAT          comets that never rise here are dropped  default: 42.7
   PUBLISHED_COMETS_URL  live copy used in an outage       default: https://nbasastro.org/data/comets
 """
 
@@ -120,6 +121,10 @@ MAG_EST_ROUND_STEP = float(os.environ.get("MAG_EST_ROUND_STEP", "0.5"))
 # Live copy of this script's own output, used when Horizons is unreachable.
 PUBLISHED_COMETS_URL = os.environ.get(
     "PUBLISHED_COMETS_URL", "https://nbasastro.org/data/comets").rstrip("/")
+
+# A comet that stays south of (latitude - 90) degrees never clears our horizon,
+# so it is left out. Same latitude as the deploy workflow's OBSERVER_LAT.
+OBSERVER_LAT = float(os.environ.get("OBSERVER_LAT", "42.7"))
 
 FETCH_ATTEMPTS = 2
 RETRY_WAIT_S   = 10
@@ -477,6 +482,14 @@ def designation_to_slug(designation):
     return re.sub(r"[^a-z0-9]", "", designation.lower())
 
 
+def rises_here(rows):
+    """True if the comet gets above the horizon at OBSERVER_LAT on at least one
+    day of the window. Unknown declinations count as visible: never drop a
+    comet because of missing data."""
+    decs = [row["dec_deg"] for row in rows if row.get("dec_deg") is not None]
+    return not decs or max(decs) > OBSERVER_LAT - 90
+
+
 # ── Candidate generation ───────────────────────────────────────────────────────
 
 def env_float(name, default):
@@ -584,6 +597,7 @@ def main():
     slugs_written = []
     index_entries = []
     consecutive_failures = 0
+    never_rise = 0
 
     for comet in comets:
         designation  = comet.get("designation", "").strip()
@@ -618,6 +632,12 @@ def main():
             continue
 
         print(f"[INFO]   → {len(rows)} rows parsed")
+
+        if not rises_here(rows):
+            print(f"[INFO]   → left out: never rises at latitude {OBSERVER_LAT}")
+            expected_slugs.discard(slug)   # so an older file for it is pruned
+            never_rise += 1
+            continue
 
         mag_offset = apply_mag_correction(rows, comet.get("current_mag"))
         if mag_offset is not None:
@@ -674,6 +694,8 @@ def main():
             },
         })
 
+    if not slugs_written and never_rise:
+        keep_existing_data("No comet that rises here could be fetched.")
     if not slugs_written:
         keep_existing_data("No comet data could be fetched from JPL Horizons.")
 
