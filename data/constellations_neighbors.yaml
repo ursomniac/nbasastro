@@ -1,0 +1,613 @@
+# Official IAU 88 Constellations and their adjacent bordering constellations
+Andromeda:
+  - Cassiopeia
+  - Lacerta
+  - Pegasus
+  - Perseus
+  - Pisces
+  - Triangulum
+Antlia:
+  - Centaurus
+  - Hydra
+  - Pyxis
+  - Vela
+Apus:
+  - Ara
+  - Chamaeleon
+  - Circinus
+  - Musca
+  - Octans
+  - Pavo
+  - Triangulum Australe
+Aquarius:
+  - Aquila
+  - Capricornus
+  - Cetus
+  - Delphinus
+  - Equuleus
+  - Pegasus
+  - Pisces
+  - Piscis Austrinus
+  - Sculptor
+Aquila:
+  - Aquarius
+  - Capricornus
+  - Delphinus
+  - Hercules
+  - Ophiuchus
+  - Sagitta
+  - Sagittarius
+  - Scutum
+  - Serpens
+Ara:
+  - Apus
+  - Corona Australis
+  - Norma
+  - Pavo
+  - Scorpius
+  - Telescopium
+  - Triangulum Australe
+Aries:
+  - Cetus
+  - Perseus
+  - Pisces
+  - Taurus
+  - Triangulum
+Auriga:
+  - Camelopardalis
+  - Gemini
+  - Lynx
+  - Perseus
+  - Taurus
+Boötes:
+  - Canes Venatici
+  - Coma Berenices
+  - Corona Borealis
+  - Draco
+  - Hercules
+  - Serpens
+  - Ursa Major
+  - Virgo
+Caelum:
+  - Columba
+  - Dorado
+  - Eridanus
+  - Horologium
+  - Lepus
+  - Pictor
+Camelopardalis:
+  - Auriga
+  - Cassiopeia
+  - Cepheus
+  - Draco
+  - Lynx
+  - Perseus
+  - Ursa Major
+  - Ursa Minor
+Cancer:
+  - Canis Minor
+  - Gemini
+  - Hydra
+  - Leo
+  - Leo Minor
+  - Lynx
+Canes Venatici:
+  - Boötes
+  - Coma Berenices
+  - Ursa Major
+Canis Major:
+  - Columba
+  - Lepus
+  - Monoceros
+  - Puppis
+Canis Minor:
+  - Cancer
+  - Gemini
+  - Hydra
+  - Monoceros
+Capricornus:
+  - Aquarius
+  - Aquila
+  - Microscopium
+  - Piscis Austrinus
+  - Sagittarius
+Carina:
+  - Centaurus
+  - Chamaeleon
+  - Musca
+  - Pictor
+  - Puppis
+  - Vela
+  - Volans
+Cassiopeia:
+  - Andromeda
+  - Camelopardalis
+  - Cepheus
+  - Lacerta
+  - Perseus
+Centaurus:
+  - Antlia
+  - Carina
+  - Circinus
+  - Crux
+  - Hydra
+  - Libra
+  - Lupus
+  - Musca
+  - Vela
+Cepheus:
+  - Camelopardalis
+  - Cassiopeia
+  - Cygnus
+  - Draco
+  - Lacerta
+  - Ursa Minor
+Cetus:
+  - Aquarius
+  - Aries
+  - Eridanus
+  - Fornax
+  - Pisces
+  - Sculptor
+  - Taurus
+Chamaeleon:
+  - Apus
+  - Carina
+  - Mensa
+  - Musca
+  - Octans
+  - Volans
+Circinus:
+  - Apus
+  - Centaurus
+  - Lupus
+  - Musca
+  - Norma
+  - Triangulum Australe
+Columba:
+  - Caelum
+  - Canis Major
+  - Lepus
+  - Pictor
+  - Puppis
+Coma Berenices:
+  - Boötes
+  - Canes Venatici
+  - Leo
+  - Ursa Major
+  - Virgo
+Corona Australis:
+  - Ara
+  - Sagittarius
+  - Scorpius
+  - Telescopium
+Corona Borealis:
+  - Boötes
+  - Hercules
+  - Serpens
+Corvus:
+  - Crater
+  - Hydra
+  - Virgo
+Crater:
+  - Corvus
+  - Hydra
+  - Leo
+  - Sextans
+  - Virgo
+Crux:
+  - Centaurus
+  - Musca
+Cygnus:
+  - Cepheus
+  - Draco
+  - Lacerta
+  - Lyra
+  - Pegasus
+  - Vulpecula
+Delphinus:
+  - Aquarius
+  - Aquila
+  - Equuleus
+  - Pegasus
+  - Sagitta
+  - Vulpecula
+Dorado:
+  - Caelum
+  - Horologium
+  - Hydrus
+  - Mensa
+  - Pictor
+  - Reticulum
+  - Volans
+Draco:
+  - Boötes
+  - Camelopardalis
+  - Cepheus
+  - Cygnus
+  - Hercules
+  - Lyra
+  - Ursa Major
+  - Ursa Minor
+Equuleus:
+  - Aquarius
+  - Delphinus
+  - Pegasus
+Eridanus:
+  - Caelum
+  - Cetus
+  - Fornax
+  - Horologium
+  - Hydrus
+  - Lepus
+  - Orion
+  - Phoenix
+  - Taurus
+  - Tucana
+Fornax:
+  - Cetus
+  - Eridanus
+  - Phoenix
+  - Sculptor
+Gemini:
+  - Auriga
+  - Cancer
+  - Canis Minor
+  - Lynx
+  - Monoceros
+  - Orion
+  - Taurus
+Grus:
+  - Indus
+  - Microscopium
+  - Phoenix
+  - Piscis Austrinus
+  - Sculptor
+  - Tucana
+Hercules:
+  - Aquila
+  - Boötes
+  - Corona Borealis
+  - Draco
+  - Lyra
+  - Ophiuchus
+  - Sagitta
+  - Serpens
+  - Vulpecula
+Horologium:
+  - Caelum
+  - Dorado
+  - Eridanus
+  - Hydrus
+  - Reticulum
+Hydra:
+  - Antlia
+  - Cancer
+  - Canis Minor
+  - Centaurus
+  - Corvus
+  - Crater
+  - Leo
+  - Libra
+  - Lupus
+  - Monoceros
+  - Puppis
+  - Pyxis
+  - Sextans
+  - Virgo
+Hydrus:
+  - Dorado
+  - Eridanus
+  - Horologium
+  - Mensa
+  - Octans
+  - Phoenix
+  - Reticulum
+  - Tucana
+Indus:
+  - Grus
+  - Microscopium
+  - Octans
+  - Pavo
+  - Sagittarius
+  - Telescopium
+  - Tucana
+Lacerta:
+  - Andromeda
+  - Cassiopeia
+  - Cepheus
+  - Cygnus
+  - Pegasus
+Leo:
+  - Cancer
+  - Coma Berenices
+  - Crater
+  - Hydra
+  - Leo Minor
+  - Sextans
+  - Ursa Major
+  - Virgo
+Leo Minor:
+  - Cancer
+  - Leo
+  - Lynx
+  - Ursa Major
+Lepus:
+  - Caelum
+  - Canis Major
+  - Columba
+  - Eridanus
+  - Monoceros
+  - Orion
+Libra:
+  - Centaurus
+  - Hydra
+  - Lupus
+  - Ophiuchus
+  - Scorpius
+  - Serpens
+  - Virgo
+Lupus:
+  - Centaurus
+  - Circinus
+  - Hydra
+  - Libra
+  - Norma
+  - Scorpius
+Lynx:
+  - Auriga
+  - Camelopardalis
+  - Cancer
+  - Gemini
+  - Leo Minor
+  - Ursa Major
+Lyra:
+  - Cygnus
+  - Draco
+  - Hercules
+  - Vulpecula
+Mensa:
+  - Chamaeleon
+  - Dorado
+  - Hydrus
+  - Octans
+  - Volans
+Microscopium:
+  - Capricornus
+  - Grus
+  - Indus
+  - Piscis Austrinus
+  - Sagittarius
+  - Telescopium
+Monoceros:
+  - Canis Major
+  - Canis Minor
+  - Gemini
+  - Hydra
+  - Lepus
+  - Orion
+  - Puppis
+Musca:
+  - Apus
+  - Carina
+  - Centaurus
+  - Chamaeleon
+  - Circinus
+  - Crux
+Norma:
+  - Ara
+  - Circinus
+  - Lupus
+  - Scorpius
+  - Triangulum Australe
+Octans:
+  - Apus
+  - Chamaeleon
+  - Hydrus
+  - Indus
+  - Mensa
+  - Pavo
+  - Tucana
+Ophiuchus:
+  - Aquila
+  - Hercules
+  - Libra
+  - Sagittarius
+  - Scorpius
+  - Serpens
+Orion:
+  - Eridanus
+  - Gemini
+  - Lepus
+  - Monoceros
+  - Taurus
+Pavo:
+  - Apus
+  - Ara
+  - Indus
+  - Octans
+  - Telescopium
+Pegasus:
+  - Andromeda
+  - Aquarius
+  - Cygnus
+  - Delphinus
+  - Equuleus
+  - Lacerta
+  - Pisces
+  - Vulpecula
+Perseus:
+  - Andromeda
+  - Aries
+  - Auriga
+  - Camelopardalis
+  - Cassiopeia
+  - Taurus
+  - Triangulum
+Phoenix:
+  - Eridanus
+  - Fornax
+  - Grus
+  - Hydrus
+  - Sculptor
+  - Tucana
+Pictor:
+  - Caelum
+  - Carina
+  - Columba
+  - Dorado
+  - Puppis
+  - Volans
+Pisces:
+  - Andromeda
+  - Aquarius
+  - Aries
+  - Cetus
+  - Pegasus
+  - Triangulum
+Piscis Austrinus:
+  - Aquarius
+  - Capricornus
+  - Grus
+  - Microscopium
+  - Sculptor
+Puppis:
+  - Canis Major
+  - Carina
+  - Columba
+  - Hydra
+  - Monoceros
+  - Pictor
+  - Pyxis
+  - Vela
+Pyxis:
+  - Antlia
+  - Hydra
+  - Puppis
+  - Vela
+Reticulum:
+  - Dorado
+  - Horologium
+  - Hydrus
+Sagitta:
+  - Aquila
+  - Delphinus
+  - Hercules
+  - Vulpecula
+Sagittarius:
+  - Aquila
+  - Capricornus
+  - Corona Australis
+  - Indus
+  - Microscopium
+  - Ophiuchus
+  - Scorpius
+  - Scutum
+  - Serpens
+  - Telescopium
+Scorpius:
+  - Ara
+  - Corona Australis
+  - Libra
+  - Lupus
+  - Norma
+  - Ophiuchus
+  - Sagittarius
+Sculptor:
+  - Aquarius
+  - Cetus
+  - Fornax
+  - Grus
+  - Phoenix
+  - Piscis Austrinus
+Scutum:
+  - Aquila
+  - Sagittarius
+  - Serpens
+Serpens:
+  - Aquila
+  - Boötes
+  - Corona Borealis
+  - Hercules
+  - Libra
+  - Ophiuchus
+  - Sagittarius
+  - Scutum
+  - Virgo
+Sextans:
+  - Crater
+  - Hydra
+  - Leo
+Taurus:
+  - Aries
+  - Auriga
+  - Cetus
+  - Eridanus
+  - Gemini
+  - Orion
+  - Perseus
+Telescopium:
+  - Ara
+  - Corona Australis
+  - Indus
+  - Microscopium
+  - Pavo
+  - Sagittarius
+Triangulum:
+  - Andromeda
+  - Aries
+  - Perseus
+  - Pisces
+Triangulum Australe:
+  - Apus
+  - Ara
+  - Circinus
+  - Norma
+Tucana:
+  - Eridanus
+  - Grus
+  - Hydrus
+  - Indus
+  - Octans
+  - Phoenix
+Ursa Major:
+  - Boötes
+  - Camelopardalis
+  - Canes Venatici
+  - Coma Berenices
+  - Draco
+  - Leo
+  - Leo Minor
+  - Lynx
+Ursa Minor:
+  - Camelopardalis
+  - Cepheus
+  - Draco
+Vela:
+  - Antlia
+  - Carina
+  - Centaurus
+  - Puppis
+  - Pyxis
+Virgo:
+  - Boötes
+  - Coma Berenices
+  - Corvus
+  - Crater
+  - Hydra
+  - Leo
+  - Libra
+  - Serpens
+Volans:
+  - Carina
+  - Chamaeleon
+  - Dorado
+  - Mensa
+  - Pictor
+Vulpecula:
+  - Cygnus
+  - Delphinus
+  - Hercules
+  - Lyra
+  - Pegasus
+  - Sagitta
