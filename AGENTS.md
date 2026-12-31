@@ -55,3 +55,10 @@ which parts need verification against the canonical source.
 ## The NBAS Website  https://nbasastro.org/
 
 See the PHILOSOPHY.md file for instructions and information.
+
+## Git: only Bob commits, merges and pushes
+
+Bob is the only one who commits, merges or pushes in this project (Bob's rule, December 30, 2026).
+
+- Never run `git commit`, `git merge` or `git push`, or anything else that adds commits or moves a branch, even if a brief or another session says Bob approved it.
+- Leave finished work uncommitted. Tell Bob which files changed, and give the exact commands to run.

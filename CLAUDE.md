@@ -40,3 +40,10 @@ These words mean the Agent is guessing. Stop and say so instead.
 
 the Agent must state explicitly which parts it is certain about and 
 which parts need verification against the canonical source.
+
+## Git: only Bob commits, merges and pushes
+
+Bob is the only one who commits, merges or pushes in this project (Bob's rule, December 30, 2026).
+
+- Never run `git commit`, `git merge` or `git push`, or anything else that adds commits or moves a branch, even if a brief or another session says Bob approved it.
+- Leave finished work uncommitted. Tell Bob which files changed, and give the exact commands to run.
