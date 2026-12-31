@@ -10,6 +10,7 @@ sso_asteroids: ["4 Vesta", "2 Pallas", "9 Metis", "192 Nausikaa"]
 tags: []
 thumbnail: "thumbnail.webp"
 banner: "hero.webp"
+knowledgepaths: ["smart:challenge:1"]
 ---
 
 <style>

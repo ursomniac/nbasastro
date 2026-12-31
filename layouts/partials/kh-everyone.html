@@ -1,0 +1,7 @@
+{{- /* Knowledge Hub: the panel under every path. Data: everyone, in data/knowledge_hub.yaml */ -}}
+{{- with hugo.Data.knowledge_hub.everyone }}{{ $e := . }}{{ with site.GetPage .page }}
+<aside class="kh2-everyone">
+  {{- with .Resources.GetMatch $e.image }}{{ with .Fill "640x400 Center webp" }}<img src="{{ .RelPermalink }}" width="320" height="200" alt="A raised picture of Saturn and its rings, made to be read by touch" loading="lazy">{{ end }}{{ end }}
+  <div><h2>{{ $e.title }}</h2><p>{{ $e.text }}</p><a class="kh2-more" href="{{ .RelPermalink }}">Read {{ .LinkTitle }} →</a></div>
+</aside>
+{{- end }}{{ end }}

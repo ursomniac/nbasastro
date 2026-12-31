@@ -1,0 +1,32 @@
+# The words that promote Astro Explorer, the Knowledge Hub and the Education Hub, in the menus and on the homepage.
+# Everything here is a DRAFT for Bob to edit. Save the file and the site picks it up.
+# {n} becomes the number of objects in Astro Explorer, so it never goes out of date.
+
+# Subtitles under the homepage row titles. Leave one empty for no line.
+# ("Something to read" and "Members' Skies" keep the lines they already had, in layouts/index.html.)
+rows:
+  features_title: "Don't miss these"
+  features: "Two new ways into the site: start with tonight's sky, or start with a question."
+  new: "Our latest articles, newest first."
+  education: "Free resources for teachers, parents and anyone who learns by doing."
+
+# The boxes at the top of the Explore and Learn/Educate menus
+menu:
+  explorer:
+    blurb: "See what's up tonight on a live map of the whole sky, with {n} objects to find and read about."
+    cta: "Open the sky map"
+  knowledge:
+    blurb: "Got a question about the sky? Pick a path and follow it, one good read at a time."
+    cta: "Pick a path"
+  education:
+    blurb: "Hands-on astronomy to print and do, in class, at home or out under the stars."
+    cta: "Find an activity"
+
+# The two cells on the homepage
+home:
+  explorer:
+    blurb: "A live map of the whole sky over the Berkshires. We've written about {n} objects: find one that's up tonight and read its story."
+    cta: "Open the sky map"
+  knowledge:
+    blurb: "Our articles, laid out as paths you can follow. Start with a question and see where it leads."
+    cta: "Pick a path"

@@ -1,0 +1,518 @@
+# Astro Explorer: your names, corrections and additions. Read by scripts/update_explorer.py, and it always
+# wins over the catalog. Write an object the way the site shows it: Messier 31, Caldwell 34, NGC 253, T CrB.
+# Run the script after a change.
+
+# Popular names, where the catalog has none or words it oddly. "" means show no name.
+names:
+  NGC 253: Silver Coin Galaxy
+  Messier 42: Orion Nebula
+  Messier 11: Wild Duck Cluster
+  Messier 17: Swan Nebula
+  Messier 44: Beehive Cluster
+  Messier 13: Hercules Cluster
+  Messier 87: Virgo A
+  Messier 76: Little Dumbbell Nebula
+  Messier 101: Pinwheel Galaxy
+  Messier 104: Sombrero Galaxy
+  Cr 399: Coathanger
+  IC 443: Jellyfish Nebula
+  NGC 1909: Witch Head Nebula
+  NGC 4435: The Eyes
+  NGC 4438: The Eyes
+  NGC 6357: War and Peace Nebula
+  NGC 2237: Rosette Nebula
+  Caldwell 34: Western Veil
+  Caldwell 46: Hubble's Variable Nebula
+  Caldwell 22: Blue Snowball
+  NGC 869: h Persei
+  NGC 884: Chi Persei
+  NGC 1980: ""
+
+# This number is that object
+same_as:
+  Messier 102: NGC 5866   # our Draco article puts M 102 in Draco
+  WLM: PGC 143
+  Wolf-Lundmark-Melotte: PGC 143
+  LMC: ESO056-115
+  SMC: NGC 292
+  Leo I: UGC05470
+  Leo Dwarf: UGC05470
+  Hyades: C041
+  Pleiades: Mel022
+  61 Cygni: 61 Cyg
+  Mira: Omicron Cet
+  Ras Algethi: Alpha Her
+
+# Objects on a boundary, by convention
+constellations:
+  Caldwell 12: Cygnus   # CATALOG_V2.md 5.5
+
+# Objects the catalog lacks. Delete a "check: true" line to accept the facts below it.
+objects:
+  "Abell 39":  # SIMBAD: PN A66 39
+    type: "Planetary nebula"
+    constellation: Hercules
+    ra: 246.89
+    dec: 27.909
+  "Abell 79":  # SIMBAD: PN A66 79
+    type: "Planetary nebula"
+    constellation: Lacerta
+    ra: 336.572
+    dec: 54.827
+  "B 143":  # SIMBAD: LDN 694
+    type: "Dark nebula"
+    constellation: Aquila
+    ra: 295.18
+    dec: 10.95
+  "B 22":  # SIMBAD: Barnard 22
+    type: "Dark nebula"
+    constellation: Taurus
+    ra: 69.5
+    dec: 26.1
+  "Pease 1":  # SIMBAD: PN Ps 1
+    type: "Planetary nebula"
+    constellation: Pegasus
+    ra: 322.497
+    dec: 12.174
+  "Jones-Emberson 1":  # SIMBAD: PN ARO 121
+    type: "Planetary nebula"
+    constellation: Lynx
+    ra: 119.465
+    dec: 53.421
+  "Purgathofer-Weinberger 1":  # SIMBAD: PN PuWe 1
+    type: "Planetary nebula"
+    constellation: Lynx
+    ra: 94.891
+    dec: 55.612
+  "STF 1659":  # SIMBAD: BD-11 3331
+    type: "Double star"
+    constellation: Corvus
+    ra: 188.931
+    dec: -12.017
+  "S2":  # SIMBAD: [EG97] S2
+    type: "Star"
+    constellation: Sagittarius
+    ra: 266.417
+    dec: -29.008
+  "Barnard 65-67":  # SIMBAD: Barnard 67, for the group
+    type: "Dark nebula"
+    constellation: Ophiuchus
+    ra: 260.25
+    dec: -26.85
+  "Barnard 68-72":  # SIMBAD: Barnard 68, for the group
+    type: "Dark nebula"
+    constellation: Ophiuchus
+    ra: 260.659
+    dec: -23.826
+  "Collinder 121":  # SIMBAD: Cl Collinder 121
+    type: "Open cluster"
+    constellation: Canis Major
+    ra: 104.083
+    dec: -24.73
+  "Sh 2-308":  # SIMBAD: HD 50896
+    type: "Nebula"
+    constellation: Canis Major
+    ra: 103.554
+    dec: -23.928
+  "Sh 2-162":  # SIMBAD: NGC 7635
+    type: "Nebula"
+    constellation: Cassiopeia
+    ra: 350.201
+    dec: 61.202
+  "vdb 20":  # SIMBAD: * 17 Tau
+    type: "Reflection nebula"
+    constellation: Taurus
+    ra: 56.219
+    dec: 24.113
+  "Barnard's Star":  # SIMBAD: NAME Barnard's star
+    type: "Star"
+    constellation: Ophiuchus
+    ra: 269.452
+    dec: 4.693
+  "Barnard 86":  # SIMBAD: LDN 93
+    type: "Dark nebula"
+    constellation: Sagittarius
+    ra: 270.742
+    dec: -27.868
+  "Barnard 113":  # SIMBAD: LDN 548
+    type: "Dark nebula"
+    constellation: Aquila
+    ra: 282.457
+    dec: -3.701
+  "Barnard 107":  # SIMBAD: Barnard 107
+    type: "Dark nebula"
+    constellation: Scutum
+    ra: 282.37
+    dec: -5.0
+  "Barnard 110":  # SIMBAD: [DB2002b] G28.48-1.78
+    type: "Dark nebula"
+    constellation: Scutum
+    ra: 282.52
+    dec: -4.77
+  "Berkeley 17":  # SIMBAD: Cl Berkeley 17
+    type: "Open cluster"
+    constellation: Auriga
+    ra: 80.13
+    dec: 30.574
+  "Berkeley 32":  # SIMBAD: Cl Berkeley 32
+    type: "Open cluster"
+    constellation: Monoceros
+    ra: 104.53
+    dec: 6.433
+  "King 2":  # SIMBAD: Cl King 2
+    type: "Open cluster"
+    constellation: Cassiopeia
+    ra: 12.741
+    dec: 58.188
+  "DWB 111":  # SIMBAD: DWB 111
+    type: "Nebula"
+    constellation: Cygnus
+    ra: 304.0
+    dec: 43.67
+  "Sh 2-136":  # SIMBAD: GN 21.15.8
+    type: "Reflection nebula"
+    constellation: Cepheus
+    ra: 319.108
+    dec: 68.26
+  "Barnard 68":  # SIMBAD: LDN 57
+    type: "Dark nebula"
+    constellation: Ophiuchus
+    ra: 260.659
+    dec: -23.826
+  "Barnard 72":  # SIMBAD: NAME Snake DCld
+    type: "Dark nebula"
+    constellation: Ophiuchus
+    ra: 260.913
+    dec: -23.695
+  "Gliese 710":  # SIMBAD: HD 168442
+    type: "Star"
+    constellation: Serpens
+    ra: 274.962
+    dec: -1.939
+  "Sh 2-101":  # SIMBAD: LBN 071.58+02.86
+    type: "Nebula"
+    constellation: Cygnus
+    ra: 299.979
+    dec: 35.277
+  "Cygnus X-1":  # SIMBAD: HD 226868
+    type: "X-ray binary"
+    constellation: Cygnus
+    ra: 299.59
+    dec: 35.202
+  "Sh 2-103":  # SIMBAD: NAME Cyg Loop
+    type: "Supernova remnant"
+    constellation: Cygnus
+    ra: 312.75
+    dec: 30.67
+  "Gliese 205":  # SIMBAD: HD 36395
+    type: "Star"
+    constellation: Orion
+    ra: 82.864
+    dec: -3.677
+  "PSR B1706−16":  # SIMBAD: PSR B1706-16
+    type: "Pulsar"
+    constellation: Ophiuchus
+    ra: 257.36
+    dec: -16.683
+  "HD 95735":  # SIMBAD: HD 95735
+    type: "Star"
+    constellation: Ursa Major
+    ra: 165.834
+    dec: 35.97
+  "vdB 16":  # SIMBAD: BD+29 565
+    type: "Reflection nebula"
+    constellation: Aries
+    ra: 52.087
+    dec: 29.799
+  "Teegarden's Star":  # SIMBAD: NAME Teegarden's Star
+    type: "Star"
+    constellation: Aries
+    ra: 43.254
+    dec: 16.881
+  "Sh 2-184":  # SIMBAD: NGC 281
+    type: "Nebula"
+    constellation: Cassiopeia
+    ra: 13.105
+    dec: 56.565
+  "Sh 2-188":  # SIMBAD: SH 2-188
+    type: "Planetary nebula"
+    constellation: Cassiopeia
+    ra: 22.638
+    dec: 58.414
+  "Sh 2-199":  # SIMBAD: IC 1848
+    type: "Nebula"
+    constellation: Cassiopeia
+    ra: 42.855
+    dec: 60.419
+  "Sh2-101":  # SIMBAD: LBN 071.58+02.86
+    type: "Nebula"
+    constellation: Cygnus
+    ra: 299.979
+    dec: 35.277
+  "Sh 2-126":  # SIMBAD: LBN 094.98-16.95
+    type: "Nebula"
+    constellation: Lacerta
+    ra: 338.658
+    dec: 40.667
+  "Wolf 359":  # SIMBAD: Wolf 359
+    type: "Star"
+    constellation: Leo
+    ra: 164.121
+    dec: 7.015
+  "HD 140283":  # SIMBAD: HD 140283
+    type: "Star"
+    constellation: Libra
+    ra: 235.763
+    dec: -10.933
+  "LDN 134":  # SIMBAD: LDN 134
+    type: "Dark nebula"
+    constellation: Libra
+    ra: 238.401
+    dec: -4.591
+  "Rho Ophiuchi":  # SIMBAD: * rho Oph
+    type: "Star"
+    constellation: Ophiuchus
+    ra: 246.396
+    dec: -23.447
+  "LDN 1622":  # SIMBAD: LDN 1622
+    type: "Dark nebula"
+    constellation: Orion
+    ra: 88.617
+    dec: 1.803
+  "Barnard 104":  # SIMBAD: LDN 532
+    type: "Dark nebula"
+    constellation: Scutum
+    ra: 281.77
+    dec: -4.37
+  "Collinder 21":  # SIMBAD: C 0147+270
+    type: "Star cluster"
+    constellation: Triangulum
+    ra: 27.54
+    dec: 27.115
+  "Kapteyn's Star":  # SIMBAD: HD 33793
+    type: "Star"
+    constellation: Pictor
+    ra: 77.919
+    dec: -45.018
+  "Gmb 1830":  # SIMBAD: HD 103095
+    type: "Star"
+    constellation: Ursa Major
+    ra: 178.245
+    dec: 37.719
+  "T CrB":  # NED: T CrB
+    type: "Star"
+    constellation: Corona Borealis
+    ra: 239.876
+    dec: 25.92
+  "Sgr dSph":  # NED: Sagittarius Dwarf SPHEROIDAL
+    type: "Galaxy"
+    constellation: Sagittarius
+    ra: 283.831
+    dec: -30.545
+  "And I":  # NED: Andromeda I
+    type: "Galaxy"
+    constellation: Andromeda
+    ra: 11.416
+    dec: 38.041
+  "And II":  # NED: Andromeda II
+    type: "Galaxy"
+    constellation: Pisces
+    ra: 19.124
+    dec: 33.419
+  "And III":  # NED: Andromeda III
+    type: "Galaxy"
+    constellation: Andromeda
+    ra: 8.891
+    dec: 36.498
+  "And V":  # NED: Andromeda V
+    type: "Galaxy"
+    constellation: Andromeda
+    ra: 17.571
+    dec: 47.628
+  "And IX":  # NED: Andromeda IX
+    type: "Galaxy"
+    constellation: Andromeda
+    ra: 13.221
+    dec: 43.196
+  "And X":  # NED: Andromeda X
+    type: "Galaxy"
+    constellation: Andromeda
+    ra: 16.64
+    dec: 44.805
+  "PG 1634+706":  # NED: PG 1634+706
+    type: "Quasar"
+    constellation: Draco
+    ra: 248.621
+    dec: 70.526
+  "Q0957+561":  # NED: SBS 0957+561
+    type: "Quasar"
+    constellation: Ursa Major
+    ra: 150.336
+    dec: 55.899
+  "R Lep":  # NED: R Lep
+    type: "Star"
+    constellation: Lepus
+    ra: 74.903
+    dec: -14.807
+  "PSR J1932+1059":  # NED: NVSS J193214+105931
+    type: "Pulsar"
+    constellation: Aquila
+    ra: 293.058
+    dec: 10.992
+  "Hickson 44":  # NED: HCG 044
+    type: "Galaxy group"
+    constellation: Leo
+    ra: 154.502
+    dec: 21.812
+  "Hickson 57":  # NED: Copeland Septet
+    type: "Galaxy group"
+    constellation: Leo
+    ra: 174.46
+    dec: 21.985
+  "Hickson 58":  # NED: HCG 058
+    type: "Galaxy group"
+    constellation: Leo
+    ra: 175.542
+    dec: 10.314
+  "UGC 5086":  # NED: UGC 05086
+    type: "Galaxy"
+    constellation: Leo
+    ra: 143.204
+    dec: 21.465
+  "Hickson 88":  # NED: HCG 088
+    type: "Galaxy group"
+    constellation: Aquarius
+    ra: 313.1
+    dec: -5.754
+  "Arp 93":  # NED: VV 074
+    type: "Galaxy pair"
+    constellation: Aquarius
+    ra: 337.154
+    dec: -24.84
+  "Hickson 20":  # NED: HCG 020
+    type: "Galaxy group"
+    constellation: Aries
+    ra: 41.062
+    dec: 26.103
+  "Hickson 73":  # NED: HCG 073
+    type: "Galaxy group"
+    constellation: Boötes
+    ra: 225.667
+    dec: 23.354
+  "RU Cam":  # NED: RU Cam
+    type: "Star"
+    constellation: Camelopardalis
+    ra: 110.434
+    dec: 69.671
+  "Arp 167":  # NED: ARP 167
+    type: "Galaxy pair"
+    constellation: Cancer
+    ra: 132.346
+    dec: 19.074
+  "TON 618":  # NED: FBQS J122824.9+312837
+    type: "Quasar"
+    constellation: Canes Venatici
+    ra: 187.104
+    dec: 31.477
+  "Hickson 87":  # NED: KTS 63
+    type: "Galaxy group"
+    constellation: Capricornus
+    ra: 312.049
+    dec: -19.843
+  "Palomar 12":  # NED: Capricorn Dwarf
+    type: "Globular cluster"
+    constellation: Capricornus
+    ra: 326.662
+    dec: -21.253
+  "Hickson 61":  # NED: KTG 42
+    type: "Galaxy group"
+    constellation: Coma Berenices
+    ra: 183.104
+    dec: 29.189
+  "Arp 188":  # NED: SN 2008dq HOST
+    type: "Galaxy"
+    constellation: Draco
+    ra: 241.516
+    dec: 55.425
+  "Abell 2151":  # NED: Hercules Cluster
+    type: "Galaxy cluster"
+    constellation: Hercules
+    ra: 241.312
+    dec: 17.743
+  "BL Lac":  # NED: BL Lac
+    type: "Quasar"
+    constellation: Lacerta
+    ra: 330.68
+    dec: 42.278
+  "R Leo":  # NED: R Leo
+    type: "Star"
+    constellation: Leo
+    ra: 146.89
+    dec: 11.429
+  "Arp 270":  # NED: Arp 270
+    type: "Galaxy pair"
+    constellation: Leo Minor
+    ra: 162.469
+    dec: 32.985
+  "Arp 157":  # NED: NGC 0520
+    type: "Galaxy pair"
+    constellation: Pisces
+    ra: 21.147
+    dec: 3.792
+  "Sgr A":  # NED: WISE J174540.04-290022.9
+    type: "Radio source"
+    constellation: Sagittarius
+    ra: 266.417
+    dec: -29.008
+  "PGC 3859":  # NED: ESO 295- G 034
+    type: "Galaxy"
+    constellation: Sculptor
+    ra: 16.301
+    dec: -38.969
+  "W UMa":  # NED: W UMa
+    type: "Star"
+    constellation: Ursa Major
+    ra: 145.94
+    dec: 55.953
+  "RR Lyr":  # NED: RR Lyr
+    type: "Star"
+    constellation: Lyra
+    ra: 291.366
+    dec: 42.784
+  "Sgr A*":  # NED: WISE J174540.04-290022.9
+    type: "Black hole"
+    constellation: Sagittarius
+    ra: 266.417
+    dec: -29.008
+  "UGC 7356":  # NED: UGC 07356
+    type: "Galaxy"
+    constellation: Canes Venatici
+    ra: 184.789
+    dec: 47.091
+  "SN 2011fe":  # NED: SN 2011fe
+    type: "Supernova"
+    constellation: Ursa Major
+    ra: 210.774
+    dec: 54.274
+  "SN 2023ixf":  # NED: SN 2023ixf
+    type: "Supernova"
+    constellation: Ursa Major
+    ra: 210.911
+    dec: 54.312
+  "Maffei 1":  # NED: Maffei 1
+    type: "Galaxy"
+    constellation: Cassiopeia
+    ra: 39.148
+    dec: 59.655
+  "Maffei 2":  # NED: Maffei 2
+    type: "Galaxy"
+    constellation: Cassiopeia
+    ra: 40.479
+    dec: 59.604
+
+# Looked up in NED and not there. Add facts under objects if you have them.
+not_found:
+  - "Kemble's Cascade"
+  - "CMa Overdensity"
+  - "0ΣΣ 104"
+  - "Scutum Star Cloud"

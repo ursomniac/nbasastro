@@ -229,9 +229,9 @@ measured at 62,400 parsecs (about 204,000 light-years), from pairs of stars that
 other. Multiply that by Hubble's own ratio and you get about 530,000 parsecs -- *most* of the way
 to the modern value but still not quite there. Hubble's ruler was sound. Its zero point wasn't.
 
-{{< nbas-image src="lmc-smc-stellarium-default.webp" fullwidth="true"
-caption="The Large and Small Magellanic Clouds in a dark southern sky, simulated in Stellarium. From New England, neither one ever rises."
-alt="A simulated southern night sky with two hazy patches of light, the Large and Small Magellanic Clouds, among the stars." >}}
+{{< nbas-image src="lmc-smc-fujii.webp" fullwidth="true"
+caption="The Large and Small Magellanic Clouds in a dark southern sky. From New England, neither one ever rises. Credit: [A. Fujii](https://esahubble.org/images/heic1623b/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); resized."
+alt="A starry night sky above a dark treeline, with two hazy patches of light: the Large Magellanic Cloud at upper right and the smaller Small Magellanic Cloud at left." >}}
 
 The Large Magellanic Cloud, the SMC's bigger neighbor, is now one of the best-measured galaxies beyond our own: 49,590 parsecs (about 162,000 light-years), good to about 1 percent, also from
 eclipsing binaries. The LMC in particular is where much of the modern distance ladder gets anchored -- which is

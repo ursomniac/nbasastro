@@ -17,6 +17,7 @@ finder_charts:
       image:   "printable/awv-globulars-overview.jpg"
       caption: "All 20 observed clusters plus NGC 6325, with Bayer-labeled reference stars and Ophiuchus constellation lines. Generated with scripts/finder_charts/finder_chart_awv_globulars.py."
 
+knowledgepaths: ["outward:milky-way"]
 ---
 
 ## Introduction

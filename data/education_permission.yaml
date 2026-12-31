@@ -1,0 +1,4 @@
+# The permission line for Education Hub materials, in one place.
+# The website shows it under the PDF buttons (layouts/partials/education-pdfs.html), and the PDF script reads it from here too.
+# Changing it here changes every page. The PDFs change the next time they are made.
+text: "Free to copy and share for classroom and other non-commercial educational use. Please keep the NBAS name and web address on it. Items credited to others keep their own terms."

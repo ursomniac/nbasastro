@@ -10,6 +10,7 @@ tags: []
 thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 sso_planets: ["Saturn"]
+knowledgepaths: ["outward:solar-system"]
 ---
 
 {{< nbas-image src="hero.webp" width="500" align="right" caption="NASA/JPL" >}}

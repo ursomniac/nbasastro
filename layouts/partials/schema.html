@@ -67,7 +67,7 @@
 {{/* ----------------------------------------------------------
      2. ARTICLE - fires on single pages that have no event_date
      ---------------------------------------------------------- */}}
-{{ if and (eq .Kind "page") (not .Params.event_date) }}
+{{ if and (eq .Kind "page") (not .Params.event_date) (not .Params.khpath) (ne .Section "education") }}
 
 {{ $authorName := "" }}
 {{ $authorURL := "" }}
@@ -140,6 +140,9 @@
 }
 </script>
 {{ end }}
+
+{{/* Education activities: Article and LearningResource in one */}}
+{{ if and (eq .Kind "page") (eq .Section "education") }}{{ partial "education-schema.html" . }}{{ end }}
 
 {{/* ----------------------------------------------------------
      3. EVENT - fires when event_date is present in front matter

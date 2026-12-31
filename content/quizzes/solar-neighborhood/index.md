@@ -4,7 +4,6 @@ byline: "How well do you know the Sun's stellar backyard?"
 date: 2026-07-21
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Ten questions about the stars within roughly 10 parsecs of the Sun — nearest neighbors, most common types, and a few surprises about what lurks in the cosmic backyard."
 thumbnail: "solar-neighborhood.jpg"

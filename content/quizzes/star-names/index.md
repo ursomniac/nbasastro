@@ -2,7 +2,6 @@
 title: "What's in a Star's Name?"
 date: 2027-02-17
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Twelve questions on where star names come from: a joke hidden in Delphinus, an astronaut's middle name, a navel that isn't where you'd expect, and a bright star that still has no official name."
 byline: "The stories behind the names of the stars!"

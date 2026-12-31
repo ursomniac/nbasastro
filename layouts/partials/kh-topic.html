@@ -1,0 +1,29 @@
+{{- /* v2.1 Knowledge Hub: everything about one topic. Call: partial "kh-topic.html" SLUG
+     Returns a dict: page (the topic's own page), pages (live articles, the list in data/knowledge_hub.yaml first,
+     then any others tagged knowledgetopics: [SLUG], then those that join by themselves, see kh-auto.html), quizzes, activities, scale, more.
+     An address that isn't in the content folder puts a warning in the build log; one that is only future-dated doesn't. */ -}}
+{{- $slug := . }}
+{{- $d := index hugo.Data.knowledge_hub.topics $slug | default dict }}
+{{- $out := dict "page" (site.GetPage (printf "/knowledgetopics/%s" $slug)) "scale" ($d.scale | default "") "credit" ($d.credit | default "") "more" ($d.more | default false) }}
+{{- range $k := slice "pages" "quizzes" "activities" }}
+  {{- $list := slice }}
+  {{- range index $d $k }}{{ with site.GetPage . }}{{ $list = $list | append . }}{{ else }}
+    {{- if not (or (fileExists (printf "content%s/index.md" .)) (fileExists (printf "content%s/_index.md" .))) }}{{ warnf "Knowledge Hub: %q in data/knowledge_hub.yaml (%s, %s) is not in the content folder" . $slug $k }}{{ end }}
+  {{- end }}{{ end }}
+  {{- if eq $k "pages" }}{{ $more := slice }}
+    {{- with index site.Taxonomies.knowledgetopics $slug }}{{ range .Pages.ByPublishDate.Reverse }}{{ if not (in (slice "quizzes" "education") .Section) }}{{ $more = $more | append . }}{{ end }}{{ end }}{{ end }}
+    {{- with index (partialCached "kh-auto.html" "all") $slug }}{{ range . }}{{ $more = $more | append . }}{{ end }}{{ end }}
+    {{- range $more }}{{ $p := . }}
+    {{- $have := false }}{{ range $list }}{{ if eq .RelPermalink $p.RelPermalink }}{{ $have = true }}{{ end }}{{ end }}{{ if not $have }}{{ $list = $list | append $p }}{{ end }}
+  {{- end }}{{ end }}
+  {{- $out = merge $out (dict $k $list) }}
+{{- end }}
+{{- /* Quizzes and activities that belong with this topic by themselves, after the ones listed by hand */}}
+{{- $mine := slice }}{{ range $out.pages }}{{ $mine = $mine | append .RelPermalink }}{{ end }}
+{{- range $p := partial "kh-try.html" (dict "pages" $mine "topics" (slice $slug)) }}{{ $k := cond (eq .Section "quizzes") "quizzes" "activities" }}
+  {{- $list := index $out $k }}{{ $dup := false }}{{ range $list }}{{ if eq .RelPermalink $p.RelPermalink }}{{ $dup = true }}{{ end }}{{ end }}
+  {{- if not $dup }}{{ $out = merge $out (dict $k ($list | append $p)) }}{{ end }}
+{{- end }}
+{{- $img := false }}
+{{- range $try := slice $d.pic $d.fallback }}{{ if and $try (not $img) }}{{ with site.GetPage (index $try 0) }}{{ with .Resources.GetMatch (index $try 1) }}{{ $img = . }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- return merge $out (dict "img" $img) -}}

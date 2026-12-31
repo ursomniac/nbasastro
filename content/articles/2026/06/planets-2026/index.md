@@ -7,6 +7,8 @@ byline: "What's in store for the planets Summer/Fall 2026"
 thumbnail: "icon.webp"
 banner: "banner.webp"
 series: ["planet-watch"]
+knowledgepaths: ["know:people"]
+question: "Who saw Uranus 91 years before it was discovered?"
 ---
 
 ## Introduction

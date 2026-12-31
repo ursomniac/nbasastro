@@ -12,6 +12,8 @@ banner: "banner.webp"
 
 sso_moons: ["Dione"]
 sso_planets: ["Saturn"]
+knowledgepaths: ["outward:solar-system"]
+question: "How did a telescope with no tube find a moon of Saturn?"
 ---
 
 ## Introduction

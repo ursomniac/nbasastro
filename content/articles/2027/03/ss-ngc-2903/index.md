@@ -22,6 +22,7 @@ object_info:
   surface_brightness: "14.1 mag/arcmin²"
   diameter: "~100 kly"
   discoverer: "Wm. Herschel (1784)"
+knowledgepaths: ["smart:measure:2"]
 ---
 
 ## Introduction

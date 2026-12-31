@@ -24,6 +24,7 @@ object_info:
   mass: "0.677 M☉ (A) / 0.629 M☉ (B)"
   distance: "11.404 ± 0.002 ly"
   orbital_period: "~659 yr"
+knowledgepaths: ["outward:stars", "know:people:3"]
 ---
 
 ## Introduction

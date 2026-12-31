@@ -13,6 +13,7 @@ dso_caldwell: ["17", "18"]
 dso_messier: ["31", "32", "110"]
 dso_ngc: ["147", "185", "205", "221", "224"]
 dso_other: ["IC 10", "And I", "And II", "And III", "And V", "And IX", "And X"]
+knowledgepaths: ["outward:galaxies"]
 ---
 
 ## Introduction

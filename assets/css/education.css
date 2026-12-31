@@ -1,0 +1,70 @@
+/* v2.1 education section: layouts/education/, layouts/partials/education-card.html.
+   Cards and filter buttons reuse v2-card.css and challenge.css. */
+.edu-facts { margin: 0; font-family: Barlow, system-ui, sans-serif; }
+.edu-facts div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; align-items: baseline; padding: 6px 0; border-top: 1px solid #2e3c58; }
+.edu-facts div:first-child { border-top: 0; padding-top: 0; }
+.edu-facts dt { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; line-height: 16px; letter-spacing: 0.06em; text-transform: uppercase; color: #e2bd57; }
+.edu-facts dd { margin: 0; font-size: 16px; line-height: 21px; color: #f3f5f9; }
+.edu-safety { margin: 20px 0; padding: 12px 18px; background: #2a1e04; border: 1px solid #c9a54a; border-radius: 8px; color: #f3f5f9; font-family: Barlow, system-ui, sans-serif; font-size: 17px; line-height: 25px; }
+.edu-safety strong { color: #f3d35a; }
+.edu-safety p { margin: 2px 0 0; }
+.edu-pdfs { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+.edu-pdf { flex: 1 1 240px; display: flex; flex-direction: column; gap: 2px; padding: 12px 18px; background: #0b1426; border: 1px solid #f8d44e; border-radius: 8px; font-family: Barlow, system-ui, sans-serif; text-decoration: none !important; }
+.edu-pdf:hover, .edu-pdf:focus-visible { background: #24324f; }
+.edu-pdf-title { font-size: 18px; line-height: 24px; font-weight: 600; color: #f8d44e; }
+.edu-pdf-note { font-size: 14px; line-height: 20px; font-weight: 400; color: #cfd6e3; }
+.edu-pdf { box-sizing: border-box; }
+.edu-rail .edu-pdf { flex-basis: 100%; }
+.edu-phone { display: none; }
+.edu-nbas .v2nav-box { padding: 10px 18px 12px; }
+.edu-nbas .v2nav-meetdate { font-size: 18px; line-height: 23px; }
+.edu-nbas .v2nav-boxmeta { display: none; }
+.edu-need { margin: 0; padding: 0 0 0 18px; color: #f3f5f9; font-size: 16px; line-height: 23px; }
+.edu-need li + li { margin-top: 6px; }
+.edu-sources { margin-top: 32px; border-top: 1px solid #3e4f70; }
+.edu-sources ul { list-style: none; margin: 0; padding: 0; }
+.edu-sources li { padding: 10px 0; }
+.edu-sources li span { display: block; font-size: 16px; line-height: 24px; color: #cfd6e3; }
+.edu-intro { max-width: 800px; margin: 0 0 24px; }
+.edu-item > .v2card { height: 100%; }
+/* Filter box: each label above its buttons, all in one row when it fits. The count sits at the right, level with the buttons. */
+#edu-filters { align-items: flex-end; gap: 12px 24px; padding: 12px 20px; }
+#edu-filters .challenge-filter-group { flex-direction: column; align-items: flex-start; gap: 6px; }
+#edu-count { margin-left: auto; min-width: 0; line-height: 27px; white-space: nowrap; }
+.edu-item[hidden], #edu-filters[hidden] { display: none; }
+/* Below 1101px the sidebar folds up (v2-rail.css), so the PDF buttons move into the article. */
+@media (max-width: 1100px) { .edu-phone { display: block; margin: 20px 0 28px; } .edu-sources.edu-phone { margin: 32px 0 0; } .edu-rail .edu-pdfs, .edu-rail .edu-permit { display: none; } }
+/* Standards in the sidebar */
+.edu-std h3 { margin: 14px 0 4px !important; padding: 0 !important; border: 0 !important; font: 600 16px/21px Barlow, system-ui, sans-serif !important; color: #f3f5f9 !important; }
+.edu-std h2 + h3 { margin-top: 0 !important; }
+.edu-std ul { list-style: none; margin: 0; padding: 0; }
+.edu-std li { padding: 6px 0; font-size: 16px; line-height: 21px; color: #cfd6e3; }
+.edu-std li a { font-weight: 600; white-space: nowrap; }
+.edu-stdnote { margin: 12px 0 0 !important; padding-top: 10px; border-top: 1px solid #2e3c58; font-size: 14px !important; line-height: 19px !important; color: #9aa6bb; }
+/* The permission line under the PDF buttons */
+.edu-permit { margin: 10px 0 0 !important; font-family: Barlow, system-ui, sans-serif; font-size: 14px !important; line-height: 20px !important; color: #cfd6e3; }
+.edu-rail .edu-permit { margin-top: -6px !important; }
+/* The hub's topics: a grid of equal tiles, each with its number of exercises. The other filters sit in one quiet row below.
+   The chosen one has a gold outline and gold text; only the topic tiles have boxes. */
+#edu-filters { padding: 18px 20px 14px; background: #0f1a30; border-color: #2e3c58; border-radius: 8px; gap: 14px 36px; }
+#edu-filters .challenge-filter-label { font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; line-height: 16px; letter-spacing: 0.06em; color: #e2bd57; }
+#edu-filters .edu-topics { flex-basis: 100%; align-items: stretch; gap: 10px; padding-bottom: 16px; border-bottom: 1px solid #2e3c58; }
+.edu-topics .challenge-filter-buttons { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+#edu-filters .challenge-filter-btn { font-family: Barlow, system-ui, sans-serif; font-size: 16px; line-height: 21px; font-weight: 500; color: #cfd6e3; }
+#edu-filters .edu-topics .challenge-filter-btn { display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 58px; padding: 8px 14px; border: 1px solid #2e3c58; border-radius: 8px; background: #16223c; text-align: left; white-space: normal; color: #f3f5f9; }
+.edu-topics .challenge-filter-btn span { flex: none; font-size: 14px; color: #9aa6bb; }
+#edu-filters .edu-topics .challenge-filter-btn:hover { background: #24324f; }
+#edu-filters .edu-topics .challenge-filter-btn.active { border-color: #f8d44e; box-shadow: inset 0 0 0 1px #f8d44e; color: #f8d44e; background: #1d2b49; }
+#edu-filters .challenge-filter-group:not(.edu-topics) .challenge-filter-buttons { gap: 2px; margin-left: -10px; }
+#edu-filters .challenge-filter-group:not(.edu-topics) .challenge-filter-btn { padding: 4px 10px; border: 0; border-radius: 6px; background: transparent; }
+#edu-filters .challenge-filter-group:not(.edu-topics) .challenge-filter-btn:hover { background: #24324f; }
+#edu-filters .challenge-filter-group:not(.edu-topics) .challenge-filter-btn.active { color: #f8d44e; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+#edu-filters .challenge-filter-btn:focus-visible { outline: 2px solid #f8d44e; outline-offset: 2px; }
+#edu-count { font-family: Barlow, system-ui, sans-serif; font-size: 15px; line-height: 29px; color: #9aa6bb; }
+@media (max-width: 1000px) { .edu-topics .challenge-filter-buttons { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { #edu-filters { padding: 14px 14px 12px; } #edu-filters .edu-topics .challenge-filter-btn { padding: 8px 10px; font-size: 15px; line-height: 19px; } }
+.edu-group { margin: 36px 0 0; scroll-margin-top: 90px; }
+.edu-group[hidden] { display: none; }
+.edu-group-title { margin: 0 !important; color: #f3f5f9; }
+.edu-group-blurb { margin: 4px 0 16px !important; font-family: Barlow, system-ui, sans-serif; font-size: 18px; line-height: 26px; color: #cfd6e3; }
+.edu-group-blurb span { color: #e2bd57; }

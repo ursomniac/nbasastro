@@ -1,0 +1,10 @@
+{{- /* Every object once, under its best-known number: Messier, then Caldwell, NGC, other, stars, solar system */ -}}
+{{- $out := slice }}{{ $seen := dict }}
+{{- range slice "dso_messier" "dso_caldwell" "dso_other" "dso_ngc" "stars_bright" "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_exotic" "sso_planets" "sso_moons" "sso_comets" "sso_asteroids" "sso_meteors" }}
+{{- range index site.Taxonomies . }}{{ $i := partialCached "ae/label.html" .Page .Page.RelPermalink }}
+{{- $id := cond (and (eq $i.kind "star") (not $i.con)) $i.label $i.id }}
+{{- if not (index $seen $id) }}{{ $seen = merge $seen (dict $id true) }}
+{{- $alt := $i.names | default "" }}{{ range $i.same }}{{ $alt = printf "%s %s" $alt (partialCached "ae/label.html" . .RelPermalink).label }}{{ end }}
+{{- $out = $out | append (dict "id" $i.id "url" $i.url "label" $i.label "name" ($i.name | default "") "alt" $alt "type" $i.type "kind" $i.kind "sym" $i.sym "con" ($i.con | default "") "best" ($i.best | default 0) "ra" $i.ra "dec" $i.dec "n" (len $i.pages)) }}{{ end }}
+{{- end }}{{ end }}
+{{- return $out -}}

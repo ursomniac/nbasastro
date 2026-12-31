@@ -23,7 +23,7 @@ stars_exoplanet: ["51 Peg"]
 dso_messier: ["15"]
 dso_caldwell: ["30", "43", "44"]
 dso_ngc: ["7331", "7479", "7814"]
-dso_other: ["HCG 92"]
+dso_other: ["Hickson 92"]
 
 # The 6 Objects of Interest
 highlights:

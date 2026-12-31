@@ -1,0 +1,169 @@
+# Science standards used on the Education Hub pages.
+# A page lists only codes, under "standards:" in its front matter (ngss, ma). The labels and links are here.
+# Labels are our own short summaries, not the official wording. Follow the link for that.
+# To add a state, add a block here (for example ny:) and the same key under "standards:" on the pages.
+# Checked December 29, 2026 against nextgenscience.org and the 2016 Massachusetts STE standards.
+ngss:
+  name: "Next Generation Science Standards"
+  short: "NGSS"
+  codes:
+    "1-ESS1-1":
+      grade: "Grade 1"
+      label: "Patterns of the Sun, Moon and stars that can be predicted"
+      url: "https://www.nextgenscience.org/dci-arrangement/1-ess1-earths-place-universe"
+    "1-ESS1-2":
+      grade: "Grade 1"
+      label: "How the amount of daylight changes through the year"
+      url: "https://www.nextgenscience.org/dci-arrangement/1-ess1-earths-place-universe"
+    "5-ESS1-1":
+      grade: "Grade 5"
+      label: "Why the Sun looks brighter than other stars"
+      url: "https://www.nextgenscience.org/pe/5-ess1-1-earths-place-universe"
+    "5-ESS1-2":
+      grade: "Grade 5"
+      label: "Patterns in shadows, day and night, and the seasonal stars"
+      url: "https://www.nextgenscience.org/pe/5-ess1-2-earths-place-universe"
+    "MS-ESS1-1":
+      grade: "Grades 6-8"
+      label: "Moon phases, eclipses and seasons"
+      url: "https://www.nextgenscience.org/pe/ms-ess1-1-earths-place-universe"
+    "MS-ESS1-3":
+      grade: "Grades 6-8"
+      label: "Sizes and distances in the solar system"
+      url: "https://www.nextgenscience.org/dci-arrangement/ms-ess1-earths-place-universe"
+    "MS-PS4-2":
+      grade: "Grades 6-8"
+      label: "How light is reflected, absorbed or transmitted by materials"
+      url: "https://www.nextgenscience.org/pe/ms-ps4-2-waves-and-their-applications-technologies-information-transfer"
+ma:
+  name: "Massachusetts Science and Technology/Engineering Standards (2016)"
+  short: "Massachusetts"
+  url: "https://www.doe.mass.edu/frameworks/scitech/2016-04/STE-Standards.pdf"
+  codes:
+    "1-ESS1-1":
+      grade: "Grade 1"
+      label: "How the Sun, Moon and stars seem to rise, cross the sky and set"
+    "1-ESS1-2":
+      grade: "Grade 1"
+      label: "Seasonal patterns, including sunrise and sunset times"
+    "5-ESS1-1":
+      grade: "Grade 5"
+      label: "The Sun is a star that looks bigger and brighter because it's closer"
+    "5-ESS1-2":
+      grade: "Grade 5"
+      label: "Day and night, shadows, and how the Sun, Moon and stars seem to move"
+    "6.MS-ESS1-5(MA)":
+      grade: "Grade 6"
+      label: "Our solar system in the Milky Way, one of billions of galaxies"
+    "6.MS-PS4-2":
+      grade: "Grade 6"
+      label: "How light is reflected, absorbed or transmitted by materials"
+    "8.MS-ESS1-1b":
+      grade: "Grade 8"
+      label: "How the Earth's tilt and the Sun's light explain the seasons"
+math:
+  name: "Common Core State Standards for Mathematics"
+  short: "Common Core Math"
+  # Their license asks for this notice wherever the standards are published: https://www.thecorestandards.org/public-license/
+  note: "© Copyright 2010. National Governors Association Center for Best Practices and Council of Chief State School Officers. All rights reserved."
+  codes:
+    "1.MD.A.2":
+      grade: "Grade 1"
+      label: "Measuring length with same-size units laid end to end"
+      url: "https://www.thecorestandards.org/Math/Content/1/MD/A/2/"
+    "4.MD.A.2":
+      grade: "Grade 4"
+      label: "Word problems about distance, time and other measurements"
+      url: "https://www.thecorestandards.org/Math/Content/4/MD/A/2/"
+    "4.MD.C.5":
+      grade: "Grade 4"
+      label: "What an angle is, and measuring it in degrees"
+      url: "https://www.thecorestandards.org/Math/Content/4/MD/C/5/"
+    "4.MD.C.7":
+      grade: "Grade 4"
+      label: "Adding and subtracting angles"
+      url: "https://www.thecorestandards.org/Math/Content/4/MD/C/7/"
+    "4.NBT.A.2":
+      grade: "Grade 4"
+      label: "Reading and comparing large numbers"
+      url: "https://www.thecorestandards.org/Math/Content/4/NBT/A/2/"
+    "4.NBT.B.4":
+      grade: "Grade 4"
+      label: "Adding and subtracting large numbers"
+      url: "https://www.thecorestandards.org/Math/Content/4/NBT/B/4/"
+    "4.NF.C.7":
+      grade: "Grade 4"
+      label: "Comparing decimals"
+      url: "https://www.thecorestandards.org/Math/Content/4/NF/C/7/"
+    "5.NBT.A.2":
+      grade: "Grade 5"
+      label: "Multiplying and dividing by powers of 10"
+      url: "https://www.thecorestandards.org/Math/Content/5/NBT/A/2/"
+    "5.NBT.A.4":
+      grade: "Grade 5"
+      label: "Rounding decimals"
+      url: "https://www.thecorestandards.org/Math/Content/5/NBT/A/4/"
+    "6.EE.A.2":
+      grade: "Grade 6"
+      label: "Using expressions and formulas"
+      url: "https://www.thecorestandards.org/Math/Content/6/EE/A/2/"
+    "6.NS.B.3":
+      grade: "Grade 6"
+      label: "Calculating with decimals"
+      url: "https://www.thecorestandards.org/Math/Content/6/NS/B/3/"
+    "6.RP.A.1":
+      grade: "Grade 6"
+      label: "What a ratio is"
+      url: "https://www.thecorestandards.org/Math/Content/6/RP/A/1/"
+    "6.RP.A.3":
+      grade: "Grade 6"
+      label: "Solving problems with ratios and rates"
+      url: "https://www.thecorestandards.org/Math/Content/6/RP/A/3/"
+    "6.SP.A.3":
+      grade: "Grade 6"
+      label: "What an average tells you about a set of numbers"
+      url: "https://www.thecorestandards.org/Math/Content/6/SP/A/3/"
+    "7.G.A.1":
+      grade: "Grade 7"
+      label: "Scale drawings and actual sizes"
+      url: "https://www.thecorestandards.org/Math/Content/7/G/A/1/"
+    "7.G.B.5":
+      grade: "Grade 7"
+      label: "Finding an unknown angle from others"
+      url: "https://www.thecorestandards.org/Math/Content/7/G/B/5/"
+    "7.NS.A.1":
+      grade: "Grade 7"
+      label: "Adding and subtracting with negative numbers"
+      url: "https://www.thecorestandards.org/Math/Content/7/NS/A/1/"
+    "7.RP.A.2":
+      grade: "Grade 7"
+      label: "Telling whether two quantities are proportional"
+      url: "https://www.thecorestandards.org/Math/Content/7/RP/A/2/"
+    "7.RP.A.3":
+      grade: "Grade 7"
+      label: "Multistep problems with proportions"
+      url: "https://www.thecorestandards.org/Math/Content/7/RP/A/3/"
+    "8.SP.A.2":
+      grade: "Grade 8"
+      label: "Fitting a straight line to data by eye"
+      url: "https://www.thecorestandards.org/Math/Content/8/SP/A/2/"
+    "HSF.IF.B.4":
+      grade: "High school"
+      label: "Reading the features of a graph, such as peaks and repeating cycles"
+      url: "https://www.thecorestandards.org/Math/Content/HSF/IF/B/4/"
+    "HSG.MG.A.2":
+      grade: "High school"
+      label: "Using density to solve real problems"
+      url: "https://www.thecorestandards.org/Math/Content/HSG/MG/A/2/"
+    "HSG.SRT.B.5":
+      grade: "High school"
+      label: "Solving problems with similar triangles"
+      url: "https://www.thecorestandards.org/Math/Content/HSG/SRT/B/5/"
+    "HSG.SRT.C.8":
+      grade: "High school"
+      label: "Solving right triangles with trigonometry"
+      url: "https://www.thecorestandards.org/Math/Content/HSG/SRT/C/8/"
+    "HSN.Q.A.1":
+      grade: "High school"
+      label: "Using units to work through a multistep problem"
+      url: "https://www.thecorestandards.org/Math/Content/HSN/Q/A/1/"

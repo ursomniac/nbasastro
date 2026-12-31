@@ -10,6 +10,8 @@ banner: "banner.webp"
 
 dso_ngc: ["337", "520", "660", "7252", "7714", "7715"]
 
+knowledgepaths: ["outward:galaxies"]
+question: "What do galaxies look like when they collide?"
 ---
 
 ## Introduction

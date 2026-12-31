@@ -30,7 +30,7 @@ bright it looks. A lamp that looks a quarter as bright is twice as far away. You
 tape measure; you just need to know that the lamps are all the same.
 
 That's the whole idea behind this chapter, and it's the general idea behind most of the distances
-we measure in astronomy. In [Parsecs vs. Light Years](/articles/2026/12/parsecs-vs-light-years/) we
+we measure in astronomy. In [Parsecs vs. Light Years](/articles/2026/12/parsecs-vs.-light-years/) we
 saw the bookkeeping: if you know how bright a star *really* is (its absolute magnitude) and
 how bright it *looks*, a short formula gives you its distance. The hard part was never the
 formula. The hard part is the word "really." Every method in this chapter is an answer to one question:
@@ -70,7 +70,7 @@ alt="A long, irregular, flattened outline of our star system, like a lumpy lens,
 In streetlight terms, that assumes every light on the road was the same kind of lamp. 
 Except they're not. Some are porch lights, some are stadium floodlights, but from a distance they all look
 like points. We now know that stars span a range of more than a billion in true brightness.
-(The [H-R diagram in our winter star colors article](/articles/2026/12/winter-star-colors/)
+(The [H-R diagram in our winter star colors article](/articles/2026/12/the-colors-of-winter-stars/)
 shows how wide that range is.)  Apparent brightness as a guide to distance fails star by star.
 
 How that map went wrong is a story for the next chapter. What matters here is the lesson. The
@@ -522,7 +522,7 @@ They didn't. The brightness distances were systematically larger than the size d
 the gap grew with distance. The stars looked fainter than they should for how far away their
 clusters were. Something between us and the clusters was absorbing light: dust, spread through
 the disk of the Galaxy, dimming starlight by roughly 0.7 magnitudes per kiloparsec. (In [The
-Galactic Anticenter](/articles/2026/12/galactic-anticenter/) we met the same dust from the
+Galactic Anticenter](/articles/2026/12/the-view-out-the-back-door-the-galactic-anticenter/) we met the same dust from the
 observer's side.)
 
 {{< nbas-image src="fig-dust-extinction.webp" fullwidth="true"

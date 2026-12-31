@@ -1,0 +1,76 @@
+{{- /* Knowledge Hub: works out every path that has something to show: its sections, their stops, and how to describe it.
+     Data: data/knowledge_hub.yaml. Used by the hub and by each path's own page. Call: partialCached "kh-paths.html" "all"
+     Returns: paths, seen (addresses the paths use), tags (from kh-tags.html). */ -}}
+{{- $d := hugo.Data.knowledge_hub }}
+{{- $month := int now.Month }}
+{{- /* Work out each path: its legs, their stops, and how to describe it */}}
+{{- $paths := slice }}
+{{- /* The paths in the file, then any live miniseries no path uses yet; the promoted one first */}}
+{{- $plan := slice }}{{ range $d.paths }}{{ if not .off }}{{ $plan = $plan | append . }}{{ end }}{{ end }}{{ $used := slice }}
+{{- range $d.paths }}{{ range .legs }}{{ with .miniseries }}{{ $used = $used | append . }}{{ end }}{{ end }}{{ end }}
+{{- range $slug, $ms := hugo.Data.miniseries }}{{ if not (in $used $slug) }}
+  {{- $plan = $plan | append (dict "id" $slug "title" $ms.title "hook" (index (findRE `^[^.!?]+[.!?]` ($ms.description | default "") 1) 0 | default "A new miniseries.") "legs" (slice (dict "miniseries" $slug))) }}
+{{- end }}{{ end }}
+{{- with $d.promote }}{{ $id := . }}{{ $front := slice }}{{ $rest := slice }}
+  {{- range $plan }}{{ if eq .id $id }}{{ $front = $front | append . }}{{ else }}{{ $rest = $rest | append . }}{{ end }}{{ end }}{{ $plan = $front | append $rest }}
+{{- end }}
+{{- $seen := slice }}
+{{- $tags := partial "kh-tags.html" $d.paths }}
+{{- range $tags.bad }}{{ warnf "Knowledge Hub: %q has knowledgepaths %q, which matches no path and section in data/knowledge_hub.yaml" .page.Path .tag }}{{ end }}
+{{- range $plan }}{{ $pid := .id }}
+  {{- $here := slice }}{{ range .legs }}{{ $mine := index $tags.in (printf "%s:%s" $pid (.id | default "")) | default slice }}{{ range $mine }}{{ with site.GetPage . }}{{ $here = $here | append .RelPermalink }}{{ end }}{{ end }}{{ end }}
+  {{- $legs := slice }}{{ $first := slice }}{{ $before := slice }}{{ $found := false }}{{ $n := 0 }}{{ $kind := "" }}
+  {{- range .legs }}
+    {{- $leg := dict "kind" "Collection" "title" .title "home" false "stops" slice "inside" "" "desc" "" "topic" .topic "when" "" }}
+    {{- /* A leg with months shows them after its title, as in Summer (Jun-Aug) */}}
+    {{- with .months }}{{ $names := slice }}{{ range slice (index . 0) (index . (sub (len .) 1)) | uniq }}{{ $names = $names | append ((time.AsTime (printf "2000-%02d-01" (int .))).Format "Jan") }}{{ end }}{{ $leg = merge $leg (dict "when" (delimit $names "-")) }}{{ end }}
+    {{- with .miniseries }}
+      {{- $ms := index hugo.Data.miniseries . }}{{ $parts := partial "miniseries-parts.html" . }}
+      {{- $live := 0 }}{{ range $parts }}{{ if .page }}{{ $live = add $live 1 }}{{ end }}{{ end }}{{ $n = add $n $live }}
+      {{- $leg = merge $leg (dict "kind" "Miniseries" "title" $ms.title "home" (site.GetPage (printf "/miniseries/%s" .)) "stops" $parts "inside" . "desc" $ms.description "note" (printf "%d of %d parts published" $live (len $parts))) }}
+      {{- $kind = "Miniseries" }}
+    {{- else }}
+      {{- $stops := slice }}
+      {{- with .guide }}{{ with site.GetPage . }}{{ $leg = merge $leg (dict "kind" "Guide" "title" .LinkTitle "home" .) }}{{ $stops = $stops | append (dict "n" "" "page" . "title" "Introduction" "blurb" "") }}{{ $kind = "Guide" }}{{ end }}{{ end }}
+      {{- $c := 0 }}{{ $isGuide := .guide }}{{ $key := printf "%s:%s" $pid (.id | default "") }}{{ $chapters := index $tags.in $key | default slice }}
+      {{- with .guide }}{{ with site.GetPage . }}{{ $chapters = slice }}{{ range .Pages.ByWeight }}{{ $chapters = $chapters | append .Path }}{{ end }}{{ end }}{{ end }}
+      {{- range $chapters }}{{ with site.GetPage . }}{{ $c = add $c 1 }}{{ $stops = $stops | append (dict "n" (cond (ne $isGuide nil) (string $c) "") "page" . "title" (cond (ne $isGuide nil) (replaceRE "^Telescopes: " "" .LinkTitle) .LinkTitle) "blurb" "") }}{{ end }}{{ end }}
+      {{- /* What joins this leg by itself */}}
+      {{- $rule := . }}{{ $max := 2 }}{{ if isset . "newest" }}{{ $max = .newest }}{{ end }}{{ $got := 0 }}{{ $rest := slice }}{{ $pool := slice }}
+      {{- with .topic }}{{ range sort (partialCached "kh-topic.html" . .).pages "PublishDate" "desc" }}{{ $pool = $pool | append . }}{{ end }}{{ end }}
+      {{- with .series }}{{ $want := . }}{{ range (where site.RegularPages "Section" "articles").ByPublishDate.Reverse }}{{ $s := slice }}{{ range .Params.series }}{{ $s = $s | append (urlize .) }}{{ end }}{{ if intersect $s $want }}{{ $pool = $pool | append . }}{{ end }}{{ end }}{{ end }}
+      {{- range $pool }}{{ $page := . }}
+        {{- $ok := and (or (lt $got $max) $rule.months) (eq .Section "articles") (not .Params.miniseries) (not (in $here .RelPermalink)) }}
+        {{- with $rule.days }}{{ if not ($page.PublishDate.After (now.AddDate 0 0 (mul -1 .))) }}{{ $ok = false }}{{ end }}{{ if $page.PublishDate.After now }}{{ $ok = false }}{{ end }}{{ end }}
+        {{- with $rule.months }}{{ if not (in . (int $page.PublishDate.Month)) }}{{ $ok = false }}{{ end }}{{ end }}
+        {{- range index $tags.out $key }}{{ with site.GetPage . }}{{ if eq .RelPermalink $page.RelPermalink }}{{ $ok = false }}{{ end }}{{ end }}{{ end }}
+        {{- if and $ok (ge $got $max) }}{{ $here = $here | append .RelPermalink }}{{ $rest = $rest | append (dict "n" "" "page" . "title" .LinkTitle "blurb" "") }}{{ $ok = false }}{{ end }}
+        {{- if $ok }}{{ $got = add $got 1 }}{{ $here = $here | append .RelPermalink }}{{ $stops = $stops | append (dict "n" "" "page" . "title" .LinkTitle "blurb" "") }}{{ end }}
+      {{- end }}
+      {{- $n = add $n (len $stops) (len $rest) }}
+      {{- $leg = merge $leg (dict "stops" $stops "rest" $rest) }}
+      {{- if $isGuide }}{{ $leg = merge $leg (dict "note" (printf "%d chapters" $c)) }}{{ end }}
+    {{- end }}
+    {{- if $leg.stops }}
+      {{- range $leg.stops | append ($leg.rest | default slice) }}{{ with .page }}{{ $seen = $seen | append .RelPermalink }}{{ end }}{{ end }}
+      {{- if and .months (not (in .months $month)) }}{{ $leg = merge $leg (dict "shut" true "stops" ($leg.stops | append ($leg.rest | default slice)) "rest" slice) }}{{ $n = sub $n (len $leg.stops) }}{{ end }}
+      {{- /* A leg for this time of year goes first, then the ones after it, then the ones before it */}}
+      {{- if and .months (in .months $month) }}{{ $found = true }}{{ end }}
+      {{- if and .months (not $found) }}{{ $before = $before | append $leg }}{{ else }}{{ $legs = $legs | append $leg }}{{ end }}
+    {{- end }}
+  {{- end }}
+  {{- $legs = $legs | append $before }}
+  {{- $finish := slice }}{{ range index $tags.in (printf "%s end" $pid) }}{{ with site.GetPage . }}{{ $finish = $finish | append . }}{{ end }}{{ end }}
+  {{- /* Then the activities and quizzes that belong with what's open on this path: 5 in all, the rest folded away */}}
+  {{- $open := slice }}{{ $topics := .finish_topics | default slice }}
+  {{- range $legs }}{{ if not .shut }}{{ range .stops | append (.rest | default slice) }}{{ with .page }}{{ $open = $open | append .RelPermalink }}{{ end }}{{ end }}{{ with .topic }}{{ $topics = $topics | append . }}{{ end }}{{ end }}{{ end }}
+  {{- $have := slice }}{{ range $finish }}{{ $have = $have | append .RelPermalink }}{{ end }}{{ $more := slice }}
+  {{- range partial "kh-try.html" (dict "pages" $open "topics" $topics) }}{{ if not (in $have .RelPermalink) }}{{ if lt (len $finish) 5 }}{{ $finish = $finish | append . }}{{ else }}{{ $more = $more | append . }}{{ end }}{{ end }}{{ end }}
+  {{- range $finish | append $more }}{{ $seen = $seen | append .RelPermalink }}{{ end }}
+  {{- /* Its address: its own page; for a miniseries that isn't in the file, the miniseries' page */}}
+  {{- $url := "" }}{{ with .address }}{{ with site.GetPage (printf "/knowledge-hub/%s" .) }}{{ $url = .RelPermalink }}{{ end }}{{ else }}{{ with (index .legs 0).miniseries }}{{ with site.GetPage (printf "/miniseries/%s" .) }}{{ $url = .RelPermalink }}{{ end }}{{ end }}{{ end }}
+  {{- /* No page yet (no address, or opens is still to come): its first article */}}
+  {{- if not $url }}{{ range $legs }}{{ range .stops }}{{ if not $url }}{{ with .page }}{{ $url = .RelPermalink }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{- if gt $n 0 }}{{ $paths = $paths | append (dict "url" $url "id" .id "title" .title "hook" .hook "legs" $legs "featured" (eq .id $d.promote) "n" $n "kind" $kind "finish" $finish "more" $more) }}{{ end }}
+{{- end }}
+{{- return dict "paths" $paths "seen" $seen "tags" $tags -}}

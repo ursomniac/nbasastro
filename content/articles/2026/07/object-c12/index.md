@@ -26,6 +26,7 @@ object_info:
   morphological_type: "SAB(rs)cd"
   distance: "~22 Mly"
   discoverer: "William Herschel (1798)"
+question: "Which galaxy has had ten supernovae?"
 ---
 
 {{< object-specs align="right" >}}

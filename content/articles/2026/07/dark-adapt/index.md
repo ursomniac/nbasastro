@@ -6,6 +6,8 @@ byline: "The faintest objects at the eyepiece aren't invisible. You're just look
 series: ["getting-started"]
 thumbnail: "icon.webp"
 banner: "banner.webp"
+knowledgepaths: ["new:1"]
+question: "Why do faint things vanish when I look right at them?"
 ---
 
 ## The Trick That Feels Wrong

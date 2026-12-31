@@ -9,6 +9,8 @@ thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 miniseries: "measuring-astronomical-distances"
 miniseries-sequence: 3
+knowledgepaths: ["know:people:2"]
+question: "How did anyone ever time the speed of light?"
 ---
 
 ## Introduction

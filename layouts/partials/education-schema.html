@@ -1,0 +1,37 @@
+{{- /* v2.1 education: JSON-LD for one activity, as both an Article and a LearningResource (https://schema.org/LearningResource).
+     schema.html calls this in place of its own Article block, so a page never has two.
+     Google: mark up only what readers can see (https://developers.google.com/search/docs/appearance/structured-data/sd-policies).
+     $showStandards: true because the sidebar shows standards and practices. Set it to false if they are ever taken out of the sidebar.
+     No supply property here: that belongs to HowTo. */ -}}
+{{- $showStandards := true }}
+{{- $a := cond (reflect.IsMap .Params.activity) .Params.activity dict }}
+{{- $org := dict "@type" "Organization" "name" "Northern Berkshire Astronomical Society" "url" "https://nbasastro.org" }}
+{{- $authors := slice }}{{ range partial "education-list.html" .Params.authors }}{{ if ne . "nbas-staff" }}{{ with site.GetPage (printf "/authors/%s" .) }}{{ $authors = $authors | append (dict "@type" "Person" "name" .Title "url" .Permalink) }}{{ end }}{{ end }}{{ end }}
+{{- if not $authors }}{{ $authors = slice $org }}{{ end }}
+{{- $image := "images/og-default.jpg" | absURL }}{{ with .Params.thumbnail }}{{ with $.Resources.Get . }}{{ $image = .Permalink }}{{ end }}{{ end }}
+{{- $s := dict
+  "@context" "https://schema.org"
+  "@type" (slice "Article" "LearningResource")
+  "headline" .Title "name" .Title "description" .Description "url" .Permalink "image" $image
+  "datePublished" (printf "%sT03:00:00-05:00" (.PublishDate.Format "2006-01-02"))
+  "dateModified" (printf "%sT03:00:00-05:00" (.Lastmod.Format "2006-01-02"))
+  "author" $authors
+  "publisher" (merge $org (dict "logo" (dict "@type" "ImageObject" "url" "https://nbasastro.org/images/logo-grey.png")))
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+  "inLanguage" "en-US" "isAccessibleForFree" true }}
+{{- with partial "education-list.html" $a.type }}{{ $s = merge $s (dict "learningResourceType" .) }}{{ end }}
+{{- $lv := slice }}{{ range partial "education-list.html" $a.levels }}{{ $lv = $lv | append (cond (eq (lower .) "adult") "Adult" (printf "Grades %s" .)) }}{{ end }}
+{{- with $lv }}{{ $s = merge $s (dict "educationalLevel" .) }}{{ end }}
+{{- /* timeRequired must be an ISO 8601 duration, so only a plain "30 minutes" is used */}}
+{{- range first 1 (partial "education-list.html" $a.time) }}{{ with findRESubmatch `^([0-9]+) minutes$` . 1 }}{{ $s = merge $s (dict "timeRequired" (printf "PT%sM" (index . 0 1))) }}{{ end }}{{ end }}
+{{- $based := slice }}{{ range partial "education-sources.html" . }}{{ $based = $based | append .Permalink }}{{ end }}
+{{- with $based }}{{ $s = merge $s (dict "isBasedOn" .) }}{{ end }}
+{{- if $showStandards }}
+  {{- with partial "education-list.html" .Params.practices }}{{ $s = merge $s (dict "teaches" .) }}{{ end }}
+  {{- $al := slice }}{{ range partial "education-standards.html" . }}{{ $name := .name }}{{ range .codes }}
+    {{- $one := dict "@type" "AlignmentObject" "educationalFramework" $name "targetName" .code }}
+    {{- with .label }}{{ $one = merge $one (dict "targetDescription" .) }}{{ end }}{{ with .url }}{{ $one = merge $one (dict "targetUrl" .) }}{{ end }}
+    {{- $al = $al | append $one }}{{ end }}{{ end }}
+  {{- with $al }}{{ $s = merge $s (dict "educationalAlignment" .) }}{{ end }}
+{{- end }}
+<script type="application/ld+json">{{ $s | jsonify | safeJS }}</script>

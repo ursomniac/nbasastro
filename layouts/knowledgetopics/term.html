@@ -1,0 +1,65 @@
+{{/* v2.1 Knowledge Hub topic page, e.g. /knowledgetopics/stars/. The topics are the ones in data/knowledge_hub.yaml.
+     A tag that isn't in that file gets a plain list, no indexing, and a warning in the build log. */}}
+{{ define "main" }}
+{{- $d := hugo.Data.knowledge_hub }}{{ $slug := path.Base .RelPermalink }}
+{{- $order := slice }}{{ range $d.groups }}{{ $order = $order | append .topics }}{{ end }}
+{{- if in $order $slug }}
+{{ range slice "css/v2-home.css" "css/v2-knowledge.css" }}{{ with resources.Get . }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}{{ end }}
+{{- $t := partialCached "kh-topic.html" $slug $slug }}
+{{- $hub := site.GetPage "/knowledge-hub" }}
+<div class="v2home kh">
+<p class="kh-crumb"><a href="{{ $hub.RelPermalink }}">← {{ $hub.LinkTitle }}</a></p>
+<header class="kh-hero kh-tophero">
+  {{- with $t.img }}{{ with .Resize "1400x webp" }}<img class="kh-heroimg" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ end }}{{ end }}
+  <div class="kh-herotext">
+    {{- with $t.scale }}<span class="v2home-label">{{ . }}</span>{{ end }}
+    <h1>{{ .Title }}</h1>
+    {{- with .Description }}<p class="kh-lede">{{ . }}</p>{{ end }}
+  </div>
+  {{- with $t.credit }}<span class="kh-credit">Photo: {{ . }}</span>{{ end }}
+</header>
+
+{{- with $t.pages }}{{ $p := index . 0 }}{{ $img := false }}
+{{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = . }}{{ end }}{{ end }}
+{{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = . }}{{ end }}{{ end }}{{ end }}
+<section class="kh-section" aria-label="Start here">
+  <div class="kh-first">
+    <a class="kh-itempic" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ if $img }}{{ with $img.Fit "1000x525 webp" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">{{ end }}{{ else }}<span class="kh-itemicon">{{ partial "icons/star.html" $p }}</span>{{ end }}</a>
+    <div class="kh-firsttext">
+      <span class="v2home-label">Start here</span>
+      <h2><a href="{{ $p.RelPermalink }}">{{ $p.LinkTitle }}</a></h2>
+      <p>{{ $p.Params.byline | default $p.Description }}</p>
+    </div>
+  </div>
+</section>
+{{- with after 1 . }}
+<section class="kh-section" aria-labelledby="kh-then-h">
+  <h2 id="kh-then-h">Then keep going</h2>
+  <div class="kh-items kh-items-3">{{ range . }}{{ $label := "" }}{{ with .Params.series }}{{ with site.GetPage (printf "series/%s" (index . 0 | urlize)) }}{{ $label = .LinkTitle }}{{ end }}{{ end }}{{ partial "kh-item.html" (dict "page" . "label" $label "blurb" true) }}{{ end }}</div>
+</section>
+{{- end }}{{ end }}
+
+{{- if or $t.quizzes $t.activities }}
+<section class="kh-section" aria-labelledby="kh-do-h">
+  <h2 id="kh-do-h">Now try it</h2>
+  <div class="kh-items kh-items-4">{{ range $t.activities }}{{ partial "kh-item.html" (dict "page" . "label" "Activity") }}{{ end }}{{ range $t.quizzes }}{{ partial "kh-item.html" (dict "page" . "label" "Quiz") }}{{ end }}</div>
+</section>
+{{- end }}
+{{- with $t.more }}<p class="kh-section"><a class="v2home-more" href="{{ .url }}">{{ .text }} →</a></p>{{ end }}
+
+{{- /* Neighbors within the same group: closer in and farther out, or previous and next */}}
+{{- range $g := $d.groups }}{{ if in $g.topics $slug }}{{ $i := 0 }}{{ range $n, $s := $g.topics }}{{ if eq $s $slug }}{{ $i = $n }}{{ end }}{{ end }}
+<nav class="kh-nextnav" aria-label="Nearby topics" data-pagefind-ignore>
+  {{- if gt $i 0 }}{{ with site.GetPage (printf "/knowledgetopics/%s" (index $g.topics (sub $i 1))) }}<a href="{{ .RelPermalink }}"><span class="v2home-label">{{ if eq $g.id "out" }}Closer in{{ else }}Previous{{ end }}</span>← {{ .LinkTitle }}</a>{{ end }}{{ end }}
+  {{- if lt (add $i 1) (len $g.topics) }}{{ with site.GetPage (printf "/knowledgetopics/%s" (index $g.topics (add $i 1))) }}<a class="is-next" href="{{ .RelPermalink }}"><span class="v2home-label">{{ if eq $g.id "out" }}Farther out{{ else }}Next{{ end }}</span>{{ .LinkTitle }} →</a>{{ end }}{{ end }}
+</nav>
+{{- end }}{{ end }}
+</div>
+{{- else }}
+<div class="archive-container">
+  <header class="archive-header"><h1 class="page-title">{{ .Title }}</h1>{{ with .Description }}<p class="page-subtitle">{{ . }}</p>{{ end }}</header>
+  <div class="article-list">{{ range (.Paginate .Pages.ByPublishDate.Reverse).Pages }}{{ if eq .Section "quizzes" }}{{ partial "quiz-card.html" (dict "context" .) }}{{ else }}{{ partial "article-card.html" (dict "context" . "listContext" $) }}{{ end }}{{ else }}<p class="no-articles-msg">No articles found in this subset.</p>{{ end }}</div>
+  <nav class="pagination-container">{{ template "_internal/pagination.html" . }}</nav>
+</div>
+{{- end }}
+{{ end }}

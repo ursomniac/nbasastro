@@ -1,0 +1,27 @@
+{{- /* v2.1 object page */}}
+{{- $i := partialCached "ae/label.html" . .RelPermalink }}
+{{- $mon := slice "" "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December" }}
+{{- $con := false }}{{ with $i.con }}{{ $con = site.GetPage (printf "/constellations/%s" (replace (lower .) " " "-")) }}{{ end }}
+{{- $cat := site.GetPage (printf "/%s" .Data.Plural) }}
+<div class="ae-head"><p class="ae-back"><a href="/explorer/">Astro Explorer</a> › <a href="{{ $cat.RelPermalink }}">{{ $cat.LinkTitle }}</a></p>
+<div class="ae-obj">{{ partial "ae/sym.html" $i.sym }}<div><h1>{{ $i.name | default $i.label }}</h1>
+<p class="ae-ids">{{ if $i.name }}<b>{{ $i.label }}</b>{{ end }}{{ range $n, $s := $i.same }}{{ $l := partialCached "ae/label.html" . .RelPermalink }}{{ if or $n $i.name }} · {{ end }}<a href="{{ .RelPermalink }}">{{ $l.label }}</a>{{ end }}</p></div></div>
+<dl class="ae-facts">
+<div><dt>Type</dt><dd>{{ $i.type }}</dd></div>
+{{- with $i.con }}<div><dt>Constellation</dt><dd>{{ if $con }}<a href="{{ $con.RelPermalink }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</dd></div>{{ end }}
+{{- with $i.mag }}<div><dt>Magnitude</dt><dd>{{ printf "%.1f" (float .) }}</dd></div>{{ end }}
+{{- with $i.size }}<div><dt>Size</dt><dd>{{ if ge (float .) 60 }}{{ printf "%.1f" (div (float .) 60.0) }}°{{ else }}{{ . }}′{{ end }}</dd></div>{{ end }}
+{{- with $i.best }}<div><dt>Highest at 9 p.m.</dt><dd>{{ index $mon (int .) }}</dd></div>{{ end }}
+</dl></div>
+<div class="v2-article-layout v2-ae-layout">
+  <div class="v2-article-col v2-ae-list">
+    <h2 class="ae-h2">{{ len $i.pages }} {{ cond (eq (len $i.pages) 1) "article" "articles" }}</h2>
+    {{- range $i.pages.ByPublishDate.Reverse }}
+    {{ partial "article-card.html" (dict "context" . "layout" "row") }}{{ end }}
+    {{- /* Neighbors: other objects in the same constellation */}}
+    {{- with $i.con }}{{ $near := slice }}{{ range partialCached "ae/all.html" "all" }}{{ if and (eq .con $i.con) (ne .id $i.id) }}{{ $near = $near | append . }}{{ end }}{{ end }}
+    {{- with $near }}<h2 class="ae-h2">Also in {{ $i.con }}</h2><div class="ae-list">{{ range first 9 (sort . "n" "desc") }}{{ partial "ae/item.html" . }}{{ end }}</div>{{ end }}{{ end }}
+    <p class="ae-note">{{ partial "ae/credit.html" . }}</p>
+  </div>
+  {{ partial "v2/ae-rail.html" . }}
+</div>

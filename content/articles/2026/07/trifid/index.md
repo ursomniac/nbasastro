@@ -20,6 +20,8 @@ object_info:
   radius: "~21 ly"
   discoverer: "Messier (1764)"
   central_star: "HD 164492A (O7.5 III, >20 M☉)"
+knowledgepaths: ["outward:nebulae"]
+question: "What is the Trifid, besides three nebulae at once?"
 ---
 ## Introduction
 

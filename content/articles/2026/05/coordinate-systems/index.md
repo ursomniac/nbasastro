@@ -5,8 +5,8 @@ description: "Learn about three key coordinate systems used in astronomy, includ
 byline: "The different coordinate systems and what they're used for"
 authors: ["bob-donahue"]
 series: ["how-the-sky-works"]
-knowledgetopics: ["observing"]
 
+knowledgepaths: ["turning:1"]
 ---
 
 ## Introduction

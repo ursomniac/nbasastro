@@ -1,0 +1,18 @@
+{{/* v2.1 education: the PDF buttons of one page, educator first. PDFs are files in the article's own folder:
+     *-educator.pdf, *-handout.pdf and the extra ones named in $extras (any other PDF gets a plain button). No PDFs, no buttons.
+     The permission line under them is in data/education_permission.yaml. */}}
+{{- $extras := dict "-outdoor" "Outdoor version" "-charts" "Star charts" "-star-pages" "Star pages" "-fall" "Fall version" "-take-home" "Take-home sheet" "-grades-3-5" "Handout for grades 3-5" "-grades-9-12" "Handout for grades 9-12" }}
+{{- $pdfs := slice }}
+{{- range .Resources.Match "**.pdf" }}
+  {{- $n := path.BaseName .Name }}{{ $b := dict "r" . "o" 3 "t" "Print this" "s" "" }}
+  {{- if strings.HasSuffix $n "-educator" }}{{ $b = dict "r" . "o" 1 "t" "For the educator" "s" "Details, instructions and answers" }}
+  {{- else if strings.HasSuffix $n "-handout" }}{{ $b = dict "r" . "o" 2 "t" "Student handout" "s" "Made for copying" }}
+  {{- else }}{{ range $end, $label := $extras }}{{ if strings.HasSuffix $n $end }}{{ $b = merge $b (dict "t" $label) }}{{ end }}{{ end }}{{ end }}
+  {{- $pdfs = $pdfs | append $b }}
+{{- end }}
+{{- with sort $pdfs "o" }}
+<div class="edu-pdfs" data-pagefind-ignore>
+  {{ range . }}<a class="edu-pdf" href="{{ .r.RelPermalink }}" target="_blank" rel="noopener"><span class="edu-pdf-title">{{ .t }}</span><span class="edu-pdf-note">{{ with .s }}{{ . }} · {{ end }}PDF, {{ math.Ceil (div (len .r.Content) 1024.0) }} KB</span></a>{{ end }}
+</div>
+{{ with hugo.Data.education_permission.text }}<p class="edu-permit" data-pagefind-ignore>{{ . }}</p>{{ end }}
+{{- end }}

@@ -5,10 +5,10 @@ authors: ["bob-donahue"]
 byline: "Every meteor shower is a scheduled appointment with a comet — here's how to keep it."
 description: "Earth crossing paths with comet debris, one meteor shower at a time — when to watch, what to expect, and how to actually enjoy it."
 series: ["meteor-watch"]
-knowledgetopics: ["observing"]
 sso_meteors: ["Draconids", "Orionids", "Taurids", "Leonids"]
 thumbnail: "thumbnail.webp"
 banner: "banner.webp"
+question: "Where do meteor showers come from?"
 ---
 
 ## Fall Isn't One Meteor Shower — It's Four
@@ -95,9 +95,6 @@ to stay up late for it.
 </iframe>
 
 *21P/Giacobini-Zinner orbit viewer. [NASA/JPL Small Bodies viewer](https://www.wgsbn-iau.org/) via WGSBN-IAU.*
-
-[TODO: vx/vy/vz camera angle — futz with Gareth per prior session pattern, pick whatever best shows
-off anything notable about 21P's orbit worth calling out]
 
 ### Quick Reference
 

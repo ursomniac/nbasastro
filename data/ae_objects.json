@@ -1,0 +1,6922 @@
+{
+ "dso_caldwell/1": {
+  "best": 11,
+  "con": "Cepheus",
+  "dec": 85.27,
+  "id": "NGC0188",
+  "kind": "open",
+  "mag": 8.1,
+  "ra": 11.865,
+  "same": [
+   "dso_ngc/188"
+  ],
+  "size": 17.7,
+  "type": "Open cluster"
+ },
+ "dso_caldwell/10": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.218,
+  "id": "NGC0663",
+  "kind": "open",
+  "mag": 7.1,
+  "ra": 26.567,
+  "same": [
+   "dso_ngc/663"
+  ],
+  "size": 6.0,
+  "type": "Open cluster"
+ },
+ "dso_caldwell/11": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.212,
+  "id": "NGC7635",
+  "kind": "nebula",
+  "name": "Bubble Nebula",
+  "names": "Bubble Nebula",
+  "ra": 350.19,
+  "same": [
+   "dso_ngc/7635"
+  ],
+  "size": 15.0,
+  "type": "Nebula"
+ },
+ "dso_caldwell/12": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 60.154,
+  "id": "NGC6946",
+  "kind": "galaxy",
+  "mag": 9.1,
+  "name": "Fireworks Galaxy",
+  "names": "Fireworks Galaxy",
+  "ra": 308.718,
+  "same": [
+   "dso_ngc/6946"
+  ],
+  "size": 11.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/13": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 58.291,
+  "id": "NGC0457",
+  "kind": "open",
+  "mag": 6.4,
+  "name": "Owl Cluster",
+  "names": "Owl Cluster",
+  "ra": 19.886,
+  "same": [
+   "dso_ngc/457"
+  ],
+  "size": 7.8,
+  "type": "Open cluster"
+ },
+ "dso_caldwell/14": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 57.138,
+  "id": "C014",
+  "kind": "open",
+  "name": "Double Cluster",
+  "names": "Double Cluster,h & chi Persei",
+  "ra": 35.175,
+  "size": 50.0,
+  "type": "Star group"
+ },
+ "dso_caldwell/15": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 50.525,
+  "id": "NGC6826",
+  "kind": "planetary",
+  "mag": 9.4,
+  "name": "Blinking Planetary",
+  "names": "Blinking Planetary",
+  "ra": 296.2,
+  "same": [
+   "dso_ngc/6826"
+  ],
+  "size": 0.4,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/16": {
+  "best": 10,
+  "con": "Lacerta",
+  "dec": 49.898,
+  "id": "NGC7243",
+  "kind": "open",
+  "mag": 6.4,
+  "ra": 333.786,
+  "same": [
+   "dso_ngc/7243"
+  ],
+  "size": 15.0,
+  "type": "Open cluster"
+ },
+ "dso_caldwell/17": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 48.509,
+  "id": "NGC0147",
+  "kind": "galaxy",
+  "mag": 9.7,
+  "ra": 8.3,
+  "same": [
+   "dso_ngc/147"
+  ],
+  "size": 9.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/18": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 48.337,
+  "id": "NGC0185",
+  "kind": "galaxy",
+  "mag": 9.2,
+  "ra": 9.742,
+  "same": [
+   "dso_ngc/185"
+  ],
+  "size": 12.9,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/21": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 44.094,
+  "id": "NGC4449",
+  "kind": "galaxy",
+  "mag": 9.6,
+  "ra": 187.046,
+  "size": 4.7,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/22": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 42.535,
+  "id": "NGC7662",
+  "kind": "planetary",
+  "mag": 8.3,
+  "name": "Blue Snowball",
+  "names": "Copeland's Blue Snowball",
+  "ra": 351.475,
+  "same": [
+   "dso_ngc/7662"
+  ],
+  "size": 0.3,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/23": {
+  "best": 12,
+  "con": "Andromeda",
+  "dec": 42.349,
+  "id": "NGC0891",
+  "kind": "galaxy",
+  "mag": 10.0,
+  "ra": 35.639,
+  "same": [
+   "dso_ngc/891"
+  ],
+  "size": 13.0,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/24": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 41.512,
+  "id": "NGC1275",
+  "kind": "galaxy",
+  "mag": 12.2,
+  "name": "Perseus A",
+  "names": "Perseus A",
+  "ra": 49.951,
+  "same": [
+   "dso_ngc/1275"
+  ],
+  "size": 2.2,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/25": {
+  "best": 3,
+  "con": "Lynx",
+  "dec": 38.88,
+  "id": "NGC2419",
+  "kind": "globular",
+  "mag": 10.1,
+  "ra": 114.533,
+  "same": [
+   "dso_ngc/2419"
+  ],
+  "size": 4.5,
+  "type": "Globular cluster"
+ },
+ "dso_caldwell/27": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 38.355,
+  "id": "NGC6888",
+  "kind": "nebula",
+  "name": "Crescent Nebula",
+  "names": "Crescent Nebula",
+  "ra": 303.027,
+  "same": [
+   "dso_ngc/6888"
+  ],
+  "size": 20.0,
+  "type": "Nebula"
+ },
+ "dso_caldwell/28": {
+  "best": 12,
+  "con": "Andromeda",
+  "dec": 37.833,
+  "id": "NGC0752",
+  "kind": "open",
+  "mag": 5.7,
+  "ra": 29.395,
+  "same": [
+   "dso_ngc/752"
+  ],
+  "size": 39.0,
+  "type": "Open cluster"
+ },
+ "dso_caldwell/3": {
+  "best": 5,
+  "con": "Draco",
+  "dec": 69.463,
+  "id": "NGC4236",
+  "kind": "galaxy",
+  "mag": 9.8,
+  "ra": 184.175,
+  "same": [
+   "dso_ngc/4236"
+  ],
+  "size": 23.5,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/30": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 34.416,
+  "id": "NGC7331",
+  "kind": "galaxy",
+  "mag": 9.4,
+  "ra": 339.267,
+  "same": [
+   "dso_ngc/7331"
+  ],
+  "size": 9.3,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/31": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 34.356,
+  "id": "IC0405",
+  "kind": "nebula",
+  "name": "Flaming Star Nebula",
+  "names": "Flaming Star Nebula",
+  "ra": 79.123,
+  "same": [
+   "dso_other/IC 405"
+  ],
+  "size": 50.0,
+  "type": "Nebula"
+ },
+ "dso_caldwell/32": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 32.541,
+  "id": "NGC4631",
+  "kind": "galaxy",
+  "mag": 9.2,
+  "name": "Whale Galaxy",
+  "names": "Whale Galaxy",
+  "ra": 190.533,
+  "same": [
+   "dso_ngc/4631"
+  ],
+  "size": 14.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/33": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 31.743,
+  "id": "NGC6992",
+  "kind": "snr",
+  "name": "Eastern Veil",
+  "names": "Eastern Veil,Network Nebula",
+  "ra": 314.079,
+  "same": [
+   "dso_ngc/6992"
+  ],
+  "size": 60.0,
+  "type": "Supernova remnant"
+ },
+ "dso_caldwell/34": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 30.595,
+  "id": "NGC6960",
+  "kind": "snr",
+  "name": "Western Veil",
+  "names": "Veil Nebula,Filamentary Nebula,Western Veil",
+  "ra": 311.492,
+  "same": [
+   "dso_ngc/6960",
+   "dso_other/LBN 191"
+  ],
+  "size": 210.0,
+  "type": "Supernova remnant"
+ },
+ "dso_caldwell/36": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 27.96,
+  "id": "NGC4559",
+  "kind": "galaxy",
+  "mag": 9.9,
+  "ra": 188.99,
+  "size": 10.6,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/37": {
+  "best": 9,
+  "con": "Vulpecula",
+  "dec": 26.489,
+  "id": "NGC6882",
+  "kind": "open",
+  "mag": 14.1,
+  "ra": 302.983,
+  "size": 7.5,
+  "type": "Open cluster"
+ },
+ "dso_caldwell/39": {
+  "best": 3,
+  "con": "Gemini",
+  "dec": 20.912,
+  "id": "NGC2392",
+  "kind": "planetary",
+  "mag": 9.6,
+  "name": "Eskimo Nebula",
+  "names": "Eskimo Nebula",
+  "ra": 112.295,
+  "same": [
+   "dso_ngc/2392"
+  ],
+  "size": 0.9,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/4": {
+  "best": 10,
+  "con": "Cepheus",
+  "dec": 68.17,
+  "id": "NGC7023",
+  "kind": "nebula",
+  "name": "Iris Nebula",
+  "names": "Iris Nebula",
+  "ra": 315.398,
+  "same": [
+   "dso_ngc/7023"
+  ],
+  "size": 10.0,
+  "type": "Nebula"
+ },
+ "dso_caldwell/41": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 15.867,
+  "id": "C041",
+  "kind": "open",
+  "name": "Hyades",
+  "names": "Hyades",
+  "ra": 66.725,
+  "same": [
+   "dso_other/Hyades"
+  ],
+  "size": 329.0,
+  "type": "Open cluster"
+ },
+ "dso_caldwell/43": {
+  "best": 11,
+  "con": "Pegasus",
+  "dec": 16.145,
+  "id": "NGC7814",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 0.812,
+  "same": [
+   "dso_ngc/7814"
+  ],
+  "size": 4.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/44": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 12.323,
+  "id": "NGC7479",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "ra": 346.236,
+  "same": [
+   "dso_ngc/7479"
+  ],
+  "size": 3.6,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/45": {
+  "best": 6,
+  "con": "Boötes",
+  "dec": 8.885,
+  "id": "NGC5248",
+  "kind": "galaxy",
+  "mag": 10.0,
+  "ra": 204.383,
+  "same": [
+   "dso_ngc/5248"
+  ],
+  "size": 4.1,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/46": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 8.744,
+  "id": "NGC2261",
+  "kind": "nebula",
+  "mag": 11.8,
+  "name": "Hubble's Variable Nebula",
+  "names": "Hubble's Nebula",
+  "ra": 99.79,
+  "same": [
+   "dso_ngc/2261"
+  ],
+  "size": 2.0,
+  "type": "Reflection nebula"
+ },
+ "dso_caldwell/48": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 7.038,
+  "id": "NGC2775",
+  "kind": "galaxy",
+  "mag": 10.2,
+  "ra": 137.584,
+  "same": [
+   "dso_ngc/2775"
+  ],
+  "size": 4.2,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/49": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 5.013,
+  "id": "NGC2238",
+  "kind": "nebula",
+  "name": "Rosette Nebula",
+  "names": "Rosette Nebula",
+  "ra": 97.668,
+  "size": 80.0,
+  "type": "Nebula"
+ },
+ "dso_caldwell/5": {
+  "best": 12,
+  "con": "Camelopardalis",
+  "dec": 68.096,
+  "id": "IC0342",
+  "kind": "galaxy",
+  "ra": 56.702,
+  "same": [
+   "dso_other/IC 342"
+  ],
+  "size": 19.8,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/50": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 4.943,
+  "id": "NGC2239",
+  "kind": "nebula",
+  "mag": 4.8,
+  "ra": 97.981,
+  "same": [
+   "dso_ngc/2244"
+  ],
+  "size": 9.3,
+  "type": "Cluster with nebula"
+ },
+ "dso_caldwell/51": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": 2.118,
+  "id": "IC1613",
+  "kind": "galaxy",
+  "mag": 9.5,
+  "ra": 16.199,
+  "same": [
+   "dso_other/IC 1613"
+  ],
+  "size": 18.3,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/53": {
+  "best": 4,
+  "con": "Sextans",
+  "dec": -7.719,
+  "id": "NGC3115",
+  "kind": "galaxy",
+  "mag": 9.1,
+  "name": "Spindle Galaxy",
+  "names": "Spindle Galaxy",
+  "ra": 151.308,
+  "size": 7.1,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/55": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -11.363,
+  "id": "NGC7009",
+  "kind": "planetary",
+  "mag": 8.0,
+  "name": "Saturn Nebula",
+  "names": "Saturn Nebula",
+  "ra": 316.045,
+  "same": [
+   "dso_ngc/7009"
+  ],
+  "size": 0.7,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/56": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -11.872,
+  "id": "NGC0246",
+  "kind": "planetary",
+  "mag": 10.9,
+  "ra": 11.764,
+  "same": [
+   "dso_ngc/246"
+  ],
+  "size": 4.1,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/57": {
+  "best": 9,
+  "con": "Sagittarius",
+  "dec": -14.803,
+  "id": "NGC6822",
+  "kind": "galaxy",
+  "mag": 10.1,
+  "name": "Barnard's Galaxy",
+  "names": "Barnard's Galaxy",
+  "ra": 296.241,
+  "same": [
+   "dso_ngc/6822"
+  ],
+  "size": 17.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/59": {
+  "best": 4,
+  "con": "Hydra",
+  "dec": -18.642,
+  "id": "NGC3242",
+  "kind": "planetary",
+  "mag": 7.7,
+  "name": "Jupiter's Ghost Nebula",
+  "names": "Jupiter's Ghost Nebula",
+  "ra": 156.192,
+  "same": [
+   "dso_ngc/3242"
+  ],
+  "size": 0.4,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/6": {
+  "best": 8,
+  "con": "Draco",
+  "dec": 66.633,
+  "id": "NGC6543",
+  "kind": "planetary",
+  "mag": 9.0,
+  "name": "Cat's Eye Nebula",
+  "names": "Cat's Eye Nebula",
+  "ra": 269.639,
+  "same": [
+   "dso_ngc/6543"
+  ],
+  "size": 0.9,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/60": {
+  "best": 5,
+  "con": "Corvus",
+  "dec": -18.868,
+  "id": "NGC4038",
+  "kind": "galaxy",
+  "mag": 10.2,
+  "name": "Antennae Galaxies",
+  "names": "Antennae Galaxies",
+  "ra": 180.471,
+  "size": 5.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/61": {
+  "best": 5,
+  "con": "Corvus",
+  "dec": -18.886,
+  "id": "NGC4039",
+  "kind": "galaxy",
+  "name": "Antennae Galaxies",
+  "names": "Antennae Galaxies",
+  "ra": 180.473,
+  "size": 5.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/62": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -20.76,
+  "id": "NGC0247",
+  "kind": "galaxy",
+  "mag": 9.2,
+  "ra": 11.786,
+  "same": [
+   "dso_ngc/247"
+  ],
+  "size": 19.7,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/63": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -20.837,
+  "id": "NGC7293",
+  "kind": "planetary",
+  "mag": 7.3,
+  "name": "Helix Nebula",
+  "names": "Helix Nebula",
+  "ra": 337.411,
+  "same": [
+   "dso_ngc/7293"
+  ],
+  "size": 16.3,
+  "type": "Planetary nebula"
+ },
+ "dso_caldwell/65": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -25.288,
+  "id": "NGC0253",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "name": "Silver Coin Galaxy",
+  "names": "Sculptor Filament,Silver Coin",
+  "ra": 11.888,
+  "same": [
+   "dso_ngc/253"
+  ],
+  "size": 26.8,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/66": {
+  "best": 6,
+  "con": "Hydra",
+  "dec": -26.538,
+  "id": "NGC5694",
+  "kind": "globular",
+  "ra": 219.902,
+  "same": [
+   "dso_ngc/5694"
+  ],
+  "size": 3.3,
+  "type": "Globular cluster"
+ },
+ "dso_caldwell/7": {
+  "best": 3,
+  "con": "Camelopardalis",
+  "dec": 65.603,
+  "id": "NGC2403",
+  "kind": "galaxy",
+  "mag": 8.4,
+  "ra": 114.214,
+  "same": [
+   "dso_ngc/2403"
+  ],
+  "size": 19.9,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/70": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -37.684,
+  "id": "NGC0300",
+  "kind": "galaxy",
+  "mag": 8.7,
+  "ra": 13.723,
+  "same": [
+   "dso_ngc/300"
+  ],
+  "size": 19.4,
+  "type": "Galaxy"
+ },
+ "dso_caldwell/71": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -38.533,
+  "id": "NGC2477",
+  "kind": "open",
+  "mag": 5.8,
+  "ra": 118.041,
+  "same": [
+   "dso_ngc/2477"
+  ],
+  "size": 18.6,
+  "type": "Open cluster"
+ },
+ "dso_messier/1": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 22.014,
+  "id": "NGC1952",
+  "kind": "snr",
+  "mag": 8.4,
+  "name": "Crab Nebula",
+  "names": "Crab Nebula",
+  "ra": 83.633,
+  "same": [
+   "dso_ngc/1952"
+  ],
+  "size": 8.0,
+  "type": "Supernova remnant"
+ },
+ "dso_messier/10": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -4.099,
+  "id": "NGC6254",
+  "kind": "globular",
+  "mag": 5.0,
+  "ra": 254.287,
+  "size": 9.3,
+  "type": "Globular cluster"
+ },
+ "dso_messier/100": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 15.822,
+  "id": "NGC4321",
+  "kind": "galaxy",
+  "mag": 9.5,
+  "ra": 185.728,
+  "size": 6.1,
+  "type": "Galaxy"
+ },
+ "dso_messier/101": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 54.349,
+  "id": "NGC5457",
+  "kind": "galaxy",
+  "mag": 7.9,
+  "name": "Pinwheel Galaxy",
+  "ra": 210.802,
+  "size": 24.0,
+  "type": "Galaxy"
+ },
+ "dso_messier/102": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 55.763,
+  "id": "NGC5866",
+  "kind": "galaxy",
+  "mag": 9.9,
+  "ra": 226.623,
+  "size": 6.3,
+  "type": "Galaxy"
+ },
+ "dso_messier/103": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 60.658,
+  "id": "NGC0581",
+  "kind": "open",
+  "mag": 7.4,
+  "ra": 23.341,
+  "same": [
+   "dso_ngc/581"
+  ],
+  "size": 4.5,
+  "type": "Open cluster"
+ },
+ "dso_messier/105": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 12.582,
+  "id": "NGC3379",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 161.957,
+  "size": 4.9,
+  "type": "Galaxy"
+ },
+ "dso_messier/106": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 47.304,
+  "id": "NGC4258",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 184.74,
+  "size": 17.0,
+  "type": "Galaxy"
+ },
+ "dso_messier/107": {
+  "best": 7,
+  "con": "Ophiuchus",
+  "dec": -13.054,
+  "id": "NGC6171",
+  "kind": "globular",
+  "mag": 7.9,
+  "ra": 248.133,
+  "size": 7.8,
+  "type": "Globular cluster"
+ },
+ "dso_messier/108": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 55.674,
+  "id": "NGC3556",
+  "kind": "galaxy",
+  "mag": 10.1,
+  "ra": 167.879,
+  "same": [
+   "dso_ngc/3556"
+  ],
+  "size": 4.0,
+  "type": "Galaxy"
+ },
+ "dso_messier/109": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 53.375,
+  "id": "NGC3992",
+  "kind": "galaxy",
+  "mag": 9.9,
+  "ra": 179.4,
+  "same": [
+   "dso_ngc/3992"
+  ],
+  "size": 8.1,
+  "type": "Galaxy"
+ },
+ "dso_messier/11": {
+  "best": 9,
+  "con": "Scutum",
+  "dec": -6.27,
+  "id": "NGC6705",
+  "kind": "open",
+  "mag": 5.8,
+  "name": "Wild Duck Cluster",
+  "names": "Amas de l'Ecu de Sobieski,Wild Duck Cluster",
+  "ra": 282.775,
+  "size": 9.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/110": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 41.685,
+  "id": "NGC0205",
+  "kind": "galaxy",
+  "mag": 8.2,
+  "ra": 10.092,
+  "same": [
+   "dso_ngc/205"
+  ],
+  "size": 16.2,
+  "type": "Galaxy"
+ },
+ "dso_messier/12": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -1.948,
+  "id": "NGC6218",
+  "kind": "globular",
+  "mag": 6.1,
+  "ra": 251.811,
+  "size": 11.1,
+  "type": "Globular cluster"
+ },
+ "dso_messier/13": {
+  "best": 7,
+  "con": "Hercules",
+  "dec": 36.461,
+  "id": "NGC6205",
+  "kind": "globular",
+  "mag": 5.8,
+  "name": "Hercules Cluster",
+  "names": "Hercules Globular Cluster",
+  "ra": 250.423,
+  "size": 16.5,
+  "type": "Globular cluster"
+ },
+ "dso_messier/14": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -3.246,
+  "id": "NGC6402",
+  "kind": "globular",
+  "mag": 5.7,
+  "ra": 264.401,
+  "size": 9.9,
+  "type": "Globular cluster"
+ },
+ "dso_messier/15": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 12.167,
+  "id": "NGC7078",
+  "kind": "globular",
+  "mag": 6.3,
+  "ra": 322.493,
+  "same": [
+   "dso_ngc/7078"
+  ],
+  "size": 11.1,
+  "type": "Globular cluster"
+ },
+ "dso_messier/16": {
+  "best": 8,
+  "con": "Serpens",
+  "dec": -13.807,
+  "id": "NGC6611",
+  "kind": "nebula",
+  "mag": 6.0,
+  "name": "Eagle Nebula",
+  "names": "Eagle Nebula",
+  "ra": 274.701,
+  "size": 120.0,
+  "type": "Nebula"
+ },
+ "dso_messier/17": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -16.172,
+  "id": "NGC6618",
+  "kind": "nebula",
+  "mag": 7.0,
+  "name": "Swan Nebula",
+  "names": "Checkmark Nebula,Lobster Nebula,Swan Nebula,omega Nebula",
+  "ra": 275.196,
+  "size": 12.6,
+  "type": "Nebula"
+ },
+ "dso_messier/19": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -26.268,
+  "id": "NGC6273",
+  "kind": "globular",
+  "mag": 5.6,
+  "ra": 255.657,
+  "size": 7.5,
+  "type": "Globular cluster"
+ },
+ "dso_messier/2": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -0.823,
+  "id": "NGC7089",
+  "kind": "globular",
+  "mag": 6.2,
+  "ra": 323.363,
+  "size": 8.4,
+  "type": "Globular cluster"
+ },
+ "dso_messier/20": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -22.972,
+  "id": "NGC6514",
+  "kind": "nebula",
+  "mag": 8.5,
+  "name": "Trifid Nebula",
+  "names": "Trifid Nebula",
+  "ra": 270.675,
+  "size": 28.0,
+  "type": "Nebula"
+ },
+ "dso_messier/21": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -22.49,
+  "id": "NGC6531",
+  "kind": "open",
+  "mag": 5.9,
+  "ra": 271.056,
+  "size": 6.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/22": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -23.903,
+  "id": "NGC6656",
+  "kind": "globular",
+  "mag": 5.1,
+  "ra": 279.101,
+  "size": 12.6,
+  "type": "Globular cluster"
+ },
+ "dso_messier/26": {
+  "best": 8,
+  "con": "Scutum",
+  "dec": -9.384,
+  "id": "NGC6694",
+  "kind": "open",
+  "mag": 8.9,
+  "ra": 281.328,
+  "size": 6.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/27": {
+  "best": 9,
+  "con": "Vulpecula",
+  "dec": 22.721,
+  "id": "NGC6853",
+  "kind": "planetary",
+  "mag": 7.4,
+  "name": "Dumbbell Nebula",
+  "names": "Dumbbell Nebula",
+  "ra": 299.902,
+  "size": 6.7,
+  "type": "Planetary nebula"
+ },
+ "dso_messier/29": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 38.508,
+  "id": "NGC6913",
+  "kind": "open",
+  "mag": 6.6,
+  "ra": 305.991,
+  "size": 3.6,
+  "type": "Open cluster"
+ },
+ "dso_messier/3": {
+  "best": 6,
+  "con": "Canes Venatici",
+  "dec": 28.375,
+  "id": "NGC5272",
+  "kind": "globular",
+  "mag": 6.4,
+  "ra": 205.547,
+  "size": 16.2,
+  "type": "Globular cluster"
+ },
+ "dso_messier/30": {
+  "best": 10,
+  "con": "Capricornus",
+  "dec": -23.179,
+  "id": "NGC7099",
+  "kind": "globular",
+  "mag": 7.1,
+  "ra": 325.092,
+  "same": [
+   "dso_ngc/7099"
+  ],
+  "size": 9.0,
+  "type": "Globular cluster"
+ },
+ "dso_messier/31": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 41.269,
+  "id": "NGC0224",
+  "kind": "galaxy",
+  "mag": 3.4,
+  "name": "Andromeda Galaxy",
+  "names": "Andromeda Galaxy",
+  "ra": 10.685,
+  "same": [
+   "dso_ngc/224"
+  ],
+  "size": 177.8,
+  "type": "Galaxy"
+ },
+ "dso_messier/32": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 40.865,
+  "id": "NGC0221",
+  "kind": "galaxy",
+  "mag": 8.1,
+  "ra": 10.674,
+  "same": [
+   "dso_ngc/221"
+  ],
+  "size": 7.7,
+  "type": "Galaxy"
+ },
+ "dso_messier/33": {
+  "best": 11,
+  "con": "Triangulum",
+  "dec": 30.66,
+  "id": "NGC0598",
+  "kind": "galaxy",
+  "mag": 5.8,
+  "name": "Triangulum Galaxy",
+  "names": "Triangulum Galaxy,Triangulum Pinwheel",
+  "ra": 23.462,
+  "size": 62.1,
+  "type": "Galaxy"
+ },
+ "dso_messier/35": {
+  "best": 2,
+  "con": "Gemini",
+  "dec": 24.339,
+  "id": "NGC2168",
+  "kind": "open",
+  "ra": 92.271,
+  "size": 24.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/37": {
+  "best": 2,
+  "con": "Auriga",
+  "dec": 32.553,
+  "id": "NGC2099",
+  "kind": "open",
+  "mag": 5.6,
+  "ra": 88.076,
+  "size": 11.4,
+  "type": "Open cluster"
+ },
+ "dso_messier/4": {
+  "best": 7,
+  "con": "Scorpius",
+  "dec": -26.526,
+  "id": "NGC6121",
+  "kind": "globular",
+  "mag": 5.4,
+  "ra": 245.897,
+  "size": 28.2,
+  "type": "Globular cluster"
+ },
+ "dso_messier/40": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 58.084,
+  "id": "M040",
+  "kind": "star",
+  "mag": 8.0,
+  "ra": 185.567,
+  "type": "Double star"
+ },
+ "dso_messier/41": {
+  "best": 2,
+  "con": "Canis Major",
+  "dec": -20.754,
+  "id": "NGC2287",
+  "kind": "open",
+  "mag": 4.5,
+  "ra": 101.5,
+  "size": 12.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/42": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -5.39,
+  "id": "NGC1976",
+  "kind": "nebula",
+  "mag": 4.0,
+  "name": "Orion Nebula",
+  "names": "Great Orion Nebula,Orion Nebula",
+  "ra": 83.819,
+  "size": 90.0,
+  "type": "Cluster with nebula"
+ },
+ "dso_messier/43": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -5.267,
+  "id": "NGC1982",
+  "kind": "nebula",
+  "mag": 9.0,
+  "name": "Mairan's Nebula",
+  "names": "Mairan's Nebula",
+  "ra": 83.881,
+  "size": 20.0,
+  "type": "Nebula"
+ },
+ "dso_messier/44": {
+  "best": 3,
+  "con": "Cancer",
+  "dec": 19.672,
+  "id": "NGC2632",
+  "kind": "open",
+  "mag": 3.1,
+  "name": "Beehive Cluster",
+  "names": "Beehive,Praesepe Cluster",
+  "ra": 130.093,
+  "size": 108.6,
+  "type": "Open cluster"
+ },
+ "dso_messier/45": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 24.105,
+  "id": "Mel022",
+  "kind": "open",
+  "mag": 1.2,
+  "name": "Pleiades",
+  "names": "Pleiades",
+  "ra": 56.869,
+  "same": [
+   "dso_other/Pleiades"
+  ],
+  "size": 150.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/46": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -14.81,
+  "id": "NGC2437",
+  "kind": "open",
+  "mag": 6.1,
+  "ra": 115.445,
+  "size": 21.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/47": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -14.483,
+  "id": "NGC2422",
+  "kind": "open",
+  "mag": 4.4,
+  "ra": 114.146,
+  "size": 19.8,
+  "type": "Open cluster"
+ },
+ "dso_messier/48": {
+  "best": 3,
+  "con": "Hydra",
+  "dec": -5.75,
+  "id": "NGC2548",
+  "kind": "open",
+  "mag": 5.8,
+  "ra": 123.43,
+  "size": 28.2,
+  "type": "Open cluster"
+ },
+ "dso_messier/49": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 8.0,
+  "id": "NGC4472",
+  "kind": "galaxy",
+  "mag": 8.3,
+  "ra": 187.445,
+  "size": 10.2,
+  "type": "Galaxy"
+ },
+ "dso_messier/5": {
+  "best": 7,
+  "con": "Serpens",
+  "dec": 2.083,
+  "id": "NGC5904",
+  "kind": "globular",
+  "mag": 6.0,
+  "ra": 229.641,
+  "size": 15.0,
+  "type": "Globular cluster"
+ },
+ "dso_messier/50": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": -8.364,
+  "id": "NGC2323",
+  "kind": "open",
+  "mag": 5.9,
+  "ra": 105.669,
+  "size": 14.1,
+  "type": "Open cluster"
+ },
+ "dso_messier/51": {
+  "best": 6,
+  "con": "Canes Venatici",
+  "dec": 47.195,
+  "id": "NGC5194",
+  "kind": "galaxy",
+  "mag": 8.4,
+  "name": "Whirlpool Galaxy",
+  "names": "Whirlpool Galaxy",
+  "ra": 202.47,
+  "size": 13.7,
+  "type": "Galaxy"
+ },
+ "dso_messier/52": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.593,
+  "id": "NGC7654",
+  "kind": "open",
+  "mag": 6.9,
+  "ra": 351.202,
+  "same": [
+   "dso_ngc/7654"
+  ],
+  "size": 9.9,
+  "type": "Open cluster"
+ },
+ "dso_messier/54": {
+  "best": 9,
+  "con": "Sagittarius",
+  "dec": -30.478,
+  "id": "NGC6715",
+  "kind": "globular",
+  "mag": 7.7,
+  "ra": 283.764,
+  "same": [
+   "dso_ngc/6715"
+  ],
+  "size": 5.1,
+  "type": "Globular cluster"
+ },
+ "dso_messier/55": {
+  "best": 9,
+  "con": "Sagittarius",
+  "dec": -30.962,
+  "id": "NGC6809",
+  "kind": "globular",
+  "mag": 6.5,
+  "ra": 294.998,
+  "size": 12.0,
+  "type": "Globular cluster"
+ },
+ "dso_messier/57": {
+  "best": 9,
+  "con": "Lyra",
+  "dec": 33.029,
+  "id": "NGC6720",
+  "kind": "planetary",
+  "mag": 8.8,
+  "name": "Ring Nebula",
+  "names": "Ring Nebula",
+  "ra": 283.396,
+  "size": 1.3,
+  "type": "Planetary nebula"
+ },
+ "dso_messier/58": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 11.818,
+  "id": "NGC4579",
+  "kind": "galaxy",
+  "mag": 10.3,
+  "ra": 189.431,
+  "size": 5.0,
+  "type": "Galaxy"
+ },
+ "dso_messier/59": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 11.647,
+  "id": "NGC4621",
+  "kind": "galaxy",
+  "mag": 9.6,
+  "ra": 190.509,
+  "size": 4.5,
+  "type": "Galaxy"
+ },
+ "dso_messier/6": {
+  "best": 8,
+  "con": "Scorpius",
+  "dec": -32.254,
+  "id": "NGC6405",
+  "kind": "open",
+  "mag": 4.2,
+  "name": "Butterfly Cluster",
+  "names": "Butterfly Cluster",
+  "ra": 265.086,
+  "size": 15.6,
+  "type": "Open cluster"
+ },
+ "dso_messier/60": {
+  "best": 6,
+  "con": "Virgo",
+  "dec": 11.553,
+  "id": "NGC4649",
+  "kind": "galaxy",
+  "mag": 8.8,
+  "ra": 190.917,
+  "size": 6.8,
+  "type": "Galaxy"
+ },
+ "dso_messier/61": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 4.474,
+  "id": "NGC4303",
+  "kind": "galaxy",
+  "mag": 10.2,
+  "ra": 185.479,
+  "size": 6.9,
+  "type": "Galaxy"
+ },
+ "dso_messier/62": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -30.112,
+  "id": "NGC6266",
+  "kind": "globular",
+  "mag": 6.5,
+  "ra": 255.302,
+  "size": 7.8,
+  "type": "Globular cluster"
+ },
+ "dso_messier/63": {
+  "best": 6,
+  "con": "Canes Venatici",
+  "dec": 42.029,
+  "id": "NGC5055",
+  "kind": "galaxy",
+  "mag": 8.6,
+  "name": "Sunflower Galaxy",
+  "names": "Sunflower Galaxy",
+  "ra": 198.956,
+  "size": 11.8,
+  "type": "Galaxy"
+ },
+ "dso_messier/64": {
+  "best": 6,
+  "con": "Coma Berenices",
+  "dec": 21.683,
+  "id": "NGC4826",
+  "kind": "galaxy",
+  "mag": 8.5,
+  "name": "Black Eye Galaxy",
+  "names": "Black Eye Galaxy,Evil Eye Galaxy",
+  "ra": 194.182,
+  "size": 10.5,
+  "type": "Galaxy"
+ },
+ "dso_messier/65": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 13.092,
+  "id": "NGC3623",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 169.733,
+  "size": 7.6,
+  "type": "Galaxy"
+ },
+ "dso_messier/66": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 12.992,
+  "id": "NGC3627",
+  "kind": "galaxy",
+  "mag": 8.9,
+  "ra": 170.062,
+  "size": 10.3,
+  "type": "Galaxy"
+ },
+ "dso_messier/67": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 11.812,
+  "id": "NGC2682",
+  "kind": "open",
+  "mag": 6.9,
+  "ra": 132.834,
+  "same": [
+   "dso_ngc/2682"
+  ],
+  "size": 33.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/68": {
+  "best": 5,
+  "con": "Hydra",
+  "dec": -26.743,
+  "id": "NGC4590",
+  "kind": "globular",
+  "mag": 8.0,
+  "ra": 189.867,
+  "size": 6.6,
+  "type": "Globular cluster"
+ },
+ "dso_messier/7": {
+  "best": 8,
+  "con": "Scorpius",
+  "dec": -34.793,
+  "id": "NGC6475",
+  "kind": "open",
+  "mag": 3.3,
+  "name": "Ptolemy's Cluster",
+  "names": "Ptolemy's Cluster",
+  "ra": 268.463,
+  "size": 22.2,
+  "type": "Open cluster"
+ },
+ "dso_messier/72": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -12.537,
+  "id": "NGC6981",
+  "kind": "globular",
+  "mag": 9.0,
+  "ra": 313.366,
+  "size": 4.5,
+  "type": "Globular cluster"
+ },
+ "dso_messier/73": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -12.636,
+  "id": "NGC6994",
+  "kind": "other",
+  "mag": 8.9,
+  "ra": 314.733,
+  "type": "Other"
+ },
+ "dso_messier/74": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 15.784,
+  "id": "NGC0628",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 24.174,
+  "same": [
+   "dso_ngc/628"
+  ],
+  "size": 9.9,
+  "type": "Galaxy"
+ },
+ "dso_messier/75": {
+  "best": 9,
+  "con": "Sagittarius",
+  "dec": -21.922,
+  "id": "NGC6864",
+  "kind": "globular",
+  "mag": 8.3,
+  "ra": 301.52,
+  "size": 3.6,
+  "type": "Globular cluster"
+ },
+ "dso_messier/76": {
+  "best": 11,
+  "con": "Perseus",
+  "dec": 51.575,
+  "id": "NGC0650",
+  "kind": "planetary",
+  "mag": 10.1,
+  "name": "Little Dumbbell Nebula",
+  "names": "Barbell Nebula,Cork Nebula,Little Dumbbell Nebula",
+  "ra": 25.582,
+  "size": 1.1,
+  "type": "Planetary nebula"
+ },
+ "dso_messier/77": {
+  "best": 12,
+  "con": "Cetus",
+  "dec": -0.013,
+  "id": "NGC1068",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 40.67,
+  "same": [
+   "dso_ngc/1068"
+  ],
+  "size": 6.1,
+  "type": "Galaxy"
+ },
+ "dso_messier/78": {
+  "best": 1,
+  "con": "Orion",
+  "dec": 0.079,
+  "id": "NGC2068",
+  "kind": "nebula",
+  "mag": 8.0,
+  "ra": 86.691,
+  "size": 4.5,
+  "type": "Reflection nebula"
+ },
+ "dso_messier/79": {
+  "best": 1,
+  "con": "Lepus",
+  "dec": -24.524,
+  "id": "NGC1904",
+  "kind": "globular",
+  "mag": 8.2,
+  "ra": 81.044,
+  "size": 7.2,
+  "type": "Globular cluster"
+ },
+ "dso_messier/8": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -24.38,
+  "id": "NGC6523",
+  "kind": "nebula",
+  "mag": 5.8,
+  "name": "Lagoon Nebula",
+  "names": "Lagoon Nebula",
+  "ra": 270.922,
+  "size": 45.0,
+  "type": "Nebula"
+ },
+ "dso_messier/81": {
+  "best": 4,
+  "con": "Ursa Major",
+  "dec": 69.065,
+  "id": "NGC3031",
+  "kind": "galaxy",
+  "mag": 6.9,
+  "name": "Bode's Galaxy",
+  "names": "Bode's Galaxy",
+  "ra": 148.888,
+  "size": 21.6,
+  "type": "Galaxy"
+ },
+ "dso_messier/82": {
+  "best": 4,
+  "con": "Ursa Major",
+  "dec": 69.679,
+  "id": "NGC3034",
+  "kind": "galaxy",
+  "mag": 8.3,
+  "name": "Cigar Galaxy",
+  "names": "Cigar Galaxy",
+  "ra": 148.97,
+  "size": 11.0,
+  "type": "Galaxy"
+ },
+ "dso_messier/83": {
+  "best": 6,
+  "con": "Hydra",
+  "dec": -29.865,
+  "id": "NGC5236",
+  "kind": "galaxy",
+  "mag": 7.2,
+  "name": "Southern Pinwheel Galaxy",
+  "names": "Southern Pinwheel Galaxy",
+  "ra": 204.254,
+  "size": 13.6,
+  "type": "Galaxy"
+ },
+ "dso_messier/84": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 12.887,
+  "id": "NGC4374",
+  "kind": "galaxy",
+  "mag": 9.8,
+  "ra": 186.266,
+  "size": 7.4,
+  "type": "Galaxy"
+ },
+ "dso_messier/85": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 18.192,
+  "id": "NGC4382",
+  "kind": "galaxy",
+  "mag": 9.1,
+  "ra": 186.35,
+  "size": 7.0,
+  "type": "Galaxy"
+ },
+ "dso_messier/86": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 12.946,
+  "id": "NGC4406",
+  "kind": "galaxy",
+  "mag": 8.9,
+  "ra": 186.549,
+  "size": 11.5,
+  "type": "Galaxy"
+ },
+ "dso_messier/87": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 12.391,
+  "id": "NGC4486",
+  "kind": "galaxy",
+  "mag": 9.0,
+  "name": "Virgo A",
+  "names": "Virgo Galaxy",
+  "ra": 187.706,
+  "size": 7.1,
+  "type": "Galaxy"
+ },
+ "dso_messier/88": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 14.42,
+  "id": "NGC4501",
+  "kind": "galaxy",
+  "mag": 10.3,
+  "ra": 187.997,
+  "size": 8.7,
+  "type": "Galaxy"
+ },
+ "dso_messier/89": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 12.556,
+  "id": "NGC4552",
+  "kind": "galaxy",
+  "mag": 10.1,
+  "ra": 188.916,
+  "size": 8.1,
+  "type": "Galaxy"
+ },
+ "dso_messier/9": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -18.516,
+  "id": "NGC6333",
+  "kind": "globular",
+  "mag": 8.4,
+  "ra": 259.799,
+  "size": 6.9,
+  "type": "Globular cluster"
+ },
+ "dso_messier/90": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 13.163,
+  "id": "NGC4569",
+  "kind": "galaxy",
+  "mag": 9.5,
+  "ra": 189.207,
+  "size": 9.1,
+  "type": "Galaxy"
+ },
+ "dso_messier/91": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 14.496,
+  "id": "NGC4548",
+  "kind": "galaxy",
+  "mag": 11.0,
+  "ra": 188.86,
+  "size": 5.5,
+  "type": "Galaxy"
+ },
+ "dso_messier/92": {
+  "best": 8,
+  "con": "Hercules",
+  "dec": 43.137,
+  "id": "NGC6341",
+  "kind": "globular",
+  "mag": 6.5,
+  "ra": 259.28,
+  "size": 14.4,
+  "type": "Globular cluster"
+ },
+ "dso_messier/93": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -23.853,
+  "id": "NGC2447",
+  "kind": "open",
+  "mag": 6.2,
+  "ra": 116.122,
+  "size": 15.0,
+  "type": "Open cluster"
+ },
+ "dso_messier/94": {
+  "best": 6,
+  "con": "Canes Venatici",
+  "dec": 41.12,
+  "id": "NGC4736",
+  "kind": "galaxy",
+  "mag": 8.2,
+  "ra": 192.721,
+  "size": 7.7,
+  "type": "Galaxy"
+ },
+ "dso_messier/95": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 11.704,
+  "id": "NGC3351",
+  "kind": "galaxy",
+  "mag": 9.8,
+  "ra": 160.99,
+  "size": 7.2,
+  "type": "Galaxy"
+ },
+ "dso_messier/96": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 11.82,
+  "id": "NGC3368",
+  "kind": "galaxy",
+  "mag": 9.2,
+  "ra": 161.691,
+  "size": 8.3,
+  "type": "Galaxy"
+ },
+ "dso_messier/97": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 55.019,
+  "id": "NGC3587",
+  "kind": "planetary",
+  "mag": 9.9,
+  "name": "Owl Nebula",
+  "names": "Owl Nebula",
+  "ra": 168.699,
+  "size": 3.6,
+  "type": "Planetary nebula"
+ },
+ "dso_messier/98": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 14.9,
+  "id": "NGC4192",
+  "kind": "galaxy",
+  "mag": 10.8,
+  "ra": 183.451,
+  "size": 11.0,
+  "type": "Galaxy"
+ },
+ "dso_messier/99": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 14.417,
+  "id": "NGC4254",
+  "kind": "galaxy",
+  "mag": 9.8,
+  "name": "Coma Pinwheel",
+  "names": "Coma Pinwheel,Virgo Cluster Pinwheel",
+  "ra": 184.707,
+  "size": 5.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1055": {
+  "best": 12,
+  "con": "Cetus",
+  "dec": 0.443,
+  "id": "NGC1055",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 40.438,
+  "size": 6.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1068": {
+  "best": 12,
+  "con": "Cetus",
+  "dec": -0.013,
+  "id": "NGC1068",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 40.67,
+  "same": [
+   "dso_messier/77"
+  ],
+  "size": 6.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1156": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 25.238,
+  "id": "NGC1156",
+  "kind": "galaxy",
+  "mag": 11.6,
+  "ra": 44.926,
+  "size": 3.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1245": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 47.239,
+  "id": "NGC1245",
+  "kind": "open",
+  "mag": 8.4,
+  "ra": 48.673,
+  "size": 11.4,
+  "type": "Open cluster"
+ },
+ "dso_ngc/1275": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 41.512,
+  "id": "NGC1275",
+  "kind": "galaxy",
+  "mag": 12.2,
+  "name": "Perseus A",
+  "names": "Perseus A",
+  "ra": 49.951,
+  "same": [
+   "dso_caldwell/24"
+  ],
+  "size": 2.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1432": {
+  "best": 12,
+  "con": "Taurus",
+  "dec": 24.368,
+  "id": "NGC1432",
+  "kind": "nebula",
+  "name": "Maia Nebula",
+  "names": "Maia Nebula",
+  "ra": 56.457,
+  "size": 60.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/1435": {
+  "best": 12,
+  "con": "Taurus",
+  "dec": 23.765,
+  "id": "NGC1435",
+  "kind": "nebula",
+  "name": "Merope Nebula",
+  "names": "Merope Nebula",
+  "ra": 56.542,
+  "size": 30.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/147": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 48.509,
+  "id": "NGC0147",
+  "kind": "galaxy",
+  "mag": 9.7,
+  "ra": 8.3,
+  "same": [
+   "dso_caldwell/17"
+  ],
+  "size": 9.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1499": {
+  "best": 1,
+  "con": "Perseus",
+  "dec": 36.367,
+  "id": "NGC1499",
+  "kind": "nebula",
+  "name": "California Nebula",
+  "names": "California Nebula",
+  "ra": 60.81,
+  "size": 160.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/1501": {
+  "best": 1,
+  "con": "Camelopardalis",
+  "dec": 60.921,
+  "id": "NGC1501",
+  "kind": "planetary",
+  "mag": 11.5,
+  "ra": 61.747,
+  "size": 0.9,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/1502": {
+  "best": 1,
+  "con": "Camelopardalis",
+  "dec": 62.332,
+  "id": "NGC1502",
+  "kind": "open",
+  "mag": 6.9,
+  "ra": 61.955,
+  "size": 10.2,
+  "type": "Open cluster"
+ },
+ "dso_ngc/1514": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 30.776,
+  "id": "NGC1514",
+  "kind": "planetary",
+  "mag": 10.2,
+  "ra": 62.321,
+  "size": 2.2,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/1555": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 19.535,
+  "id": "NGC1555",
+  "kind": "nebula",
+  "name": "Hind's Nebula",
+  "names": "Hind's Nebula,Hind's Variable Nebula",
+  "ra": 65.498,
+  "size": 1.8,
+  "type": "Reflection nebula"
+ },
+ "dso_ngc/1569": {
+  "best": 1,
+  "con": "Camelopardalis",
+  "dec": 64.848,
+  "id": "NGC1569",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "ra": 67.704,
+  "size": 3.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1784": {
+  "best": 1,
+  "con": "Lepus",
+  "dec": -11.872,
+  "id": "NGC1784",
+  "kind": "galaxy",
+  "mag": 11.6,
+  "ra": 76.363,
+  "size": 4.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1807": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 16.513,
+  "id": "NGC1807",
+  "kind": "open",
+  "mag": 7.0,
+  "ra": 77.688,
+  "size": 5.4,
+  "type": "Open cluster"
+ },
+ "dso_ngc/1817": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 16.684,
+  "id": "NGC1817",
+  "kind": "open",
+  "mag": 7.7,
+  "ra": 78.109,
+  "size": 9.3,
+  "type": "Open cluster"
+ },
+ "dso_ngc/185": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 48.337,
+  "id": "NGC0185",
+  "kind": "galaxy",
+  "mag": 9.2,
+  "ra": 9.742,
+  "same": [
+   "dso_caldwell/18"
+  ],
+  "size": 12.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/188": {
+  "best": 11,
+  "con": "Cepheus",
+  "dec": 85.27,
+  "id": "NGC0188",
+  "kind": "open",
+  "mag": 8.1,
+  "ra": 11.865,
+  "same": [
+   "dso_caldwell/1"
+  ],
+  "size": 17.7,
+  "type": "Open cluster"
+ },
+ "dso_ngc/1893": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 33.412,
+  "id": "NGC1893",
+  "kind": "open",
+  "mag": 7.5,
+  "ra": 80.684,
+  "size": 6.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/1909": {
+  "best": 1,
+  "con": "Eridanus",
+  "dec": -7.266,
+  "id": "NGC1909",
+  "kind": "nebula",
+  "name": "Witch Head Nebula",
+  "names": "the Witch Head Nebula",
+  "ra": 76.231,
+  "same": [
+   "dso_other/IC 2118"
+  ],
+  "size": 180.0,
+  "type": "Reflection nebula"
+ },
+ "dso_ngc/1931": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 34.247,
+  "id": "NGC1931",
+  "kind": "nebula",
+  "mag": 10.1,
+  "ra": 82.856,
+  "size": 4.8,
+  "type": "Cluster with nebula"
+ },
+ "dso_ngc/1952": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 22.014,
+  "id": "NGC1952",
+  "kind": "snr",
+  "mag": 8.4,
+  "name": "Crab Nebula",
+  "names": "Crab Nebula",
+  "ra": 83.633,
+  "same": [
+   "dso_messier/1"
+  ],
+  "size": 8.0,
+  "type": "Supernova remnant"
+ },
+ "dso_ngc/1964": {
+  "best": 1,
+  "con": "Lepus",
+  "dec": -21.946,
+  "id": "NGC1964",
+  "kind": "galaxy",
+  "mag": 10.9,
+  "ra": 83.341,
+  "size": 5.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/1980": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -5.91,
+  "id": "NGC1980",
+  "kind": "nebula",
+  "mag": 2.5,
+  "names": "Lower Sword",
+  "ra": 83.858,
+  "size": 9.3,
+  "type": "Cluster with nebula"
+ },
+ "dso_ngc/2024": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -1.856,
+  "id": "NGC2024",
+  "kind": "nebula",
+  "name": "Flame Nebula",
+  "names": "Flame Nebula",
+  "ra": 85.427,
+  "size": 30.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/205": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 41.685,
+  "id": "NGC0205",
+  "kind": "galaxy",
+  "mag": 8.2,
+  "ra": 10.092,
+  "same": [
+   "dso_messier/110"
+  ],
+  "size": 16.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/206": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 40.739,
+  "id": "NGC0206",
+  "kind": "open",
+  "ra": 10.13,
+  "type": "Star group"
+ },
+ "dso_ngc/2146": {
+  "best": 2,
+  "con": "Camelopardalis",
+  "dec": 78.357,
+  "id": "NGC2146",
+  "kind": "galaxy",
+  "mag": 10.7,
+  "ra": 94.657,
+  "size": 5.3,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2158": {
+  "best": 2,
+  "con": "Gemini",
+  "dec": 24.096,
+  "id": "NGC2158",
+  "kind": "open",
+  "mag": 8.6,
+  "ra": 91.857,
+  "size": 8.4,
+  "type": "Open cluster"
+ },
+ "dso_ngc/2169": {
+  "best": 2,
+  "con": "Orion",
+  "dec": 13.965,
+  "id": "NGC2169",
+  "kind": "open",
+  "mag": 5.9,
+  "ra": 92.101,
+  "size": 7.2,
+  "type": "Open cluster"
+ },
+ "dso_ngc/2196": {
+  "best": 2,
+  "con": "Lepus",
+  "dec": -21.806,
+  "id": "NGC2196",
+  "kind": "galaxy",
+  "mag": 11.2,
+  "ra": 93.04,
+  "size": 2.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/221": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 40.865,
+  "id": "NGC0221",
+  "kind": "galaxy",
+  "mag": 8.1,
+  "ra": 10.674,
+  "same": [
+   "dso_messier/32"
+  ],
+  "size": 7.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2237": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 5.049,
+  "id": "NGC2237",
+  "kind": "nebula",
+  "name": "Rosette Nebula",
+  "names": "Rosette A",
+  "ra": 97.728,
+  "size": 80.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/224": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 41.269,
+  "id": "NGC0224",
+  "kind": "galaxy",
+  "mag": 3.4,
+  "name": "Andromeda Galaxy",
+  "names": "Andromeda Galaxy",
+  "ra": 10.685,
+  "same": [
+   "dso_messier/31"
+  ],
+  "size": 177.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2243": {
+  "best": 2,
+  "con": "Canis Major",
+  "dec": -31.281,
+  "id": "NGC2243",
+  "kind": "open",
+  "mag": 9.4,
+  "ra": 97.394,
+  "size": 5.1,
+  "type": "Open cluster"
+ },
+ "dso_ngc/2244": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 4.943,
+  "id": "NGC2239",
+  "kind": "nebula",
+  "mag": 4.8,
+  "ra": 97.981,
+  "same": [
+   "dso_caldwell/50"
+  ],
+  "size": 9.3,
+  "type": "Cluster with nebula"
+ },
+ "dso_ngc/2261": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 8.744,
+  "id": "NGC2261",
+  "kind": "nebula",
+  "mag": 11.8,
+  "name": "Hubble's Variable Nebula",
+  "names": "Hubble's Nebula",
+  "ra": 99.79,
+  "same": [
+   "dso_caldwell/46"
+  ],
+  "size": 2.0,
+  "type": "Reflection nebula"
+ },
+ "dso_ngc/2264": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 9.895,
+  "id": "NGC2264",
+  "kind": "nebula",
+  "mag": 3.9,
+  "name": "Christmas Tree Cluster",
+  "names": "Christmas Tree Cluster",
+  "ra": 100.243,
+  "size": 11.4,
+  "type": "Cluster with nebula"
+ },
+ "dso_ngc/2346": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": -0.809,
+  "id": "NGC2346",
+  "kind": "planetary",
+  "mag": 11.6,
+  "ra": 107.346,
+  "size": 0.9,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/2359": {
+  "best": 3,
+  "con": "Canis Major",
+  "dec": -13.227,
+  "id": "NGC2359",
+  "kind": "nebula",
+  "ra": 109.629,
+  "size": 10.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/2360": {
+  "best": 3,
+  "con": "Canis Major",
+  "dec": -15.641,
+  "id": "NGC2360",
+  "kind": "open",
+  "mag": 7.2,
+  "name": "Caroline's Cluster",
+  "names": "Caroline's Cluster",
+  "ra": 109.43,
+  "size": 9.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/2371": {
+  "best": 3,
+  "con": "Gemini",
+  "dec": 29.491,
+  "id": "NGC2371",
+  "kind": "planetary",
+  "mag": 11.2,
+  "ra": 111.394,
+  "size": 2.2,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/2392": {
+  "best": 3,
+  "con": "Gemini",
+  "dec": 20.912,
+  "id": "NGC2392",
+  "kind": "planetary",
+  "mag": 9.6,
+  "name": "Eskimo Nebula",
+  "names": "Eskimo Nebula",
+  "ra": 112.295,
+  "same": [
+   "dso_caldwell/39"
+  ],
+  "size": 0.9,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/2403": {
+  "best": 3,
+  "con": "Camelopardalis",
+  "dec": 65.603,
+  "id": "NGC2403",
+  "kind": "galaxy",
+  "mag": 8.4,
+  "ra": 114.214,
+  "same": [
+   "dso_caldwell/7"
+  ],
+  "size": 19.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2419": {
+  "best": 3,
+  "con": "Lynx",
+  "dec": 38.88,
+  "id": "NGC2419",
+  "kind": "globular",
+  "mag": 10.1,
+  "ra": 114.533,
+  "same": [
+   "dso_caldwell/25"
+  ],
+  "size": 4.5,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/2420": {
+  "best": 3,
+  "con": "Gemini",
+  "dec": 21.574,
+  "id": "NGC2420",
+  "kind": "open",
+  "mag": 8.3,
+  "ra": 114.6,
+  "size": 7.5,
+  "type": "Open cluster"
+ },
+ "dso_ngc/2438": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -14.736,
+  "id": "NGC2438",
+  "kind": "planetary",
+  "mag": 10.8,
+  "ra": 115.46,
+  "size": 1.1,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/2440": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -18.208,
+  "id": "NGC2440",
+  "kind": "planetary",
+  "mag": 9.4,
+  "ra": 115.481,
+  "size": 0.3,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/246": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -11.872,
+  "id": "NGC0246",
+  "kind": "planetary",
+  "mag": 10.9,
+  "ra": 11.764,
+  "same": [
+   "dso_caldwell/56"
+  ],
+  "size": 4.1,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/247": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -20.76,
+  "id": "NGC0247",
+  "kind": "galaxy",
+  "mag": 9.2,
+  "ra": 11.786,
+  "same": [
+   "dso_caldwell/62"
+  ],
+  "size": 19.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2477": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -38.533,
+  "id": "NGC2477",
+  "kind": "open",
+  "mag": 5.8,
+  "ra": 118.041,
+  "same": [
+   "dso_caldwell/71"
+  ],
+  "size": 18.6,
+  "type": "Open cluster"
+ },
+ "dso_ngc/2525": {
+  "best": 3,
+  "con": "Puppis",
+  "dec": -11.427,
+  "id": "NGC2525",
+  "kind": "galaxy",
+  "mag": 11.5,
+  "ra": 121.409,
+  "size": 3.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/253": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -25.288,
+  "id": "NGC0253",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "name": "Silver Coin Galaxy",
+  "names": "Sculptor Filament,Silver Coin",
+  "ra": 11.888,
+  "same": [
+   "dso_caldwell/65"
+  ],
+  "size": 26.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2537": {
+  "best": 3,
+  "con": "Lynx",
+  "dec": 45.99,
+  "id": "NGC2537",
+  "kind": "galaxy",
+  "mag": 11.7,
+  "name": "Bear Claw Nebula",
+  "names": "Bear Claw Nebula,Bear-Paw Galaxy",
+  "ra": 123.311,
+  "size": 2.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2552": {
+  "best": 3,
+  "con": "Lynx",
+  "dec": 50.01,
+  "id": "NGC2552",
+  "kind": "galaxy",
+  "mag": 12.2,
+  "ra": 124.836,
+  "size": 3.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/266": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 32.278,
+  "id": "NGC0266",
+  "kind": "galaxy",
+  "mag": 11.8,
+  "ra": 12.449,
+  "size": 2.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2672": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 19.075,
+  "id": "NGC2672",
+  "kind": "galaxy",
+  "mag": 11.6,
+  "ra": 132.341,
+  "size": 3.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2682": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 11.812,
+  "id": "NGC2682",
+  "kind": "open",
+  "mag": 6.9,
+  "ra": 132.834,
+  "same": [
+   "dso_messier/67"
+  ],
+  "size": 33.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/2683": {
+  "best": 4,
+  "con": "Lynx",
+  "dec": 33.422,
+  "id": "NGC2683",
+  "kind": "galaxy",
+  "mag": 9.7,
+  "ra": 133.172,
+  "size": 9.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2775": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 7.038,
+  "id": "NGC2775",
+  "kind": "galaxy",
+  "mag": 10.2,
+  "ra": 137.584,
+  "same": [
+   "dso_caldwell/48"
+  ],
+  "size": 4.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/278": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 47.55,
+  "id": "NGC0278",
+  "kind": "galaxy",
+  "mag": 10.8,
+  "ra": 13.018,
+  "size": 2.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/281": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 56.622,
+  "id": "NGC0281",
+  "kind": "nebula",
+  "ra": 13.247,
+  "size": 35.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/288": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -26.59,
+  "id": "NGC0288",
+  "kind": "globular",
+  "mag": 8.1,
+  "ra": 13.198,
+  "size": 9.6,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/2903": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.501,
+  "id": "NGC2903",
+  "kind": "galaxy",
+  "mag": 8.9,
+  "ra": 143.042,
+  "same": [
+   "dso_ngc/2905"
+  ],
+  "size": 11.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/2905": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.501,
+  "id": "NGC2903",
+  "kind": "galaxy",
+  "mag": 8.9,
+  "ra": 143.042,
+  "same": [
+   "dso_ngc/2903"
+  ],
+  "size": 11.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/300": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -37.684,
+  "id": "NGC0300",
+  "kind": "galaxy",
+  "mag": 8.7,
+  "ra": 13.723,
+  "same": [
+   "dso_caldwell/70"
+  ],
+  "size": 19.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3003": {
+  "best": 4,
+  "con": "Leo Minor",
+  "dec": 33.421,
+  "id": "NGC3003",
+  "kind": "galaxy",
+  "mag": 11.8,
+  "ra": 147.15,
+  "size": 4.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3109": {
+  "best": 4,
+  "con": "Hydra",
+  "dec": -26.16,
+  "id": "NGC3109",
+  "kind": "galaxy",
+  "mag": 10.5,
+  "ra": 150.779,
+  "size": 16.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3165": {
+  "best": 4,
+  "con": "Sextans",
+  "dec": 3.375,
+  "id": "NGC3165",
+  "kind": "galaxy",
+  "mag": 13.9,
+  "ra": 153.38,
+  "size": 1.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3166": {
+  "best": 4,
+  "con": "Sextans",
+  "dec": 3.425,
+  "id": "NGC3166",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 153.44,
+  "size": 4.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3169": {
+  "best": 4,
+  "con": "Sextans",
+  "dec": 3.466,
+  "id": "NGC3169",
+  "kind": "galaxy",
+  "mag": 10.9,
+  "ra": 153.563,
+  "size": 4.3,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3185": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.688,
+  "id": "NGC3185",
+  "kind": "galaxy",
+  "mag": 12.2,
+  "ra": 154.411,
+  "size": 2.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3187": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.873,
+  "id": "NGC3187",
+  "kind": "galaxy",
+  "mag": 13.3,
+  "ra": 154.449,
+  "size": 2.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3190": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.832,
+  "id": "NGC3189",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "ra": 154.523,
+  "size": 3.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3193": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.894,
+  "id": "NGC3193",
+  "kind": "galaxy",
+  "mag": 11.0,
+  "ra": 154.604,
+  "size": 2.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3198": {
+  "best": 4,
+  "con": "Ursa Major",
+  "dec": 45.55,
+  "id": "NGC3198",
+  "kind": "galaxy",
+  "mag": 10.4,
+  "ra": 154.979,
+  "size": 6.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3242": {
+  "best": 4,
+  "con": "Hydra",
+  "dec": -18.642,
+  "id": "NGC3242",
+  "kind": "planetary",
+  "mag": 7.7,
+  "name": "Jupiter's Ghost Nebula",
+  "names": "Jupiter's Ghost Nebula",
+  "ra": 156.192,
+  "same": [
+   "dso_caldwell/59"
+  ],
+  "size": 0.4,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/3344": {
+  "best": 5,
+  "con": "Leo Minor",
+  "dec": 24.922,
+  "id": "NGC3344",
+  "kind": "galaxy",
+  "mag": 10.0,
+  "ra": 160.88,
+  "size": 6.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/337": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -7.578,
+  "id": "NGC0337",
+  "kind": "galaxy",
+  "mag": 11.5,
+  "ra": 14.959,
+  "size": 2.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3384": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 12.629,
+  "id": "NGC3384",
+  "kind": "galaxy",
+  "mag": 10.0,
+  "ra": 162.07,
+  "size": 5.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3389": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 12.533,
+  "id": "NGC3389",
+  "kind": "galaxy",
+  "mag": 12.0,
+  "ra": 162.116,
+  "size": 2.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3395": {
+  "best": 5,
+  "con": "Leo Minor",
+  "dec": 32.983,
+  "id": "NGC3395",
+  "kind": "galaxy",
+  "mag": 12.1,
+  "ra": 162.459,
+  "size": 1.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3396": {
+  "best": 5,
+  "con": "Leo Minor",
+  "dec": 32.991,
+  "id": "NGC3396",
+  "kind": "galaxy",
+  "mag": 12.5,
+  "ra": 162.479,
+  "size": 3.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3432": {
+  "best": 5,
+  "con": "Leo Minor",
+  "dec": 36.619,
+  "id": "NGC3432",
+  "kind": "galaxy",
+  "mag": 11.3,
+  "ra": 163.13,
+  "size": 7.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3486": {
+  "best": 5,
+  "con": "Leo Minor",
+  "dec": 28.975,
+  "id": "NGC3486",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 165.099,
+  "size": 5.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3556": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 55.674,
+  "id": "NGC3556",
+  "kind": "galaxy",
+  "mag": 10.1,
+  "ra": 167.879,
+  "same": [
+   "dso_messier/108"
+  ],
+  "size": 4.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3605": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 18.017,
+  "id": "NGC3605",
+  "kind": "galaxy",
+  "mag": 12.3,
+  "ra": 169.194,
+  "size": 1.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3607": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 18.052,
+  "id": "NGC3607",
+  "kind": "galaxy",
+  "mag": 10.0,
+  "ra": 169.228,
+  "size": 4.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3608": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 18.149,
+  "id": "NGC3608",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 169.246,
+  "size": 3.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3628": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 13.59,
+  "id": "NGC3628",
+  "kind": "galaxy",
+  "mag": 9.4,
+  "ra": 170.071,
+  "size": 11.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3745": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 22.021,
+  "id": "NGC3745",
+  "kind": "galaxy",
+  "ra": 174.435,
+  "size": 0.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3746": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 22.01,
+  "id": "NGC3746",
+  "kind": "galaxy",
+  "ra": 174.432,
+  "size": 1.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3748": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 22.026,
+  "id": "NGC3748",
+  "kind": "galaxy",
+  "ra": 174.454,
+  "size": 0.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3750": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 21.974,
+  "id": "NGC3750",
+  "kind": "galaxy",
+  "ra": 174.465,
+  "size": 1.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3751": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 21.936,
+  "id": "NGC3751",
+  "kind": "galaxy",
+  "ra": 174.474,
+  "size": 0.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3753": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 21.981,
+  "id": "NGC3753",
+  "kind": "galaxy",
+  "ra": 174.475,
+  "size": 1.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3754": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 21.986,
+  "id": "NGC3754",
+  "kind": "galaxy",
+  "ra": 174.479,
+  "size": 0.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3817": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 10.304,
+  "id": "NGC3817",
+  "kind": "galaxy",
+  "mag": 13.3,
+  "ra": 175.471,
+  "size": 1.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3819": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 10.351,
+  "id": "NGC3819",
+  "kind": "galaxy",
+  "ra": 175.524,
+  "size": 0.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3820": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 10.384,
+  "id": "NGC3820",
+  "kind": "galaxy",
+  "ra": 175.52,
+  "size": 0.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3822": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 10.278,
+  "id": "NGC3822",
+  "kind": "galaxy",
+  "mag": 13.7,
+  "ra": 175.546,
+  "size": 1.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3825": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 10.264,
+  "id": "NGC3825",
+  "kind": "galaxy",
+  "mag": 13.0,
+  "ra": 175.599,
+  "size": 1.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/3992": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 53.375,
+  "id": "NGC3992",
+  "kind": "galaxy",
+  "mag": 9.9,
+  "ra": 179.4,
+  "same": [
+   "dso_messier/109"
+  ],
+  "size": 8.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4027": {
+  "best": 5,
+  "con": "Corvus",
+  "dec": -19.265,
+  "id": "NGC4027",
+  "kind": "galaxy",
+  "mag": 11.2,
+  "ra": 179.876,
+  "size": 3.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/404": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 35.718,
+  "id": "NGC0404",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 17.363,
+  "size": 3.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4050": {
+  "best": 5,
+  "con": "Corvus",
+  "dec": -16.374,
+  "id": "NGC4050",
+  "kind": "galaxy",
+  "mag": 11.8,
+  "ra": 180.725,
+  "size": 3.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4051": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 44.531,
+  "id": "NGC4051",
+  "kind": "galaxy",
+  "mag": 11.4,
+  "ra": 180.79,
+  "size": 4.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4173": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 29.207,
+  "id": "NGC4173",
+  "kind": "galaxy",
+  "mag": 13.3,
+  "ra": 183.089,
+  "size": 2.3,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4216": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 13.149,
+  "id": "NGC4216",
+  "kind": "galaxy",
+  "mag": 9.9,
+  "ra": 183.977,
+  "size": 7.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4236": {
+  "best": 5,
+  "con": "Draco",
+  "dec": 69.463,
+  "id": "NGC4236",
+  "kind": "galaxy",
+  "mag": 9.8,
+  "ra": 184.175,
+  "same": [
+   "dso_caldwell/3"
+  ],
+  "size": 23.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4248": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 47.409,
+  "id": "NGC4248",
+  "kind": "galaxy",
+  "mag": 12.6,
+  "ra": 184.458,
+  "size": 2.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4298": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 14.606,
+  "id": "NGC4298",
+  "kind": "galaxy",
+  "mag": 11.3,
+  "ra": 185.386,
+  "size": 2.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4302": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 14.598,
+  "id": "NGC4302",
+  "kind": "galaxy",
+  "mag": 11.5,
+  "ra": 185.427,
+  "size": 6.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4314": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 29.896,
+  "id": "NGC4314",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 185.633,
+  "size": 3.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4361": {
+  "best": 5,
+  "con": "Corvus",
+  "dec": -18.785,
+  "id": "NGC4361",
+  "kind": "planetary",
+  "mag": 10.9,
+  "ra": 186.128,
+  "size": 1.1,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/4394": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 18.214,
+  "id": "NGC4394",
+  "kind": "galaxy",
+  "mag": 11.0,
+  "ra": 186.481,
+  "size": 3.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4435": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 13.079,
+  "id": "NGC4435",
+  "kind": "galaxy",
+  "mag": 11.0,
+  "name": "The Eyes",
+  "names": "Eyes",
+  "ra": 186.919,
+  "size": 3.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4438": {
+  "best": 5,
+  "con": "Virgo",
+  "dec": 13.009,
+  "id": "NGC4438",
+  "kind": "galaxy",
+  "mag": 10.9,
+  "name": "The Eyes",
+  "names": "Eyes",
+  "ra": 186.94,
+  "size": 9.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4485": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 41.701,
+  "id": "NGC4485",
+  "kind": "galaxy",
+  "mag": 12.2,
+  "ra": 187.63,
+  "size": 2.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4490": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 41.644,
+  "id": "NGC4490",
+  "kind": "galaxy",
+  "mag": 9.7,
+  "name": "Cocoon Galaxy",
+  "names": "Cocoon Galaxy",
+  "ra": 187.651,
+  "size": 6.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4565": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 25.988,
+  "id": "NGC4565",
+  "kind": "galaxy",
+  "mag": 10.9,
+  "name": "Needle Galaxy",
+  "names": "Needle Galaxy",
+  "ra": 189.087,
+  "size": 16.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/457": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 58.291,
+  "id": "NGC0457",
+  "kind": "open",
+  "mag": 6.4,
+  "name": "Owl Cluster",
+  "names": "Owl Cluster",
+  "ra": 19.886,
+  "same": [
+   "dso_caldwell/13"
+  ],
+  "size": 7.8,
+  "type": "Open cluster"
+ },
+ "dso_ngc/4627": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 32.574,
+  "id": "NGC4627",
+  "kind": "galaxy",
+  "mag": 12.5,
+  "ra": 190.499,
+  "size": 2.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4631": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 32.541,
+  "id": "NGC4631",
+  "kind": "galaxy",
+  "mag": 9.2,
+  "name": "Whale Galaxy",
+  "names": "Whale Galaxy",
+  "ra": 190.533,
+  "same": [
+   "dso_caldwell/32"
+  ],
+  "size": 14.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4647": {
+  "best": 6,
+  "con": "Virgo",
+  "dec": 11.582,
+  "id": "NGC4647",
+  "kind": "galaxy",
+  "mag": 11.6,
+  "ra": 190.885,
+  "size": 2.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4727": {
+  "best": 6,
+  "con": "Corvus",
+  "dec": -14.333,
+  "id": "NGC4727",
+  "kind": "galaxy",
+  "mag": 12.2,
+  "ra": 192.739,
+  "size": 2.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4874": {
+  "best": 6,
+  "con": "Coma Berenices",
+  "dec": 27.959,
+  "id": "NGC4874",
+  "kind": "galaxy",
+  "mag": 11.8,
+  "ra": 194.899,
+  "size": 2.3,
+  "type": "Galaxy"
+ },
+ "dso_ngc/488": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 5.257,
+  "id": "NGC0488",
+  "kind": "galaxy",
+  "mag": 10.3,
+  "ra": 20.445,
+  "size": 5.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/4889": {
+  "best": 6,
+  "con": "Coma Berenices",
+  "dec": 27.977,
+  "id": "NGC4889",
+  "kind": "galaxy",
+  "mag": 11.4,
+  "ra": 195.034,
+  "size": 2.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/507": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 33.256,
+  "id": "NGC0507",
+  "kind": "galaxy",
+  "mag": 11.6,
+  "ra": 20.916,
+  "size": 2.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5195": {
+  "best": 6,
+  "con": "Canes Venatici",
+  "dec": 47.266,
+  "id": "NGC5195",
+  "kind": "galaxy",
+  "mag": 9.6,
+  "ra": 202.498,
+  "size": 5.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/520": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 3.792,
+  "id": "NGC0520",
+  "kind": "galaxy",
+  "ra": 21.146,
+  "size": 4.2,
+  "type": "Galaxy pair"
+ },
+ "dso_ngc/5248": {
+  "best": 6,
+  "con": "Boötes",
+  "dec": 8.885,
+  "id": "NGC5248",
+  "kind": "galaxy",
+  "mag": 10.0,
+  "ra": 204.383,
+  "same": [
+   "dso_caldwell/45"
+  ],
+  "size": 4.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5461": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 54.318,
+  "id": "NGC5461",
+  "kind": "nebula",
+  "ra": 210.923,
+  "size": 1.6,
+  "type": "Nebula"
+ },
+ "dso_ngc/5462": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 54.366,
+  "id": "NGC5462",
+  "kind": "nebula",
+  "ra": 210.971,
+  "size": 0.1,
+  "type": "Nebula"
+ },
+ "dso_ngc/5466": {
+  "best": 6,
+  "con": "Boötes",
+  "dec": 28.535,
+  "id": "NGC5466",
+  "kind": "globular",
+  "mag": 9.7,
+  "ra": 211.364,
+  "size": 6.6,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/5471": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 54.397,
+  "id": "NGC5471",
+  "kind": "nebula",
+  "ra": 211.121,
+  "size": 0.8,
+  "type": "Nebula"
+ },
+ "dso_ngc/5474": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 53.662,
+  "id": "NGC5474",
+  "kind": "galaxy",
+  "mag": 11.0,
+  "ra": 211.257,
+  "size": 2.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5529": {
+  "best": 6,
+  "con": "Boötes",
+  "dec": 36.227,
+  "id": "NGC5529",
+  "kind": "galaxy",
+  "mag": 11.9,
+  "ra": 213.892,
+  "size": 5.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5595": {
+  "best": 6,
+  "con": "Libra",
+  "dec": -16.723,
+  "id": "NGC5595",
+  "kind": "galaxy",
+  "mag": 12.0,
+  "ra": 216.055,
+  "size": 2.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5597": {
+  "best": 6,
+  "con": "Libra",
+  "dec": -16.763,
+  "id": "NGC5597",
+  "kind": "galaxy",
+  "mag": 12.9,
+  "ra": 216.114,
+  "size": 2.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5694": {
+  "best": 6,
+  "con": "Hydra",
+  "dec": -26.538,
+  "id": "NGC5694",
+  "kind": "globular",
+  "ra": 219.902,
+  "same": [
+   "dso_caldwell/66"
+  ],
+  "size": 3.3,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/5728": {
+  "best": 6,
+  "con": "Libra",
+  "dec": -17.253,
+  "id": "NGC5728",
+  "kind": "galaxy",
+  "mag": 11.5,
+  "ra": 220.6,
+  "size": 3.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/581": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 60.658,
+  "id": "NGC0581",
+  "kind": "open",
+  "mag": 7.4,
+  "ra": 23.341,
+  "same": [
+   "dso_messier/103"
+  ],
+  "size": 4.5,
+  "type": "Open cluster"
+ },
+ "dso_ngc/5907": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 56.329,
+  "id": "NGC5907",
+  "kind": "galaxy",
+  "mag": 10.4,
+  "ra": 228.974,
+  "size": 11.3,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5981": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 59.392,
+  "id": "NGC5981",
+  "kind": "galaxy",
+  "mag": 12.9,
+  "ra": 234.473,
+  "size": 2.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5982": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 59.356,
+  "id": "NGC5982",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "ra": 234.666,
+  "size": 3.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5985": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 59.332,
+  "id": "NGC5985",
+  "kind": "galaxy",
+  "mag": 11.8,
+  "ra": 234.905,
+  "size": 4.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/5987": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 58.08,
+  "id": "NGC5987",
+  "kind": "galaxy",
+  "mag": 11.7,
+  "ra": 234.989,
+  "size": 3.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6015": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 62.31,
+  "id": "NGC6015",
+  "kind": "galaxy",
+  "mag": 11.2,
+  "ra": 237.855,
+  "size": 5.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6027": {
+  "best": 7,
+  "con": "Serpens",
+  "dec": 20.763,
+  "id": "NGC6027",
+  "kind": "galaxy",
+  "ra": 239.802,
+  "size": 1.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/604": {
+  "best": 11,
+  "con": "Triangulum",
+  "dec": 30.785,
+  "id": "NGC0604",
+  "kind": "nebula",
+  "ra": 23.638,
+  "size": 1.9,
+  "type": "Nebula"
+ },
+ "dso_ngc/6118": {
+  "best": 7,
+  "con": "Serpens",
+  "dec": -2.283,
+  "id": "NGC6118",
+  "kind": "galaxy",
+  "mag": 11.7,
+  "ra": 245.453,
+  "size": 4.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/613": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -29.418,
+  "id": "NGC0613",
+  "kind": "galaxy",
+  "mag": 10.3,
+  "ra": 23.576,
+  "size": 5.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6140": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 65.391,
+  "id": "NGC6140",
+  "kind": "galaxy",
+  "mag": 11.7,
+  "ra": 245.242,
+  "size": 2.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6207": {
+  "best": 7,
+  "con": "Hercules",
+  "dec": 36.832,
+  "id": "NGC6207",
+  "kind": "galaxy",
+  "mag": 11.6,
+  "ra": 250.766,
+  "size": 3.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6217": {
+  "best": 7,
+  "con": "Ursa Minor",
+  "dec": 78.198,
+  "id": "NGC6217",
+  "kind": "galaxy",
+  "mag": 12.8,
+  "ra": 248.163,
+  "size": 2.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6235": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -22.177,
+  "id": "NGC6235",
+  "kind": "globular",
+  "mag": 7.2,
+  "ra": 253.356,
+  "size": 4.2,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/628": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 15.784,
+  "id": "NGC0628",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 24.174,
+  "same": [
+   "dso_messier/74"
+  ],
+  "size": 9.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6284": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -24.764,
+  "id": "NGC6284",
+  "kind": "globular",
+  "mag": 7.4,
+  "ra": 256.12,
+  "size": 6.6,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6287": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -22.708,
+  "id": "NGC6287",
+  "kind": "globular",
+  "mag": 10.3,
+  "ra": 256.289,
+  "size": 5.4,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6293": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -26.582,
+  "id": "NGC6293",
+  "kind": "globular",
+  "ra": 257.543,
+  "size": 4.5,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6304": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -29.462,
+  "id": "NGC6304",
+  "kind": "globular",
+  "ra": 258.635,
+  "size": 3.6,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6316": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -28.14,
+  "id": "NGC6316",
+  "kind": "globular",
+  "mag": 9.0,
+  "ra": 259.156,
+  "size": 4.8,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6325": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -23.766,
+  "id": "NGC6325",
+  "kind": "globular",
+  "ra": 259.497,
+  "size": 4.0,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6334": {
+  "best": 8,
+  "con": "Scorpius",
+  "dec": -36.103,
+  "id": "NGC6334",
+  "kind": "snr",
+  "ra": 260.207,
+  "size": 8.4,
+  "type": "Supernova remnant"
+ },
+ "dso_ngc/6342": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -19.587,
+  "id": "NGC6342",
+  "kind": "globular",
+  "mag": 10.0,
+  "ra": 260.292,
+  "size": 6.6,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6355": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -26.353,
+  "id": "NGC6355",
+  "kind": "globular",
+  "mag": 11.1,
+  "ra": 260.994,
+  "size": 2.7,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6356": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -17.813,
+  "id": "NGC6356",
+  "kind": "globular",
+  "mag": 7.4,
+  "ra": 260.896,
+  "size": 5.4,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6357": {
+  "best": 8,
+  "con": "Scorpius",
+  "dec": -34.201,
+  "id": "NGC6357",
+  "kind": "nebula",
+  "name": "War and Peace Nebula",
+  "names": "the War and Peace Nebula",
+  "ra": 261.182,
+  "size": 3.9,
+  "type": "Cluster with nebula"
+ },
+ "dso_ngc/6366": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -5.077,
+  "id": "NGC6366",
+  "kind": "globular",
+  "ra": 261.935,
+  "size": 13.8,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6384": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": 7.06,
+  "id": "NGC6384",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 263.101,
+  "size": 2.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6401": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -23.909,
+  "id": "NGC6401",
+  "kind": "globular",
+  "mag": 10.7,
+  "ra": 264.654,
+  "size": 4.5,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6426": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": 3.17,
+  "id": "NGC6426",
+  "kind": "globular",
+  "ra": 266.228,
+  "size": 5.7,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6517": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -8.959,
+  "id": "NGC6517",
+  "kind": "globular",
+  "ra": 270.46,
+  "size": 4.8,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6520": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -27.886,
+  "id": "NGC6520",
+  "kind": "open",
+  "mag": 7.6,
+  "ra": 270.851,
+  "size": 5.4,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6522": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -30.034,
+  "id": "NGC6522",
+  "kind": "globular",
+  "ra": 270.892,
+  "size": 3.9,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6539": {
+  "best": 8,
+  "con": "Serpens",
+  "dec": -7.586,
+  "id": "NGC6539",
+  "kind": "globular",
+  "ra": 271.207,
+  "size": 6.0,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/654": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.883,
+  "id": "NGC0654",
+  "kind": "open",
+  "mag": 6.5,
+  "ra": 25.998,
+  "size": 6.3,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6543": {
+  "best": 8,
+  "con": "Draco",
+  "dec": 66.633,
+  "id": "NGC6543",
+  "kind": "planetary",
+  "mag": 9.0,
+  "name": "Cat's Eye Nebula",
+  "names": "Cat's Eye Nebula",
+  "ra": 269.639,
+  "same": [
+   "dso_caldwell/6"
+  ],
+  "size": 0.9,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/6559": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -24.106,
+  "id": "NGC6559",
+  "kind": "nebula",
+  "ra": 272.487,
+  "size": 15.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/659": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 60.669,
+  "id": "NGC0659",
+  "kind": "open",
+  "mag": 7.9,
+  "ra": 26.096,
+  "size": 4.2,
+  "type": "Open cluster"
+ },
+ "dso_ngc/660": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 13.645,
+  "id": "NGC0660",
+  "kind": "galaxy",
+  "mag": 11.3,
+  "ra": 25.76,
+  "size": 4.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/663": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.218,
+  "id": "NGC0663",
+  "kind": "open",
+  "mag": 7.1,
+  "ra": 26.567,
+  "same": [
+   "dso_caldwell/10"
+  ],
+  "size": 6.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6709": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": 10.319,
+  "id": "NGC6709",
+  "kind": "open",
+  "mag": 6.7,
+  "ra": 282.829,
+  "size": 8.7,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6712": {
+  "best": 9,
+  "con": "Scutum",
+  "dec": -8.705,
+  "id": "NGC6712",
+  "kind": "globular",
+  "ra": 283.27,
+  "size": 5.7,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/6715": {
+  "best": 9,
+  "con": "Sagittarius",
+  "dec": -30.478,
+  "id": "NGC6715",
+  "kind": "globular",
+  "mag": 7.7,
+  "ra": 283.764,
+  "same": [
+   "dso_messier/54"
+  ],
+  "size": 5.1,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/672": {
+  "best": 12,
+  "con": "Triangulum",
+  "dec": 27.433,
+  "id": "NGC0672",
+  "kind": "galaxy",
+  "mag": 10.9,
+  "ra": 26.977,
+  "size": 7.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6751": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": -5.992,
+  "id": "NGC6751",
+  "kind": "planetary",
+  "mag": 11.9,
+  "ra": 286.481,
+  "size": 0.3,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/6772": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": -2.707,
+  "id": "NGC6772",
+  "kind": "planetary",
+  "mag": 12.7,
+  "ra": 288.651,
+  "size": 1.1,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/6781": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": 6.54,
+  "id": "NGC6781",
+  "kind": "planetary",
+  "mag": 11.4,
+  "ra": 289.618,
+  "size": 1.8,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/6791": {
+  "best": 9,
+  "con": "Lyra",
+  "dec": 37.772,
+  "id": "NGC6791",
+  "kind": "open",
+  "mag": 9.5,
+  "ra": 290.222,
+  "size": 6.3,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6802": {
+  "best": 9,
+  "con": "Vulpecula",
+  "dec": 20.261,
+  "id": "NGC6802",
+  "kind": "open",
+  "mag": 8.8,
+  "ra": 292.646,
+  "size": 4.5,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6814": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": -10.323,
+  "id": "NGC6814",
+  "kind": "galaxy",
+  "mag": 11.3,
+  "ra": 295.669,
+  "size": 3.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6819": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 40.187,
+  "id": "NGC6819",
+  "kind": "open",
+  "mag": 7.3,
+  "name": "Foxhead Cluster",
+  "names": "Foxhead Cluster",
+  "ra": 295.325,
+  "size": 6.9,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6820": {
+  "best": 9,
+  "con": "Vulpecula",
+  "dec": 23.088,
+  "id": "NGC6820",
+  "kind": "nebula",
+  "ra": 295.617,
+  "size": 0.5,
+  "type": "Nebula"
+ },
+ "dso_ngc/6822": {
+  "best": 9,
+  "con": "Sagittarius",
+  "dec": -14.803,
+  "id": "NGC6822",
+  "kind": "galaxy",
+  "mag": 10.1,
+  "name": "Barnard's Galaxy",
+  "names": "Barnard's Galaxy",
+  "ra": 296.241,
+  "same": [
+   "dso_caldwell/57"
+  ],
+  "size": 17.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6823": {
+  "best": 9,
+  "con": "Vulpecula",
+  "dec": 23.3,
+  "id": "NGC6823",
+  "kind": "nebula",
+  "mag": 7.1,
+  "ra": 295.791,
+  "size": 6.0,
+  "type": "Cluster with nebula"
+ },
+ "dso_ngc/6826": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 50.525,
+  "id": "NGC6826",
+  "kind": "planetary",
+  "mag": 9.4,
+  "name": "Blinking Planetary",
+  "names": "Blinking Planetary",
+  "ra": 296.2,
+  "same": [
+   "dso_caldwell/15"
+  ],
+  "size": 0.4,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/6830": {
+  "best": 9,
+  "con": "Vulpecula",
+  "dec": 23.1,
+  "id": "NGC6830",
+  "kind": "open",
+  "mag": 7.9,
+  "ra": 297.748,
+  "size": 4.2,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6888": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 38.355,
+  "id": "NGC6888",
+  "kind": "nebula",
+  "name": "Crescent Nebula",
+  "names": "Crescent Nebula",
+  "ra": 303.027,
+  "same": [
+   "dso_caldwell/27"
+  ],
+  "size": 20.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/6903": {
+  "best": 9,
+  "con": "Capricornus",
+  "dec": -19.325,
+  "id": "NGC6903",
+  "kind": "galaxy",
+  "ra": 305.937,
+  "size": 2.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6907": {
+  "best": 9,
+  "con": "Capricornus",
+  "dec": -24.809,
+  "id": "NGC6907",
+  "kind": "galaxy",
+  "mag": 11.2,
+  "ra": 306.278,
+  "size": 3.3,
+  "type": "Galaxy"
+ },
+ "dso_ngc/691": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 21.76,
+  "id": "NGC0691",
+  "kind": "galaxy",
+  "mag": 11.7,
+  "ra": 27.674,
+  "size": 2.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6939": {
+  "best": 9,
+  "con": "Cepheus",
+  "dec": 60.662,
+  "id": "NGC6939",
+  "kind": "open",
+  "mag": 7.8,
+  "ra": 307.876,
+  "size": 12.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/6946": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 60.154,
+  "id": "NGC6946",
+  "kind": "galaxy",
+  "mag": 9.1,
+  "name": "Fireworks Galaxy",
+  "names": "Fireworks Galaxy",
+  "ra": 308.718,
+  "same": [
+   "dso_caldwell/12"
+  ],
+  "size": 11.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6951": {
+  "best": 9,
+  "con": "Cepheus",
+  "dec": 66.106,
+  "id": "NGC6951",
+  "kind": "galaxy",
+  "mag": 12.4,
+  "ra": 309.309,
+  "size": 3.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6960": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 30.595,
+  "id": "NGC6960",
+  "kind": "snr",
+  "name": "Western Veil",
+  "names": "Veil Nebula,Filamentary Nebula,Western Veil",
+  "ra": 311.492,
+  "same": [
+   "dso_caldwell/34",
+   "dso_other/LBN 191"
+  ],
+  "size": 210.0,
+  "type": "Supernova remnant"
+ },
+ "dso_ngc/697": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 22.358,
+  "id": "NGC0674",
+  "kind": "galaxy",
+  "mag": 12.0,
+  "ra": 27.823,
+  "size": 3.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/6974": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 31.828,
+  "id": "NGC6974",
+  "kind": "snr",
+  "ra": 312.768,
+  "type": "Supernova remnant"
+ },
+ "dso_ngc/6979": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 32.026,
+  "id": "NGC6979",
+  "kind": "snr",
+  "ra": 312.617,
+  "size": 7.0,
+  "type": "Supernova remnant"
+ },
+ "dso_ngc/6992": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 31.743,
+  "id": "NGC6992",
+  "kind": "snr",
+  "name": "Eastern Veil",
+  "names": "Eastern Veil,Network Nebula",
+  "ra": 314.079,
+  "same": [
+   "dso_caldwell/33"
+  ],
+  "size": 60.0,
+  "type": "Supernova remnant"
+ },
+ "dso_ngc/6995": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 31.235,
+  "id": "NGC6995",
+  "kind": "snr",
+  "name": "Eastern Veil",
+  "names": "Eastern Veil,Network Nebula",
+  "ra": 314.295,
+  "size": 12.0,
+  "type": "Supernova remnant"
+ },
+ "dso_ngc/7000": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 44.529,
+  "id": "NGC7000",
+  "kind": "nebula",
+  "name": "North America Nebula",
+  "names": "North America Nebula",
+  "ra": 314.821,
+  "size": 120.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/7009": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -11.363,
+  "id": "NGC7009",
+  "kind": "planetary",
+  "mag": 8.0,
+  "name": "Saturn Nebula",
+  "names": "Saturn Nebula",
+  "ra": 316.045,
+  "same": [
+   "dso_caldwell/55"
+  ],
+  "size": 0.7,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/7023": {
+  "best": 10,
+  "con": "Cepheus",
+  "dec": 68.17,
+  "id": "NGC7023",
+  "kind": "nebula",
+  "name": "Iris Nebula",
+  "names": "Iris Nebula",
+  "ra": 315.398,
+  "same": [
+   "dso_caldwell/4"
+  ],
+  "size": 10.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/7078": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 12.167,
+  "id": "NGC7078",
+  "kind": "globular",
+  "mag": 6.3,
+  "ra": 322.493,
+  "same": [
+   "dso_messier/15"
+  ],
+  "size": 11.1,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/7099": {
+  "best": 10,
+  "con": "Capricornus",
+  "dec": -23.179,
+  "id": "NGC7099",
+  "kind": "globular",
+  "mag": 7.1,
+  "ra": 325.092,
+  "same": [
+   "dso_messier/30"
+  ],
+  "size": 9.0,
+  "type": "Globular cluster"
+ },
+ "dso_ngc/7209": {
+  "best": 10,
+  "con": "Lacerta",
+  "dec": 46.484,
+  "id": "NGC7209",
+  "kind": "open",
+  "mag": 7.7,
+  "ra": 331.283,
+  "size": 6.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/7243": {
+  "best": 10,
+  "con": "Lacerta",
+  "dec": 49.898,
+  "id": "NGC7243",
+  "kind": "open",
+  "mag": 6.4,
+  "ra": 333.786,
+  "same": [
+   "dso_caldwell/16"
+  ],
+  "size": 15.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/7252": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -24.678,
+  "id": "NGC7252",
+  "kind": "galaxy",
+  "mag": 12.1,
+  "ra": 335.186,
+  "size": 1.9,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7284": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -24.844,
+  "id": "NGC7284",
+  "kind": "galaxy",
+  "ra": 337.15,
+  "size": 1.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7293": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -20.837,
+  "id": "NGC7293",
+  "kind": "planetary",
+  "mag": 7.3,
+  "name": "Helix Nebula",
+  "names": "Helix Nebula",
+  "ra": 337.411,
+  "same": [
+   "dso_caldwell/63"
+  ],
+  "size": 16.3,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/7317": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 33.945,
+  "id": "NGC7317",
+  "kind": "galaxy",
+  "mag": 13.7,
+  "ra": 338.966,
+  "size": 0.8,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7318A": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 33.965,
+  "id": "NGC7318A",
+  "kind": "galaxy",
+  "mag": 13.4,
+  "ra": 338.986,
+  "size": 1.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7318B": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 33.966,
+  "id": "NGC7318B",
+  "kind": "galaxy",
+  "ra": 338.993,
+  "size": 2.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7319": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 33.976,
+  "id": "NGC7319",
+  "kind": "galaxy",
+  "mag": 13.5,
+  "ra": 339.015,
+  "size": 1.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7320": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 33.948,
+  "id": "NGC7320",
+  "kind": "galaxy",
+  "mag": 13.0,
+  "ra": 339.014,
+  "size": 2.5,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7320C": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 33.985,
+  "id": "NGC7320C",
+  "kind": "galaxy",
+  "mag": 15.5,
+  "ra": 339.085,
+  "size": 0.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7331": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 34.416,
+  "id": "NGC7331",
+  "kind": "galaxy",
+  "mag": 9.4,
+  "ra": 339.267,
+  "same": [
+   "dso_caldwell/30"
+  ],
+  "size": 9.3,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7332": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 23.798,
+  "id": "NGC7332",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "ra": 339.352,
+  "size": 3.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7339": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 23.787,
+  "id": "NGC7339",
+  "kind": "galaxy",
+  "mag": 12.2,
+  "ra": 339.447,
+  "size": 3.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7380": {
+  "best": 10,
+  "con": "Cepheus",
+  "dec": 58.132,
+  "id": "NGC7380",
+  "kind": "nebula",
+  "mag": 7.2,
+  "ra": 341.838,
+  "size": 25.0,
+  "type": "Cluster with nebula"
+ },
+ "dso_ngc/7479": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 12.323,
+  "id": "NGC7479",
+  "kind": "galaxy",
+  "mag": 11.1,
+  "ra": 346.236,
+  "same": [
+   "dso_caldwell/44"
+  ],
+  "size": 3.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7510": {
+  "best": 10,
+  "con": "Cepheus",
+  "dec": 60.571,
+  "id": "NGC7510",
+  "kind": "open",
+  "mag": 7.9,
+  "ra": 347.766,
+  "size": 3.9,
+  "type": "Open cluster"
+ },
+ "dso_ngc/752": {
+  "best": 12,
+  "con": "Andromeda",
+  "dec": 37.833,
+  "id": "NGC0752",
+  "kind": "open",
+  "mag": 5.7,
+  "ra": 29.395,
+  "same": [
+   "dso_caldwell/28"
+  ],
+  "size": 39.0,
+  "type": "Open cluster"
+ },
+ "dso_ngc/7635": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.212,
+  "id": "NGC7635",
+  "kind": "nebula",
+  "name": "Bubble Nebula",
+  "names": "Bubble Nebula",
+  "ra": 350.19,
+  "same": [
+   "dso_caldwell/11"
+  ],
+  "size": 15.0,
+  "type": "Nebula"
+ },
+ "dso_ngc/7654": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.593,
+  "id": "NGC7654",
+  "kind": "open",
+  "mag": 6.9,
+  "ra": 351.202,
+  "same": [
+   "dso_messier/52"
+  ],
+  "size": 9.9,
+  "type": "Open cluster"
+ },
+ "dso_ngc/7662": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 42.535,
+  "id": "NGC7662",
+  "kind": "planetary",
+  "mag": 8.3,
+  "name": "Blue Snowball",
+  "names": "Copeland's Blue Snowball",
+  "ra": 351.475,
+  "same": [
+   "dso_caldwell/22"
+  ],
+  "size": 0.3,
+  "type": "Planetary nebula"
+ },
+ "dso_ngc/7714": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 2.155,
+  "id": "NGC7714",
+  "kind": "galaxy",
+  "mag": 13.6,
+  "ra": 354.059,
+  "size": 2.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7715": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 2.157,
+  "id": "NGC7715",
+  "kind": "galaxy",
+  "mag": 14.2,
+  "ra": 354.092,
+  "size": 2.1,
+  "type": "Galaxy"
+ },
+ "dso_ngc/772": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 19.008,
+  "id": "NGC0772",
+  "kind": "galaxy",
+  "mag": 10.3,
+  "ra": 29.832,
+  "size": 4.6,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7788": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.4,
+  "id": "NGC7788",
+  "kind": "open",
+  "mag": 9.4,
+  "ra": 359.19,
+  "size": 2.4,
+  "type": "Open cluster"
+ },
+ "dso_ngc/7789": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 56.708,
+  "id": "NGC7789",
+  "kind": "open",
+  "mag": 6.7,
+  "ra": 359.35,
+  "size": 14.4,
+  "type": "Open cluster"
+ },
+ "dso_ngc/7790": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.208,
+  "id": "NGC7790",
+  "kind": "open",
+  "mag": 8.5,
+  "ra": 359.601,
+  "size": 3.6,
+  "type": "Open cluster"
+ },
+ "dso_ngc/7793": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -32.591,
+  "id": "NGC7793",
+  "kind": "galaxy",
+  "mag": 9.3,
+  "ra": 359.458,
+  "size": 10.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/7814": {
+  "best": 11,
+  "con": "Pegasus",
+  "dec": 16.145,
+  "id": "NGC7814",
+  "kind": "galaxy",
+  "mag": 10.6,
+  "ra": 0.812,
+  "same": [
+   "dso_caldwell/43"
+  ],
+  "size": 4.4,
+  "type": "Galaxy"
+ },
+ "dso_ngc/784": {
+  "best": 12,
+  "con": "Triangulum",
+  "dec": 28.837,
+  "id": "NGC0784",
+  "kind": "galaxy",
+  "mag": 11.7,
+  "ra": 30.321,
+  "size": 4.2,
+  "type": "Galaxy"
+ },
+ "dso_ngc/869": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 57.117,
+  "id": "NGC0869",
+  "kind": "open",
+  "mag": 3.7,
+  "name": "h Persei",
+  "names": "h Persei Cluster",
+  "ra": 34.744,
+  "size": 14.4,
+  "type": "Open cluster"
+ },
+ "dso_ngc/884": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 57.144,
+  "id": "NGC0884",
+  "kind": "open",
+  "mag": 3.8,
+  "name": "Chi Persei",
+  "names": "chi Persei Cluster",
+  "ra": 35.634,
+  "size": 10.5,
+  "type": "Open cluster"
+ },
+ "dso_ngc/891": {
+  "best": 12,
+  "con": "Andromeda",
+  "dec": 42.349,
+  "id": "NGC0891",
+  "kind": "galaxy",
+  "mag": 10.0,
+  "ra": 35.639,
+  "same": [
+   "dso_caldwell/23"
+  ],
+  "size": 13.0,
+  "type": "Galaxy"
+ },
+ "dso_ngc/925": {
+  "best": 12,
+  "con": "Triangulum",
+  "dec": 33.579,
+  "id": "NGC0925",
+  "kind": "galaxy",
+  "mag": 10.1,
+  "ra": 36.82,
+  "size": 10.7,
+  "type": "Galaxy"
+ },
+ "dso_ngc/935": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 19.599,
+  "id": "NGC0935",
+  "kind": "galaxy",
+  "mag": 12.8,
+  "ra": 37.046,
+  "size": 1.6,
+  "type": "Galaxy"
+ },
+ "dso_other/Abell 2151": {
+  "best": 7,
+  "con": "Hercules",
+  "dec": 17.743,
+  "id": "at 241.312 17.743 Galaxy cluster",
+  "kind": "galaxy",
+  "ra": 241.312,
+  "type": "Galaxy cluster"
+ },
+ "dso_other/Abell 39": {
+  "best": 7,
+  "con": "Hercules",
+  "dec": 27.909,
+  "id": "at 246.89 27.909 Planetary nebula",
+  "kind": "planetary",
+  "ra": 246.89,
+  "type": "Planetary nebula"
+ },
+ "dso_other/Abell 79": {
+  "best": 10,
+  "con": "Lacerta",
+  "dec": 54.827,
+  "id": "at 336.572 54.827 Planetary nebula",
+  "kind": "planetary",
+  "ra": 336.572,
+  "type": "Planetary nebula"
+ },
+ "dso_other/And I": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 38.041,
+  "id": "at 11.416 38.041 Galaxy",
+  "kind": "galaxy",
+  "ra": 11.416,
+  "type": "Galaxy"
+ },
+ "dso_other/And II": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 33.419,
+  "id": "at 19.124 33.419 Galaxy",
+  "kind": "galaxy",
+  "ra": 19.124,
+  "type": "Galaxy"
+ },
+ "dso_other/And III": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 36.498,
+  "id": "at 8.891 36.498 Galaxy",
+  "kind": "galaxy",
+  "ra": 8.891,
+  "type": "Galaxy"
+ },
+ "dso_other/And IX": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 43.196,
+  "id": "at 13.221 43.196 Galaxy",
+  "kind": "galaxy",
+  "ra": 13.221,
+  "type": "Galaxy"
+ },
+ "dso_other/And V": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 47.628,
+  "id": "at 17.571 47.628 Galaxy",
+  "kind": "galaxy",
+  "ra": 17.571,
+  "type": "Galaxy"
+ },
+ "dso_other/And X": {
+  "best": 11,
+  "con": "Andromeda",
+  "dec": 44.805,
+  "id": "at 16.64 44.805 Galaxy",
+  "kind": "galaxy",
+  "ra": 16.64,
+  "type": "Galaxy"
+ },
+ "dso_other/Arp 157": {
+  "best": 11,
+  "con": "Pisces",
+  "dec": 3.792,
+  "id": "at 21.147 3.792 Galaxy pair",
+  "kind": "galaxy",
+  "ra": 21.147,
+  "type": "Galaxy pair"
+ },
+ "dso_other/Arp 167": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 19.074,
+  "id": "at 132.346 19.074 Galaxy pair",
+  "kind": "galaxy",
+  "ra": 132.346,
+  "type": "Galaxy pair"
+ },
+ "dso_other/Arp 188": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 55.425,
+  "id": "at 241.516 55.425 Galaxy",
+  "kind": "galaxy",
+  "ra": 241.516,
+  "type": "Galaxy"
+ },
+ "dso_other/Arp 270": {
+  "best": 5,
+  "con": "Leo Minor",
+  "dec": 32.985,
+  "id": "at 162.469 32.985 Galaxy pair",
+  "kind": "galaxy",
+  "ra": 162.469,
+  "type": "Galaxy pair"
+ },
+ "dso_other/Arp 93": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -24.84,
+  "id": "at 337.154 -24.84 Galaxy pair",
+  "kind": "galaxy",
+  "ra": 337.154,
+  "type": "Galaxy pair"
+ },
+ "dso_other/B 143": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": 10.95,
+  "id": "at 295.18 10.95 Dark nebula",
+  "kind": "nebula",
+  "ra": 295.18,
+  "type": "Dark nebula"
+ },
+ "dso_other/B 22": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 26.1,
+  "id": "at 69.5 26.1 Dark nebula",
+  "kind": "nebula",
+  "ra": 69.5,
+  "type": "Dark nebula"
+ },
+ "dso_other/BL Lac": {
+  "best": 10,
+  "con": "Lacerta",
+  "dec": 42.278,
+  "id": "at 330.68 42.278 Quasar",
+  "kind": "galaxy",
+  "ra": 330.68,
+  "type": "Quasar"
+ },
+ "dso_other/Barnard 104": {
+  "best": 9,
+  "con": "Scutum",
+  "dec": -4.37,
+  "id": "at 281.77 -4.37 Dark nebula",
+  "kind": "nebula",
+  "ra": 281.77,
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 107": {
+  "best": 9,
+  "con": "Scutum",
+  "dec": -5.0,
+  "id": "at 282.37 -5.0 Dark nebula",
+  "kind": "nebula",
+  "ra": 282.37,
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 110": {
+  "best": 9,
+  "con": "Scutum",
+  "dec": -4.77,
+  "id": "at 282.52 -4.77 Dark nebula",
+  "kind": "nebula",
+  "ra": 282.52,
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 113": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": -3.701,
+  "id": "at 282.457 -3.701 Dark nebula",
+  "kind": "nebula",
+  "ra": 282.457,
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 33": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -2.458,
+  "id": "B033",
+  "kind": "nebula",
+  "name": "Horsehead Nebula",
+  "names": "Horsehead Nebula",
+  "ra": 85.246,
+  "size": 6.0,
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 65-67": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -26.85,
+  "id": "at 260.25 -26.85 Dark nebula",
+  "kind": "nebula",
+  "ra": 260.25,
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 68": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -23.826,
+  "id": "at 260.659 -23.826 Dark nebula",
+  "kind": "nebula",
+  "ra": 260.659,
+  "same": [
+   "dso_other/Barnard 68-72"
+  ],
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 68-72": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -23.826,
+  "id": "at 260.659 -23.826 Dark nebula",
+  "kind": "nebula",
+  "ra": 260.659,
+  "same": [
+   "dso_other/Barnard 68"
+  ],
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 72": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -23.695,
+  "id": "at 260.913 -23.695 Dark nebula",
+  "kind": "nebula",
+  "ra": 260.913,
+  "type": "Dark nebula"
+ },
+ "dso_other/Barnard 86": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -27.868,
+  "id": "at 270.742 -27.868 Dark nebula",
+  "kind": "nebula",
+  "ra": 270.742,
+  "type": "Dark nebula"
+ },
+ "dso_other/Berkeley 17": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 30.574,
+  "id": "at 80.13 30.574 Open cluster",
+  "kind": "open",
+  "ra": 80.13,
+  "type": "Open cluster"
+ },
+ "dso_other/Berkeley 32": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": 6.433,
+  "id": "at 104.53 6.433 Open cluster",
+  "kind": "open",
+  "ra": 104.53,
+  "type": "Open cluster"
+ },
+ "dso_other/Collinder 121": {
+  "best": 2,
+  "con": "Canis Major",
+  "dec": -24.73,
+  "id": "at 104.083 -24.73 Open cluster",
+  "kind": "open",
+  "ra": 104.083,
+  "type": "Open cluster"
+ },
+ "dso_other/Collinder 21": {
+  "best": 12,
+  "con": "Triangulum",
+  "dec": 27.115,
+  "id": "at 27.54 27.115 Star cluster",
+  "kind": "open",
+  "ra": 27.54,
+  "type": "Star cluster"
+ },
+ "dso_other/Collinder 399": {
+  "best": 9,
+  "con": "Vulpecula",
+  "dec": 20.183,
+  "id": "Cl399",
+  "kind": "open",
+  "mag": 3.6,
+  "name": "Brocchi's Cluster",
+  "names": "Brocchi's Cluster,Al Sufi's Cluster,Coathanger Asterism",
+  "ra": 291.35,
+  "size": 70.0,
+  "type": "Star group"
+ },
+ "dso_other/DWB 111": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 43.67,
+  "id": "at 304.0 43.67 Nebula",
+  "kind": "nebula",
+  "ra": 304.0,
+  "type": "Nebula"
+ },
+ "dso_other/Hickson 20": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 26.103,
+  "id": "at 41.062 26.103 Galaxy group",
+  "kind": "galaxy",
+  "ra": 41.062,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 44": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.812,
+  "id": "at 154.502 21.812 Galaxy group",
+  "kind": "galaxy",
+  "ra": 154.502,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 57": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 21.985,
+  "id": "at 174.46 21.985 Galaxy group",
+  "kind": "galaxy",
+  "ra": 174.46,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 58": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 10.314,
+  "id": "at 175.542 10.314 Galaxy group",
+  "kind": "galaxy",
+  "ra": 175.542,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 61": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 29.189,
+  "id": "at 183.104 29.189 Galaxy group",
+  "kind": "galaxy",
+  "ra": 183.104,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 73": {
+  "best": 7,
+  "con": "Boötes",
+  "dec": 23.354,
+  "id": "at 225.667 23.354 Galaxy group",
+  "kind": "galaxy",
+  "ra": 225.667,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 79": {
+  "best": 7,
+  "con": "Serpens",
+  "dec": 20.759,
+  "id": "HCG079",
+  "kind": "galaxy",
+  "name": "Seyfert's Sextet",
+  "names": "Seyfert's Sextet",
+  "ra": 239.8,
+  "size": 2.8,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 87": {
+  "best": 10,
+  "con": "Capricornus",
+  "dec": -19.843,
+  "id": "at 312.049 -19.843 Galaxy group",
+  "kind": "galaxy",
+  "ra": 312.049,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 88": {
+  "best": 10,
+  "con": "Aquarius",
+  "dec": -5.754,
+  "id": "at 313.1 -5.754 Galaxy group",
+  "kind": "galaxy",
+  "ra": 313.1,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hickson 92": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 33.958,
+  "id": "HCG092",
+  "kind": "galaxy",
+  "name": "Stephan's Quintet",
+  "names": "Stephan's Quintet",
+  "ra": 338.996,
+  "size": 4.4,
+  "type": "Galaxy group"
+ },
+ "dso_other/Hyades": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 15.867,
+  "id": "C041",
+  "kind": "open",
+  "name": "Hyades",
+  "names": "Hyades",
+  "ra": 66.725,
+  "same": [
+   "dso_caldwell/41"
+  ],
+  "size": 329.0,
+  "type": "Open cluster"
+ },
+ "dso_other/IC 10": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 59.304,
+  "id": "IC0010",
+  "kind": "galaxy",
+  "mag": 10.3,
+  "ra": 5.072,
+  "size": 6.8,
+  "type": "Galaxy"
+ },
+ "dso_other/IC 1340": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 31.048,
+  "id": "IC1340",
+  "kind": "snr",
+  "ra": 314.034,
+  "size": 25.1,
+  "type": "Supernova remnant"
+ },
+ "dso_other/IC 1396": {
+  "best": 10,
+  "con": "Cepheus",
+  "dec": 57.489,
+  "id": "IC1396",
+  "kind": "nebula",
+  "ra": 324.74,
+  "size": 14.0,
+  "type": "Cluster with nebula"
+ },
+ "dso_other/IC 1434": {
+  "best": 10,
+  "con": "Lacerta",
+  "dec": 52.85,
+  "id": "IC1434",
+  "kind": "open",
+  "mag": 9.0,
+  "ra": 332.676,
+  "size": 4.8,
+  "type": "Open cluster"
+ },
+ "dso_other/IC 1613": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": 2.118,
+  "id": "IC1613",
+  "kind": "galaxy",
+  "mag": 9.5,
+  "ra": 16.199,
+  "same": [
+   "dso_caldwell/51"
+  ],
+  "size": 18.3,
+  "type": "Galaxy"
+ },
+ "dso_other/IC 1727": {
+  "best": 12,
+  "con": "Triangulum",
+  "dec": 27.333,
+  "id": "IC1727",
+  "kind": "galaxy",
+  "mag": 11.6,
+  "ra": 26.875,
+  "size": 6.5,
+  "type": "Galaxy"
+ },
+ "dso_other/IC 1795": {
+  "best": 12,
+  "con": "Cassiopeia",
+  "dec": 62.042,
+  "id": "IC1795",
+  "kind": "nebula",
+  "ra": 36.633,
+  "size": 12.0,
+  "type": "Nebula"
+ },
+ "dso_other/IC 1805": {
+  "best": 12,
+  "con": "Cassiopeia",
+  "dec": 61.457,
+  "id": "IC1805",
+  "kind": "nebula",
+  "mag": 6.5,
+  "ra": 38.173,
+  "size": 60.0,
+  "type": "Cluster with nebula"
+ },
+ "dso_other/IC 1848": {
+  "best": 12,
+  "con": "Cassiopeia",
+  "dec": 60.402,
+  "id": "IC1848",
+  "kind": "nebula",
+  "mag": 6.5,
+  "ra": 42.794,
+  "size": 40.0,
+  "type": "Cluster with nebula"
+ },
+ "dso_other/IC 1871": {
+  "best": 12,
+  "con": "Cassiopeia",
+  "dec": 60.672,
+  "id": "IC1871",
+  "kind": "nebula",
+  "ra": 44.341,
+  "size": 4.0,
+  "type": "Nebula"
+ },
+ "dso_other/IC 2118": {
+  "best": 1,
+  "con": "Eridanus",
+  "dec": -7.266,
+  "id": "NGC1909",
+  "kind": "nebula",
+  "name": "Witch Head Nebula",
+  "names": "the Witch Head Nebula",
+  "ra": 76.231,
+  "same": [
+   "dso_ngc/1909"
+  ],
+  "size": 180.0,
+  "type": "Reflection nebula"
+ },
+ "dso_other/IC 2177": {
+  "best": 2,
+  "con": "Monoceros",
+  "dec": -10.471,
+  "id": "IC2177",
+  "kind": "nebula",
+  "ra": 106.154,
+  "size": 20.0,
+  "type": "Reflection nebula"
+ },
+ "dso_other/IC 342": {
+  "best": 12,
+  "con": "Camelopardalis",
+  "dec": 68.096,
+  "id": "IC0342",
+  "kind": "galaxy",
+  "ra": 56.702,
+  "same": [
+   "dso_caldwell/5"
+  ],
+  "size": 19.8,
+  "type": "Galaxy"
+ },
+ "dso_other/IC 3568": {
+  "best": 5,
+  "con": "Camelopardalis",
+  "dec": 82.564,
+  "id": "IC3568",
+  "kind": "planetary",
+  "mag": 10.6,
+  "ra": 188.278,
+  "size": 0.4,
+  "type": "Planetary nebula"
+ },
+ "dso_other/IC 405": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 34.356,
+  "id": "IC0405",
+  "kind": "nebula",
+  "name": "Flaming Star Nebula",
+  "names": "Flaming Star Nebula",
+  "ra": 79.123,
+  "same": [
+   "dso_caldwell/31"
+  ],
+  "size": 50.0,
+  "type": "Nebula"
+ },
+ "dso_other/IC 418": {
+  "best": 1,
+  "con": "Lepus",
+  "dec": -12.697,
+  "id": "IC0418",
+  "kind": "planetary",
+  "mag": 9.4,
+  "ra": 81.867,
+  "size": 0.2,
+  "type": "Planetary nebula"
+ },
+ "dso_other/IC 443": {
+  "best": 2,
+  "con": "Gemini",
+  "dec": 22.532,
+  "id": "IC0443",
+  "kind": "snr",
+  "name": "Jellyfish Nebula",
+  "names": "Gem A",
+  "ra": 94.156,
+  "size": 50.0,
+  "type": "Supernova remnant"
+ },
+ "dso_other/IC 4592": {
+  "best": 7,
+  "con": "Scorpius",
+  "dec": -19.455,
+  "id": "IC4592",
+  "kind": "nebula",
+  "ra": 242.994,
+  "size": 60.0,
+  "type": "Reflection nebula"
+ },
+ "dso_other/IC 4665": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": 5.649,
+  "id": "IC4665",
+  "kind": "open",
+  "mag": 4.2,
+  "ra": 266.613,
+  "size": 24.6,
+  "type": "Open cluster"
+ },
+ "dso_other/IC 5078": {
+  "best": 10,
+  "con": "Capricornus",
+  "dec": -16.818,
+  "id": "IC5078",
+  "kind": "galaxy",
+  "mag": 12.7,
+  "ra": 315.63,
+  "size": 3.2,
+  "type": "Galaxy"
+ },
+ "dso_other/IC 63": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 60.912,
+  "id": "IC0063",
+  "kind": "nebula",
+  "ra": 14.87,
+  "size": 10.0,
+  "type": "Nebula"
+ },
+ "dso_other/Jones-Emberson 1": {
+  "best": 3,
+  "con": "Lynx",
+  "dec": 53.421,
+  "id": "at 119.465 53.421 Planetary nebula",
+  "kind": "planetary",
+  "ra": 119.465,
+  "type": "Planetary nebula"
+ },
+ "dso_other/King 2": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 58.188,
+  "id": "at 12.741 58.188 Open cluster",
+  "kind": "open",
+  "ra": 12.741,
+  "type": "Open cluster"
+ },
+ "dso_other/LBN 191": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 30.595,
+  "id": "NGC6960",
+  "kind": "snr",
+  "name": "Western Veil",
+  "names": "Veil Nebula,Filamentary Nebula,Western Veil",
+  "ra": 311.492,
+  "same": [
+   "dso_caldwell/34",
+   "dso_ngc/6960"
+  ],
+  "size": 210.0,
+  "type": "Supernova remnant"
+ },
+ "dso_other/LDN 134": {
+  "best": 7,
+  "con": "Libra",
+  "dec": -4.591,
+  "id": "at 238.401 -4.591 Dark nebula",
+  "kind": "nebula",
+  "ra": 238.401,
+  "type": "Dark nebula"
+ },
+ "dso_other/LDN 1622": {
+  "best": 2,
+  "con": "Orion",
+  "dec": 1.803,
+  "id": "at 88.617 1.803 Dark nebula",
+  "kind": "nebula",
+  "ra": 88.617,
+  "type": "Dark nebula"
+ },
+ "dso_other/LMC": {
+  "best": 1,
+  "con": "Dorado",
+  "dec": -69.756,
+  "id": "ESO056-115",
+  "kind": "galaxy",
+  "mag": 0.3,
+  "name": "Large Magellanic Cloud",
+  "names": "Large Magellanic Cloud,Nubecula Major",
+  "ra": 80.894,
+  "size": 646.0,
+  "type": "Galaxy"
+ },
+ "dso_other/Leo Dwarf": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 12.306,
+  "id": "UGC05470",
+  "kind": "galaxy",
+  "mag": 10.4,
+  "name": "Leo I",
+  "names": "Leo I",
+  "ra": 152.117,
+  "same": [
+   "dso_other/Leo I"
+  ],
+  "size": 11.8,
+  "type": "Galaxy"
+ },
+ "dso_other/Leo I": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 12.306,
+  "id": "UGC05470",
+  "kind": "galaxy",
+  "mag": 10.4,
+  "name": "Leo I",
+  "names": "Leo I",
+  "ra": 152.117,
+  "same": [
+   "dso_other/Leo Dwarf"
+  ],
+  "size": 11.8,
+  "type": "Galaxy"
+ },
+ "dso_other/Maffei 1": {
+  "best": 12,
+  "con": "Cassiopeia",
+  "dec": 59.655,
+  "id": "at 39.148 59.655 Galaxy",
+  "kind": "galaxy",
+  "ra": 39.148,
+  "type": "Galaxy"
+ },
+ "dso_other/Maffei 2": {
+  "best": 12,
+  "con": "Cassiopeia",
+  "dec": 59.604,
+  "id": "at 40.479 59.604 Galaxy",
+  "kind": "galaxy",
+  "ra": 40.479,
+  "type": "Galaxy"
+ },
+ "dso_other/Melotte 111": {
+  "best": 5,
+  "con": "Coma Berenices",
+  "dec": 26.1,
+  "id": "Mel111",
+  "kind": "open",
+  "name": "Coma Star Cluster",
+  "names": "Coma Star Cluster",
+  "ra": 186.275,
+  "size": 253.5,
+  "type": "Open cluster"
+ },
+ "dso_other/PG 1634+706": {
+  "best": 7,
+  "con": "Draco",
+  "dec": 70.526,
+  "id": "at 248.621 70.526 Quasar",
+  "kind": "galaxy",
+  "ra": 248.621,
+  "type": "Quasar"
+ },
+ "dso_other/PGC 143": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -15.461,
+  "id": "PGC000143",
+  "kind": "galaxy",
+  "mag": 10.8,
+  "name": "Wolf-Lundmark-Melotte",
+  "names": "Wolf-Lundmark-Melotte,WLM Galaxy",
+  "ra": 0.492,
+  "same": [
+   "dso_other/WLM",
+   "dso_other/Wolf-Lundmark-Melotte"
+  ],
+  "size": 10.5,
+  "type": "Galaxy"
+ },
+ "dso_other/PGC 3859": {
+  "best": 11,
+  "con": "Sculptor",
+  "dec": -38.969,
+  "id": "at 16.301 -38.969 Galaxy",
+  "kind": "galaxy",
+  "ra": 16.301,
+  "type": "Galaxy"
+ },
+ "dso_other/Palomar 12": {
+  "best": 10,
+  "con": "Capricornus",
+  "dec": -21.253,
+  "id": "at 326.662 -21.253 Globular cluster",
+  "kind": "globular",
+  "ra": 326.662,
+  "type": "Globular cluster"
+ },
+ "dso_other/Pease 1": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 12.174,
+  "id": "at 322.497 12.174 Planetary nebula",
+  "kind": "planetary",
+  "ra": 322.497,
+  "type": "Planetary nebula"
+ },
+ "dso_other/Pleiades": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 24.105,
+  "id": "Mel022",
+  "kind": "open",
+  "mag": 1.2,
+  "name": "Pleiades",
+  "names": "Pleiades",
+  "ra": 56.869,
+  "same": [
+   "dso_messier/45"
+  ],
+  "size": 150.0,
+  "type": "Open cluster"
+ },
+ "dso_other/Purgathofer-Weinberger 1": {
+  "best": 2,
+  "con": "Lynx",
+  "dec": 55.612,
+  "id": "at 94.891 55.612 Planetary nebula",
+  "kind": "planetary",
+  "ra": 94.891,
+  "type": "Planetary nebula"
+ },
+ "dso_other/Q0957+561": {
+  "best": 4,
+  "con": "Ursa Major",
+  "dec": 55.899,
+  "id": "at 150.336 55.899 Quasar",
+  "kind": "galaxy",
+  "ra": 150.336,
+  "type": "Quasar"
+ },
+ "dso_other/Rho Ophiuchi": {
+  "best": 7,
+  "con": "Ophiuchus",
+  "dec": -23.447,
+  "id": "at 246.396 -23.447 Star",
+  "kind": "star",
+  "ra": 246.396,
+  "type": "Star"
+ },
+ "dso_other/SMC": {
+  "best": 11,
+  "con": "Tucana",
+  "dec": -72.829,
+  "id": "NGC0292",
+  "kind": "galaxy",
+  "mag": 2.3,
+  "name": "Small Magellanic Cloud",
+  "names": "Small Magellanic Cloud",
+  "ra": 13.187,
+  "size": 299.9,
+  "type": "Galaxy"
+ },
+ "dso_other/STF 1659": {
+  "best": 5,
+  "con": "Corvus",
+  "dec": -12.017,
+  "id": "at 188.931 -12.017 Double star",
+  "kind": "star",
+  "ra": 188.931,
+  "type": "Double star"
+ },
+ "dso_other/Sgr DSph": {
+  "best": 9,
+  "con": "Sagittarius",
+  "dec": -30.545,
+  "id": "at 283.831 -30.545 Galaxy",
+  "kind": "galaxy",
+  "ra": 283.831,
+  "type": "Galaxy"
+ },
+ "dso_other/Sh 2-101": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 35.277,
+  "id": "at 299.979 35.277 Nebula",
+  "kind": "nebula",
+  "ra": 299.979,
+  "type": "Nebula"
+ },
+ "dso_other/Sh 2-103": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 30.67,
+  "id": "at 312.75 30.67 Supernova remnant",
+  "kind": "snr",
+  "ra": 312.75,
+  "type": "Supernova remnant"
+ },
+ "dso_other/Sh 2-126": {
+  "best": 10,
+  "con": "Lacerta",
+  "dec": 40.667,
+  "id": "at 338.658 40.667 Nebula",
+  "kind": "nebula",
+  "ra": 338.658,
+  "type": "Nebula"
+ },
+ "dso_other/Sh 2-136": {
+  "best": 10,
+  "con": "Cepheus",
+  "dec": 68.26,
+  "id": "at 319.108 68.26 Reflection nebula",
+  "kind": "nebula",
+  "ra": 319.108,
+  "type": "Reflection nebula"
+ },
+ "dso_other/Sh 2-162": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 61.202,
+  "id": "at 350.201 61.202 Nebula",
+  "kind": "nebula",
+  "ra": 350.201,
+  "type": "Nebula"
+ },
+ "dso_other/Sh 2-184": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 56.565,
+  "id": "at 13.105 56.565 Nebula",
+  "kind": "nebula",
+  "ra": 13.105,
+  "type": "Nebula"
+ },
+ "dso_other/Sh 2-188": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 58.414,
+  "id": "at 22.638 58.414 Planetary nebula",
+  "kind": "planetary",
+  "ra": 22.638,
+  "type": "Planetary nebula"
+ },
+ "dso_other/Sh 2-199": {
+  "best": 12,
+  "con": "Cassiopeia",
+  "dec": 60.419,
+  "id": "at 42.855 60.419 Nebula",
+  "kind": "nebula",
+  "ra": 42.855,
+  "type": "Nebula"
+ },
+ "dso_other/Sh 2-308": {
+  "best": 2,
+  "con": "Canis Major",
+  "dec": -23.928,
+  "id": "at 103.554 -23.928 Nebula",
+  "kind": "nebula",
+  "ra": 103.554,
+  "type": "Nebula"
+ },
+ "dso_other/UGC 5086": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 21.465,
+  "id": "at 143.204 21.465 Galaxy",
+  "kind": "galaxy",
+  "ra": 143.204,
+  "type": "Galaxy"
+ },
+ "dso_other/UGC 7356": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 47.091,
+  "id": "at 184.789 47.091 Galaxy",
+  "kind": "galaxy",
+  "ra": 184.789,
+  "type": "Galaxy"
+ },
+ "dso_other/VdB 16": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 29.799,
+  "id": "at 52.087 29.799 Reflection nebula",
+  "kind": "nebula",
+  "ra": 52.087,
+  "type": "Reflection nebula"
+ },
+ "dso_other/Vdb 20": {
+  "best": 12,
+  "con": "Taurus",
+  "dec": 24.113,
+  "id": "at 56.219 24.113 Reflection nebula",
+  "kind": "nebula",
+  "ra": 56.219,
+  "type": "Reflection nebula"
+ },
+ "dso_other/WLM": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -15.461,
+  "id": "PGC000143",
+  "kind": "galaxy",
+  "mag": 10.8,
+  "name": "Wolf-Lundmark-Melotte",
+  "names": "Wolf-Lundmark-Melotte,WLM Galaxy",
+  "ra": 0.492,
+  "same": [
+   "dso_other/PGC 143",
+   "dso_other/Wolf-Lundmark-Melotte"
+  ],
+  "size": 10.5,
+  "type": "Galaxy"
+ },
+ "dso_other/Wolf-Lundmark-Melotte": {
+  "best": 11,
+  "con": "Cetus",
+  "dec": -15.461,
+  "id": "PGC000143",
+  "kind": "galaxy",
+  "mag": 10.8,
+  "name": "Wolf-Lundmark-Melotte",
+  "names": "Wolf-Lundmark-Melotte,WLM Galaxy",
+  "ra": 0.492,
+  "same": [
+   "dso_other/PGC 143",
+   "dso_other/WLM"
+  ],
+  "size": 10.5,
+  "type": "Galaxy"
+ },
+ "stars_bright/Achird": {
+  "best": 11,
+  "con": "Cassiopeia",
+  "dec": 57.815,
+  "id": "HIP3821",
+  "kind": "star",
+  "mag": 3.5,
+  "ra": 12.276,
+  "type": "Star"
+ },
+ "stars_bright/Albireo": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 27.96,
+  "id": "HIP95947",
+  "kind": "star",
+  "mag": 3.0,
+  "ra": 292.68,
+  "same": [
+   "stars_multiple/Albireo"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Aldebaran": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 16.509,
+  "id": "HIP21421",
+  "kind": "star",
+  "mag": 0.9,
+  "ra": 68.98,
+  "type": "Star"
+ },
+ "stars_bright/Algol": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 40.956,
+  "id": "HIP14576",
+  "kind": "star",
+  "mag": 2.1,
+  "ra": 47.042,
+  "same": [
+   "stars_variable/Algol"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Almach": {
+  "best": 12,
+  "con": "Andromeda",
+  "dec": 42.33,
+  "id": "HIP9640",
+  "kind": "star",
+  "mag": 2.1,
+  "ra": 30.975,
+  "same": [
+   "stars_multiple/Almach"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Altair": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": 8.868,
+  "id": "HIP97649",
+  "kind": "star",
+  "mag": 0.8,
+  "ra": 297.696,
+  "same": [
+   "stars_nearby/Altair"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Antares": {
+  "best": 7,
+  "con": "Scorpius",
+  "dec": -26.432,
+  "id": "HIP80763",
+  "kind": "star",
+  "mag": 1.1,
+  "ra": 247.352,
+  "same": [
+   "stars_multiple/Antares"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Arcturus": {
+  "best": 6,
+  "con": "Boötes",
+  "dec": 19.182,
+  "id": "HIP69673",
+  "kind": "star",
+  "mag": -0.1,
+  "ra": 213.915,
+  "same": [
+   "stars_nearby/Arcturus"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Bellatrix": {
+  "best": 1,
+  "con": "Orion",
+  "dec": 6.35,
+  "id": "HIP25336",
+  "kind": "star",
+  "mag": 1.6,
+  "ra": 81.283,
+  "type": "Star"
+ },
+ "stars_bright/Betelgeuse": {
+  "best": 2,
+  "con": "Orion",
+  "dec": 7.407,
+  "id": "HIP27989",
+  "kind": "star",
+  "mag": 0.5,
+  "ra": 88.793,
+  "same": [
+   "stars_variable/Betelgeuse"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Capella": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 45.998,
+  "id": "HIP24608",
+  "kind": "star",
+  "mag": 0.1,
+  "ra": 79.172,
+  "same": [
+   "stars_nearby/Capella",
+   "stars_multiple/Capella"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Castor": {
+  "best": 3,
+  "con": "Gemini",
+  "dec": 31.888,
+  "id": "HIP36850",
+  "kind": "star",
+  "mag": 1.6,
+  "ra": 113.649,
+  "same": [
+   "stars_multiple/Castor"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Delta Sct": {
+  "best": 8,
+  "con": "Scutum",
+  "dec": -9.053,
+  "id": "HIP91726",
+  "kind": "star",
+  "mag": 4.7,
+  "ra": 280.568,
+  "same": [
+   "stars_variable/Delta Sct"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Deneb": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 45.28,
+  "id": "HIP102098",
+  "kind": "star",
+  "mag": 1.2,
+  "ra": 310.358,
+  "type": "Star"
+ },
+ "stars_bright/Elnath": {
+  "best": 1,
+  "con": "Taurus",
+  "dec": 28.608,
+  "id": "HIP25428",
+  "kind": "star",
+  "mag": 1.6,
+  "ra": 81.573,
+  "type": "Star"
+ },
+ "stars_bright/Fomalhaut": {
+  "best": 10,
+  "con": "Piscis Austrinus",
+  "dec": -29.622,
+  "id": "HIP113368",
+  "kind": "star",
+  "mag": 1.2,
+  "ra": 344.413,
+  "same": [
+   "stars_nearby/Fomalhaut"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Hatysa": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -5.91,
+  "id": "HIP26241",
+  "kind": "star",
+  "mag": 2.8,
+  "ra": 83.858,
+  "same": [
+   "stars_multiple/Iota Ori"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Mizar": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 54.925,
+  "id": "HIP65378",
+  "kind": "star",
+  "mag": 2.2,
+  "ra": 200.981,
+  "type": "Star"
+ },
+ "stars_bright/Polaris": {
+  "best": 12,
+  "con": "Ursa Minor",
+  "dec": 89.264,
+  "id": "HIP11767",
+  "kind": "star",
+  "mag": 2.0,
+  "ra": 37.955,
+  "type": "Star"
+ },
+ "stars_bright/Pollux": {
+  "best": 3,
+  "con": "Gemini",
+  "dec": 28.026,
+  "id": "HIP37826",
+  "kind": "star",
+  "mag": 1.2,
+  "ra": 116.329,
+  "type": "Star"
+ },
+ "stars_bright/Procyon": {
+  "best": 3,
+  "con": "Canis Minor",
+  "dec": 5.225,
+  "id": "HIP37279",
+  "kind": "star",
+  "mag": 0.4,
+  "ra": 114.826,
+  "same": [
+   "stars_nearby/Procyon",
+   "stars_multiple/Procyon"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Regulus": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 11.967,
+  "id": "HIP49669",
+  "kind": "star",
+  "mag": 1.4,
+  "ra": 152.093,
+  "type": "Star"
+ },
+ "stars_bright/Rigel": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -8.202,
+  "id": "HIP24436",
+  "kind": "star",
+  "mag": 0.2,
+  "ra": 78.635,
+  "type": "Star"
+ },
+ "stars_bright/Sirius": {
+  "best": 2,
+  "con": "Canis Major",
+  "dec": -16.716,
+  "id": "HIP32349",
+  "kind": "star",
+  "mag": -1.4,
+  "ra": 101.287,
+  "same": [
+   "stars_nearby/Sirius",
+   "stars_multiple/Sirius"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Thuban": {
+  "best": 6,
+  "con": "Draco",
+  "dec": 64.376,
+  "id": "HIP68756",
+  "kind": "star",
+  "mag": 3.7,
+  "ra": 211.097,
+  "type": "Star"
+ },
+ "stars_bright/Vega": {
+  "best": 8,
+  "con": "Lyra",
+  "dec": 38.784,
+  "id": "HIP91262",
+  "kind": "star",
+  "mag": 0.0,
+  "ra": 279.235,
+  "same": [
+   "stars_nearby/Vega"
+  ],
+  "type": "Star"
+ },
+ "stars_bright/Zeta Oph": {
+  "best": 7,
+  "con": "Ophiuchus",
+  "dec": -10.567,
+  "id": "HIP81377",
+  "kind": "star",
+  "mag": 2.5,
+  "ra": 249.29,
+  "type": "Star"
+ },
+ "stars_exoplanet/51 Peg": {
+  "best": 10,
+  "con": "Pegasus",
+  "dec": 20.769,
+  "id": "HIP113357",
+  "kind": "star",
+  "mag": 5.5,
+  "ra": 344.367,
+  "type": "Star"
+ },
+ "stars_exoplanet/55 Cnc": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 28.331,
+  "id": "HIP43587",
+  "kind": "star",
+  "mag": 6.0,
+  "ra": 133.149,
+  "type": "Star"
+ },
+ "stars_exoplanet/Barnard's Star": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": 4.693,
+  "id": "at 269.452 4.693 Star",
+  "kind": "star",
+  "ra": 269.452,
+  "same": [
+   "stars_nearby/Barnard's Star"
+  ],
+  "type": "Star"
+ },
+ "stars_exotic/Cygnus X-1": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 35.202,
+  "id": "at 299.59 35.202 X-ray binary",
+  "kind": "star",
+  "ra": 299.59,
+  "type": "X-ray binary"
+ },
+ "stars_exotic/Gliese 710": {
+  "best": 8,
+  "con": "Serpens",
+  "dec": -1.939,
+  "id": "at 274.962 -1.939 Star",
+  "kind": "star",
+  "ra": 274.962,
+  "same": [
+   "stars_nearby/Gliese 710"
+  ],
+  "type": "Star"
+ },
+ "stars_exotic/Mu Col": {
+  "best": 1,
+  "con": "Columba",
+  "dec": -32.306,
+  "id": "HIP27204",
+  "kind": "star",
+  "mag": 5.2,
+  "ra": 86.5,
+  "type": "Star"
+ },
+ "stars_exotic/PSR B1706−16": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": -16.683,
+  "id": "at 257.36 -16.683 Pulsar",
+  "kind": "star",
+  "ra": 257.36,
+  "type": "Pulsar"
+ },
+ "stars_exotic/PSR J1932+1059": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": 10.992,
+  "id": "at 293.058 10.992 Pulsar",
+  "kind": "star",
+  "ra": 293.058,
+  "type": "Pulsar"
+ },
+ "stars_exotic/S2": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -29.008,
+  "id": "at 266.417 -29.008 Star",
+  "kind": "star",
+  "ra": 266.417,
+  "type": "Star"
+ },
+ "stars_exotic/Sgr A": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -29.008,
+  "id": "at 266.417 -29.008 Radio source",
+  "kind": "other",
+  "ra": 266.417,
+  "type": "Radio source"
+ },
+ "stars_exotic/Sgr A*": {
+  "best": 8,
+  "con": "Sagittarius",
+  "dec": -29.008,
+  "id": "at 266.417 -29.008 Black hole",
+  "kind": "other",
+  "ra": 266.417,
+  "type": "Black hole"
+ },
+ "stars_exotic/TON 618": {
+  "best": 5,
+  "con": "Canes Venatici",
+  "dec": 31.477,
+  "id": "at 187.104 31.477 Quasar",
+  "kind": "galaxy",
+  "ra": 187.104,
+  "type": "Quasar"
+ },
+ "stars_multiple/Albireo": {
+  "best": 9,
+  "con": "Cygnus",
+  "dec": 27.96,
+  "id": "HIP95947",
+  "kind": "star",
+  "mag": 3.0,
+  "ra": 292.68,
+  "same": [
+   "stars_bright/Albireo"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Almach": {
+  "best": 12,
+  "con": "Andromeda",
+  "dec": 42.33,
+  "id": "HIP9640",
+  "kind": "star",
+  "mag": 2.1,
+  "ra": 30.975,
+  "same": [
+   "stars_bright/Almach"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Alpha Lib": {
+  "best": 7,
+  "con": "Libra",
+  "dec": -15.997,
+  "id": "HIP72603",
+  "kind": "star",
+  "mag": 5.2,
+  "ra": 222.672,
+  "type": "Star"
+ },
+ "stars_multiple/Antares": {
+  "best": 7,
+  "con": "Scorpius",
+  "dec": -26.432,
+  "id": "HIP80763",
+  "kind": "star",
+  "mag": 1.1,
+  "ra": 247.352,
+  "same": [
+   "stars_bright/Antares"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Capella": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 45.998,
+  "id": "HIP24608",
+  "kind": "star",
+  "mag": 0.1,
+  "ra": 79.172,
+  "same": [
+   "stars_bright/Capella",
+   "stars_nearby/Capella"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Castor": {
+  "best": 3,
+  "con": "Gemini",
+  "dec": 31.888,
+  "id": "HIP36850",
+  "kind": "star",
+  "mag": 1.6,
+  "ra": 113.649,
+  "same": [
+   "stars_bright/Castor"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Gamma Leo": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 19.841,
+  "id": "HIP50583",
+  "kind": "star",
+  "mag": 2.0,
+  "ra": 154.993,
+  "type": "Star"
+ },
+ "stars_multiple/Iota Cnc": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 28.765,
+  "id": "HIP43100",
+  "kind": "star",
+  "mag": 6.6,
+  "ra": 131.667,
+  "type": "Star"
+ },
+ "stars_multiple/Iota Ori": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -5.91,
+  "id": "HIP26241",
+  "kind": "star",
+  "mag": 2.8,
+  "ra": 83.858,
+  "same": [
+   "stars_bright/Hatysa"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Izar": {
+  "best": 7,
+  "con": "Boötes",
+  "dec": 27.074,
+  "id": "HIP72105",
+  "kind": "star",
+  "mag": 2.4,
+  "ra": 221.247,
+  "type": "Star"
+ },
+ "stars_multiple/Procyon": {
+  "best": 3,
+  "con": "Canis Minor",
+  "dec": 5.225,
+  "id": "HIP37279",
+  "kind": "star",
+  "mag": 0.4,
+  "ra": 114.826,
+  "same": [
+   "stars_bright/Procyon",
+   "stars_nearby/Procyon"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Ras Algethi": {
+  "best": 8,
+  "con": "Hercules",
+  "dec": 14.39,
+  "id": "HIP84345",
+  "kind": "star",
+  "mag": 2.8,
+  "ra": 258.662,
+  "type": "Star"
+ },
+ "stars_multiple/Sirius": {
+  "best": 2,
+  "con": "Canis Major",
+  "dec": -16.716,
+  "id": "HIP32349",
+  "kind": "star",
+  "mag": -1.4,
+  "ra": 101.287,
+  "same": [
+   "stars_bright/Sirius",
+   "stars_nearby/Sirius"
+  ],
+  "type": "Star"
+ },
+ "stars_multiple/Zeta Cnc": {
+  "best": 3,
+  "con": "Cancer",
+  "dec": 17.648,
+  "id": "HIP40167",
+  "kind": "star",
+  "mag": 4.7,
+  "ra": 123.053,
+  "type": "Star"
+ },
+ "stars_nearby/61 Cygni": {
+  "best": 10,
+  "con": "Cygnus",
+  "dec": 38.749,
+  "id": "HIP104214",
+  "kind": "star",
+  "mag": 5.2,
+  "ra": 316.725,
+  "type": "Star"
+ },
+ "stars_nearby/Altair": {
+  "best": 9,
+  "con": "Aquila",
+  "dec": 8.868,
+  "id": "HIP97649",
+  "kind": "star",
+  "mag": 0.8,
+  "ra": 297.696,
+  "same": [
+   "stars_bright/Altair"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Arcturus": {
+  "best": 6,
+  "con": "Boötes",
+  "dec": 19.182,
+  "id": "HIP69673",
+  "kind": "star",
+  "mag": -0.1,
+  "ra": 213.915,
+  "same": [
+   "stars_bright/Arcturus"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Barnard's Star": {
+  "best": 8,
+  "con": "Ophiuchus",
+  "dec": 4.693,
+  "id": "at 269.452 4.693 Star",
+  "kind": "star",
+  "ra": 269.452,
+  "same": [
+   "stars_exoplanet/Barnard's Star"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Capella": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 45.998,
+  "id": "HIP24608",
+  "kind": "star",
+  "mag": 0.1,
+  "ra": 79.172,
+  "same": [
+   "stars_bright/Capella",
+   "stars_multiple/Capella"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Fomalhaut": {
+  "best": 10,
+  "con": "Piscis Austrinus",
+  "dec": -29.622,
+  "id": "HIP113368",
+  "kind": "star",
+  "mag": 1.2,
+  "ra": 344.413,
+  "same": [
+   "stars_bright/Fomalhaut"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Gliese 205": {
+  "best": 1,
+  "con": "Orion",
+  "dec": -3.677,
+  "id": "at 82.864 -3.677 Star",
+  "kind": "star",
+  "ra": 82.864,
+  "type": "Star"
+ },
+ "stars_nearby/Gliese 710": {
+  "best": 8,
+  "con": "Serpens",
+  "dec": -1.939,
+  "id": "at 274.962 -1.939 Star",
+  "kind": "star",
+  "ra": 274.962,
+  "same": [
+   "stars_exotic/Gliese 710"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Gmb 1830": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 37.719,
+  "id": "at 178.245 37.719 Star",
+  "kind": "star",
+  "ra": 178.245,
+  "type": "Star"
+ },
+ "stars_nearby/HD 140283": {
+  "best": 7,
+  "con": "Libra",
+  "dec": -10.933,
+  "id": "at 235.763 -10.933 Star",
+  "kind": "star",
+  "ra": 235.763,
+  "type": "Star"
+ },
+ "stars_nearby/HD 95735": {
+  "best": 5,
+  "con": "Ursa Major",
+  "dec": 35.97,
+  "id": "at 165.834 35.97 Star",
+  "kind": "star",
+  "ra": 165.834,
+  "type": "Star"
+ },
+ "stars_nearby/Kapteyn's Star": {
+  "best": 1,
+  "con": "Pictor",
+  "dec": -45.018,
+  "id": "at 77.919 -45.018 Star",
+  "kind": "star",
+  "ra": 77.919,
+  "type": "Star"
+ },
+ "stars_nearby/Procyon": {
+  "best": 3,
+  "con": "Canis Minor",
+  "dec": 5.225,
+  "id": "HIP37279",
+  "kind": "star",
+  "mag": 0.4,
+  "ra": 114.826,
+  "same": [
+   "stars_bright/Procyon",
+   "stars_multiple/Procyon"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Sirius": {
+  "best": 2,
+  "con": "Canis Major",
+  "dec": -16.716,
+  "id": "HIP32349",
+  "kind": "star",
+  "mag": -1.4,
+  "ra": 101.287,
+  "same": [
+   "stars_bright/Sirius",
+   "stars_multiple/Sirius"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Teegarden's Star": {
+  "best": 12,
+  "con": "Aries",
+  "dec": 16.881,
+  "id": "at 43.254 16.881 Star",
+  "kind": "star",
+  "ra": 43.254,
+  "type": "Star"
+ },
+ "stars_nearby/Vega": {
+  "best": 8,
+  "con": "Lyra",
+  "dec": 38.784,
+  "id": "HIP91262",
+  "kind": "star",
+  "mag": 0.0,
+  "ra": 279.235,
+  "same": [
+   "stars_bright/Vega"
+  ],
+  "type": "Star"
+ },
+ "stars_nearby/Wolf 359": {
+  "best": 5,
+  "con": "Leo",
+  "dec": 7.015,
+  "id": "at 164.121 7.015 Star",
+  "kind": "star",
+  "ra": 164.121,
+  "type": "Star"
+ },
+ "stars_variable/AE Aur": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 34.312,
+  "id": "HIP24575",
+  "kind": "star",
+  "mag": 6.0,
+  "ra": 79.076,
+  "type": "Star"
+ },
+ "stars_variable/Algol": {
+  "best": 12,
+  "con": "Perseus",
+  "dec": 40.956,
+  "id": "HIP14576",
+  "kind": "star",
+  "mag": 2.1,
+  "ra": 47.042,
+  "same": [
+   "stars_bright/Algol"
+  ],
+  "type": "Star"
+ },
+ "stars_variable/Beta Lyr": {
+  "best": 9,
+  "con": "Lyra",
+  "dec": 33.363,
+  "id": "HIP92420",
+  "kind": "star",
+  "mag": 3.5,
+  "ra": 282.52,
+  "type": "Star"
+ },
+ "stars_variable/Betelgeuse": {
+  "best": 2,
+  "con": "Orion",
+  "dec": 7.407,
+  "id": "HIP27989",
+  "kind": "star",
+  "mag": 0.5,
+  "ra": 88.793,
+  "same": [
+   "stars_bright/Betelgeuse"
+  ],
+  "type": "Star"
+ },
+ "stars_variable/Delta Cep": {
+  "best": 10,
+  "con": "Cepheus",
+  "dec": 58.404,
+  "id": "HIP110988",
+  "kind": "star",
+  "mag": 6.3,
+  "ra": 337.288,
+  "type": "Star"
+ },
+ "stars_variable/Delta Sct": {
+  "best": 8,
+  "con": "Scutum",
+  "dec": -9.053,
+  "id": "HIP91726",
+  "kind": "star",
+  "mag": 4.7,
+  "ra": 280.568,
+  "same": [
+   "stars_bright/Delta Sct"
+  ],
+  "type": "Star"
+ },
+ "stars_variable/Epsilon Aur": {
+  "best": 1,
+  "con": "Auriga",
+  "dec": 43.823,
+  "id": "HIP23416",
+  "kind": "star",
+  "mag": 3.0,
+  "ra": 75.492,
+  "type": "Star"
+ },
+ "stars_variable/Mira": {
+  "best": 12,
+  "con": "Cetus",
+  "dec": -2.978,
+  "id": "HIP10826",
+  "kind": "star",
+  "mag": 6.5,
+  "ra": 34.837,
+  "type": "Star"
+ },
+ "stars_variable/R Leo": {
+  "best": 4,
+  "con": "Leo",
+  "dec": 11.429,
+  "id": "at 146.89 11.429 Star",
+  "kind": "star",
+  "ra": 146.89,
+  "type": "Star"
+ },
+ "stars_variable/R Lep": {
+  "best": 1,
+  "con": "Lepus",
+  "dec": -14.807,
+  "id": "at 74.903 -14.807 Star",
+  "kind": "star",
+  "ra": 74.903,
+  "type": "Star"
+ },
+ "stars_variable/RR Lyr": {
+  "best": 9,
+  "con": "Lyra",
+  "dec": 42.784,
+  "id": "at 291.366 42.784 Star",
+  "kind": "star",
+  "ra": 291.366,
+  "type": "Star"
+ },
+ "stars_variable/RU Cam": {
+  "best": 3,
+  "con": "Camelopardalis",
+  "dec": 69.671,
+  "id": "at 110.434 69.671 Star",
+  "kind": "star",
+  "ra": 110.434,
+  "type": "Star"
+ },
+ "stars_variable/SN 2011fe": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 54.274,
+  "id": "at 210.774 54.274 Supernova",
+  "kind": "star",
+  "ra": 210.774,
+  "type": "Supernova"
+ },
+ "stars_variable/SN 2023ixf": {
+  "best": 6,
+  "con": "Ursa Major",
+  "dec": 54.312,
+  "id": "at 210.911 54.312 Supernova",
+  "kind": "star",
+  "ra": 210.911,
+  "type": "Supernova"
+ },
+ "stars_variable/T CrB": {
+  "best": 7,
+  "con": "Corona Borealis",
+  "dec": 25.92,
+  "id": "at 239.876 25.92 Star",
+  "kind": "star",
+  "ra": 239.876,
+  "type": "Star"
+ },
+ "stars_variable/T Tau": {
+  "best": 12,
+  "con": "Taurus",
+  "dec": 9.373,
+  "id": "HIP16511",
+  "kind": "star",
+  "mag": 5.8,
+  "ra": 53.15,
+  "type": "Star"
+ },
+ "stars_variable/W UMa": {
+  "best": 4,
+  "con": "Ursa Major",
+  "dec": 55.953,
+  "id": "at 145.94 55.953 Star",
+  "kind": "star",
+  "ra": 145.94,
+  "type": "Star"
+ },
+ "stars_variable/X Cnc": {
+  "best": 4,
+  "con": "Cancer",
+  "dec": 17.231,
+  "id": "HIP43811",
+  "kind": "star",
+  "mag": 6.3,
+  "ra": 133.845,
+  "type": "Star"
+ },
+ "stars_variable/Y CVn": {
+  "best": 6,
+  "con": "Canes Venatici",
+  "dec": 45.44,
+  "id": "HIP62223",
+  "kind": "star",
+  "mag": 5.4,
+  "ra": 191.283,
+  "type": "Star"
+ }
+}

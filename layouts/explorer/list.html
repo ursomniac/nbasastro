@@ -1,73 +1,32 @@
 {{ define "main" }}
-<section class="nbas-explorer-hub">
-  <h1 class="hub-title">{{ .Title }}</h1>
-  <p class="hub-subtitle">Observational targets categorized by catalog and celestial type.</p>
-
-  <div class="explorer-grid">
-    <!-- COLUMN 1: SOLAR SYSTEM -->
-    <div class="explorer-col">
-      <h3>Solar System</h3>
-      <ul class="explorer-list">
-        {{ $sso := dict "sso_planets" "Planets" "sso_comets" "Comets" "sso_asteroids" "Asteroids" "sso_meteors" "Meteors" "sso_moons" "Moons" }}
-        {{ range $key, $label := $sso }}
-          {{ $count := 0 }}
-          {{ $tax := index $.Site.Taxonomies $key }}
-          {{ if $tax }}{{ $count = len $tax }}{{ end }}
-          <li>
-            {{ if gt $count 0 }}
-              <a href="/{{ $key | urlize }}/">{{ $label }}</a>
-              <span class="count">({{ $count }})</span>
-            {{ else }}
-              <span class="nav-disabled">{{ $label }} (0)</span>
-            {{ end }}
-          </li>
-        {{ end }}
-      </ul>
-    </div>
-
-    <!-- COLUMN 2: STARS & SYSTEMS -->
-    <div class="explorer-col">
-      <h3>Stars & Systems</h3>
-      <ul class="explorer-list">
-        {{ $stars := slice "stars_multiple" "stars_variable" "stars_nearby" "stars_exoplanet" "stars_bright" "stars_exotic" }}
-        {{ range $key := $stars }}
-          {{ $count := 0 }}
-          {{ $tax := index $.Site.Taxonomies $key }}
-          {{ if $tax }}{{ $count = len $tax }}{{ end }}
-          {{ $termPage := site.GetPage $key }}
-          <li>
-            {{ if gt $count 0 }}
-              <a href="/{{ $key | urlize }}/">{{ if $termPage }}{{ $termPage.LinkTitle }}{{ else }}{{ $key | humanize }}{{ end }}</a>
-              <span class="count">({{ $count }})</span>
-            {{ else }}
-              <span class="nav-disabled">{{ if $termPage }}{{ $termPage.LinkTitle }}{{ else }}{{ $key | humanize }}{{ end }} (0)</span>
-            {{ end }}
-          </li>
-        {{ end }}
-      </ul>
-    </div>
-
-    <!-- COLUMN 3: DSO CATALOGS -->
-    <div class="explorer-col">
-      <h3>DSO Catalogs</h3>
-      <ul class="explorer-list">
-        {{ $dsos := dict "dso_messier" "MESSIER" "dso_caldwell" "CALDWELL" "dso_ngc" "NGC" "dso_other" "OTHER" }}
-        {{ range $key, $label := $dsos }}
-          {{ $count := 0 }}
-          {{ $tax := index $.Site.Taxonomies $key }}
-          {{ if $tax }}{{ $count = len $tax }}{{ end }}
-          <li>
-            {{ if gt $count 0 }}
-              <a href="/{{ $key | urlize }}/">{{ $label }}</a>
-              <span class="count">({{ $count }})</span>
-            {{ else }}
-              <span class="nav-disabled">{{ $label }} (0)</span>
-            {{ end }}
-          </li>
-        {{ end }}
-      </ul>
-    </div>
-  </div>
-</section>
+{{- $all := partialCached "ae/all.html" "all" }}
+{{- $kinds := slice (slice "galaxy" "Galaxies") (slice "open" "Open clusters") (slice "globular" "Globular clusters") (slice "nebula" "Nebulas") (slice "planetary" "Planetary nebulas") (slice "star" "Stars") (slice "solar" "Solar System") }}
+<div class="ae" id="ae">
+<header class="ae-head"><h1>{{ .Title }}</h1>
+<p class="ae-lede">Every object we've written about: {{ len $all }} of them, from asteroids to quasars. Pick one and read on.</p></header>
+<div class="ae-find" hidden>
+<input type="search" id="ae-q" placeholder="Try Crab Nebula, M 31 or Orion" aria-label="Find an object, by name, number or constellation">
+<div class="ae-kinds" role="group" aria-label="Kind of object">
+<button type="button" id="ae-tonight" data-k="" class="on" aria-pressed="true">Up tonight</button>
+{{- range $kinds }}<button type="button" data-k="{{ index . 0 }}" aria-pressed="false">{{ partial "ae/sym.html" (index . 0) }}{{ index . 1 }}</button>{{ end }}<button type="button" data-k="none" aria-pressed="false">Just constellations</button>
+</div></div>
+<div class="ae-top" hidden>
+<figure class="ae-map"><p class="ae-hint"><span class="m">Point at any symbol to see what it is, and click to read about it.</span><span class="t">Tap any symbol to see what it is.</span></p>
+<div class="ae-dome"><svg id="ae-sky" viewBox="-108 -108 216 216" role="img" aria-label="The whole sky from the Berkshires, with every object we've written about that is up"><defs><clipPath id="ae-clip"><circle r="100"/></clipPath></defs>
+<circle r="100" class="ae-ground"/><g clip-path="url(#ae-clip)"><path id="ae-lines"/><path id="ae-stars"/><g id="ae-names"></g><g id="ae-dots"></g></g><circle r="100" class="ae-rim"/>
+<text y="-102.5">N</text><text y="107">S</text><text x="-104.5" y="2">E</text><text x="104.5" y="2">W</text></svg><div class="ae-zoom" role="group" aria-label="Zoom the map"><button type="button" id="ae-in" aria-label="Zoom in">+</button><button type="button" id="ae-out" aria-label="Zoom out" disabled>−</button><button type="button" id="ae-all" disabled>Whole sky</button></div><a id="ae-tip" hidden><b></b><span></span><i></i></a>
+<div class="ae-when" role="group" aria-label="Change the date and time"><button type="button" data-m="-1" aria-label="A month earlier">‹</button><span id="ae-day" aria-live="polite">Month</span><button type="button" data-m="1" aria-label="A month later">›</button><button type="button" data-h="-1" aria-label="An hour earlier">‹</button><span id="ae-hour" aria-live="polite">Hour</span><button type="button" data-h="1" aria-label="An hour later">›</button><button type="button" data-now="1">Tonight at 9</button></div></div>
+<figcaption><b>These are the objects we've written about, not everything in the sky.</b> Zoom in where it's crowded, and drag to move around. The dim ones are too low to see well, or don't match your pick. The edge is the horizon and the middle is straight up, seen from the Berkshires.</figcaption></figure>
+<section class="ae-found"><h2 class="ae-h2" id="ae-title" aria-live="polite"></h2><div class="ae-list" id="ae-list"></div><button type="button" id="ae-more" hidden>Show all</button></section>
+</div>
+<h2 class="ae-h2">Browse by catalog</h2>
+<div class="ae-cats v2-explore-cell">{{ partial "v2/explore-links.html" (dict "current" "") }}</div>
+<p class="ae-note">{{ partial "ae/credit.html" . }}</p>
+<template id="ae-syms">{{ range slice "galaxy" "open" "globular" "nebula" "planetary" "snr" "star" "other" "mercury" "venus" "mars" "jupiter" "saturn" "uranus" "neptune" "luna" "pluto" "dwarf" "moon" "asteroid" "comet" "meteor" }}<i data-k="{{ . }}">{{ partial "ae/sym.html" . }}</i>{{ end }}</template>
+<script type="application/json" id="ae-bg">{{ hugo.Data.ae_sky | jsonify | safeJS }}</script>
+<script type="application/json" id="ae-data">{{ $all | jsonify | safeJS }}</script>
+</div>
+<script>
+{{ (resources.Get "js/ae.js").Content | safeJS }}
+</script>
 {{ end }}
-

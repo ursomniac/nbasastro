@@ -1,0 +1,41 @@
+{{- /* A small picture of the sky at 9 p.m. in North Adams on the day the site is built, with Astro Explorer's objects on it.
+     Same map as Astro Explorer (assets/js/ae.js, function sky): stereographic, north up, east left. Used by the Explore menu and the homepage.
+     Call: partialCached "v2/sky-now.html" "sky". Returns a dict: src (the SVG's address), label (such as "9 p.m., December 30"), n (objects in Astro Explorer).
+     Planets and the Moon are left out: they move, and only the live map works out where they are. */ -}}
+{{- $all := partialCached "ae/all.html" "all" }}
+{{- $t := time.AsTime (printf "%sT21:00:00" ((time.In "America/New_York" now).Format "2006-01-02")) "America/New_York" }}
+{{- $rad := math.ToRadians 1.0 }}
+{{- /* Local sidereal time in degrees: Greenwich's, from days since J2000 (Unix time 946728000), plus the longitude */}}
+{{- $days := div (sub $t.Unix 946728000.0) 86400.0 }}
+{{- $lst := add 280.46061837 (mul 360.98564736629 $days) -73.1 }}
+{{- $lat := mul 42.7 $rad }}{{ $sl := math.Sin $lat }}{{ $cl := math.Cos $lat }}
+{{- $s := newScratch }}
+{{- $s.Set "lines" slice }}{{ $s.Set "stars" slice }}{{ $s.Set "dots" slice }}
+{{- range hugo.Data.ae_sky.lines }}{{ $pen := "M" }}{{ $d := slice }}
+  {{- range . }}
+    {{- $h := mul (sub $lst (index . 0)) $rad }}{{ $dec := mul (index . 1) $rad }}{{ $sd := math.Sin $dec }}{{ $cd := math.Cos $dec }}{{ $ch := math.Cos $h }}
+    {{- $z := add (mul $sl $sd) (mul $cl $cd $ch) }}
+    {{- if gt $z -0.3 }}{{ $k := div 100.0 (add 1.0 $z) }}
+      {{- $d = $d | append (printf "%s%.1f %.1f" $pen (mul $cd (math.Sin $h) $k) (mul (sub (mul $sl $cd $ch) (mul $cl $sd)) $k)) }}{{ $pen = "L" }}
+    {{- else }}{{ $pen = "M" }}{{ end }}
+  {{- end }}
+  {{- $s.Add "lines" (slice (delimit $d "")) }}
+{{- end }}
+{{- range hugo.Data.ae_sky.stars }}{{ if le (index . 2) 4.2 }}
+  {{- $h := mul (sub $lst (index . 0)) $rad }}{{ $dec := mul (index . 1) $rad }}{{ $sd := math.Sin $dec }}{{ $cd := math.Cos $dec }}{{ $ch := math.Cos $h }}
+  {{- $z := add (mul $sl $sd) (mul $cl $cd $ch) }}
+  {{- if gt $z 0.0 }}{{ $k := div 100.0 (add 1.0 $z) }}
+    {{- $s.Add "stars" (slice (printf `<circle cx="%.1f" cy="%.1f" r="%.2f"/>` (mul $cd (math.Sin $h) $k) (mul (sub (mul $sl $cd $ch) (mul $cl $sd)) $k) (math.Max 0.4 (sub 1.7 (mul 0.32 (index . 2)))))) }}
+  {{- end }}
+{{- end }}{{ end }}
+{{- $color := dict "galaxy" "#ff9d8a" "open" "#f3d35a" "globular" "#f3d35a" "nebula" "#6fe0b4" "snr" "#6fe0b4" "planetary" "#6fe0b4" }}
+{{- range $all }}{{ $c := index $color .kind }}{{ if and $c (ne .ra nil) (ne .dec nil) }}
+  {{- $h := mul (sub $lst .ra) $rad }}{{ $dec := mul .dec $rad }}{{ $sd := math.Sin $dec }}{{ $cd := math.Cos $dec }}{{ $ch := math.Cos $h }}
+  {{- $z := add (mul $sl $sd) (mul $cl $cd $ch) }}
+  {{- /* 0.259 is the sine of 15 degrees up, where Astro Explorer starts to dim things */}}
+  {{- if gt $z 0.259 }}{{ $k := div 100.0 (add 1.0 $z) }}
+    {{- $s.Add "dots" (slice (printf `<circle cx="%.1f" cy="%.1f" r="1.7" fill="%s"/>` (mul $cd (math.Sin $h) $k) (mul (sub (mul $sl $cd $ch) (mul $cl $sd)) $k) $c)) }}
+  {{- end }}
+{{- end }}{{ end }}
+{{- $svg := printf `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-102 -102 204 204" width="408" height="408"><defs><clipPath id="c"><circle r="100"/></clipPath></defs><circle r="100" fill="#070d1a"/><g clip-path="url(#c)"><path d="%s" fill="none" stroke="#5f7db8" stroke-width=".6"/><g fill="#dfe7f7">%s</g>%s</g><circle r="100" fill="none" stroke="#c9a54a" stroke-width="1.6"/></svg>` (delimit ($s.Get "lines") "") (delimit ($s.Get "stars") "") (delimit ($s.Get "dots") "") }}
+{{- return dict "src" (resources.FromString "images/sky-now.svg" $svg).RelPermalink "label" ($t.Format "9 p.m., January 2") "n" (len $all) -}}

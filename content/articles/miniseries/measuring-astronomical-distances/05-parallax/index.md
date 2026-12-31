@@ -9,6 +9,7 @@ thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 miniseries: "measuring-astronomical-distances"
 miniseries-sequence: 5
+question: "How do we know how far away a star is?"
 ---
 
 <!-- TRY 2 — v5: author pass through "Three Bets" merged with drafted later sections (2026-10-17). Framing: project doc measuring-distances-framing.md.

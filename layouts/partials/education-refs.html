@@ -1,0 +1,9 @@
+{{- /* v2.1 education: every live article an education page refers to: its source_articles, then the
+     articles its text links to with the article-link shortcode. Links to other education pages are left out.
+     Used by the Education Hub cell in the article sidebar (and by Related, to avoid repeats).
+     Call: partialCached "education-refs.html" PAGE PAGE.RelPermalink . Returns a slice of pages. */ -}}
+{{- $out := partial "education-sources.html" . -}}
+{{- range findRESubmatch `article-link\s[^>]*?path="([^"]+)"` .RawContent -}}
+  {{- with site.GetPage (index . 1) }}{{ if and .IsPage (ne .Section "education") (not (in $out .)) }}{{ $out = $out | append . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

@@ -1,0 +1,57 @@
+{{- /* LEARN/EDUCATE menu card (v2.1): two equal halves, then the Quizzes cell on the right, built like the Constellations cell in Explore. Left: Knowledge Hub and its 3 newest pages.
+     Right: Education Hub and its 3 newest activities, with grade chips. Same on every page, so nav.html calls it with partialCached. */}}
+{{- /* Knowledge Hub: every article in a topic (data/knowledge_hub.yaml). $khTopic: address -> title of its first topic */}}
+{{- $kh := slice }}{{ $khTopic := dict }}
+{{- range hugo.Data.knowledge_hub.groups }}{{ range .topics }}{{ $t := partialCached "kh-topic.html" . . }}{{ with $t.page }}{{ $name := .LinkTitle }}{{ range $t.pages }}{{ if not (index $khTopic .RelPermalink) }}{{ $kh = $kh | append . }}{{ $khTopic = merge $khTopic (dict .RelPermalink $name) }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- $kh = sort $kh "PublishDate" "desc" }}
+{{- $eh := (where site.RegularPages "Section" "education").ByPublishDate.Reverse }}
+{{- $halves := slice
+  (dict "label" "Learn" "page" (site.GetPage "/knowledge-hub") "say" hugo.Data.home_features.menu.knowledge "sub" "Newest in the Knowledge Hub" "items" $kh "kind" "kh")
+  (dict "label" "Educate" "page" (site.GetPage "/education") "say" hugo.Data.home_features.menu.education "sub" "Newest in the Education Hub" "items" $eh "kind" "eh") }}
+<div class="v2nav-panel" id="v2nav-learn" hidden>
+  <div class="v2nav-grid v2nav-grid-learn">
+    {{- range $h := $halves }}{{ with $h.page }}
+    <div>
+      <div class="v2nav-label">{{ $h.label }}</div>
+      {{- /* The box that promotes each hub. Words: data/home_features.yaml */}}
+      <a class="v2nav-promo" href="{{ .RelPermalink }}">
+        <span class="v2nav-promotext"><span class="t">{{ .LinkTitle }}</span><span class="d">{{ $h.say.blurb }}</span><span class="v2nav-go">{{ $h.say.cta }} →</span></span>
+      </a>
+      {{- with first 3 $h.items }}
+      <div class="v2nav-sub v2nav-learnsub">{{ $h.sub }}</div>
+      {{- range $p := . }}
+      {{- $meta := "" }}{{ $chips := slice }}
+      {{- if eq $h.kind "eh" }}
+        {{- $parts := slice }}{{ with $p.Params.activity }}{{ if reflect.IsMap . }}{{ with partial "education-list.html" .type }}{{ $parts = $parts | append (delimit . ", " | strings.FirstUpper) }}{{ end }}{{ end }}{{ end }}
+        {{- with $p.Params.activity }}{{ if reflect.IsMap . }}
+          {{- with partial "education-list.html" .time }}{{ $parts = $parts | append (delimit . ", ") }}{{ end }}
+          {{- $chips = partial "education-list.html" .levels }}
+        {{- end }}{{ end }}
+        {{- $meta = delimit $parts " · " }}
+      {{- else }}
+        {{- $meta = index $khTopic $p.RelPermalink }}
+      {{- end }}
+      <a class="v2nav-row v2nav-learnrow" href="{{ $p.RelPermalink }}">
+        <span class="v2nav-learnpic">{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ if ne .MediaType.SubType "svg" }}{{ with .Fill "120x120 Center webp" }}<img src="{{ .RelPermalink }}" width="60" height="60" alt="" loading="lazy">{{ end }}{{ end }}{{ end }}{{ end }}</span>
+        <span><span class="v2nav-rowtitle">{{ $p.LinkTitle }}</span><span class="v2nav-rowmeta">{{ $meta }}</span>
+          {{- with $chips }}<span class="v2nav-chips"><span class="v2s-vh">Grades: </span>{{ range $i, $c := . }}{{ if $i }}<span class="v2s-vh">, </span>{{ end }}<span class="v2nav-chip">{{ replace (strings.FirstUpper $c) "-" "–" }}</span>{{ end }}</span>{{ end }}</span>
+      </a>
+      {{- end }}{{ end }}
+    </div>
+    {{- end }}{{ end }}
+    {{- with (where site.RegularPages "Section" "quizzes").ByPublishDate.Reverse }}
+    {{- $quizzes := . }}{{ $q := index . 0 }}
+    <div class="v2nav-box v2nav-quizbox">
+      <span class="v2nav-label">Quizzes</span>
+      <a class="v2nav-ch-latest" href="{{ $q.RelPermalink }}">
+        {{- with $q.Params.thumbnail }}{{ with $q.Resources.GetMatch . }}{{ if ne .MediaType.SubType "svg" }}{{ with .Fill "120x120 Center webp" }}<img src="{{ .RelPermalink }}" width="60" height="60" alt="" loading="lazy">{{ end }}{{ end }}{{ end }}{{ end }}
+        <span><span class="v2nav-boxmeta">Newest quiz</span><span class="v2nav-boxtitle">{{ $q.LinkTitle }}</span></span>
+      </a>
+      <a class="v2nav-link" href="/quizzes/"><span class="t">All quizzes</span><span class="d">{{ len $quizzes }} to try</span></a>
+      {{- range first 2 (after 1 $quizzes) }}
+      <a class="v2nav-link" href="{{ .RelPermalink }}"><span class="t">{{ .LinkTitle }}</span><span class="d">{{ .PublishDate.Format "Jan 2, 2006" }}</span></a>
+      {{- end }}
+    </div>
+    {{- end }}
+  </div>
+</div>

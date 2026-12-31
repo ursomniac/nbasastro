@@ -12,6 +12,7 @@ dso_caldwell: ["17", "18", "51"]
 dso_ngc: ["147", "185", "1156", "1569"]
 dso_other: ["IC 10", "IC 1613", "PGC 143", "WLM"]
 
+knowledgepaths: ["outward:galaxies"]
 ---
 
 ## Introduction

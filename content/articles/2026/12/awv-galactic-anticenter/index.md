@@ -10,6 +10,8 @@ banner: "banner.webp"
 dso_messier: ["1", "35", "67", "79"]
 dso_ngc: ["2158", "2419"]
 stars_bright: ["Elnath"]
+knowledgepaths: ["outward:milky-way"]
+question: "Which way is the edge of our galaxy?"
 ---
 
 ## Introduction

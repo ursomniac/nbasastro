@@ -6,7 +6,6 @@ description: "See Venus and Jupiter's rare close encounter in the early-evening 
 byline: "The two brightest planets in the early-evening sky"
 authors: ["bob-donahue"]
 series: ["planet-watch", "observing-challenges"]
-knowledgetopics: ["observing"]
 sso_planets: ["Venus", "Jupiter"]
 
 challenge:

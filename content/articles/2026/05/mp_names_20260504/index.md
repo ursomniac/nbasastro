@@ -6,7 +6,6 @@ byline: "A look at (potentially) interesting new names of asteroids."
 authors: ["gareth-williams"]
 series: ["Gareth Talks about Asteroids"]
 tags: ["ASTEROID NAMES", "WGSBN"]
-knowledgetopics: ["astronomy"]
 sso_asteroids: ["(30578) Lawless", "(79871) Earthrise", "(152341) Rupesnigra", "(280924) Eurypterus", "(666312) Aroneisenberg"]
 
 ---

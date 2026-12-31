@@ -3,7 +3,6 @@ title: "Smart Scope Gems: Summer"
 date: 2026-07-30
 authors: ["bob-donahue"]
 series: ["smart-scopes"]
-knowledgetopics: ["observing-guides", "imaging"]
 description: "Eleven summer targets worth imaging with your smart scope — from overlooked deep-sky objects to familiar names that deliver more than you'd expect."
 thumbnail: "thumbnail.webp"
 banner: "banner.webp"
@@ -12,6 +11,7 @@ dso_caldwell: ["27", "33", "34", "57"]
 dso_messier: ["55", "75"]
 dso_ngc: ["6217", "6559", "6781", "6814", "6819", "6822", "6888", "6960", "6992", "6995"]
 dso_other: ["DWB 111"]
+knowledgepaths: ["season:summer"]
 ---
 
 {{< nbas-image src="veil-s30-70min.webp" fullwidth="true" >}}

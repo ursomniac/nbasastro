@@ -5,8 +5,8 @@ description: "Learn how altitude and azimuth help you locate objects in the sky 
 byline: "Three angles that affect observing"
 authors: ["bob-donahue"]
 series: ["how-the-sky-works"]
-knowledgetopics: ["observing"]
 math: true
+knowledgepaths: ["turning:2"]
 ---
 
 ## Introduction

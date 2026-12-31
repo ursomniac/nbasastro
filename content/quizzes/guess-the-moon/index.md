@@ -4,7 +4,6 @@ byline: "Can you identify these moons of our solar system?"
 date: 2026-05-12
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Can you identify these moons of our solar system? Eight questions, one large image each — pick the right moon from four choices."
 thumbnail: "phobos_mars.webp"

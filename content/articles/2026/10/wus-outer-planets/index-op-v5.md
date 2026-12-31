@@ -3,7 +3,6 @@ title: "What's Up: Outer Planets"
 date: 2026-10-18
 authors: ["bob-donahue"]
 series: ["whats-up-in-the-sky"]
-knowledgetopics: ["observing-guides"]
 byline: "From the easiest planet in the sky to the hardest dwarf planet in the solar system — all in one patch of October sky."
 description: "Saturn, Uranus, Neptune, and dwarf planet Eris are in the Fall sky. Observing tips, and some smart-scope imaging challenges are presented."
 thumbnail: "thumbnail.webp"

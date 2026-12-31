@@ -19,8 +19,8 @@ profile_data:
   "Area": 109 sq degrees (84th)
 
 # Taxonomy refs:
-stars_variable: ["Delta Sci"]
-stars_bright: ["Delta Sci"]
+stars_variable: ["Delta Sct"]
+stars_bright: ["Delta Sct"]
 dso_messier: ["11", "26"]
 dso_ngc: ["6712"]
 dso_other: ["Barnard 104", "Scutum Star Cloud"]

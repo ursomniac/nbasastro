@@ -1,0 +1,21 @@
+{{- /* v2.1 education: the facts of one page as label + value rows, blank ones left out.
+     A field nobody has listed here still shows, under its own name.
+     Safety and materials have their own places on the page.
+     Call: partial "education-facts.html" PAGE . Returns a slice of dicts (label, value,
+     cell: 1 = At a glance, 2 = Time and place). */ -}}
+{{- $out := slice -}}
+{{- $a := .Params.activity -}}
+{{- if reflect.IsMap $a -}}
+  {{- $order := slice "type" "levels" "skill" "group" "tested_by" "time" "prep" "setting" "space" "season" "equipment" -}}
+  {{- $first := slice "type" "levels" "skill" "group" "tested_by" -}}
+  {{- $labels := dict "type" "Type" "group" "Done by" "levels" "Grades" "skill" "Level" "time" "Time" "prep" "Prep" "space" "Space" "setting" "When and where" "season" "Season" "equipment" "Equipment" "tested_by" "Tried by" -}}
+  {{- $keys := $order -}}
+  {{- range $k, $_ := $a }}{{ if not (in (slice "safety" "materials") $k) }}{{ if not (in $order $k) }}{{ $keys = $keys | append $k }}{{ end }}{{ end }}{{ end -}}
+  {{- range $keys -}}
+    {{- $k := . -}}
+    {{- $vals := slice -}}
+    {{- range partial "education-list.html" (index $a $k) }}{{ $vals = $vals | append (. | replaceRE "([a-z])-([a-z])" "$1 $2") }}{{ end -}}
+    {{- with $vals }}{{ $out = $out | append (dict "label" (index $labels $k | default ($k | humanize)) "value" (delimit . ", " | strings.FirstUpper) "cell" (cond (in $first $k) 1 2)) }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

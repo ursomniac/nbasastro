@@ -1,0 +1,433 @@
+# The Knowledge Hub, in one file.
+#   PART 1  the paths, and the keys for tagging articles
+#   PART 2  the topics: what counts as Stars, Galaxies and so on. Paths draw on them, and each has its own page.
+#
+# ==================== PART 1: THE PATHS ====================
+# Their ids are the keys you use in an article's front matter:
+#
+#   knowledgepaths: ["new", "outward:solar-system", "know:people:2", "-season:spring"]
+#     new                    the path "new" (its first section)
+#     outward:solar-system   one section of a path
+#     know:people:2          second in that section. Without a number: after the numbered ones, newest first.
+#     -season:spring         keep it out of a section it would join by itself
+#   On a quiz or activity, a path's id alone puts it at the end of that path.
+#
+#   question: "Why are some stars red and others blue?"     adds a card to the question deck, and a line under the article's title
+#
+# A key that matches nothing here is listed in the box at the bottom of the page (on your computer only) and in the build log.
+#
+# THE KNOBS
+# promote: one path's id. It moves to the front, opens first and says "Featured". Leave "" for none.
+# off: true under a path hides it; delete the line, or say off: false, to bring it back.
+# Paths and sections show in the order they have here. If you change an id, change the tags that use it.
+#
+# EACH PATH'S OWN PAGE, so search engines can find it
+# address: the page is /knowledge-hub/ADDRESS/. Don't change it once the site is live, or links to it will break. No address, no page.
+# page_title: the page's heading, and its title in search results. The short title is used if you leave it out.
+# description: for search results. intro: the paragraph under the heading.
+# opens: YYYY-MM-DD, for a path whose first article isn't out yet. The page doesn't exist until then.
+#
+# WHAT EARNS A PATH
+# Something to learn in order (a miniseries, a guide, a learning series), or a mix that crosses series.
+# A path that would only repeat one series page doesn't: link to the series instead.
+#
+# A SECTION (under legs) is one of:
+#   miniseries: SLUG   every part, from data/miniseries/SLUG.yaml; parts to come say so
+#   guide: FOLDER      the guide's front page, then its chapters by weight
+#   (neither)          the articles tagged for it, then the newest that join by themselves:
+#       topic: SLUG      from that topic (PART 2). Also adds the side trip link.
+#       series: [SLUG]   from these series
+#       newest: N        how many may join (2 if not given; 0 for none)
+#       days: N          only articles this recent; they drop off again by themselves
+#       months: [N]      the section's time of year. It opens at the top in those months and is folded away the rest
+#                        of the year, and only collects articles published in them. Extra ones wait under "N more for Fall".
+# A new miniseries (a new file in data/miniseries/) that no path uses gets its own path when its first part is published.
+#
+# THE END OF A PATH
+# An activity joins when one of its source_articles is on the path. A quiz joins when it names a topic the path uses:
+#   knowledgetopics: ["stars"]
+# finish_topics: topics to take quizzes from, for a path whose sections have no topic.
+# To put a quiz or activity first, tag it with the path: knowledgepaths: ["distance"]
+
+promote: ""
+
+paths:
+  - id: new
+    finish_topics: [observing-skills]
+    title: "I'm new to this"
+    hook: "Eyes only. Nothing to buy."
+    address: new-to-stargazing
+    page_title: "New to stargazing? Start with just your eyes"
+    description: "Start stargazing with nothing but your eyes: adapt to the dark, judge how dark your sky is, and find your first bright stars and constellations."
+    intro: "You don't need a telescope to begin. Give your eyes time to adjust to the dark, find out how dark your sky really is, then learn a few bright stars and patterns to steer by."
+    legs:
+      - id: start
+        title: "Start with these"
+        series: [getting-started]
+        newest: 3
+  - id: season
+    title: "What can I look at now?"
+    hook: "This season first. The rest of the year is folded away."
+    address: what-can-i-look-at-now
+    page_title: "What can I see in the night sky right now?"
+    description: "What to look for in the night sky this season: planets, meteor showers, bright stars and deep-sky objects, with the rest of the year ready for planning ahead."
+    intro: "The sky changes with the seasons, and so does this path. It starts with what's up now, then what suits the time of year. Thinking ahead? The other seasons are folded away below, each with its months."
+    legs:
+      - id: now
+        title: "Right now"
+        series: [planet-watch, moon-watch, meteor-watch, whats-up-in-the-sky]
+        days: 60
+        newest: 3
+      - id: winter
+        title: "Winter"
+        months: [12, 1, 2]
+        series: [whats-up-in-the-sky, meteor-watch, closer-look, wider-view]
+        newest: 5
+      - id: spring
+        title: "Spring"
+        months: [3, 4, 5]
+        series: [whats-up-in-the-sky, meteor-watch, closer-look, wider-view]
+        newest: 5
+      - id: summer
+        title: "Summer"
+        months: [6, 7, 8]
+        series: [whats-up-in-the-sky, meteor-watch, closer-look, wider-view]
+        newest: 5
+      - id: fall
+        title: "Fall"
+        months: [9, 10, 11]
+        series: [whats-up-in-the-sky, meteor-watch, closer-look, wider-view]
+        newest: 5
+  - id: outward
+    title: "Take me outward"
+    hook: "From the planets to other galaxies."
+    address: take-me-outward
+    page_title: "What's out there? From the planets to other galaxies"
+    description: "Travel outward from the Solar System to the stars, nebulae, star clusters, the Milky Way and the galaxies beyond, one stop at a time."
+    intro: "Start with our own Solar System and keep going: the stars, the nebulae and clusters among them, the galaxy they all belong to, and then the galaxies beyond it. Each stop is farther away than the last."
+    legs:
+      - id: solar-system
+        title: "The Solar System"
+        topic: solar-system
+      - id: stars
+        title: "Stars"
+        topic: stars
+      - id: nebulae
+        title: "Nebulae and clusters"
+        topic: nebulae-and-clusters
+      - id: milky-way
+        title: "The Milky Way"
+        topic: milky-way
+      - id: galaxies
+        title: "Other galaxies"
+        topic: galaxies
+  - id: turning
+    finish_topics: [sky-overhead]
+    title: "Why does the sky move?"
+    hook: "One turning sky, and what people worked out from it."
+    address: why-does-the-sky-move
+    page_title: "Why does the sky move?"
+    description: "Why the stars rise, cross the sky and set, why some never set at all, and what people worked out from watching one turning sky."
+    intro: "Watch the sky for an hour and it moves. Stars rise and set, a few never do, and the whole pattern shifts with the seasons. This path explains why, and what people worked out from it."
+    legs:
+      - miniseries: as-the-sky-turns
+      - id: more
+        title: "More on how the sky works"
+        series: [how-the-sky-works]
+  - id: distance
+    finish_topics: [measuring-the-universe]
+    title: "How far away is it all?"
+    hook: "How we know, one step at a time."
+    address: how-far-away-is-it-all
+    page_title: "How do we know how far away the stars and galaxies are?"
+    description: "How astronomers measure distance, one step at a time: from the Earth and Sun, to the nearest stars, to the edge of the observable universe."
+    intro: "Nobody has ever stretched a tape measure to a star. Astronomers get there in steps, and each step depends on the one before it. Follow them in order, from the Earth and Sun to the edge of the observable universe."
+    legs:
+      - miniseries: measuring-astronomical-distances
+  - id: know
+    title: "How do we know all this?"
+    hook: "The ideas astronomers lean on, and the people who worked them out."
+    address: how-do-we-know-all-this
+    page_title: "How do astronomers know all this?"
+    description: "The ideas astronomers lean on, such as magnitudes and the Hertzsprung-Russell diagram, and the people who worked them out."
+    intro: "Behind every fact about the sky is somebody who found a way to work it out. This path takes the ideas first, the ones astronomers use every day, and then the people and the stories behind them."
+    legs:
+      - id: ideas
+        title: "The ideas"
+        series: [astronomical-frameworks]
+        newest: 5
+      - id: people
+        title: "The people"
+        series: [historical-perspectives]
+        newest: 3
+  - id: telescope
+    finish_topics: [telescopes]
+    title: "Help me choose a telescope"
+    hook: "Read this before you spend any money."
+    address: choosing-a-telescope
+    page_title: "How do I choose my first telescope?"
+    description: "A beginner's guide to choosing a telescope: the kinds, the mounts, the numbers that matter, and what to know before you spend any money."
+    intro: "Telescopes come in a lot of kinds, at a lot of prices, with a lot of unfamiliar words attached. Read this before you spend any money. It takes you through the choices a chapter at a time."
+    legs:
+      - guide: /guides/telescopes-beginner
+  - id: view
+    finish_topics: [telescopes]
+    title: "What will I see in it?"
+    hook: "Magnification, field of view and the rest, for the scope you own."
+    address: what-will-i-see-through-a-telescope
+    page_title: "What will I see through my telescope?"
+    opens: 2027-02-10
+    description: "What you'll really see through your telescope: magnification, field of view, eye relief, and why things drift out of sight, worked out for the scope you own."
+    intro: "How big will it look? How much sky fits in the view? Why did it just drift away? Each article answers one practical question, with a little arithmetic you can do for the scope you own."
+    legs:
+      - miniseries: fields-of-view
+      - id: more
+        title: "More on telescopes and observing"
+        series: [telescopes-and-observing]
+        newest: 5
+  - id: smart
+    finish_topics: [smart-scopes]
+    title: "How do I get the most from my smart scope?"
+    hook: "You've got the pretty pictures. Now go find something."
+    address: get-the-most-from-a-smart-scope
+    page_title: "How do I get the most from my smart scope?"
+    description: "Got a smart scope? Go past the pretty pictures: find out what it can really show you, then hunt down asteroids, Pluto, one of Saturn's faint moons and dwarf planets."
+    intro: "Your scope finds things and takes the picture for you, so what's left for you to do? Plenty. Start with what it can really show you, then take on the challenges, from asteroids to dwarf planets, each one fainter than the last. These targets move, so look up where each one is before you go out. Then see what you can find in your own pictures."
+    legs:
+      - id: start
+        title: "Start here"
+      - id: challenge
+        title: "Take a challenge"
+      - id: measure
+        title: "Find something in your own picture"
+
+# Shown under every path, whichever one is open.
+everyone:
+  page: /articles/2026/05/touch-the-stars
+  image: "tts/saturn.webp"
+  title: "Astronomy belongs to everyone"
+  text: "Saturn's rings you can feel. The stars of Orion, raised on a page. Bob went to a workshop on sharing the sky with people who can't see it, and came home with ideas for all of us."
+
+# ==================== PART 2: THE TOPICS ====================
+# Each topic has a page, /knowledgetopics/SLUG/, which holds everything on it: the "side trip" links on a path go there.
+# A new topic needs content/knowledgetopics/SLUG/_index.md, with its title and description.
+#
+# HOW AN ARTICLE JOINS A TOPIC
+#   by itself: from its series (collect, under the topic) or its object_type (object_types, below the topics)
+#   by tag:    knowledgetopics: ["stars"]. Use only the topics in this file; anything else is reported in the build log.
+#   by hand:   pages, under the topic. An article listed by hand anywhere is never moved by the rules above.
+#
+# pic: the article folder and image for the topic's picture. fallback: used until that article is live. credit: for a member's photo.
+# more: an extra link on the topic's page.
+
+# groups: the order of the topics. "out" runs from nearest to farthest.
+groups:
+  - id: "out"
+    title: "How far out do you want to go?"
+    blurb: "Start above your own roof and keep going. Each stop is farther away than the last."
+    topics: ["sky-overhead", "solar-system", "stars", "nebulae-and-clusters", "milky-way", "galaxies", "measuring-the-universe"]
+  - id: "do"
+    title: "See it for yourself"
+    blurb: "The practical side: using your eyes, choosing equipment and taking pictures."
+    topics: ["observing-skills", "telescopes", "smart-scopes"]
+
+topics:
+  sky-overhead:
+    collect: [how-the-sky-works]
+    scale: "Right above you"
+    pic: ["/articles/miniseries/as-the-sky-turns/01-turning-sky", "startrails-sw-2026-02-08.webp"]
+    credit: "Michael A. Archer, NBAS"
+    fallback: ["/articles/2026/08/hsw-bortle", "banner.webp"]
+    pages:
+      - /articles/miniseries/as-the-sky-turns/01-turning-sky
+      - /articles/miniseries/as-the-sky-turns/02-stars-that-never-set
+      - /articles/miniseries/as-the-sky-turns/03-when-is-it-up
+      - /articles/miniseries/as-the-sky-turns/04-skys-clock
+      - /articles/2026/05/coordinate-systems
+      - /articles/2026/05/alt-az-air-mass
+      - /articles/2026/08/hsw-bortle
+      - /articles/2026/08/political-constellations
+    quizzes: [/quizzes/guess-the-constellation]
+    activities: [/education/measure-your-latitude]
+    more: { text: "All the constellations", url: "/constellations/" }
+  solar-system:
+    collect: [planet-watch, meteor-watch, moon-watch]
+    scale: "Light-minutes to light-hours away"
+    pic: ["/articles/2026/09/saturn-returns", "banner.webp"]
+    pages:
+      - /articles/miniseries/measuring-astronomical-distances/02-solar-system-scale
+      - /articles/2026/12/hp-first-asteroids
+      - /articles/2026/10/wus-outer-planets
+      - /articles/2026/09/saturn-returns
+      - /articles/2027/01/pw-jupiter-returns
+      - /articles/2027/02/pw-mars-returns
+      - /articles/2027/01/pw-mercury-2702
+      - /articles/2026/08/challenge-pluto
+      - /articles/2026/05/dwarf-planet-challenge
+      - /articles/2026/09/imaging-challenge-phoebe
+      - /articles/2026/10/fall-asteroids
+      - /articles/2026/12/winter-meteors
+      - /articles/2026/09/fall-meteors
+    quizzes: [/quizzes/guess-the-planet, /quizzes/guess-the-moon, /quizzes/sso-features]
+    activities: [/education/earth-and-moon-with-two-balls]
+  stars:
+    scale: "From 4 light-years away"
+    pic: ["/articles/2026/09/awv-perseus-arm", "ngc_869+ngc_884-s50-10m.webp"]
+    pages:
+      - /articles/2026/12/wus-winter-star-colors
+      - /articles/2026/10/af-magnitude
+      - /articles/2026/06/hr-diagram
+      - /articles/2026/07/summer-triangle
+      - /articles/2026/06/arcturus
+      - /articles/2026/11/acl-mira
+      - /articles/2026/04/t-coronae-borealis
+      - /articles/2026/07/barnards-star
+      - /articles/2026/09/object-61cyg
+      - /articles/2026/08/object-gliese-710
+      - /articles/2026/10/acl-fomalhaut
+      - /articles/2027/01/awv-runaways
+      - /articles/2027/03/acl-hd-95735
+    quizzes: [/quizzes/bright-winter-stars, /quizzes/star-names, /quizzes/pin-the-star, /quizzes/solar-neighborhood, /quizzes/variable-stars]
+    activities: [/education/colors-of-the-stars]
+  nebulae-and-clusters:
+    scale: "Hundreds of light-years and up"
+    pic: ["/articles/2026/07/trifid", "banner.webp"]
+    pages:
+      - /articles/2026/07/trifid
+      - /articles/2027/01/acl-pleiades
+      - /articles/2026/06/object-m57
+      - /articles/2026/09/acl-saturn-nebula
+      - /articles/2027/03/acl-owl-nebula
+      - /articles/2026/08/object-veil
+      - /articles/2027/01/acl-crab
+      - /articles/2026/11/acl-california-nebula
+      - /articles/2026/08/object-tulip
+      - /articles/2026/12/acl-christmas-tree-cluster
+      - /articles/2026/07/ink-spot-and-cluster
+      - /articles/2026/07/old-star-clusters
+      - /articles/2026/08/object-ngc6819
+      - /articles/2027/02/acl-messier-67
+      - /articles/2026/09/object-c16
+      - /articles/2026/09/acl-messier-15
+      - /articles/2026/06/object-m92
+      - /articles/2026/08/object-m54
+    quizzes: [/quizzes/guess-nebula, /quizzes/match-dso-types, /quizzes/messier-winter]
+    activities: [/education/how-many-pleiades]
+  milky-way:
+    scale: "About 100,000 light-years across"
+    pic: ["/articles/miniseries/measuring-astronomical-distances/09-galactic-tour", "m_24-s30-36m.webp"]
+    fallback: ["/articles/2026/07/member-gallery-07a", "IMG_5553.webp"]
+    pages:
+      - /articles/miniseries/measuring-astronomical-distances/09-galactic-tour
+      - /articles/2026/06/milky-way-binocular-tour
+      - /articles/2026/12/awv-galactic-anticenter
+      - /articles/2026/09/awv-perseus-arm
+      - /articles/2026/07/awv-globulars
+      - /articles/miniseries/measuring-astronomical-distances/08-galactic-scale
+  galaxies:
+    scale: "Millions of light-years away"
+    pic: ["/articles/2026/06/object-m101", "banner.webp"]
+    pages:
+      - /articles/2026/09/ss-m31-satellites
+      - /articles/2026/09/awv-galaxy-inclination
+      - /articles/miniseries/measuring-astronomical-distances/10-local-group
+      - /articles/2026/04/m31-clusters
+      - /articles/2026/11/awv-dwarf-galaxies
+      - /articles/2026/11/awv-peculiar-galaxies
+      - /articles/2026/10/acl-stephans-quintet
+      - /articles/2026/06/object-m101
+      - /articles/2026/07/object-c12
+      - /articles/2026/11/acl-c65
+      - /articles/2027/01/acl-hidden-galaxy
+      - /articles/2027/02/acl-c_7
+      - /articles/2027/03/ss-ngc-2903
+      - /articles/2027/03/awv-leo-groups
+      - /articles/2027/03/wus-galaxy-season
+      - /articles/2026/05/challenge-2605-virgo
+    activities: [/education/build-the-local-group]
+  measuring-the-universe:
+    scale: "As far as we can see"
+    pic: ["/articles/2026/05/challenge-2605-virgo", "mchain-93T-PIXRCAABEGHS-full-rotated.webp"]
+    pages:
+      - /articles/miniseries/measuring-astronomical-distances/01-measuring-distance
+      - /articles/miniseries/measuring-astronomical-distances/02-solar-system-scale
+      - /articles/miniseries/measuring-astronomical-distances/03-speed-of-light
+      - /articles/miniseries/measuring-astronomical-distances/04-astronomical-unit
+      - /articles/miniseries/measuring-astronomical-distances/05-parallax
+      - /articles/miniseries/measuring-astronomical-distances/06-parsec-vs-light-years
+      - /articles/miniseries/measuring-astronomical-distances/07-distance-ladder
+      - /articles/miniseries/measuring-astronomical-distances/08-galactic-scale
+      - /articles/miniseries/measuring-astronomical-distances/09-galactic-tour
+      - /articles/miniseries/measuring-astronomical-distances/10-local-group
+      - /articles/miniseries/measuring-astronomical-distances/11-galaxy-ladder
+      - /articles/miniseries/measuring-astronomical-distances/12-extragalactic-scale
+      - /articles/miniseries/measuring-astronomical-distances/13-redshift
+      - /articles/miniseries/measuring-astronomical-distances/14-how-far-can-we-see
+    quizzes: [/quizzes/distances, /quizzes/distance-scavenger-hunt, /quizzes/guess-the-astronomer]
+    activities: [/education/thumb-parallax]
+  observing-skills:
+    collect: [getting-started]
+    pic: ["/articles/2026/09/ms-260916", "IMG_6136.webp"]
+    pages:
+      - /articles/2026/07/dark-adapt
+      - /articles/2027/03/gs-big-dipper
+      - /articles/2026/08/hsw-bortle
+      - /articles/2026/05/alt-az-air-mass
+      - /articles/2026/06/milky-way-binocular-tour
+      - /articles/2026/10/spooky-astronomy
+      - /articles/2026/05/challenge-2605-virgo
+    more: { text: "Tonight's observing conditions", url: "/observe/" }
+  telescopes:
+    collect: [telescopes-and-observing]
+    pic: ["/articles/2026/07/clayton-scope", "clayton_scope.webp"]
+    pages:
+      - /guides/telescopes-beginner
+      - /guides/telescopes-beginner/basics
+      - /guides/telescopes-beginner/types
+      - /guides/telescopes-beginner/mounts
+      - /guides/telescopes-beginner/features
+      - /guides/telescopes-beginner/eyepieces
+      - /guides/telescopes-beginner/gear
+      - /guides/telescopes-beginner/buying
+      - /articles/miniseries/fields-of-view/01-telescopes-and-eyepieces
+      - /articles/miniseries/fields-of-view/02-magnification
+      - /articles/miniseries/fields-of-view/03-field-of-view
+      - /articles/miniseries/fields-of-view/04-eye-relief
+  smart-scopes:
+    collect: [smart-scopes]
+    pic: ["/articles/2026/12/smart-scope-xmas-gift", "banner.webp"]
+    pages:
+      - /guides/telescopes-beginner/smart
+      - /articles/2026/12/smart-scope-xmas-gift
+      - /articles/2026/07/ss-gems-3q26
+      - /articles/2026/08/challenge-pluto
+      - /articles/2026/05/dwarf-planet-challenge
+      - /articles/2026/09/imaging-challenge-phoebe
+      - /articles/2026/10/fall-asteroids
+      - /articles/2026/09/ss-m31-satellites
+      - /articles/2027/03/ss-ngc-2903
+
+# Which topic an article about one object joins, from its object_type. The first line with a matching word wins,
+# so "Dwarf Galaxy" goes to galaxies and "Star Cluster" to clusters.
+object_types:
+  - { topic: galaxies, words: [galaxy, galaxies, quasar] }
+  - { topic: nebulae-and-clusters, words: [cluster, nebula, nebulae, remnant] }
+  - { topic: stars, words: [star, nova, supernova, dwarf, giant, supergiant] }
+
+# Left out on purpose. An article, guide or quiz that is in no topic and not covered here puts a warning in the
+# build log ("Knowledge Hub: ... is in no topic"), so nothing goes missing unnoticed. To answer the warning,
+# add the article to a topic or list it here.
+leave_out:
+  series: ["nbas-newsletter", "nbas-events", "nbas-announcements", "members-skies", "constellation-highlights", "supernova-watch", "gareth-talks-about-asteroids"]
+  pages:
+    - /articles/2026/05/venus-jupiter-2605
+    - /articles/2026/05/touch-the-stars
+    - /articles/2026/06/venus-near-m44
+    - /articles/2026/06/venus-moon-260617
+    - /articles/2026/06/planets-2026
+    - /articles/2026/07/wus-perseids
+    - /articles/2026/08/lunar-eclipse-260827
+    - /articles/2026/08/dione-grazings
+    - /articles/2026/08/wus-fall-preview
+    - /articles/2026/09/pw-jupiter-mars
+    - /articles/2026/11/pw-mars-jupiter

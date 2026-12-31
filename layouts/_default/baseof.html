@@ -9,7 +9,8 @@
          {{ if eq .Section "members" }}{{ partial "baseof_sidebar_members.html" . }}{{ end }} */}}
     <div class="nbas-columns">
 
-      <main class="nbas-main" data-pagefind-body>
+      {{- /* Site search skips a constellation page until an article is tagged with it (content/constellations/_content.gotmpl) */}}
+      <main class="nbas-main"{{ if not (and (eq .Type "constellations") (eq .Kind "term") (eq (len .Pages) 0)) }} data-pagefind-body{{ end }}>
         {{ block "main" . }}{{ end }}
       </main>
     </div>

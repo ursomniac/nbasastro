@@ -3,7 +3,6 @@ title: "Smart Scope Challenge: Pluto!"
 date: 2026-08-27
 authors: ["bob-donahue"]
 series: ["observing-challenges", "smart-scopes"]
-knowledgetopics: ["observing"]
 description: "Pluto is a surprisingly easy smart-scope target. Here's how to catch it, plus the real story behind its discovery and its oversized moon Charon."
 byline: "Everyone's favorite dwarf planet is actually an easy smart-scope target"
 thumbnail: "thumbnail.webp"
@@ -17,6 +16,8 @@ challenge:
   duration: "weeks"
   target: "Pluto"
   window: "Aug-Oct 2026"
+knowledgepaths: ["outward:solar-system", "smart:challenge:2"]
+question: "Can a small telescope find Pluto?"
 ---
 
 {{< challenge-specs >}}

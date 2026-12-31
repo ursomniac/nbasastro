@@ -1,0 +1,18 @@
+{{/* Education Hub cell (v2.1): the activities that refer to this article, in their source_articles
+     or with an article-link in their text (education-refs.html).
+     Worked out from the education page alone, so articles need no front matter for it. */}}
+{{- $page := . }}
+{{- $out := slice }}
+{{- if ne $page.Section "education" }}
+{{- range (where site.RegularPages "Section" "education").ByTitle }}{{ if in (partialCached "education-refs.html" . .RelPermalink) $page }}{{ $out = $out | append . }}{{ end }}{{ end }}
+{{- end }}
+{{- with $out }}
+<section class="v2-cell edu-try">
+  <h2 class="v2-cell-label">Education Hub</h2>
+  {{- range . }}
+  {{- $a := cond (reflect.IsMap .Params.activity) .Params.activity dict }}
+  {{- $note := slice }}{{ range slice "type" "time" }}{{ with partial "education-list.html" (index $a .) }}{{ $note = $note | append (delimit . ", " | strings.FirstUpper) }}{{ end }}{{ end }}
+  <a class="v2-item" href="{{ .RelPermalink }}"><span><span class="v2-itemtitle">{{ .Title }}</span>{{ with $note }}<span class="v2-itemnote">{{ delimit . " · " }}</span>{{ end }}</span></a>
+  {{- end }}
+</section>
+{{- end }}

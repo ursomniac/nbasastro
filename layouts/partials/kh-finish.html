@@ -1,0 +1,2 @@
+{{- /* Knowledge Hub: one quiz or activity at the end of a path. Call with the page. */ -}}
+<li class="kh2-stop"><span class="kh2-dot" aria-hidden="true"></span><a class="kh2-stoplink" href="{{ .RelPermalink }}" data-stop><span class="kh2-words"><span class="kh2-kind">{{ if eq .Section "quizzes" }}Quiz{{ else }}Activity{{ end }}</span><span class="kh2-stoptitle">{{ .LinkTitle }}</span></span></a></li>
