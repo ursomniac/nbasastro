@@ -26,6 +26,8 @@ object_info:
   luminosity: "8500 L☉"
   period: "332 d"
 
+knowledgepaths: ["outward:stars"]
+question: "What did the first known variable star teach us?"
 ---
 
 ## Introduction

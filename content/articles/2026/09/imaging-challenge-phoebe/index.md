@@ -11,6 +11,7 @@ thumbnail: "thumbnail.webp"
 banner: "hero.webp"
 sso_planets: ["Saturn"]
 sso_moons: ["Phoebe"]
+knowledgepaths: ["smart:challenge:3"]
 ---
 
 {{< nbas-image src="hero.webp" fullwidth="true" >}}

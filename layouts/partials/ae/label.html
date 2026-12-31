@@ -1,0 +1,14 @@
+{{- /* An object's label and facts. Call with a term page. Facts: data/ae_objects.json (made by scripts, from OpenNGC and d3-celestial). */ -}}
+{{- $k := .Data.Plural }}{{ $key := printf "%s/%s" $k .Title }}
+{{- $pre := index (dict "dso_messier" "Messier " "dso_caldwell" "Caldwell " "dso_ngc" "NGC ") $k | default "" }}
+{{- $kinds := dict "sso_planets" "Planet" "sso_moons" "Moon" "sso_asteroids" "Asteroid" "sso_comets" "Comet" "sso_meteors" "Meteor shower" "dso_other" "Deep sky" }}
+{{- $o := index hugo.Data.ae_objects $key | default dict }}
+{{- $type := $o.type | default (index $kinds $k) | default "Star" }}
+{{- $kind := $o.kind | default (cond (hasPrefix $k "sso_") "solar" (cond (hasPrefix $k "stars_") "star" "other")) }}
+{{- if and (eq $k "sso_planets") (in (slice "Ceres" "Pluto" "Eris" "Haumea" "Makemake") .Title) }}{{ $type = "Dwarf planet" }}{{ end }}
+{{- $sym := $kind }}{{ if eq $kind "solar" }}{{ $n := lower .Title }}
+{{- $sym = index (dict "sso_planets" (cond (in (slice "mercury" "venus" "mars" "jupiter" "saturn" "uranus" "neptune" "pluto") $n) $n "dwarf") "sso_moons" (cond (eq $n "moon") "luna" "moon") "sso_asteroids" "asteroid" "sso_comets" "comet" "sso_meteors" "meteor") $k | default "dwarf" }}{{ end }}
+{{- /* The same object under another number: only ones that have a page */}}
+{{- $same := slice }}{{ range $o.same }}{{ $p := split . "/" }}{{ with index site.Taxonomies (index $p 0) }}{{ $n := after 1 $p | first 1 }}{{ range . }}{{ if eq .Page.Title (index $n 0) }}{{ $same = $same | append .Page }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- $pages := .Pages }}{{ range $same }}{{ $pages = $pages | union .Pages }}{{ end }}
+{{- return (dict "label" (printf "%s%s" $pre .Title) "name" $o.name "type" $type "kind" $kind "sym" $sym "con" $o.con "best" $o.best "mag" $o.mag "size" $o.size "ra" $o.ra "dec" $o.dec "names" $o.names "id" ($o.id | default $key) "same" $same "pages" $pages "url" .RelPermalink) -}}

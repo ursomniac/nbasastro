@@ -1,0 +1,176 @@
+/* Knowledge Hub: the hub and its path pages. The hub's own shade: the site's navy turned a little toward indigo, with a pale periwinkle line.
+   Fonts, white titles and gold links stay as they are everywhere else. */
+body:has(.kh2) { background: #0f1029; }
+.kh2, .kh2-bar { --k-panel: #1c1f47; --k-line: #9ea6ee; --k-rule: #303566; --k-dim: #bfc3de; --k-gold: #f8d44e; --k-bg: #0f1029; font-family: Barlow, system-ui, sans-serif; }
+.kh2 { font-size: 16px; line-height: 1.5; color: #e0e2f0; padding-bottom: 24px; }
+.kh2 a { text-decoration: none !important; font-weight: 600 !important; }
+.kh2 h1, .kh2 h2, .kh2 h3 { font-family: Marcellus, Georgia, serif; font-weight: 400; color: #fff; border: 0 !important; margin: 0; padding: 0; line-height: 1.2; }
+.kh2 p { margin: 0; }
+.kh2 a:focus-visible, .kh2 button:focus-visible, .kh2-bar a:focus-visible, .kh2-bar button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.kh2 h2:focus { outline: none; }
+
+.kh2-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 540px); gap: 14px 48px; align-items: start; padding: 20px 0 22px; }
+.kh2-head h1 { font-size: 42px; }
+.kh2-head p { margin-top: 6px; font-size: 18px; color: var(--k-dim); }
+
+.kh2-title { align-self: end; }
+.kh2-sky { display: block; width: 100%; max-width: 400px; height: auto; }
+.kh2-sky path { fill: none; stroke: var(--k-line); stroke-width: 1.4; }
+.kh2-sky .kh2-fig { opacity: .75; }
+.kh2-sky .kh2-way { stroke: var(--k-gold); stroke-dasharray: 2 7; stroke-linecap: round; opacity: .8; }
+.kh2-sky circle { fill: #fff; }
+
+/* Questions: a small deck, with the next cards peeking out behind */
+.kh2-ask { grid-column: 2; grid-row: 1 / span 2; padding-right: 12px; }
+.kh2-ask h2 { font-size: 21px; margin-bottom: 10px; }
+.kh2-card { position: relative; background: var(--k-panel); border: 1px solid var(--k-line); border-radius: 12px; box-shadow: 6px 6px 0 -1px var(--k-bg), 6px 6px 0 0 #5a62a8, 12px 12px 0 -1px var(--k-bg), 12px 12px 0 0 #3d4480; }
+.kh2-card > a { display: flex; gap: 18px; align-items: center; height: 158px; box-sizing: border-box; padding: 14px 18px 8px 14px; }
+.kh2-card img { flex: 0 0 136px; width: 136px; height: 136px !important; object-fit: cover; border-radius: 8px; }
+.kh2-card img[hidden] { display: none; }
+.kh2-qtext { display: block; font-family: Marcellus, Georgia, serif; font-size: 23px; line-height: 1.25; font-weight: 400; color: #fff; }
+.kh2-qread { display: block; margin-top: 8px; font-size: 15px; line-height: 1.35; font-weight: 400; color: var(--k-dim); }
+.kh2-qread b { font-weight: 600; color: var(--k-gold); }
+.kh2-card > a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.kh2-flip { display: flex; align-items: center; gap: 12px; padding: 6px 14px 12px; }
+.kh2-flip[hidden] { display: none; }
+.kh2-flip button { min-height: 40px; padding: 0 18px; font: 600 16px Barlow, sans-serif; color: #fff; background: none; border: 1px solid var(--k-line); border-radius: 20px; cursor: pointer; }
+.kh2-flip #kh2-prev { padding: 0 15px; }
+.kh2-flip #kh2-next { background: var(--k-line); color: var(--k-bg); }
+.kh2-flip button:hover { background: #fff; color: var(--k-bg); }
+.kh2-flip span { margin-left: auto; order: 3; font-size: 15px; color: var(--k-dim); }
+@media (prefers-reduced-motion: no-preference) { .kh2-card > a.is-new { animation: kh2-flip .28s ease-out; } }
+@keyframes kh2-flip { from { opacity: 0; transform: translateX(24px); } }
+
+/* The choices */
+.kh2-choose { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; scroll-margin-top: 12px; }
+/* Nine paths: three rows of three, so the last card isn't alone */
+@media (min-width: 901px) { .kh2-choose:has(> :nth-child(9):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.kh2-choose a { display: flex; flex-direction: column; padding: 12px 16px 13px; background: var(--k-panel); border: 1px solid transparent; border-radius: 8px; }
+.kh2-choose a:hover { border-color: var(--k-line); }
+.kh2-ct { font-family: Marcellus, Georgia, serif; font-size: 21px; line-height: 1.25; font-weight: 400; color: #fff; }
+.kh2-ch { font-size: 15px; font-weight: 400; color: #e0e2f0; }
+.kh2-ck { margin-top: auto; padding-top: 4px; font-size: 14px; font-weight: 400; color: var(--k-dim); }
+
+/* One path: its name and section links on top, then the line */
+.kh2-path { padding-top: 36px; scroll-margin-top: 0; }
+.kh2-pathhead { margin-bottom: 26px; }
+.kh2-pathhead h2 { font-size: 34px; }
+.kh2-pathhead p { margin-top: 4px; font-size: 18px; color: var(--k-dim); }
+.kh2-pathhead h1 { font-size: 40px; }
+.kh2-pathhead h1 + p { margin-top: 8px; max-width: 760px; }
+.kh2-crumb { display: inline-block; padding: 4px 0; color: var(--k-gold) !important; }
+.kh2-one .kh2-path { padding-top: 14px; }
+.kh2-others { margin: 44px 0 14px !important; font-size: 26px; }
+.kh2-one > .kh2-pathhead { padding-top: 14px; }
+/* The question an article answers, under its title */
+.kh2-asked { margin: 0 0 12px; font-family: Barlow, system-ui, sans-serif; font-size: 17px; color: #bfc3de; }
+.kh2-asked b { font-weight: 600; color: #fff; }
+.kh2-legs { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; }
+.kh2-legs li { margin: 0; }
+.kh2-legs a { display: block; padding: 7px 16px; color: #fff !important; border: 1px solid var(--k-rule); border-radius: 20px; }
+.kh2-legs a:hover { border-color: var(--k-line); color: var(--k-gold) !important; }
+.kh2-back { padding: 6px 0; color: var(--k-gold) !important; }
+
+/* A slight indent for the line; change margin-left to adjust it */
+.kh2-line { position: relative; max-width: 900px; margin-left: 20px; }
+.kh2-line::before { content: ""; position: absolute; left: 14px; top: 14px; bottom: 18px; width: 2px; background: var(--k-line); }
+.kh2-leg { position: relative; padding: 0 0 30px 56px; scroll-margin-top: 20px; }
+.kh2-leg::before { content: ""; position: absolute; left: 6px; top: 7px; width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; background: var(--k-line); }
+.kh2-leghead h3 { font-size: 26px; }
+/* The months after a season, slightly smaller */
+.kh2-when { font-size: .8em; white-space: nowrap; }
+.kh2-leghead h3 a { color: #fff !important; font-weight: 400 !important; }
+.kh2-leghead h3 a:hover { color: var(--k-gold) !important; }
+.kh2-leghead p { margin-top: 6px; color: var(--k-dim); max-width: 640px; }
+.kh2-kind { display: block; font-size: 15px; font-weight: 600; line-height: 1.3; color: var(--k-line); }
+.kh2-leg:has(.kh2-leghead > .kh2-kind)::before { top: 0; }
+/* The line stops here, on a ring */
+.kh2-line > .kh2-end { padding-bottom: 0; height: 32px; line-height: 32px; font-size: 17px; color: var(--k-dim); white-space: nowrap; }
+.kh2-end::before { background: var(--k-bg) !important; border: 3px solid var(--k-line); }
+.kh2-end .kh2-back { margin-left: 8px; }
+.kh2-stops { list-style: none; margin: 10px 0 0; padding: 0; }
+.kh2-stop { position: relative; margin: 0; padding: 12px 0; }
+.kh2-dot { position: absolute; left: -56px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; box-sizing: border-box; border: 2px solid var(--k-line); border-radius: 50%; background: var(--k-bg); color: #fff; font-size: 14px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+.kh2-dot:empty { width: 14px; height: 14px; left: -48px; }
+.kh2-stop:has(.kh2-stoplink:hover) .kh2-dot { background: var(--k-gold); border-color: var(--k-gold); color: var(--k-bg); }
+.kh2-stoplink { display: flex; gap: 18px; align-items: center; }
+.kh2-pic { flex: 0 0 96px; height: 96px; border-radius: 8px; overflow: hidden; background: var(--k-panel); }
+.kh2-pic img { display: block; width: 96px; height: 96px; object-fit: cover; }
+.kh2-words { display: block; min-width: 0; }
+.kh2-stoptitle { display: block; font-size: 19px; line-height: 1.3; font-weight: 600; color: #fff; }
+.kh2-stoplink:hover .kh2-stoptitle { color: var(--k-gold); }
+.kh2-stopblurb { display: block; margin-top: 2px; font-weight: 400; color: var(--k-dim); }
+.kh2-from { display: inline-block; margin: 4px 0 0 114px; font-size: 15px; color: var(--k-line) !important; }
+.kh2-from:hover { color: #fff !important; }
+.is-soon .kh2-dot { border-style: dashed; color: var(--k-dim); }
+.is-soon .kh2-stoptitle { font-size: 17px; color: var(--k-dim); }
+.is-soon { padding: 6px 0; }
+.kh2-more { display: inline-block; padding: 8px 0; color: var(--k-gold) !important; }
+.kh2-more:hover, .kh2-back:hover, .kh2-look a:hover { text-decoration: underline !important; text-underline-offset: 3px; }
+
+.kh2-everyone { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 32px; align-items: center; margin-top: 40px; padding: 24px; background: var(--k-panel); border-radius: 12px; }
+.kh2-everyone img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.kh2-everyone h2 { font-size: 28px; }
+.kh2-everyone p { margin: 8px 0 6px; font-size: 18px; max-width: 620px; }
+.kh2-look { margin-top: 28px !important; display: flex; flex-wrap: wrap; gap: 2px 22px; align-items: baseline; }
+.kh2-look span { color: var(--k-dim); }
+.kh2-look a { padding: 8px 0; color: var(--k-gold) !important; }
+
+/* On an article: where you are on the path */
+.kh2-bar { position: fixed; z-index: 90; left: 0; right: 0; bottom: 0; display: flex; align-items: stretch; background: var(--k-panel); border-top: 2px solid var(--k-line); padding: 0 max(12px, calc((100vw - 1250px) / 2)); }
+.kh2-bar a { flex: 1 1 0; min-width: 0; padding: 9px 14px 10px; color: #fff !important; text-decoration: none !important; font-weight: 600 !important; line-height: 1.3; }
+/* The Knowledge Hub's mark, at the left end of the bar */
+.kh2-bar .kh2-barmark { flex: 0 0 auto; display: flex; align-items: center; gap: 12px; margin-right: 8px; padding-left: 0; padding-right: 22px; border-right: 1px solid var(--k-rule); }
+.kh2-barmark b { font-family: Marcellus, Georgia, serif; font-size: 20px; font-weight: 400; white-space: nowrap; }
+.kh2-barmark svg { flex: none; fill: #fff; }
+.kh2-barmark path { fill: none; stroke: var(--k-line); stroke-width: 4; }
+.kh2-barmark:hover b { color: var(--k-gold); }
+.kh2-bar a:hover span { color: var(--k-gold); }
+.kh2-bar small { display: block; font-size: 14px; font-weight: 400; color: var(--k-line); }
+.kh2-bar span { display: block; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kh2-bar .kh2-barnext { text-align: right; margin-left: auto; }
+.kh2-bar button { flex: 0 0 44px; background: none; border: 0; color: var(--k-dim); font-size: 17px; cursor: pointer; }
+body.has-kh2-bar { padding-bottom: 64px; }
+
+@media (max-width: 900px) {
+  .kh2-head { grid-template-columns: 1fr; }
+  .kh2-ask { grid-column: 1; grid-row: auto; }
+  .kh2-sky { max-width: 340px; }
+  .kh2-choose { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .kh2-line { margin-left: 10px; }
+  .kh2-head { padding: 18px 0; }
+  .kh2-head h1 { font-size: 34px; }
+  .kh2-choose { grid-template-columns: 1fr; gap: 6px; }
+  .kh2-choose a { padding: 10px 14px; }
+  .kh2-choose .kh2-ck { display: none; }
+  .kh2-leg { padding-left: 42px; }
+  .kh2-dot { left: -42px; }
+  .kh2-dot:empty { left: -34px; }
+  .kh2-stoplink { gap: 12px; }
+  .kh2-pic { flex-basis: 64px; height: 64px; }
+  .kh2-pic img { width: 64px; height: 64px !important; }
+  .kh2-stoptitle { font-size: 17px; }
+  .kh2-stopblurb { font-size: 15px; }
+  .kh2-from { margin-left: 76px; }
+  .kh2-everyone { grid-template-columns: 1fr; padding: 16px; gap: 16px; }
+  .kh2-bar .kh2-barprev, .kh2-bar .kh2-barhome { display: none; } /* the mark goes back to the path */
+  .kh2-bar { padding: 0 4px; }
+  .kh2-bar .kh2-barmark { flex-direction: column; justify-content: center; gap: 2px; margin-right: 0; padding: 6px 10px; }
+  .kh2-barmark svg { width: 46px; height: 22px; }
+  .kh2-barmark b { font-size: 14px; }
+  .kh2-bar a { padding-left: 10px; padding-right: 10px; }
+}
+
+.kh2-lost { margin-top: 28px; padding: 12px 16px; border: 1px dashed var(--k-line); border-radius: 8px; color: var(--k-dim); }
+.kh2-lost summary { cursor: pointer; }
+.kh2-lost a { color: var(--k-gold) !important; }
+.kh2-rest summary { display: inline-block; padding: 8px 0; cursor: pointer; font-weight: 600; color: var(--k-gold); }
+.kh2-rest summary:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 620px) {
+  .kh2-card > a { height: 168px; gap: 12px; padding: 12px; }
+  .kh2-card img { flex-basis: 84px; width: 84px; height: 84px !important; }
+  .kh2-qtext { font-size: 19px; }
+  .kh2-sky { max-width: 230px; }
+}

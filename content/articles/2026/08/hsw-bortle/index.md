@@ -5,9 +5,10 @@ description: "Everyone says 'Bortle 4.' But what does it mean? A deep look at th
 byline: "Everyone talks about Bortle. Here's what it actually means — and what it doesn't."
 authors: ["bob-donahue"]
 series: ["how-the-sky-works"]
-knowledgetopics: ["observing"]
 banner: "banner.webp"
 thumbnail: "icon.webp"
+knowledgepaths: ["new:2"]
+question: "How dark is my sky, really?"
 ---
 
 ## Introduction

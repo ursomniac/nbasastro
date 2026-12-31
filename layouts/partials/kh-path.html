@@ -1,0 +1,42 @@
+{{- /* Knowledge Hub: one path, from its title to its last stop. Call: partial "kh-path.html" (dict "path" PATH "page" PAGE)
+     page: the path's own page, for its title and introduction. */ -}}
+{{- $path := .path }}{{ $page := .page }}{{ $hub := (site.GetPage "/knowledge-hub").RelPermalink }}
+{{- with $path }}
+<section class="kh2-path" id="{{ .id }}" data-path="{{ .id }}" data-title="{{ .title }}" data-url="{{ .url }}" aria-labelledby="kh2-h-{{ .id }}">
+  <div class="kh2-pathhead">
+    <a class="kh2-crumb" href="{{ $hub }}">← Knowledge Hub</a>
+    <h1 id="kh2-h-{{ $path.id }}" tabindex="-1">{{ $page.Title }}</h1>
+    <p>{{ $page.Params.intro }}</p>
+    {{- if gt (len .legs) 1 }}
+    <ul class="kh2-legs" aria-label="Sections of this path">{{ range $i, $l := .legs }}<li><a href="#{{ $path.id }}-{{ $i }}" data-leg>{{ $l.title }}{{ with $l.when }} <span class="kh2-when">({{ . }})</span>{{ end }}</a></li>{{ end }}{{ with .finish }}<li><a href="#{{ $path.id }}-try" data-leg>Now you try</a></li>{{ end }}</ul>
+    {{- end }}
+  </div>
+  <div class="kh2-line">
+    {{- range $i, $l := .legs }}
+    <div class="kh2-leg" id="{{ $path.id }}-{{ $i }}">
+      <div class="kh2-leghead">
+        {{- if ne $l.kind "Collection" }}<span class="kh2-kind">{{ $l.kind }}{{ with $l.note }} · {{ . }}{{ end }}</span>{{ end }}
+        <h3>{{ with $l.home }}<a href="{{ .RelPermalink }}">{{ $l.title }}</a>{{ else }}{{ $l.title }}{{ end }}{{ with $l.when }} <span class="kh2-when">({{ . }})</span>{{ end }}</h3>
+        {{- with $l.desc }}<p>{{ . }}</p>{{ end }}
+      </div>
+      {{- if $l.shut }}<details class="kh2-rest"><summary>Show {{ len $l.stops }} for {{ $l.title }}</summary>{{ end }}
+      <ol class="kh2-stops">
+        {{- range $l.stops }}{{ partial "kh-stop.html" (merge . (dict "inside" $l.inside)) }}{{ end }}
+      </ol>{{ if $l.shut }}</details>{{ end }}
+      {{- with $l.rest }}
+      <details class="kh2-rest"><summary>{{ len . }} more for {{ $l.title }}</summary><ol class="kh2-stops">{{ range . }}{{ partial "kh-stop.html" . }}{{ end }}</ol></details>
+      {{- end }}
+      {{- with $l.topic }}{{ $t := partialCached "kh-topic.html" . . }}{{ with $t.page }}<a class="kh2-more" href="{{ .RelPermalink }}">Side trip: all {{ len $t.pages }} on {{ .LinkTitle }} →</a>{{ end }}{{ end }}
+    </div>
+    {{- end }}
+    {{- with .finish }}
+    <div class="kh2-leg kh2-finish" id="{{ $path.id }}-try">
+      <div class="kh2-leghead"><h3>Now you try</h3></div>
+      <ol class="kh2-stops">{{ range . }}{{ partial "kh-finish.html" . }}{{ end }}</ol>
+      {{- with $path.more }}<details class="kh2-rest"><summary>{{ len . }} more to try</summary><ol class="kh2-stops">{{ range . }}{{ partial "kh-finish.html" . }}{{ end }}</ol></details>{{ end }}
+    </div>
+    {{- end }}
+    <div class="kh2-leg kh2-end">End of the path. <a class="kh2-back" href="{{ $hub }}">← Choose another one</a></div>
+  </div>
+</section>
+{{- end }}

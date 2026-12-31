@@ -4,7 +4,6 @@ byline: "Can you identify these types of deep sky objects?"
 date: 2026-05-19
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "beginner"
 description: "Can you identify different types of Deep Sky Objects (DSOs)?"
 thumbnail: "c_63-planetary-nebula.webp"
@@ -183,5 +182,6 @@ quiz:
           image: "pg_1634706-quasar.webp"
           correct: false
           explanation: "Nope! PG 1634+706 - The faint \"star\" at the center of this image is actually a quasar: a luminous galaxy nucleus with a supermassive black hole, that is so far away that all you see is a faint pin-prick of light.  The light we see from this particular object is over 8 billion years old; because of the expansion of the Universe over that time, it's now about 10 billion light years away from us.  It's the object that holds the record for the furthest thing that can be seen in larger amateur (or imaging) telescopes."
+knowledgepaths: ["outward"]
 ---
 {{< quiz >}}

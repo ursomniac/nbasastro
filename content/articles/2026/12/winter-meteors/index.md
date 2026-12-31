@@ -5,7 +5,6 @@ authors: ["nbas-staff"]
 byline: "The year's best shower, the year's sharpest, and one you can check on any time it's clear: three good reasons to bundle up."
 description: "The Geminids, Ursids and Quadrantids: when to watch the winter meteor showers in 2026–27, what to expect from the Moon, and the stories behind their unusual parent bodies."
 series: ["meteor-watch"]
-knowledgetopics: ["observing"]
 sso_meteors: ["Geminids", "Ursids", "Quadrantids"]
 thumbnail: "thumbnail.jpg"
 banner: "banner.webp"

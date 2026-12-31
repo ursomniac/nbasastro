@@ -1,0 +1,19 @@
+{{- /* v2.1 education: one short line of facts, "Grades 3-12 · 30 minutes". Used by the homepage row and
+     the Learn/Educate menu card. Grades show as one span when there is no gap between them, else as a list.
+     Call: partial "education-meta.html" PAGE . Returns a string, empty when the page has no facts. */ -}}
+{{- $a := cond (reflect.IsMap .Params.activity) .Params.activity dict -}}
+{{- $bands := slice "k-2" "3-5" "6-8" "9-12" -}}
+{{- $lv := apply (partial "education-list.html" $a.levels) "strings.ToLower" "." -}}
+{{- $idx := slice }}{{ range $i, $b := $bands }}{{ if in $lv $b }}{{ $idx = $idx | append $i }}{{ end }}{{ end -}}
+{{- $out := slice -}}
+{{- if $idx -}}
+  {{- $lo := index $idx 0 }}{{ $hi := index $idx (sub (len $idx) 1) -}}
+  {{- if eq (add (sub $hi $lo) 1) (len $idx) -}}
+    {{- $out = $out | append (printf "Grades %s–%s" (upper (index (split (index $bands $lo) "-") 0)) (index (split (index $bands $hi) "-") 1)) -}}
+  {{- else -}}
+    {{- $g := slice }}{{ range $idx }}{{ $g = $g | append (upper (replace (index $bands .) "-" "–")) }}{{ end -}}
+    {{- $out = $out | append (printf "Grades %s" (delimit $g ", ")) -}}
+  {{- end -}}
+{{- else if in $lv "adult" }}{{ $out = $out | append "Adults" }}{{ end -}}
+{{- with partial "education-list.html" $a.time }}{{ $out = $out | append (delimit . ", ") }}{{ end -}}
+{{- return (delimit $out " · ") -}}

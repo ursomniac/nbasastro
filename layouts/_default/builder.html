@@ -42,9 +42,9 @@
             <label>Tags</label><input type="text" id="o-tags" placeholder="planets, deep-sky">
             <label>Knowledge Hub Topics</label>
             <div class="horizontal-checks">
-                {{ range (slice "astronomy" "education" "observing" "tech") }}
-                <label class="check-item"><input type="checkbox" class="tax-know" value="{{ . }}"> {{ . | title }}</label>
-                {{ end }}
+                {{ range hugo.Data.knowledge_hub.groups }}{{ range .topics }}
+                <label class="check-item"><input type="checkbox" class="tax-know" value="{{ . }}"> {{ with site.GetPage (printf "/knowledgetopics/%s" .) }}{{ .LinkTitle }}{{ end }}</label>
+                {{ end }}{{ end }}
             </div>
         </div>
     </details>

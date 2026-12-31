@@ -4,7 +4,6 @@ byline: "Place each star in its correct location on the H–R Diagram"
 date: 2026-06-16
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Twelve stars, one diagram. Can you place each one in its correct location on the Hertzsprung–Russell Diagram?"
 thumbnail: "icon.webp"

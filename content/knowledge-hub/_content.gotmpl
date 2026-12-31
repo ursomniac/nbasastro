@@ -1,0 +1,12 @@
+{{/* Makes one page for each Knowledge Hub path in data/knowledge_hub.yaml that has an address. Nothing to edit here. */}}
+{{ range hugo.Data.knowledge_hub.paths }}{{ if and .address (not .off) }}
+  {{ $dates := dict }}{{ with .opens }}{{ $dates = dict "publishDate" (time.AsTime .) }}{{ end }}
+  {{ $.AddPage (dict
+    "path" .address
+    "title" (.page_title | default .title)
+    "linkTitle" .title
+    "layout" "path"
+    "dates" $dates
+    "params" (dict "khpath" .id "description" .description "intro" .intro)
+  ) }}
+{{ end }}{{ end }}

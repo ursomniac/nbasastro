@@ -9,6 +9,7 @@ thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 miniseries: "measuring-astronomical-distances"
 miniseries-sequence: 4
+question: "Who measured the distance to the Sun, and how?"
 ---
 
 ## Introduction

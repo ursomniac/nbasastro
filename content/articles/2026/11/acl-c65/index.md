@@ -27,6 +27,7 @@ object_info:
   morphological_type: "SAB(s)c"
   distance: "~11.4 Mly"
   discoverer: "Caroline Herschel (1783)"
+knowledgepaths: ["know:people:4"]
 ---
 
 ## Introduction

@@ -7,8 +7,8 @@
   var chipsEl = box.querySelector('.v2s-chips'), statusEl = box.querySelector('.v2s-status'),
       listEl = box.querySelector('.v2s-list'), allBtn = box.querySelector('.v2s-all'),
       closeBtn = box.querySelector('.v2s-close');
-  var ORDER = ['Article', 'Quiz', 'Sky object', 'Newsletter', 'Club', 'Guide', 'Page'];
-  var PLURAL = { 'Article': 'Articles', 'Quiz': 'Quizzes', 'Sky object': 'Sky objects', 'Newsletter': 'Newsletters', 'Club': 'Club', 'Guide': 'Guides', 'Page': 'Pages' };
+  var ORDER = ['Article', 'Quiz', 'Education', 'Sky object', 'Newsletter', 'Club', 'Guide', 'Page'];
+  var PLURAL = { 'Article': 'Articles', 'Quiz': 'Quizzes', 'Education': 'Education', 'Sky object': 'Sky objects', 'Newsletter': 'Newsletters', 'Club': 'Club', 'Guide': 'Guides', 'Page': 'Pages' };
   var FIRST = 8, pf = null, type = '', results = [], shown = 0, seq = 0;
 
   function load() {

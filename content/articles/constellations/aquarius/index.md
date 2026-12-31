@@ -22,7 +22,7 @@ profile_data:
 dso_messier: ["2", "72", "73"]
 dso_ngc: ["7009", "7284", "7293"]
 dso_caldwell: ["55", "63"]
-dso_other: ["HCG 88", "Arp 93"]
+dso_other: ["Hickson 88", "Arp 93"]
 
 # The 6 Objects of Interest
 highlights:

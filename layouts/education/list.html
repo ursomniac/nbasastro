@@ -1,0 +1,119 @@
+{{/* v2.1 education hub: the exercises by topic, easiest first, with filter buttons for topic, grades,
+     type and setting. The topics and their order are in data/education_topics.yaml. An exercise that isn't
+     in that file shows at the end, under "More to try". A filter only offers values that some article uses, and
+     shows only when there are at least two to choose from. A topic with nothing left in it is hidden. The data-
+     attributes go through safeHTMLAttr because Hugo blanks out a data-type whose name is built in the template.
+     Without JavaScript every card shows. */}}
+{{ define "main" }}
+{{- $pages := .RegularPages.ByTitle }}
+{{- $filters := slice (dict "key" "levels" "label" "Grades" "order" (slice "K-2" "3-5" "6-8" "9-12" "adult")) (dict "key" "type" "label" "Type" "order" (slice "experiment" "activity" "demonstration" "exercise" "worksheet")) (dict "key" "setting" "label" "Setting" "order" (slice "indoors" "day" "night")) }}
+{{- $byFolder := dict }}
+{{- range $pages }}{{ $byFolder = merge $byFolder (dict .File.ContentBaseName .) }}{{ end }}
+{{- $groups := slice }}{{ $placed := slice }}
+{{- range $t := hugo.Data.education_topics }}
+  {{- $in := slice }}
+  {{- range $t.exercises }}
+    {{- with index $byFolder . }}{{ $in = $in | append . }}{{ $placed = $placed | append .File.ContentBaseName }}
+    {{- else }}{{ warnf "Education: %q, listed under %q in data/education_topics.yaml, was not found" . $t.id }}{{ end }}
+  {{- end }}
+  {{- if $in }}{{ $groups = $groups | append (dict "id" $t.id "title" $t.title "blurb" $t.blurb "pages" $in) }}{{ end }}
+{{- end }}
+{{- $rest := slice }}
+{{- range $pages }}{{ if not (in $placed .File.ContentBaseName) }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
+{{- with $rest }}{{ $groups = $groups | append (dict "id" "more" "title" "More to try" "blurb" "" "pages" .) }}{{ end }}
+<div class="archive-container edu-hub">
+  <header class="archive-header">
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ with .Description }}<p class="page-subtitle">{{ . }}</p>{{ end }}
+  </header>
+  {{ with .Content }}<div class="edu-intro">{{ . }}</div>{{ end }}
+
+  {{ $bar := slice }}
+  {{ range $f := $filters }}
+    {{ $used := slice }}
+    {{ range $pages }}{{ with .Params.activity }}{{ if reflect.IsMap . }}{{ range partial "education-list.html" (index . $f.key) }}{{ $used = $used | append (lower .) }}{{ end }}{{ end }}{{ end }}{{ end }}
+    {{ $used = uniq $used }}{{ $vals := slice }}
+    {{ range $f.order }}{{ if in $used (lower .) }}{{ $vals = $vals | append . }}{{ end }}{{ end }}
+    {{ range sort $used }}{{ $u := . }}{{ $known := false }}{{ range $f.order }}{{ if eq (lower .) $u }}{{ $known = true }}{{ end }}{{ end }}{{ if not $known }}{{ $vals = $vals | append $u }}{{ end }}{{ end }}
+    {{ if gt (len $vals) 1 }}{{ $bar = $bar | append (dict "key" $f.key "label" $f.label "vals" $vals) }}{{ end }}
+  {{ end }}
+  {{ if or $bar (gt (len $groups) 1) }}
+  <div class="challenge-filter-bar" id="edu-filters" data-pagefind-ignore hidden>
+    {{ if gt (len $groups) 1 }}
+    <div class="challenge-filter-group edu-topics" role="group" aria-label="Topic">
+      <span class="challenge-filter-label">What are you teaching?</span>
+      <div class="challenge-filter-buttons">
+        <button type="button" class="challenge-filter-btn active" aria-pressed="true" data-filter="topic" data-value="">Everything <span>{{ len $pages }}</span></button>
+        {{ range $groups }}<button type="button" class="challenge-filter-btn" aria-pressed="false" data-filter="topic" data-value="{{ .id }}">{{ .title }} <span>{{ len .pages }}</span></button>{{ end }}
+      </div>
+    </div>
+    {{ end }}
+    {{ range $bar }}{{ $k := .key }}
+    <div class="challenge-filter-group" role="group" aria-label="{{ .label }}">
+      <span class="challenge-filter-label">{{ .label }}</span>
+      <div class="challenge-filter-buttons">
+        <button type="button" class="challenge-filter-btn active" aria-pressed="true" data-filter="{{ $k }}" data-value="">All</button>
+        {{ range .vals }}<button type="button" class="challenge-filter-btn" aria-pressed="false" data-filter="{{ $k }}" data-value="{{ lower . }}">{{ strings.FirstUpper . }}</button>{{ end }}
+      </div>
+    </div>
+    {{ end }}
+    <p class="challenge-filter-count" id="edu-count" aria-live="polite"></p>
+  </div>
+  {{ end }}
+
+  <div id="edu-list">
+    {{ range $groups }}
+    <section class="edu-group" id="{{ .id }}" data-topic="{{ .id }}">
+      <h2 class="edu-group-title">{{ .title }}</h2>
+      <p class="edu-group-blurb">{{ with .blurb }}{{ . }} {{ end }}{{ if ne .id "more" }}<span>Easiest first.</span>{{ end }}</p>
+      <div class="v2-cards-tile">
+        {{ range .pages }}
+        {{- $p := . }}{{ $a := cond (reflect.IsMap .Params.activity) .Params.activity dict }}
+        <div class="edu-item" data-page="{{ .File.ContentBaseName }}"{{ range $filters }}{{ $v := "" }}{{ with partial "education-list.html" (index $a .key) }}{{ $v = printf "|%s|" (lower (delimit . "|")) }}{{ end }} {{ printf `data-%s="%s"` .key (htmlEscape $v) | safeHTMLAttr }}{{ end }}>{{ partial "education-card.html" $p }}</div>
+        {{ end }}
+      </div>
+    </section>
+    {{ else }}
+    <p class="no-articles-msg">Nothing here yet.</p>
+    {{ end }}
+  </div>
+  <p class="challenge-no-results" id="edu-none" hidden>Nothing matches those choices.</p>
+</div>
+<script>
+(function () {
+  var bar = document.getElementById('edu-filters'); if (!bar) return;
+  var groups = document.querySelectorAll('#edu-list .edu-group'), chosen = {}, all = {};
+  document.querySelectorAll('#edu-list .edu-item').forEach(function (it) { all[it.dataset.page] = 1; });
+  function tally(id, n) { var t = bar.querySelector('button[data-filter="topic"][data-value="' + id + '"] span'); if (t) t.textContent = n; }
+  function apply() {
+    var seen = {}, any = {};
+    groups.forEach(function (g) {
+      var inTopic = !chosen.topic || g.dataset.topic === chosen.topic, n = 0, m = 0;
+      g.querySelectorAll('.edu-item').forEach(function (it) {
+        var fits = Object.keys(chosen).every(function (k) { return k === 'topic' || !chosen[k] || (it.getAttribute('data-' + k) || '').indexOf('|' + chosen[k] + '|') !== -1; }), ok = inTopic && fits;
+        if (fits) { m++; any[it.dataset.page] = 1; }
+        it.hidden = !ok; if (ok) { n++; seen[it.dataset.page] = 1; }
+      });
+      g.hidden = !n; tally(g.dataset.topic, m);
+    });
+    tally('', Object.keys(any).length);
+    var shown = Object.keys(seen).length;
+    document.getElementById('edu-count').textContent = shown + ' of ' + Object.keys(all).length;
+    document.getElementById('edu-none').hidden = shown > 0;
+  }
+  function choose(b) {
+    chosen[b.dataset.filter] = b.dataset.value;
+    bar.querySelectorAll('button[data-filter="' + b.dataset.filter + '"]').forEach(function (x) { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', x === b); });
+    apply();
+  }
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-filter]'); if (!b) return;
+    choose(b);
+    if (b.dataset.filter === 'topic') history.replaceState(null, '', b.dataset.value ? '#' + b.dataset.value : location.pathname + location.search);
+  });
+  bar.hidden = false;
+  var start = location.hash && bar.querySelector('button[data-filter="topic"][data-value="' + CSS.escape(location.hash.slice(1)) + '"]');
+  if (start) choose(start); else apply();
+})();
+</script>
+{{ end }}

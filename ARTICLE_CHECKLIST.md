@@ -40,6 +40,15 @@
 - [ ] Double-check any hand-typed array/list front matter (missing commas, mismatched brackets) — this is regular YAML/TOML syntax, not Hugo-specific, but it's an easy silent breakage.
 - [ ] Remove or intentionally adapt any boilerplate carried over from a copy-pasted scaffold (e.g., a stray `finder_charts` block referencing a different article's objects).
 
+### Knowledge Hub
+
+The keys for paths and topics are in `data/knowledge_hub.yaml`. Leave out any line the article doesn't need.
+
+- [ ] `knowledgepaths`: is this a stop on one of the paths? For example `["new"]`, `["outward:stars"]`, or `["know:people:2"]` to make it second in that section. Many articles join by their series, so check the path's page before adding one.
+- [ ] `question`: what would a curious person ask that this article answers? For example `question: "Why are some stars red and others blue?"`. It adds a card to the hub and a line under the article's title.
+- [ ] `knowledgetopics`: which topic does it belong to? For example `["stars"]`. Needed only if its series or object type doesn't place it already. Use only the topics in that file.
+- [ ] On your own computer, open "Only on your computer" at the bottom of the Knowledge Hub page. The new article isn't listed as "not picked up", and there are no tags that match nothing.
+
 ## 6. Drafting
 
 - [ ] AWV articles: expect a "mostly full first pass," then iterative add/delete/move/alter passes — don't try to perfect one section before moving to the next.
@@ -60,6 +69,7 @@
 
 ## 9. Pre-publish pass
 
+- [ ] **Astro Explorer:** once the object tags are in, run `python3 scripts/update_explorer.py` (it takes a second or two). Fix any spelling it questions, then commit `data/ae_objects.json` and `scripts/explorer/extra.yaml` with the article.
 - [ ] Full read-through for factual accuracy, one more time, after all the piecemeal edits.
 - [ ] Confirm every "how many X" claim in the prose still matches the actual final content (roster size, image count, etc.) after all the back-and-forth edits.
 - [ ] Confirm the banner/hero and thumbnail actually exist and are referenced correctly (see §4 — this is worth checking twice given how often it's forgotten).

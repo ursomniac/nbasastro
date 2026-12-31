@@ -4,7 +4,6 @@ byline:  "Match the discoverer with their discovery"
 date: 2026-06-02
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Eight questions matching famous astronomers to their discoveries — from sunspots to galaxies. How many can you get right?"
 thumbnail: "icon.webp"
@@ -182,5 +181,6 @@ quiz:
           correct: false
           explanation: "Studied fluid dynamics, thermodynamics, and the stability of mechanical systems, but Saturn was not of his objects of interest."
 
+knowledgepaths: ["know"]
 ---
 {{< quiz >}}

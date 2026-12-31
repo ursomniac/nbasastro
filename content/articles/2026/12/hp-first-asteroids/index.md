@@ -8,6 +8,8 @@ authors: ["bob-donahue"]
 thumbnail: "thumbnail.webp" 
 banner: "banner.webp"      
 sso_asteroids: ["1 Ceres", "2 Pallas", "3 Juno", "4 Vesta"]
+knowledgepaths: ["outward:solar-system", "know:people:1"]
+question: "Why did a schoolchild in 1845 count eleven planets?"
 ---
 
 ## Introduction

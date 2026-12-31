@@ -45,6 +45,8 @@ highlights:
     type: "Globular Cluster"
     using: "Medium/Imaging Telescope"
 
+knowledgepaths: ["know:people"]
+question: "Which astronomer put a cat in the sky?"
 ---
 
 <!-- DRAFT v9 (Claude, 2026-12-23): date set by Bob; Bode's Felis added. [verify] = not yet checked against a primary source. -->

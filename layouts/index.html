@@ -1,6 +1,6 @@
 {{/* v2.0 homepage, rebuilt to the Home-v4 comp ("NBAS V1.3 Layout Ideas" canvas), December 20.
      Tonight row, welcome line with the Newsflash notice, lead story beside Next at the NBAS and
-     Also coming up, Also new (12 tiles, sideways-scrolling), Something to read (shelves switched by radio inputs, no
+     Also coming up, Also new (12 tiles, sideways-scrolling), Don't miss these (Astro Explorer and Knowledge Hub), Education Hub (same row), Something to read (shelves switched by radio inputs, no
      script), Members' Skies, Everything on the site. Header and nav are the shared v2.0 ones.
      Pictures: the article banner (front matter "banner"), else its thumbnail. */}}
 {{ define "main" }}
@@ -100,8 +100,10 @@
   </aside>
 </div>
 
+{{/* Row titles and subtitles: data/home_features.yaml */}}
+{{- $say := hugo.Data.home_features }}
 {{/* ALSO NEW: the next 12 after the lead story, in a row that scrolls sideways (4 in view on desktop).
-     The scrolling is plain CSS; the script below only runs the arrow buttons, which stay hidden without it. */}}
+     The scrolling is plain CSS; the script after the Education Hub row only runs the arrow buttons, which stay hidden without it. */}}
 <section class="v2home-section" aria-labelledby="v2home-new-h">
   <div class="v2home-h2row"><h2 id="v2home-new-h">Also new</h2>
     <div class="v2home-newnav">
@@ -112,6 +114,7 @@
       <a class="v2home-more" href="/articles/">All articles →</a>
     </div>
   </div>
+  {{ with $say.rows.new }}<p class="v2home-rowsub">{{ . }}</p>{{ end }}
   <div class="v2home-newrow" id="v2home-newrow" role="group" aria-label="More new articles, scrolls sideways" tabindex="0">
     {{- range first 12 (after 1 $sorted) }}
     {{- $p := . }}{{ $img := false }}{{ $fit := false }}
@@ -127,10 +130,98 @@
     {{- end }}
   </div>
 </section>
+
+{{/* DON'T MISS THESE (v2.1): Astro Explorer and the Knowledge Hub, half each. Words: data/home_features.yaml.
+     Picked again on each build: the sky map (9 p.m. that day), five objects well placed this month, a question and three paths. */}}
+{{- $sky := partialCached "v2/sky-now.html" "sky" }}
+{{- /* Named objects whose best month is this one or next to it, that get at least 15 degrees up here (declination above -32), one per constellation */}}
+{{- $best := slice }}{{ $cons := slice }}
+{{- range shuffle (partialCached "ae/all.html" "all") }}
+  {{- if and .name .con .best (lt (len $best) 5) (not (in $cons .con)) (gt (float .dec) -32.0) }}
+    {{- if in (slice 0 1 11) (mod (add (sub (int .best) (int now.Month)) 12) 12) }}{{ $best = $best | append . }}{{ $cons = $cons | append .con }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- $asks := slice }}{{ range $p := where site.RegularPages "Params.question" "ne" nil }}{{ range slice | append .Params.question }}{{ $asks = $asks | append (dict "q" . "p" $p) }}{{ end }}{{ end }}
+{{- $ask := false }}{{ $askpic := false }}
+{{- range shuffle $asks }}{{ if not $ask }}{{ $a := . }}{{ with partialCached "kh-pic.html" .p .p.RelPermalink }}{{ $ask = $a }}{{ $askpic = .Fill "400x400 Center webp" }}{{ end }}{{ end }}{{ end }}
+<section class="v2home-section" aria-labelledby="v2home-feat-h">
+  <div class="v2home-h2row"><h2 id="v2home-feat-h">{{ $say.rows.features_title }}</h2></div>
+  {{ with $say.rows.features }}<p class="v2home-rowsub">{{ . }}</p>{{ end }}
+  <div class="v2home-feats">
+    <div class="v2home-feat">
+      <a class="v2home-featpic is-sky" href="/explorer/" tabindex="-1" aria-hidden="true"><img src="{{ $sky.src }}" width="200" height="200" alt="" loading="lazy"><span>{{ $sky.label }}</span></a>
+      <div class="v2home-feattext">
+        <h3><a href="/explorer/">Astro Explorer</a></h3>
+        <p>{{ replace $say.home.explorer.blurb "{n}" (string $sky.n) }}</p>
+        {{- with $best }}
+        <span class="v2home-label">Well placed in {{ now.Format "January" }}</span>
+        <ul class="v2home-featlist">
+          {{- range . }}<li><a href="{{ .url }}">{{ .name }}</a> <span>{{ .type }}{{ with .con }} in {{ . }}{{ end }}</span></li>{{ end }}
+        </ul>
+        {{- end }}
+        <a class="v2home-featgo" href="/explorer/">{{ $say.home.explorer.cta }} →</a>
+      </div>
+    </div>
+    {{- with site.GetPage "/knowledge-hub" }}{{ $hub := . }}
+    <div class="v2home-feat">
+      {{- with $askpic }}<a class="v2home-featpic" href="{{ $ask.p.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ .RelPermalink }}" width="200" height="200" alt="" loading="lazy"></a>{{ end }}
+      <div class="v2home-feattext">
+        <h3><a href="{{ $hub.RelPermalink }}">{{ $hub.LinkTitle }}</a></h3>
+        <p>{{ $say.home.knowledge.blurb }}</p>
+        {{- with $ask }}
+        <a class="v2home-ask" href="{{ .p.RelPermalink }}"><span class="q">{{ .q }}</span><span class="a">Find out in <b>{{ .p.LinkTitle }}</b></span></a>
+        {{- end }}
+        {{- with (partialCached "kh-paths.html" "all").paths }}
+        <span class="v2home-label">Or follow a path</span>
+        <ul class="v2home-featpaths">
+          {{- range first 3 (shuffle .) }}<li><a href="{{ .url }}">{{ .title }}</a></li>{{ end }}
+        </ul>
+        {{- end }}
+        <a class="v2home-featgo" href="{{ $hub.RelPermalink }}">{{ $say.home.knowledge.cta }} →</a>
+      </div>
+    </div>
+    {{- end }}
+  </div>
+</section>
+
+{{/* EDUCATION HUB (v2.1): the newest education article, then 7 picked at random from the rest, or 3 while
+     the library has fewer than 8. Picked again on each build, like Members' Skies. Same row as Also new. */}}
+{{- $edu := (where site.RegularPages "Section" "education").ByPublishDate.Reverse }}
+{{- with $edu }}
+{{- $rest := first (cond (ge (len $edu) 8) 7 3) (shuffle (after 1 $edu)) }}
+<section class="v2home-section" aria-labelledby="v2home-edu-h">
+  <div class="v2home-h2row"><h2 id="v2home-edu-h">Education Hub</h2>
+    <div class="v2home-newnav">
+      <div class="v2home-arrows" hidden>
+        <button type="button" class="v2home-arrow" data-dir="-1" aria-controls="v2home-edurow" aria-label="Previous activities" aria-disabled="true"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="v2home-arrow" data-dir="1" aria-controls="v2home-edurow" aria-label="Next activities" aria-disabled="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      {{- with site.GetPage "/education" }}<a class="v2home-more" href="{{ .RelPermalink }}">All activities →</a>{{ end }}
+    </div>
+  </div>
+  {{ with $say.rows.education }}<p class="v2home-rowsub">{{ . }}</p>{{ end }}
+  <div class="v2home-newrow" id="v2home-edurow" role="group" aria-label="Education Hub activities, scrolls sideways" tabindex="0">
+    {{- range $i, $p := (first 1 $edu) | append $rest }}
+    {{- $img := false }}
+    {{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = .Resize (printf "%dx webp" (cond (gt .Width 600) 600 .Width)) }}{{ end }}{{ end }}
+    {{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = .Fit "600x315 webp" }}{{ end }}{{ end }}{{ end }}
+    {{- $kind := slice }}{{ if not $i }}{{ $kind = $kind | append "Newest" }}{{ end }}
+    {{- with $p.Params.activity }}{{ if reflect.IsMap . }}{{ with partial "education-list.html" .type }}{{ $kind = $kind | append (delimit . ", ") }}{{ end }}{{ end }}{{ end }}
+    <div class="v2home-tile">
+      <a class="v2home-tilepic{{ if $img }} is-fit{{ end }}" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $img }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ else }}{{ partial "feature-icon.html" $p }}{{ end }}</a>
+      {{- with $kind }}<span class="v2home-label">{{ delimit . " · " }}</span>{{ end }}
+      <a class="v2home-tiletitle" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+      {{- with partial "education-meta.html" $p }}<span class="v2home-meta">{{ . }}</span>{{ end }}
+    </div>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
 <script>
-(function () {
-  var row = document.getElementById('v2home-newrow'), nav = document.querySelector('.v2home-arrows');
-  if (!row || !nav || row.children.length < 2) return;
+/* Arrow buttons for the sideways-scrolling rows (Also new, Education Hub) */
+document.querySelectorAll('.v2home-newrow').forEach(function (row) {
+  var nav = row.closest('section').querySelector('.v2home-arrows');
+  if (!nav || row.children.length < 2) return;
   var btns = nav.querySelectorAll('.v2home-arrow');
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
   function update() {
@@ -151,7 +242,7 @@
   row.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
   update();
-})();
+});
 </script>
 
 {{/* SOMETHING TO READ: shelves picked from series, switched with radio inputs (no script) */}}
@@ -236,7 +327,6 @@
       <div class="v2home-dir2">
         {{- range slice "getting-started" "whats-up-in-the-sky" "constellation-highlights" "closer-look" "wider-view" "historical-perspectives" "meteor-watch" "astronomy-quiz" }}{{ with site.GetPage (printf "series/%s" .) }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}
       </div>
-      <p class="v2home-dirlinks"><a href="/series/">All {{ len site.Taxonomies.series }} series</a> · <a href="/miniseries/">Miniseries</a> · <a href="/knowledge-hub/">Knowledge Hub</a> · <a href="/articles/">All articles</a> · <a href="/tags/">Tags</a> · <a href="/authors/">Authors</a></p>
     </div>
     <div>
       <span class="v2home-label">Tonight</span>
@@ -261,6 +351,7 @@
       <a href="https://nbas-shop.fourthwall.com/">NBAS Store</a>
     </div>
   </div>
+  <p class="v2home-dirlinks"><a href="/articles/">All articles</a> · <a href="/series/">All {{ len site.Taxonomies.series }} series</a> · <a href="/miniseries/">Miniseries</a> · <a href="/tags/">Tags</a> · <a href="/authors/">Authors</a></p>
 </section>
 
 </div>

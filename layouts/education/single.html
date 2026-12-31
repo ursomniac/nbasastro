@@ -1,0 +1,44 @@
+{{/* v2.1 education article. Anything missing is left out: no field, PDF or source article is required.
+     The one check is activity.safety: without it the page still builds and the build log shows a warning.
+     The PDF buttons, activity fields, materials and Read more are in the sidebar: partials/education-rail.html. */}}
+{{ define "main" }}
+{{- $a := cond (reflect.IsMap .Params.activity) .Params.activity dict }}
+{{- $safety := partial "education-list.html" $a.safety }}
+{{- if not $safety }}{{ warnf "Education: no activity.safety note in %s" .File.Path }}{{ end }}
+{{- range partial "education-list.html" .Params.source_articles }}
+  {{- $f := . | strings.TrimPrefix "/" | strings.TrimPrefix "content/" | strings.TrimSuffix "/" | strings.TrimSuffix "/index.md" }}
+  {{- if not (fileExists (printf "content/%s" $f)) }}{{ warnf "Education: source article folder %q not found, listed in %s" . $.File.Path }}{{ end }}
+{{- end }}
+<div class="v2-article-layout"><div class="v2-article-col">
+<article class="nbas-article edu-article" data-pagefind-body>
+  <header class="article-header">
+    <div class="card-facets article-series-wrapper" data-pagefind-ignore>
+      {{ with .CurrentSection }}<a href="{{ .RelPermalink }}" class="facet-badge series-badge">{{ .LinkTitle | upper }}</a>{{ end }}
+    </div>
+    <h1 class="article-title" data-pagefind-meta="title">{{ .Title }}</h1>
+    {{ with .Params.byline }}<p class="article-byline">{{ . }}</p>{{ end }}
+    <div class="article-metadata">
+      <span>By {{ with .Params.authors }}{{ range $i, $s := . }}{{ if $i }}, {{ end }}
+        {{- $p := site.GetPage (printf "authors/%s" ($s | urlize)) }}
+        {{- if and $p (ne $p.Kind "taxonomy") }}<a href="{{ $p.RelPermalink }}" class="author-link-highlight">{{ $p.Title }}</a>
+        {{- else }}{{ $s | replaceRE "-" " " | title | replaceRE "Nbas" "NBAS" }}{{ end }}{{ end }}{{ else }}NBAS{{ end }}</span>
+      {{- if not .Lastmod.IsZero }} | <time datetime="{{ .Lastmod.Format "2006-01-02" }}">Updated: {{ .Lastmod.Format "January 2, 2006" }}</time>{{ end }}
+    </div>
+    {{ partial "social-share.html" . }}
+  </header>
+
+  {{ with $safety }}<div class="edu-safety"><strong>Safety</strong> {{ range . }}<p>{{ $.RenderString . }}</p>{{ end }}</div>{{ end }}
+
+  <div class="edu-phone">{{ partial "education-pdfs.html" . }}</div>
+
+  <div class="article-content-wrapper"><div class="article-body">{{ .Content }}</div></div>
+
+  {{ with partial "education-sources.html" . }}
+  <section class="edu-sources edu-phone" data-pagefind-ignore>
+    <h2>Read more about it</h2>
+    <ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.byline | default .Description }}<span>{{ . }}</span>{{ end }}</li>{{ end }}</ul>
+  </section>
+  {{ end }}
+</article>
+</div>{{ partial "education-rail.html" . }}</div>
+{{ end }}

@@ -12,6 +12,7 @@ description: "Learn how to identify clusters in the Andromeda Galaxy using your 
 dso_messier: ["31", "32", "110"]
 dso_ngc: ["206", "224"]
 
+knowledgepaths: ["-season:spring", "smart:measure:1"]
 ---
 
 

@@ -1,0 +1,19 @@
+{{- /* Knowledge Hub: which articles join which topic by themselves. Call: partialCached "kh-auto.html" "all"
+     Returns a dict of topic slug to a list of pages, newest first. Rules: collect and object_types in data/knowledge_hub.yaml. */ -}}
+{{- $d := hugo.Data.knowledge_hub }}
+{{- $placed := slice }}
+{{- range $d.topics }}{{ range .pages }}{{ with site.GetPage . }}{{ $placed = $placed | append .RelPermalink }}{{ end }}{{ end }}{{ end }}
+{{- range $d.leave_out.pages }}{{ with site.GetPage . }}{{ $placed = $placed | append .RelPermalink }}{{ end }}{{ end }}
+{{- $out := dict }}
+{{- range (where site.RegularPages "Section" "articles").ByPublishDate.Reverse }}
+  {{- $p := . }}{{ $to := slice }}{{ $series := slice }}
+  {{- range .Params.series }}{{ $series = $series | append (urlize .) }}{{ end }}
+  {{- if not (or (in $placed .RelPermalink) (intersect $series $d.leave_out.series)) }}
+    {{- range $slug, $t := $d.topics }}{{ if intersect $series ($t.collect | default slice) }}{{ $to = $to | append $slug }}{{ end }}{{ end }}
+    {{- with .Params.object_info }}{{ with .object_type }}{{ $type := lower . }}{{ $hit := false }}
+      {{- range $d.object_types }}{{ if not $hit }}{{ if findRE (printf `\b(%s)\b` (delimit .words "|")) $type }}{{ $hit = true }}{{ $to = $to | append .topic }}{{ end }}{{ end }}{{ end }}
+    {{- end }}{{ end }}
+    {{- range uniq $to }}{{ $out = merge $out (dict . ((index $out .) | default slice | append $p)) }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- return $out -}}

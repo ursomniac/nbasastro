@@ -8,6 +8,8 @@ series: ["historical-perspectives"]
 banner: "banner.webp"
 thumbnail: "thumbnail.webp"
 constellations: ["Scutum"]
+knowledgepaths: ["know:people:5"]
+question: "Which constellations were invented to flatter kings?"
 ---
 
 ## Introduction

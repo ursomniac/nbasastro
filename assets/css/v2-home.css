@@ -80,6 +80,33 @@ body:has(.v2home) { background: #0d1421; }
 .v2home-tiletitle { color: #fff !important; font-weight: 600; font-size: 17px; line-height: 1.3; }
 .v2home-tiletitle:hover { color: var(--h-yellow) !important; }
 
+/* Row subtitles, and the Astro Explorer and Knowledge Hub row (words in data/home_features.yaml) */
+.v2home-rowsub { margin: 2px 0 10px; color: var(--h-dim); font-size: 15px; }
+.v2home-feats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 14px; }
+.v2home-feat { display: flex; gap: 22px; padding: 22px; background: var(--h-strip); border: 1px solid #8e7037; border-radius: 12px; }
+.v2home-featpic { flex: none; width: 190px; }
+.v2home-featpic img { display: block; width: 190px; height: 190px; object-fit: cover; border-radius: 10px; }
+.v2home-featpic.is-sky img { border-radius: 0; }
+.v2home-featpic span { display: block; margin-top: 8px; text-align: center; font-size: 14px; line-height: 19px; color: var(--h-dim); }
+.v2home-feattext { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+.v2home h3 { font-family: Marcellus, Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.2; margin: 0 !important; padding: 0 !important; border: 0 !important; color: #fff; text-transform: none; letter-spacing: normal; }
+.v2home h3 a { border: 0 !important; color: #fff !important; }
+.v2home h3 a:hover { color: var(--h-yellow) !important; }
+.v2home-feattext > p { margin: 6px 0 14px; font-size: 16px; line-height: 1.5; }
+.v2home-featlist, .v2home-featpaths { list-style: none; margin: 4px 0 16px; padding: 0; }
+.v2home-featlist li { margin: 0; padding: 3px 0; font-size: 14px; line-height: 21px; color: var(--h-dim); }
+.v2home-featlist a { font-size: 16px; font-weight: 600; color: #fff !important; margin-right: 6px; }
+.v2home-featpaths li { margin: 0; padding: 3px 0; line-height: 21px; }
+.v2home-featpaths a { font-weight: 600; color: #fff !important; }
+.v2home-featlist a:hover, .v2home-featpaths a:hover { color: var(--h-yellow) !important; }
+.v2home-ask { display: block; margin: 0 0 14px; }
+.v2home-ask .q { display: block; font-family: Marcellus, Georgia, serif; font-size: 20px; line-height: 1.3; color: #fff; }
+.v2home-ask .a { display: block; margin-top: 3px; font-size: 14px; color: var(--h-dim); }
+.v2home-ask b { font-weight: 600; color: var(--h-yellow); }
+.v2home-ask:hover .q { color: var(--h-yellow); }
+.v2home-featgo { margin-top: auto; padding: 9px 16px; border-radius: 8px; background: var(--h-yellow); color: var(--h-bg) !important; font-weight: 600; }
+.v2home-featgo:hover { background: #ffe58a; }
+
 /* Something to read: radio tabs */
 .v2home-radio { position: absolute; opacity: 0; pointer-events: none; }
 .v2home-readhead { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
@@ -121,13 +148,14 @@ body:has(.v2home) { background: #0d1421; }
 .v2home-dirgrid > div > a, .v2home-dir2 a { display: block; color: var(--h-text) !important; }
 .v2home-dirgrid a:hover { color: var(--h-yellow) !important; }
 .v2home-dir2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
-.v2home-dirlinks { margin: 6px 0 0; }
+.v2home-dirlinks { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--h-line); font-size: 15px; }
 .v2home-dirlinks a { color: var(--h-yellow) !important; text-decoration: underline !important; text-underline-offset: 3px; }
 
 @media (max-width: 900px) {
   .v2home-leadrow { grid-template-columns: 1fr; }
   .v2home-skygrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .v2home-newrow { --per: 2; }
+  .v2home-feats { grid-template-columns: 1fr; }
   .v2home-shelf { grid-template-columns: 1fr; }
   .v2home-dirgrid { grid-template-columns: 1fr 1fr; }
   .v2home-leadtitle { font-size: 30px !important; }
@@ -139,4 +167,6 @@ body:has(.v2home) { background: #0d1421; }
   .v2home-newrow { gap: 14px; }
   .v2home-newrow > .v2home-tile { flex-basis: 82%; }
   .v2home-arrows { display: none; }
+  .v2home-feat { flex-direction: column; gap: 14px; padding: 18px; }
+  .v2home-featpic { align-self: center; }
 }

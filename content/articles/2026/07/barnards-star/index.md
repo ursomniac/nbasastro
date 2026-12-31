@@ -20,6 +20,7 @@ object_info:
   radius: "0.19 Rsun"
   age: "~10 Gyr"
   distance: "5.96 ly"
+question: "Which star has the fastest motion across our sky?"
 ---
 
 ## Introduction

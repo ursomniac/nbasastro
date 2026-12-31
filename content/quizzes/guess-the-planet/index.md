@@ -4,7 +4,6 @@ byline: "Match each planet to one of its characteristics"
 date: 2026-05-26
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "beginner"
 description: "Eight questions matching planets to their characteristics — from density to moons to rings. How well do you know our solar system?"
 thumbnail: "earth.webp"
@@ -174,5 +173,6 @@ quiz:
           correct: true
           explanation: "Correct!  Observations of Jupiter show storms like the Great Red Spot that have endured for centuries.  However, while there observations of a spot in the 17th century, there are no mentions of it again until the 19th century (and people obviously looked at Jupiter with telescopes in the interim).  So it's possible that it went away and came back or, we've observed two different storms!  Either way though, the Great Red Spot has been around for well over 150 years."
 
+knowledgepaths: ["new"]
 ---
 {{< quiz >}}

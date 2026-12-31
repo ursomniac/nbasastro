@@ -4,7 +4,6 @@ byline: "Can you match the popular names of nebulae with their pictures?"
 date: 2026-09-15
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "beginner"
 description: "Twelve deep-sky objects, four names each — how many nebulae can you identify on sight?"
 thumbnail: "thumbnail.webp"
@@ -266,5 +265,6 @@ quiz:
           correct: true
           explanation: "Correct! The Heart Nebula (IC 1805) is a sprawling emission nebula in Cassiopeia shaped by radiation and stellar winds from young stars at its core."
 
+knowledgepaths: ["outward"]
 ---
 {{< quiz >}}

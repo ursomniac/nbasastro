@@ -49,6 +49,8 @@ highlights:
     using: "Small/Medium Telescope"
 
 aliases: ["/articles/2026/12/taurus/"]
+knowledgepaths: ["know:people"]
+question: "Is there a star map on the wall of an Ice Age cave?"
 ---
 
 

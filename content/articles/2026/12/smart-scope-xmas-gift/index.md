@@ -11,6 +11,7 @@ banner: "banner.webp"
 # Tag only objects the text discusses (Bob's call). No sso_* tags (covered in linked articles).
 dso_messier: ["101"]
 dso_other: ["PG 1634+706", "Q0957+561"]
+knowledgepaths: ["smart:start:1"]
 ---
 <!-- v14 (2026-10-28): captions + alt for the three cc- images. [TK] = occultation asteroid name.
      Borrowed Unistellar images: confirm permission/credit before publishing. -->

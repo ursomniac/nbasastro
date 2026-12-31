@@ -1,0 +1,39 @@
+{{- /* v2.1 constellation page: its facts, every object we've written about in it, and its articles */ -}}
+{{ define "main" }}
+{{- $page := . }}{{ $me := urlize (lower .Title) }}
+{{- $facts := dict }}{{ $abbr := "" }}
+{{- range $n, $m := hugo.Data.constellations }}{{ if eq (urlize (lower $n)) $me }}{{ $facts = $m }}{{ $abbr = index hugo.Data.constellations_abbr $n }}{{ end }}{{ end }}
+{{- $objects := slice }}{{ range partialCached "ae/all.html" "all" }}{{ if and .con (eq (urlize (lower .con)) $me) }}{{ $objects = $objects | append . }}{{ end }}{{ end }}
+{{- $objects = sort $objects "n" "desc" }}{{ $show := 12 }}
+{{- /* The Constellation Highlight goes first, then the newest */}}
+{{- $first := slice }}{{ $rest := slice }}{{ range .Pages.ByPublishDate.Reverse }}{{ if and (in .RelPermalink "/constellations/") (eq (urlize (lower .Title)) $me) }}{{ $first = $first | append . }}{{ else }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
+<div class="ae-head"><p class="ae-back"><a href="/explorer/">Astro Explorer</a> › <a href="/constellations/">Constellations</a></p>
+<h1>{{ .Title }}</h1>
+{{- with $facts }}
+<dl class="ae-facts">
+{{- with .translation }}<div><dt>Meaning</dt><dd>{{ . }}</dd></div>{{ end }}
+{{- with .pronounce_name }}<div><dt>Say it</dt><dd>{{ . }}</dd></div>{{ end }}
+{{- with .genitive }}<div><dt>Genitive</dt><dd>{{ . }}</dd></div>{{ end }}
+{{- with $abbr }}<div><dt>Abbreviation</dt><dd>{{ . }}</dd></div>{{ end }}
+</dl>{{ end }}</div>
+<div class="v2-article-layout v2-ae-layout">
+  <div class="v2-article-col v2-ae-list">
+    {{- with $objects }}
+    <h2 class="ae-h2">{{ len . }} {{ cond (eq (len .) 1) "object" "objects" }} in {{ $page.Title }}</h2>
+    <div class="ae-list">{{ range first $show . }}{{ partial "ae/item.html" . }}{{ end }}</div>
+    {{- if gt (len .) $show }}<details class="ae-rest"><summary>Show {{ sub (len .) $show }} more</summary><div class="ae-list">{{ range after $show . }}{{ partial "ae/item.html" . }}{{ end }}</div></details>{{ end }}
+    {{- end }}
+    {{- /* No article yet: the page exists because content/constellations/_content.gotmpl makes one for every constellation with objects */}}
+    {{- with .Pages }}
+    <h2 class="ae-h2">{{ len . }} {{ cond (eq (len .) 1) "article" "articles" }}</h2>
+    {{- else }}
+    <p class="ae-none">We haven't written about {{ $page.Title }} itself yet.{{ with $objects }} Open {{ cond (eq (len .) 1) "the object" "any object" }} above for the articles that mention it.{{ end }}</p>
+    {{- end }}
+    {{- range $first }}
+    {{ partial "article-card.html" (dict "context" . "layout" "row") }}{{ end }}{{ range $rest }}
+    {{ partial "article-card.html" (dict "context" . "layout" "row") }}{{ end }}
+    <p class="ae-note">{{ partial "ae/credit.html" . }}</p>
+  </div>
+  {{ partial "v2/ae-rail.html" . }}
+</div>
+{{ end }}

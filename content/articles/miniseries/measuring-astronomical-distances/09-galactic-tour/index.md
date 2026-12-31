@@ -78,7 +78,7 @@ Before we leave on this galactic journey, look up. Every place on the itinerary 
 top of one another: things a few hundred parsecs away sit in front of things thousands of parsecs farther on, all in the same patch of sky.
 
 {{< nbas-image src="fig-band-labels.webp" fullwidth="true"
-caption="The whole Milky Way band, with the center of the Galaxy in the middle. Almost every star you can pick out by eye is local. The glow behind them comes from much farther away. Open clusters (squares) are strung along the band at every distance. The 28 brightest globular clusters (circles), 2-12 kpc away, bunch toward Sagittarius. The part inside the dashed line never rises from New England. The Milky Way's brightness is enhanced for visibility.[^stellarium]"
+caption="The whole Milky Way band, with the center of the Galaxy in the middle. Almost every star you can pick out by eye is local. The glow behind them comes from much farther away. Open clusters (squares) are strung along the band at every distance. The 28 brightest globular clusters (circles), 2-12 kpc away, bunch toward Sagittarius. The part inside the dashed line never rises from New England. Photo: [ESO/S. Brunier](https://www.eso.org/public/images/eso0932a/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); cropped, brightened, and labeled."
 alt="A panorama of the Milky Way band stretching across a starry sky, with labels. Squares mark open clusters along the band, with distances: h and chi Persei and M 11 at 2,200 parsecs, M 7 at 280, M 6 at 460, and NGC 3532 at 500. Circles mark globular clusters, crowded around the bright, yellowish center. Labels point to dark dust rifts, the hidden Galactic center, and the Large Sagittarius Star Cloud, where the bulge shows through a gap in the dust. At lower right, inside a dashed loop marking the sky that never rises from New England, are the two Magellanic Clouds." >}}
 
 <!-- BOOK: use fig-band-labels-print (no New England loop, Bob 2026-11-06); drop the caption's
@@ -678,8 +678,6 @@ means asking whether the distance ladder we've built will reach that far.
        G-E members. -->
 
 ### Footnotes
-
-[^stellarium]: This article made use of the Stellarium planetarium (stellarium.org), v26.2 (2026), doi:10.5281/zenodo.23020615. Zotti, G., Hoffmann, S. M., Wolf, A., Chéreau, F., & Chéreau, G. (2021). The Simulated Sky: Stellarium for Cultural Astronomy Research. *Journal of Skyscape Archaeology*, 6(2), 221–258. https://doi.org/10.1558/jsa.17822
 
 [^d3celestial]: Constellation boundaries from d3-celestial, © 2015 Olaf Frohn, BSD 3-Clause License (github.com/ofrohn/d3-celestial).
 

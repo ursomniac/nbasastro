@@ -80,6 +80,21 @@
 @media (max-width: 1024px) { .v2nav-grid-club { grid-template-columns: 1fr; } }
 .v2nav-row[hidden] { display: none; }
 
+/* Learn/Educate card (v2.1): Knowledge Hub and Education Hub, half each */
+.v2nav-learnsub { margin: 16px 0 0; }
+.v2nav-learnrow { grid-template-columns: 60px 1fr; gap: 14px; align-items: center; }
+.v2nav-learnpic { width: 60px; height: 60px; border-radius: 6px; overflow: hidden; background: #111a2c; }
+.v2nav-learnpic img { width: 60px; height: 60px; object-fit: cover; display: block; }
+
+.v2nav-chips { position: relative; display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+.v2nav-chip { border: 1px solid #8e7037; border-radius: 10px; padding: 0 8px; font-size: 13px; line-height: 18px; font-weight: 600; color: #e2bd57; white-space: nowrap; }
+@media (min-width: 1025px) { .v2nav-learnrow { min-height: 70px; } } /* both halves keep the same row height */
+
+/* Quizzes cell, to the right of the Educate column (under it on phones). Same pattern as Constellations in Explore */
+@media (min-width: 1025px) { .v2nav-grid-learn { grid-template-columns: 1fr 1fr 300px; } }
+.v2nav-box.v2nav-quizbox:hover .v2nav-boxtitle { color: #f3f5f9; }
+.v2nav-box.v2nav-quizbox .v2nav-ch-latest:hover .v2nav-boxtitle { color: #e2bd57; }
+
 /* Search (task 3.8): box in the bar; results in a full-width overlay under it (js/v2-search.js). */
 .v2nav-search { position: relative; width: 260px; margin: 0 0 0 12px; }
 .v2nav-search input { width: 100%; height: 40px; box-sizing: border-box; border: 1px solid #3e4f70; border-radius: 8px; background: #0b111e; color: #cfd6e3; font: 15px Barlow, system-ui, sans-serif; padding: 0 14px; }
@@ -105,5 +120,29 @@
 .v2s-ex { color: #cfd6e3; font-size: 14px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .v2s-ex mark { background: rgba(248, 212, 78, 0.25); color: #fff; padding: 0 1px; }
 .v2s-all { margin-top: 14px; border-radius: 8px; }
+/* v2.1: seven menus. On smaller desktop screens, tighten the bar so it stays on one line at 1280 px */
+@media (min-width: 1025px) and (max-width: 1400px) {
+  .v2nav-item { padding-left: 10px; padding-right: 10px; letter-spacing: 0.04em; }
+  .v2nav-search { width: 215px; }
+  .v2nav-search input { padding: 0 8px 0 10px; }
+}
 @media (max-width: 1024px) { .v2nav-search { order: 10; width: 100%; margin: 4px 0 8px; } .v2s { max-height: 75vh; } }
 @media (max-width: 600px) { .v2s-row a { grid-template-columns: 1fr; } .v2s-type { grid-row: auto; } }
+
+/* v2.1: the boxes that promote Astro Explorer, the Knowledge Hub and the Education Hub (words in data/home_features.yaml) */
+.v2nav-promo { display: flex; align-items: center; gap: 18px; padding: 14px 18px; margin-bottom: 16px; background: #0d1626; border: 1px solid #c9a54a; border-radius: 12px; text-decoration: none !important; }
+.v2nav-promo img { flex: none; width: 96px; height: 96px; display: block; }
+.v2nav-promotext { flex: 1; min-width: 0; }
+.v2nav-promo .t { display: block; font-family: Marcellus, Georgia, serif; font-size: 24px; line-height: 30px; color: #fff; }
+.v2nav-promo .d { display: block; margin-top: 3px; font-size: 16px; line-height: 23px; color: #cfd6e3; }
+.v2nav-go { flex: none; font-size: 16px; line-height: 22px; font-weight: 600; color: #f8d44e; white-space: nowrap; }
+.v2nav-promotext .v2nav-go { display: block; margin-top: 8px; }
+.v2nav-promo:hover { background: #111d33; border-color: #f8d44e; }
+.v2nav-promo:hover .v2nav-go, .v2nav-promo:focus-visible .v2nav-go { text-decoration: underline; text-underline-offset: 3px; }
+.v2nav-grid-learn .v2nav-learnsub { margin-top: 0; }
+@media (min-width: 1025px) { .v2nav-grid-learn .v2nav-promo { min-height: 118px; box-sizing: border-box; } } /* both boxes keep the same height */
+@media (max-width: 600px) {
+  .v2nav-promo { flex-wrap: wrap; gap: 10px 14px; padding: 14px; }
+  .v2nav-promo img { width: 72px; height: 72px; }
+  .v2nav-promo > .v2nav-go { flex-basis: 100%; }
+}

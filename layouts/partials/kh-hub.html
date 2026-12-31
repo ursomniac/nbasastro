@@ -1,0 +1,69 @@
+{{- /* Knowledge Hub: the hub, where you choose a path. Data: data/knowledge_hub.yaml.
+     Each choice goes to the path's own page (layouts/knowledge-hub/path.html). */ -}}
+{{- $d := hugo.Data.knowledge_hub }}{{ $all := partialCached "kh-paths.html" "all" }}
+{{- $paths := $all.paths }}{{ $seen := $all.seen }}{{ $tags := $all.tags }}
+{{- /* Questions: from each article's question, with the article's title and picture */}}
+{{- $asks := slice }}{{ range $p := where site.RegularPages "Params.question" "ne" nil }}{{ range slice | append .Params.question }}{{ $asks = $asks | append (dict "q" . "p" $p) }}{{ end }}{{ end }}
+{{- $qs := slice }}
+{{- range $asks }}{{ $pic := "" }}{{ with partialCached "kh-pic.html" .p .p.RelPermalink }}{{ with .Fill "300x300 Center webp" }}{{ $pic = .RelPermalink }}{{ end }}{{ end }}
+  {{- $qs = $qs | append (dict "q" .q "u" .p.RelPermalink "t" .p.LinkTitle "i" $pic) }}{{ end }}
+
+<div class="kh2" id="kh2" data-hub="{{ (site.GetPage "/knowledge-hub").RelPermalink }}">
+<header class="kh2-head">
+  <div class="kh2-title">
+    <h1>Knowledge Hub</h1>
+    <p>The same articles you'll find all over the site, laid out as paths. Pick one and follow it down.</p>
+  </div>
+  {{ partial "kh-sky.html" . }}
+  {{- with $qs }}{{ $q := index . 0 }}
+  <section class="kh2-ask" aria-labelledby="kh2-asklabel">
+    <h2 id="kh2-asklabel">Flip until something grabs you</h2>
+    <div class="kh2-card">
+      <a id="kh2-q" href="{{ $q.u }}" aria-live="polite">
+        <img src="{{ $q.i }}" width="150" height="150" alt="">
+        <span><span class="kh2-qtext">{{ $q.q }}</span><span class="kh2-qread">Find out in <b>{{ $q.t }}</b></span></span>
+      </a>
+      <div class="kh2-flip" hidden>
+        <button type="button" id="kh2-prev" aria-label="Previous question">‹</button>
+        <span id="kh2-at"></span>
+        <button type="button" id="kh2-next">Next question ›</button>
+      </div>
+    </div>
+    <script type="application/json" id="kh2-qs">{{ . | jsonify | safeJS }}</script>
+  </section>
+  {{- end }}
+</header>
+
+<nav class="kh2-choose" aria-label="Choose a path">
+  {{- range $paths }}
+  <a href="{{ .url }}"><span class="kh2-ct">{{ .title }}</span><span class="kh2-ch">{{ .hook }}</span><span class="kh2-ck">{{ if .featured }}Featured · {{ end }}{{ with .kind }}{{ . }} · {{ end }}{{ .n }} to read</span></a>
+  {{- end }}
+</nav>
+
+{{ partial "kh-everyone.html" . }}
+
+{{- /* A knowledgetopics tag that matches no topic would make a stray page, so it is reported */}}
+{{- $stray := slice }}{{ range $slug, $w := site.Taxonomies.knowledgetopics }}{{ if not (index $d.topics $slug) }}{{ range $w.Pages }}{{ $stray = $stray | append (dict "tag" $slug "page" .) }}{{ warnf "Knowledge Hub: %q has knowledgetopics %q, which is not a topic in data/knowledge_hub.yaml" .Path $slug }}{{ end }}{{ end }}{{ end }}
+
+{{- /* On Bob's own computer only: what the Knowledge Hub hasn't picked up */}}
+{{- if hugo.IsServer }}
+  {{- $k := hugo.Data.knowledge_hub }}{{ $lost := slice }}
+  {{- range $slug, $t := $k.topics }}{{ $x := partialCached "kh-topic.html" $slug $slug }}{{ range $x.pages }}{{ $seen = $seen | append .RelPermalink }}{{ end }}{{ range $x.quizzes }}{{ $seen = $seen | append .RelPermalink }}{{ end }}{{ end }}
+  {{- range $k.leave_out.pages }}{{ with site.GetPage . }}{{ $seen = $seen | append .RelPermalink }}{{ end }}{{ end }}
+  {{- range where site.RegularPages "Section" "in" (slice "articles" "guides" "quizzes" "education") }}
+    {{- $s := slice }}{{ range .Params.series }}{{ $s = $s | append (urlize .) }}{{ end }}
+    {{- /* An activity written from an article waits for that article */}}{{ $waits := and (eq .Section "education") .Params.source_articles }}
+    {{- if and .Title (not $waits) (not (in $seen .RelPermalink)) (not (intersect $s $k.leave_out.series)) }}{{ $lost = $lost | append . }}{{ end }}
+  {{- end }}
+<details class="kh2-lost" data-pagefind-ignore>
+  <summary>Only on your computer: {{ with len $lost }}{{ . }} not picked up by the Knowledge Hub{{ else }}everything has a place in the Knowledge Hub{{ end }}</summary>
+  {{- with $lost }}<ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}</ul>
+  <p>To place one, add a topic to the article, such as <code>knowledgetopics: ["stars"]</code>. To leave it out on purpose, list it under leave_out in data/knowledge_hub.yaml.</p>{{ end }}
+  <p>Keys for <code>knowledgepaths</code>:</p>
+  <ul>{{ range $path := $d.paths }}<li><code>{{ .id }}</code> {{ .title }}{{ if .off }} (off){{ end }}{{ range .legs }}{{ if .id }}<br><code>{{ $path.id }}:{{ .id }}</code> {{ .title }}{{ end }}{{ end }}</li>{{ end }}</ul>
+  {{- with $tags.bad | append $stray }}<p>Tags that match no path, section or topic:</p><ul>{{ range . }}<li><code>{{ .tag }}</code> in <a href="{{ .page.RelPermalink }}">{{ .page.LinkTitle }}</a></li>{{ end }}</ul>{{ end }}
+</details>
+{{- end }}
+
+<p class="kh2-look"><span>Looking for one thing?</span> <a href="/constellations/">Constellations</a> <a href="/explorer/">Astro Explorer</a> <a href="/quizzes/">Quizzes</a> <a href="{{ (site.GetPage "/education").RelPermalink }}">Education Hub</a> <a href="/starmap/">Star maps</a> <a href="/almanac/">Almanac</a> <a href="/series/smart-scopes/">Smart scopes</a> <a href="/series/">All series</a></p>
+</div>

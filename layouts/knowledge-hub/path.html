@@ -1,0 +1,17 @@
+{{/* One Knowledge Hub path on its own page. The pages come from data/knowledge_hub.yaml, through content/knowledge-hub/_content.gotmpl. */}}
+{{ define "main" }}
+{{- $paths := (partialCached "kh-paths.html" "all").paths }}{{ $hub := (site.GetPage "/knowledge-hub").RelPermalink }}
+<div class="kh2 kh2-one" id="kh2" data-hub="{{ $hub }}">
+{{- with where $paths "id" .Params.khpath }}{{ partial "kh-path.html" (dict "path" (index . 0) "page" $) }}
+{{- else }}
+<div class="kh2-pathhead"><a class="kh2-crumb" href="{{ $hub }}">← Knowledge Hub</a><h1>{{ .Title }}</h1><p>The first article on this path isn't out yet. Choose another for now.</p></div>
+{{- end }}
+<h2 class="kh2-others">Other paths</h2>
+<nav class="kh2-choose" aria-label="Other paths">
+  {{- range where $paths "id" "ne" .Params.khpath }}
+  <a href="{{ .url }}"><span class="kh2-ct">{{ .title }}</span><span class="kh2-ch">{{ .hook }}</span></a>
+  {{- end }}
+</nav>
+{{ partial "kh-everyone.html" . }}
+</div>
+{{ end }}

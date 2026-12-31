@@ -1,0 +1,20 @@
+{{- /* v2.1 education card: used on the hub page (and later in the homepage carousel).
+     Same look as the article tile card (assets/css/v2-card.css). Call: partial "education-card.html" PAGE */ -}}
+{{- $a := cond (reflect.IsMap .Params.activity) .Params.activity dict -}}
+{{- $img := false }}{{ with .Params.thumbnail }}{{ $img = $.Resources.GetMatch . }}{{ end -}}
+<article class="v2card v2card-tile">
+  <a class="v2card-thumb" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{- with $img }}{{ $t := .Fit "720x440" }}<img src="{{ $t.RelPermalink }}" width="360" height="220" alt="" loading="lazy">
+    {{- else }}<span class="v2card-icon">{{ partial "icons/star.html" . }}</span>{{ end -}}
+  </a>
+  <div class="v2card-body">
+    {{- with partial "education-list.html" $a.type }}<div class="v2card-kicker"><span class="v2card-series">{{ delimit . ", " }}</span></div>{{ end }}
+    <h2 class="v2card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{- with .Params.byline | default .Description }}<p class="v2card-blurb">{{ . }}</p>{{ end }}
+    {{- $meta := slice }}
+    {{- with partial "education-list.html" $a.levels }}{{ $meta = $meta | append (printf "Grades: %s" (delimit . ", ")) }}{{ end }}
+    {{- with partial "education-list.html" $a.time }}{{ $meta = $meta | append (delimit . ", ") }}{{ end }}
+    {{- with partial "education-list.html" $a.setting }}{{ $meta = $meta | append (delimit . ", " | strings.FirstUpper) }}{{ end }}
+    {{- with $meta }}<p class="v2card-meta">{{ delimit . " · " }}</p>{{ end }}
+  </div>
+</article>

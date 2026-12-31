@@ -5,7 +5,6 @@ description: "Learn how accessible astronomy books are changing the way visually
 authors: ["bob-donahue"]
 byline: "Bringing Astronomy to Everyone"
 series: ["outreach-and-education"]
-knowledgetopics: ["outreach"]
 thumbnail: "tts-book.webp"
 ---
 

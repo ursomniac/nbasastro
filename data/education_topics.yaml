@@ -1,0 +1,88 @@
+# The topics on the Education Hub, in the order they show on the page.
+# Under each topic, list the exercise folders (in content/education/) from the easiest to the most advanced.
+# An exercise can be in more than one topic. It then shows in each of them.
+# An exercise that isn't listed here still shows, at the bottom of the page under "More to try".
+# id: used in the page address, as in /education-hub/#telescopes. Don't change one once the site is live.
+
+- id: day-night-seasons
+  title: "Day, night and the turning sky"
+  blurb: "Why the Sun rises, why the days get longer, and why the stars move."
+  exercises:
+    - day-and-night-with-a-globe
+    - trace-your-shadow
+    - when-does-the-sun-set
+    - seasons-with-a-tilted-globe
+    - watch-the-sky-turn
+    - make-a-nocturnal
+    - catch-the-four-minutes
+
+- id: moon-and-planets
+  title: "The Moon and the planets"
+  blurb: "What the Moon and planets do in the sky, and what counts as a planet."
+  exercises:
+    - draw-the-moon
+    - how-many-planets
+    - jupiter-and-its-four-moons
+    - earth-and-mars-race
+    - draw-the-loop-mars-makes
+    - jupiter-backs-up-too
+    - wheres-the-line
+    - when-is-a-moon-not-a-moon
+
+- id: size-and-scale
+  title: "How big, how far: scale models"
+  blurb: "Shrink space down until it fits in a hallway, a field or a bowl of fruit."
+  exercises:
+    - earth-and-moon-with-two-balls
+    - solar-system-walk
+    - do-the-planets-fit
+    - sun-32-feet-away
+    - how-many-suns-to-the-sun
+    - build-the-local-group
+
+- id: measuring
+  title: "Measuring what you can't reach"
+  blurb: "Find a distance, or your own place on Earth, with a few angles and simple tools."
+  exercises:
+    - measure-the-sky-with-your-hand
+    - thumb-parallax
+    - measure-your-latitude
+    - parallax-walk
+    - measure-the-earth-with-a-shadow
+    - the-shrinking-friend
+    - find-your-longitude-with-a-stick
+
+- id: stars-and-galaxies
+  title: "Stars and galaxies"
+  blurb: "What starlight tells us, and what galaxies are like."
+  exercises:
+    - why-is-the-sun-so-bright
+    - colors-of-the-stars
+    - tilt-a-dinner-plate
+    - put-colliding-galaxies-in-order
+    - watch-beta-lyrae
+    - watch-delta-cephei-change
+
+- id: finding-your-way
+  title: "Finding your way around the night sky"
+  blurb: "Learn the patterns, get from one star to the next, and find out how dark your sky is."
+  exercises:
+    - draw-your-own-dipper-animal
+    - make-your-own-constellation
+    - how-many-pleiades
+    - make-your-own-star-hop
+    - how-dark-is-your-sky
+    - where-in-the-sky
+
+- id: telescopes
+  title: "How telescopes and eyes work"
+  blurb: "Lenses, light and field of view, and what your eyes add on their own."
+  exercises:
+    - step-back-from-the-window
+    - draw-what-you-see
+    - put-the-window-on-the-wall
+    - look-through-a-tube
+    - how-many-small-buckets
+    - saturn-and-its-rings
+    - catch-the-circle
+    - build-keplers-telescope

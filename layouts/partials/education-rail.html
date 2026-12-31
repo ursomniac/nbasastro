@@ -1,0 +1,53 @@
+{{/* v2.1 education sidebar, the same on every education page. Order set by Bob, Dec 28, 2026: small NBAS
+     box (next meeting), educator PDF, student PDF, At a glance and Time and place (the activity fields), You need
+     (activity.materials), Standards (standards, data/standards.yaml) and Science practices (practices),
+     Read more (source_articles), Related. A cell with nothing to show is left out.
+     On phones it folds up above the article, like the article sidebar; the PDF buttons and Read more
+     are then also shown in the article (single.html). */}}
+{{- $a := cond (reflect.IsMap .Params.activity) .Params.activity dict }}
+<details class="v2-rail-acc edu-rail">
+<summary class="v2-rail-sum" data-pagefind-ignore>Grades, time, materials and more</summary>
+<aside class="v2-rail" aria-label="About this activity">
+<div class="edu-nbas">{{ partial "v2/next-meeting.html" . }}</div>
+{{ partial "education-pdfs.html" . }}
+{{ $facts := partial "education-facts.html" . }}
+{{ range $i, $t := slice "At a glance" "Time and place" }}{{ with where $facts "cell" (add $i 1) }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">{{ $t }}</h2>
+  <dl class="edu-facts">{{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}</dl>
+</section>
+{{ end }}{{ end }}
+{{ with partial "education-list.html" $a.materials }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">You need</h2>
+  <ul class="edu-need">{{ range . }}<li>{{ $.RenderString . }}</li>{{ end }}</ul>
+</section>
+{{ end }}
+{{ with partial "education-standards.html" . }}
+<section class="v2-cell edu-std">
+  <h2 class="v2-cell-label">Standards</h2>
+  {{ $ngss := false }}{{ range . }}{{ if eq .key "ngss" }}{{ $ngss = true }}{{ end }}
+  <h3>{{ .name }}{{ if eq .key "ngss" }}*{{ end }}</h3>
+  <ul>{{ range .codes }}<li>{{ if .url }}<a href="{{ .url }}">{{ .code }}</a>{{ else }}<b>{{ .code }}</b>{{ end }}{{ with .label }} {{ . }}{{ end }}{{ with .grade }}<span class="v2-itemnote">{{ . }}</span>{{ end }}</li>{{ end }}</ul>
+  {{ end }}
+  {{ if $ngss }}{{/* Wording required by https://www.nextgenscience.org/ngss-trademarks-and-copyright/ngss-trademarks-and-copyright */}}
+  <p class="edu-stdnote">*Next Generation Science Standards is a registered trademark of WestEd. Neither WestEd nor the lead states and partners that developed the Next Generation Science Standards were involved in the production of this product, and do not endorse it.</p>{{ end }}
+</section>
+{{ end }}
+{{ with partial "education-list.html" .Params.practices }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">Science practices</h2>
+  <ul class="edu-need">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+</section>
+{{ end }}
+{{ with partial "education-sources.html" . }}
+<section class="v2-cell">
+  <h2 class="v2-cell-label">Read more</h2>
+  {{ range . }}<a class="v2-item" href="{{ .RelPermalink }}"><span><span class="v2-itemtitle">{{ .Title }}</span>{{ with .Params.byline | default .Description }}<span class="v2-itemnote">{{ . }}</span>{{ end }}</span></a>
+  {{ end }}
+</section>
+{{ end }}
+{{ partial "v2/cells/related.html" . }}
+</aside>
+</details>
+<script>(function(){var d=document.currentScript.previousElementSibling,m=window.matchMedia('(min-width: 1101px)');function f(){if(m.matches)d.open=true;}f();if(m.addEventListener)m.addEventListener('change',f);})();</script>

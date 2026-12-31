@@ -52,6 +52,8 @@ highlights:
     type: "Dwarf Spiral Galaxy"
     using: "Imaging Telescope"
 
+knowledgepaths: ["know:people"]
+question: "Why does the Great Bear have such a long tail?"
 ---
 
 <!-- DRAFT v8 (Claude, 2026-12-26): fact checks finished except Rey's book. [verify] = not yet checked against a primary source. Date 3 April confirmed by Bob. -->

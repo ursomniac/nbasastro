@@ -3,7 +3,6 @@ title: "The Colors of Winter Stars"
 date: 2026-12-13
 authors: ["nbas-staff"]
 series: ["whats-up-in-the-sky"]
-knowledgetopics: ["observing-guides"]
 byline: "Red, orange, yellow, white, blue -- the winter sky puts every star color on display at once, bright enough to see from town. Here's what those colors are telling you."
 description: "Betelgeuse, Rigel, Capella, Sirius and Hind's Crimson Star: a guide to winter star colors -- why color is temperature, why there are no green stars, and how to see the colors for yourself."
 thumbnail: "thumbnail.webp"
@@ -11,6 +10,8 @@ banner: "banner.webp"
 stars_bright: ["Betelgeuse", "Rigel", "Bellatrix", "Sirius", "Procyon", "Castor", "Pollux", "Capella", "Aldebaran", "Almach"]
 stars_nearby: ["Sirius", "Capella", "Gliese 205"]
 stars_variable: ["Betelgeuse", "R Lep"]
+knowledgepaths: ["new:5"]
+question: "Why are some stars red and others blue?"
 ---
 
 ## Colors You Can See From Town

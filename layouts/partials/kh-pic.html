@@ -1,0 +1,7 @@
+{{- /* Knowledge Hub: an article's picture. Returns its thumbnail, else its banner, else its first image, else false. */ -}}
+{{- $p := . }}
+{{- $img := false }}
+{{- with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = . }}{{ end }}{{ end }}
+{{- if not $img }}{{ with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = . }}{{ end }}{{ end }}{{ end }}
+{{- if not $img }}{{ range $p.Resources.ByType "image" }}{{ if and (not $img) (in (slice "webp" "jpeg" "png") .MediaType.SubType) }}{{ $img = . }}{{ end }}{{ end }}{{ end }}
+{{- return $img -}}

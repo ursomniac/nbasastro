@@ -1,0 +1,10 @@
+{{- /* v2.1 education: the live articles an education page goes with, from its source_articles.
+     Each entry is a content folder path, e.g. "/articles/2026/12/wus-winter-star-colors".
+     An article that isn't in this build (future date, draft) is left out until it is.
+     Call: partial "education-sources.html" PAGE . Returns a slice of pages. */ -}}
+{{- $out := slice -}}
+{{- range partial "education-list.html" .Params.source_articles -}}
+  {{- $path := . | strings.TrimSpace | strings.TrimPrefix "/" | strings.TrimPrefix "content/" | strings.TrimSuffix "/" | strings.TrimSuffix "/index.md" -}}
+  {{- with $path }}{{ with site.GetPage (printf "/%s" .) }}{{ if .IsPage }}{{ $out = $out | append . }}{{ end }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

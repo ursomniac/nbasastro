@@ -128,7 +128,7 @@ center than is the Sun.
 
 ### Iris Nebula
 
-{{< nbas-image src="c_4-93TM-PIXRCADBEGHS-square.webp " width="400" align="right"
+{{< nbas-image src="c_4-93TM-PIXRCADBEGHS-square.webp" width="400" align="right"
 caption="Bob Donahue, NBAS" >}}
 
 The massive binary HD 200775 (mag 7.4), 1,350 ly away illuminates
@@ -143,7 +143,7 @@ surrounding the nebula. 
 
 ### Elephant's Trunk
 
-{{< nbas-image src="ic_1396-93T-PIXRCAABEGHS-LP-mosaic-cropped.webp " 
+{{< nbas-image src="ic_1396-93T-PIXRCAABEGHS-LP-mosaic-cropped.webp" 
 width="400" align="left" caption="Bob Donahue, NBAS" >}}
 
 Almost 3,000 ly distant, this very complex nebulosity (this image only has the central part) is about 15-20 ly across. One curious feature (at about 1 o’clock in the image) is the “Elephant’s Trunk” a dark globule (that might coalesce and form a new star).
@@ -169,7 +169,7 @@ caption="Bob Donahue, NBAS" >}}
 
 This irregularly-shaped star cluster — like most open clusters —
 is young: only 10 Myr. However, it is somewhat distant: about 11.4
-kyr, such that interstellar dust and gas dims the light of its stars
+kly, such that interstellar dust and gas dims the light of its stars
 by almost a magnitude. It’s almost known as the “Arrowhead” Cluster. 
 
 {{< clear >}}
@@ -182,13 +182,14 @@ Greek letter) is a variable star whose changes in brightness you
 can follow with the naked eye (or binoculars). It pulsates over a
 period of 5.37 days varying in brightness from mag 3.5 to 4.4.
 
-{{< nbas-image src="DeltaCephei_LC_2016.webp" width="300" align="left" >}}
 Using this chart, you can compare the brightness of δ Cep to nearby
 stars in Cepheus and Lacerta.
 
+{{< nbas-image src="fig-delta-curve-small.svg" width="340" align="left" caption="Delta Cephei fades slowly and brightens fast, every 5.37 days. Data: [S. G. Engle and colleagues, *Astrophysical Journal*, 2014](https://arxiv.org/abs/1409.8628)." alt="A graph of magnitude against days. Delta Cephei fades from magnitude 3.5 to 4.3 over about four days, climbs back to 3.5 in less than a day and a half, and starts again at 5.37 days." >}}
+
 {{< clear >}}
 
-{{< nbas-image src="maslumcep.webp" width="400" align="left" >}}
+{{< nbas-image src="fig-cepheid-pl.svg" width="400" align="left" caption="Each dot is a Cepheid in the Milky Way. The longer the cycle, the more light the star gives off. Data: [J. Storm and colleagues, *Astronomy & Astrophysics*, 2011](https://arxiv.org/abs/1109.2017)." alt="A graph of 70 Cepheids. Those with cycles near 4 days give off about 1,000 to 2,000 times the visible light of the Sun, and those near 50 days give off 15,000 times or more. Delta Cephei, at 5.4 days, is near 2,000." >}}
 Why Cepheid variables are important is their relationship between
 their pulsation period and their intrinsic brightness. When Hubble
 first identified a Cepheid variable in the Andromeda Galaxy, he was

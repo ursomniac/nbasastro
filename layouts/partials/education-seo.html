@@ -1,0 +1,17 @@
+{{- /* v2.1 education: the title and description search engines get. Used by head.html.
+     The hub says what it is; an activity adds its type, grades and time, from its activity fields.
+     Call: partial "education-seo.html" PAGE . Returns a dict (title, description), empty on every other page. */ -}}
+{{- $out := dict }}
+{{- if eq .Section "education" }}
+  {{- if .IsPage }}
+    {{- $a := cond (reflect.IsMap .Params.activity) .Params.activity dict }}
+    {{- $facts := slice }}{{ range first 1 (partial "education-list.html" $a.type) }}{{ $facts = $facts | append (strings.FirstUpper .) }}{{ end }}
+    {{- with partial "education-meta.html" . }}{{ $facts = $facts | append . }}{{ end }}
+    {{- $title := .Title }}{{ range first 1 (partial "education-list.html" $a.type) }}{{ $title = printf "%s: Astronomy %s" (strings.TrimRight "?!." $.Title) (strings.FirstUpper .) }}{{ if findRE `[?!]$` $.Title }}{{ $title = printf "%s Astronomy %s" $.Title (strings.FirstUpper .) }}{{ end }}{{ end }}
+    {{- $desc := .Description }}{{ with $facts }}{{ $desc = strings.TrimSpace (printf "%s %s." $.Description (delimit . " · ")) }}{{ end }}
+    {{- $out = dict "title" $title "description" $desc }}
+  {{- else }}
+    {{- $out = dict "title" (printf "%s: Astronomy Activities and Experiments" .Title) "description" .Description }}
+  {{- end }}
+{{- end }}
+{{- return $out -}}

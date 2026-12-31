@@ -4,7 +4,6 @@ byline:  "How well do you know astronomical distances?"
 date: 2026-06-30
 authors: ["nbas-staff"]
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Eight questions showing something about the distances of astronomical objects"
 thumbnail: "m-81.webp"
@@ -181,5 +180,6 @@ quiz:
           image: "m-4.webp"
           correct: false
           explanation: "~6,500 light-years is the distance to M4 in Scorpius — the nearest globular cluster. Globular clusters orbit the Milky Way's halo far above the disk, which is why even the nearest one is 40× farther than the nearest open cluster."
+knowledgepaths: ["distance"]
 ---
 {{< quiz >}}

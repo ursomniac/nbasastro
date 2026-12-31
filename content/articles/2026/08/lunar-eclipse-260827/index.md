@@ -9,6 +9,8 @@ series: ["moon-watch"]
 thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 sso_moons: ["Moon"]
+knowledgepaths: ["turning:more"]
+question: "Why does the Moon turn red in an eclipse?"
 ---
 
 ## Introduction
@@ -235,10 +237,10 @@ long before anyone understood *why* the Moon does this. If tonight
 is your first real astronomical "event," this is a good one to start on.
 
 If you want to mark the calendar for next time: the next *total* lunar
-eclipse fully visible from North Adams isn't until June 26, 2029 —
-and it's worth the wait. At 1 hour 41 minutes of totality, it's set
-to be the longest, darkest total lunar eclipse of the entire 21st
-century. This August's eclipse isn't a placeholder for that one,
+eclipse fully visible from North Adams isn't until the night of
+June 25–26, 2029, and it's worth the wait. At 1 hour 42 minutes of
+totality, it's the second longest total lunar eclipse of the 21st
+century, and the one that takes the Moon deepest into Earth's shadow. This August's eclipse isn't a placeholder for that one,
 though. It's its own real event, happening this month, and it doesn't
 need a telescope, a road trip, or three more years to be worth
 watching.

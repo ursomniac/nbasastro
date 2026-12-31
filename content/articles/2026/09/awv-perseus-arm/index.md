@@ -14,6 +14,7 @@ dso_caldwell: ["10", "13", "14"]
 dso_messier: ["103"]
 dso_ngc: ["457", "581", "654", "659", "663", "869", "884", "7380", "7788", "7789", "7790"]
 dso_other: ["IC 1805"]
+knowledgepaths: ["outward:milky-way"]
 ---
 
 ## Introduction

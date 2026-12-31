@@ -1,4 +1,4 @@
 [build]
   ignore = "exit 1"
 [build.environment]
-  HUGO_VERSION = "0.160.1"
+  HUGO_VERSION = "0.172.4"

@@ -3,7 +3,6 @@ title: "Fall 2026 Preview: The Best Easy-Access Sky Objects"
 date: 2026-08-20
 authors: ["bob-donahue"]
 series: ["whats-up-in-the-sky"]
-knowledgetopics: ["observing-guides"]
 byline: "A buffet of the best fall targets for naked eye, binoculars, and small telescopes -- no deep dive required, just go outside and look up."
 description: "From the Pleiades to the Blinking Planetary, here's a fall-season buffet of the best easy-access sky objects for naked eye, binoculars, and small telescopes."
 thumbnail: "thumbnail.webp"
@@ -13,6 +12,7 @@ dso_ngc: ["869", "884", "7662", "6826", "891", "1502"]
 dso_caldwell: ["14", "15", "22", "23"]
 dso_other: ["Kemble's Cascade"]
 stars_bright: ["Albireo", "Almach", "Achird"]
+knowledgepaths: ["season:fall"]
 ---
 
 ## Fall Is a Scanning Season

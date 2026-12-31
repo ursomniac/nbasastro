@@ -5,11 +5,11 @@ description: "The Big Dipper points to far more than Polaris. Use its seven star
 byline: "Seven stars, one extra, and a whole quiver of arrows"
 authors: ["bob-donahue"]
 series: ["getting-started"]
-knowledgetopics: ["observing-guides"]
 tags: ["star hopping", "big dipper", "binoculars"]
 thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 dso_messier: ["13", "51", "64", "81", "82", "87", "101", "106"]
+knowledgepaths: ["new:3", "season:spring"]
 ---
 
 ## Everybody Knows Two of These

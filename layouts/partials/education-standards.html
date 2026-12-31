@@ -1,0 +1,16 @@
+{{- /* v2.1 education: one page's science standards, ready to show. From standards: in its front matter (ngss, ma: lists of codes)
+     and data/standards.yaml (names, labels and links). A code that isn't in the data file shows without a label, and the build log says so.
+     Used by the sidebar and by education-schema.html. Call: partial "education-standards.html" PAGE .
+     Returns a slice of dicts: key, name, codes (each: code, label, grade, url). Frameworks with no codes are left out. */ -}}
+{{- $page := . }}{{ $out := slice }}
+{{- $want := cond (reflect.IsMap .Params.standards) .Params.standards dict }}
+{{- $keys := slice "ngss" }}{{ range $k, $_ := hugo.Data.standards }}{{ $keys = $keys | append $k }}{{ end }}
+{{- range $key := uniq $keys }}{{ with index hugo.Data.standards $key }}
+  {{- $f := . }}{{ $codes := slice }}
+  {{- range partial "education-list.html" (index $want $key) }}{{ $code := . }}
+    {{- $c := index $f.codes $code }}{{ if not $c }}{{ $c = dict }}{{ warnf "Education: standard %q (%s) in %s isn't in data/standards.yaml" $code $key $page.File.Path }}{{ end }}
+    {{- $codes = $codes | append (dict "code" $code "label" ($c.label | default "") "grade" ($c.grade | default "") "url" ($c.url | default $f.url | default "")) }}
+  {{- end }}
+  {{- with $codes }}{{ $out = $out | append (dict "key" $key "name" $f.name "codes" .) }}{{ end }}
+{{- end }}{{ end }}
+{{- return $out -}}

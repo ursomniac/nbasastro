@@ -26,6 +26,7 @@ object_info:
   diameter: "~230 ly"
   mass: "1.5M M☉"
   distance: "~87,000 ly"
+question: "Which star cluster in our sky came from another galaxy?"
 ---
 
 ## Introduction

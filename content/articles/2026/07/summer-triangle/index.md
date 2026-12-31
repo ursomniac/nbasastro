@@ -9,6 +9,7 @@ thumbnail: "icon.webp"
 banner: "map.webp"
 stars_bright: ["Vega", "Deneb", "Altair"]
 stars_nearby: ["Vega", "Altair"]
+knowledgepaths: ["new:4", "season:summer"]
 ---
 
 Step outside on a clear summer evening, let your eyes adjust, and

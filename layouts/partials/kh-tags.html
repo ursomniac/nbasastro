@@ -1,0 +1,28 @@
+{{- /* Knowledge Hub: reads the knowledgepaths tags. Call with data/knowledge_hub.yaml's paths.
+     In an article:  knowledgepaths: ["new", "outward:solar-system", "know:people:2", "-season:spring"]
+       path            the path's first collection
+       path:section    one section of it
+       ...:2           its place in that section; articles without a number follow, newest first
+       -path:section   keep it out of a section it would otherwise join by itself
+     On a quiz or activity, a path alone puts it at the end of that path.
+     Returns: in (section to addresses; "PATH end" for quizzes and activities), out (section to addresses), bad (tags that match nothing). */ -}}
+{{- $first := dict }}{{ $known := slice }}
+{{- range . }}{{ $id := .id }}{{ range .legs }}{{ with .id }}{{ $key := printf "%s:%s" $id . }}{{ $known = $known | append $key }}{{ if not (index $first $id) }}{{ $first = merge $first (dict $id $key) }}{{ end }}{{ end }}{{ end }}
+  {{- if not (index $first $id) }}{{ $first = merge $first (dict $id "end") }}{{ end }}{{ end }}
+{{- $rows := slice }}{{ $out := dict }}{{ $bad := slice }}
+{{- range (where site.RegularPages "Params.knowledgepaths" "ne" nil).ByPublishDate.Reverse }}
+  {{- $p := . }}{{ $try := in (slice "quizzes" "education") .Section }}
+  {{- range .Params.knowledgepaths }}
+    {{- $tag := strings.TrimSpace (string .) }}{{ $not := hasPrefix $tag "-" }}{{ $bits := split (strings.TrimPrefix "-" $tag) ":" }}
+    {{- $pos := 1000 }}{{ $lastbit := index (last 1 $bits) 0 }}
+    {{- if and (gt (len $bits) 1) (findRE `^[0-9]+$` $lastbit) }}{{ $pos = int (strings.TrimLeft "0" $lastbit | default "0") }}{{ $bits = first (sub (len $bits) 1) $bits }}{{ end }}
+    {{- $path := index $bits 0 }}{{ $key := delimit $bits ":" }}{{ if eq (len $bits) 1 }}{{ $key = index $first $path }}{{ end }}
+    {{- if and $try (eq (len $bits) 1) (index $first $path) }}{{ $rows = $rows | append (dict "key" (printf "%s end" $path) "pos" $pos "page" $p.Path) }}
+    {{- else if not (in $known $key) }}{{ $bad = $bad | append (dict "tag" $tag "page" $p) }}
+    {{- else if $not }}{{ $out = merge $out (dict $key ((index $out $key) | default slice | append $p.Path)) }}
+    {{- else }}{{ $rows = $rows | append (dict "key" $key "pos" $pos "page" $p.Path) }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- $in := dict }}
+{{- range sort $rows "pos" }}{{ $in = merge $in (dict .key ((index $in .key) | default slice | append .page)) }}{{ end }}
+{{- return dict "in" $in "out" $out "bad" $bad -}}

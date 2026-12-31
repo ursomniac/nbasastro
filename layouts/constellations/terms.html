@@ -62,6 +62,9 @@ document.addEventListener('DOMContentLoaded', function () {
                     <td>
                         {{ if gt $count 0 }}
                            <a href="{{ $url }}" class="active-atlas-link">{{ $name }}</a>
+                        {{ else if site.GetPage (printf "/constellations/%s" (replace (lower $name) " " "-")) }}
+                            {{/* Objects but no article yet: the page lists the objects */}}
+                           <a href="{{ (site.GetPage (printf "/constellations/%s" (replace (lower $name) " " "-"))).RelPermalink }}" class="active-atlas-link">{{ $name }}</a>
                         {{ else }}
                             <strong class="inactive-atlas-name">{{ $name }}</strong>
                         {{ end }}

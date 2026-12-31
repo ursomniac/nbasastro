@@ -1,0 +1,10 @@
+{{- /* v2.1 education: turns a front matter value into a list, so a single word, a list and a missing
+     value all work. Call: partial "education-list.html" VALUE . Returns a slice of strings. */ -}}
+{{- $out := slice -}}
+{{- if reflect.IsSlice . -}}
+  {{- range . }}{{ with string . }}{{ $out = $out | append . }}{{ end }}{{ end -}}
+{{- else if reflect.IsMap . -}}
+{{- else -}}
+  {{- with . }}{{ $out = $out | append (string .) }}{{ end -}}
+{{- end -}}
+{{- return $out -}}

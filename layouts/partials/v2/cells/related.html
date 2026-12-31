@@ -13,8 +13,14 @@
   {{- if gt $i 0 }}{{ $shown = $shown | append (index $all (sub $i 1)) }}{{ end }}
   {{- if and (ge $i 0) (lt (add $i 1) (len $all)) }}{{ $shown = $shown | append (index $all (add $i 1)) }}{{ end }}
 {{- end }}
+{{- /* v2.1: education pages and the articles they go with already link to each other (Education Hub cell, Read more) */}}
+{{- $paired := slice }}{{ if eq $page.Section "education" }}{{ $paired = partial "education-sources.html" $page }}
+  {{- /* An education page's own matches come first; the articles related to its source articles fill up the rest. */}}
+  {{- $rel = first 20 $rel }}{{ range $paired }}{{ range first 20 (site.RegularPages.Related .) }}{{ if and (ne . $page) (not (in $rel .)) }}{{ $rel = $rel | append . }}{{ end }}{{ end }}{{ end }}
+{{- end }}
 {{- $out := slice }}{{ $fill := slice }}
 {{- range $rel }}
+  {{- if or (in $paired .) (and (eq .Section "education") (in (partialCached "education-refs.html" . .RelPermalink) $page)) }}{{ continue }}{{ end }}
   {{- $sameMS := and $page.Params.miniseries (eq (string $page.Params.miniseries) (string .Params.miniseries)) }}
   {{- $sameS := and $page.Params.series .Params.series (intersect $page.Params.series .Params.series) }}
   {{- if not (or $sameMS $sameS) }}{{ if lt (len $out) 3 }}{{ $out = $out | append . }}{{ end }}

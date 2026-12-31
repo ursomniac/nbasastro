@@ -20,6 +20,7 @@
     <p class="article-byline">{{ . }}</p>
     {{ end }}
 
+    {{ partial "kh-question.html" . }}
     <div class="article-metadata">
       <span>By 
         {{ if .Params.authors }}

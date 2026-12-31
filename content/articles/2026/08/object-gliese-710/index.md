@@ -28,6 +28,7 @@ object_info:
   luminosity: "~0.037 L☉"
   closest_approach: "0.170 ly (~10,635 AU)"
   approach_time: "~1.29 million years"
+question: "Is another star going to pass close to the Sun?"
 ---
 
 ## History

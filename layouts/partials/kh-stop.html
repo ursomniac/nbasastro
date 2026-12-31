@@ -1,0 +1,20 @@
+{{- /* Knowledge Hub: one stop on a path. Call: partial "kh-stop.html" (dict "page" PAGE-or-false "title" "" "blurb" "" "n" "" "inside" SLUG) 
+     n: number shown on the line (parts and chapters); inside: the miniseries this leg is, so its own parts don't repeat the name. */ -}}
+{{- $p := .page }}{{ $inside := .inside | default "" }}
+{{- if $p }}
+{{- $img := partialCached "kh-pic.html" $p $p.RelPermalink }}
+<li class="kh2-stop">
+  <span class="kh2-dot" aria-hidden="true">{{ .n }}</span>
+  <a class="kh2-stoplink" href="{{ $p.RelPermalink }}" data-stop>
+    <span class="kh2-pic">{{ with $img }}{{ with .Fill "240x240 Center webp" }}<img src="{{ .RelPermalink }}" width="96" height="96" alt="" loading="lazy">{{ end }}{{ end }}</span>
+    <span class="kh2-words">
+      <span class="kh2-stoptitle">{{ .title | default $p.LinkTitle }}</span>
+      {{- with $p.Params.byline | default .blurb | default $p.Description }}<span class="kh2-stopblurb">{{ . }}</span>{{ end }}
+    </span>
+  </a>
+  {{- with $p.Params.miniseries }}{{ if ne . $inside }}{{ $ms := index hugo.Data.miniseries . }}{{ with site.GetPage (printf "/miniseries/%s" .) }}
+  <a class="kh2-from" href="{{ .RelPermalink }}">Part {{ index $p.Params "miniseries-sequence" }} of the miniseries {{ $ms.title }}</a>{{ end }}{{ end }}{{ end }}
+</li>
+{{- else }}
+<li class="kh2-stop is-soon"><span class="kh2-dot" aria-hidden="true">{{ .n }}</span><span class="kh2-words"><span class="kh2-stoptitle">{{ .title }}</span><span class="kh2-stopblurb">Coming soon</span></span></li>
+{{- end }}

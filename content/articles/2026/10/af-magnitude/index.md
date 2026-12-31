@@ -5,9 +5,9 @@ description: "The magnitude system, explained: how astronomers measure starlight
 byline: "A two-thousand-year-old ranking system, one very good fix in 1856, and the math that lets you compare a firefly to the Sun."
 authors: ["nbas-staff"]
 series: ["astronomical-frameworks"]
-knowledgetopics: ["observing-guides"]
 thumbnail: "star-icon.webp"
 banner: "banner.webp"
+knowledgepaths: ["know:ideas:1"]
 ---
 
 ## Introduction

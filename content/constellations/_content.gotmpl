@@ -1,0 +1,9 @@
+{{- /* Not an article. Gives every constellation that has Astro Explorer objects its own page, article or not
+     (layouts/constellations/term.html draws it). The list comes from data/ae_objects.json, which
+     scripts/update_explorer.py writes, so there is nothing to maintain here.
+     https://gohugo.io/content-management/content-adapters/ */ -}}
+{{- $names := dict }}
+{{- range hugo.Data.ae_objects }}{{ with .con }}{{ $names = merge $names (dict . true) }}{{ end }}{{ end }}
+{{- range $name, $_ := $names }}
+{{- $.AddPage (dict "kind" "term" "path" $name "title" $name) }}
+{{- end }}

@@ -2,10 +2,14 @@ baseURL = "https://nbasastro.org"
 locale = "en-us"
 title = "Northern Berkshire Astronomical Society"
 
+# Working notes kept beside an article (notes, notes.txt, notes.md) stay off the site.
+# https://gohugo.io/configuration/all/#ignorefiles
+ignoreFiles = ['/notes(\.txt|\.md)?$']
+
 [params]
   tagline = "Whatever your experience, you belong under our skies."
   logo = "images/nbas-grey.png"
-  site_version = "v2.0.2"
+  site_version = "v2.1.0"
   # Homepage welcome line, under "Welcome to the NBAS." Leave empty for no line.
   home_welcome = ""
 

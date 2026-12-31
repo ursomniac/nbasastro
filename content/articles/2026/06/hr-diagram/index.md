@@ -5,9 +5,9 @@ description: "Learn how the Hertzsprung-Russell diagram revolutionized our under
 authors: ["bob-donahue"]
 byline: "Stellar Astronomy's \"Swiss Army Knife\""
 series: ["astronomical-frameworks"]
-knowledgetopics: ["astronomy"]
 tags: ["stellar-evolution", "White Dwarfs", "giant-stars", "main-sequence stars"]
 thumbnail: "icon.webp"
+knowledgepaths: ["outward:stars", "know:ideas:2"]
 ---
 ## Introduction
 

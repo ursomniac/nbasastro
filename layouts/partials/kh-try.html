@@ -1,0 +1,11 @@
+{{- /* Knowledge Hub: quizzes and activities that belong with some articles.
+     Call: partial "kh-try.html" (dict "pages" ADDRESSES "topics" SLUGS). Returns a list of pages, newest first.
+     An activity belongs when one of its source_articles is in pages. A quiz (or activity) also belongs when its knowledgetopics names one of the topics. */ -}}
+{{- $pages := .pages }}{{ $topics := .topics | default slice }}{{ $out := slice }}
+{{- range (where site.RegularPages "Section" "in" (slice "education" "quizzes")).ByPublishDate.Reverse }}
+  {{- $p := . }}{{ $ok := false }}
+  {{- range .Params.source_articles }}{{ with site.GetPage . }}{{ if in $pages .RelPermalink }}{{ $ok = true }}{{ end }}{{ end }}{{ end }}
+  {{- if intersect (.Params.knowledgetopics | default slice) $topics }}{{ $ok = true }}{{ end }}
+  {{- if and $ok .Title }}{{ $out = $out | append $p }}{{ end }}
+{{- end }}
+{{- return $out -}}

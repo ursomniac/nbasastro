@@ -2,7 +2,6 @@
 title: "Distance Scavenger Hunt"
 date: 2027-03-17
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Fourteen figures from our Measuring Astronomical Distances miniseries, one from each article, and one question about each: what is the picture really telling you?"
 byline: "Fourteen figures, fourteen clues: can you read the map?"
@@ -510,6 +509,7 @@ quiz:
             Both are right. They answer different questions: how long the
             trip took, and how far away the quasar is now.
 
+knowledgepaths: ["distance"]
 ---
 {{< quiz >}}
 

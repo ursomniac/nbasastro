@@ -6,7 +6,6 @@ byline: "A look at (potentially) interesting new names of asteroids."
 authors: ["gareth-williams"]
 series: ["Gareth Talks about Asteroids"]
 tags: ["ASTEROID NAMES", "WGSBN"]
-knowledgetopics: ["astronomy"]
 sso_asteroids: ["(9660) Brucewillis","(463368) Eurytus","(533671) Nabu","(721153) Gunda","(721154) Heinz","(858334) Gioacchinopecci","(870437) Leilani"]
 ---
 

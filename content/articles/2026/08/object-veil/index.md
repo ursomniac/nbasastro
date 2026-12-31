@@ -23,6 +23,8 @@ object_info:
   age: "~21,000 yr"
   discoverer: "William Herschel (1784)"
   distance: "~2,360 ly"
+knowledgepaths: ["outward:nebulae"]
+question: "Which nebula is still lit by a shockwave 21,000 years later?"
 ---
 
 ## Introduction

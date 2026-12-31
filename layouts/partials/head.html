@@ -6,9 +6,12 @@
        have at least site.Params.astro_index_min_articles pages tagged with them.
        The catalog pages themselves (e.g. /dso_messier/) stay noindex.
      - $noindex_types: always noindex.
-     - miniseries term pages: noindex until at least one part is built. */}}
+     - Knowledge Hub (v2.1): the hub, its path pages and its topics (data/knowledge_hub.yaml) are indexed.
+       Empty topics, and any topic that is not in that file, stay noindex.
+     - miniseries term pages: noindex until at least one part is built.
+     - constellation term pages: noindex until at least one article is tagged with them. */}}
 {{ $astro_types := slice "dso_messier" "dso_ngc" "dso_caldwell" "dso_other" "stars_bright" "stars_exoplanet" "stars_exotic" "stars_multiple" "stars_nearby" "stars_variable" "sso_asteroids" "sso_comets" "sso_meteors" "sso_moons" "sso_planets" }}
-{{ $noindex_types := slice "knowledge-hub" "features" "tags" "outreach" "knowledgetopics" }}
+{{ $noindex_types := slice "features" "tags" "outreach" }}
 {{ $min_articles := site.Params.astro_index_min_articles | default 2 }}
 {{ $noindex := false }}
 {{ if in $noindex_types .Type }}
@@ -17,6 +20,12 @@
   {{ if or (ne .Kind "term") (lt (len .Pages) $min_articles) }}
     {{ $noindex = true }}
   {{ end }}
+{{ else if eq .Type "knowledgetopics" }}
+  {{ $noindex = true }}
+  {{ if eq .Kind "term" }}{{ $slug := path.Base .Path }}{{ if isset hugo.Data.knowledge_hub.topics $slug }}{{ with (partialCached "kh-topic.html" $slug $slug).pages }}{{ $noindex = false }}{{ end }}{{ end }}{{ end }}
+{{ else if and (eq .Type "constellations") (eq .Kind "term") (eq (len .Pages) 0) }}
+  {{/* A constellation page with objects but no article yet (content/constellations/_content.gotmpl). */}}
+  {{ $noindex = true }}
 {{ else if and (eq .Type "miniseries") (eq .Kind "term") (eq (len .Pages) 0) }}
   {{/* A miniseries term page stays noindex until its first part is built. */}}
   {{ $noindex = true }}
@@ -38,9 +47,11 @@
 {{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}
 {{ if not .IsHome }}{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $title }} | {{ site.Title }}">{{ end }}{{ end }}
 
-  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $title }} | {{ .Site.Title }}{{ end }}</title>
+  {{- /* v2.1: education pages have their own search title and description */}}
+  {{- $seo := partial "education-seo.html" . }}
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ $seo.title | default $title }} | {{ .Site.Title }}{{ end }}</title>
 
-  {{ with .Description }}
+  {{ with $seo.description | default .Description }}
   <meta name="description" content="{{ . }}" data-pagefind-meta="excerpt[content]">
   {{ else }}
   <meta name="description" content="{{ .Summary | plainify }}" data-pagefind-meta="excerpt[content]">
@@ -102,6 +113,8 @@
       (resources.Get "css/member-image.css")
       (resources.Get "css/keyvaluelist.css")
       (resources.Get "css/finder-chart-set.css")
+      (resources.Get "css/education.css")
+      (resources.Get "css/v2-explorer.css")
       (resources.Get "css/v2-phone.css")
   -}}
 
@@ -135,7 +148,8 @@
   {{- if eq $sec "quizzes" }}{{ $ptype = "Quiz" }}
   {{- else if eq $sec "articles" }}{{ $ptype = "Article" }}{{ if in $ser "nbas-newsletter" }}{{ $ptype = "Newsletter" }}{{ else if intersect $ser (slice "nbas-events" "nbas-announcements" "members-skies") }}{{ $ptype = "Club" }}{{ end }}
   {{- else if or (hasPrefix $sec "dso_") (hasPrefix $sec "sso_") (hasPrefix $sec "stars_") (eq $sec "explorer") }}{{ $ptype = "Sky object" }}
-  {{- else if eq $sec "guides" }}{{ $ptype = "Guide" }}{{ end }}
+  {{- else if eq $sec "guides" }}{{ $ptype = "Guide" }}
+  {{- else if and (eq $sec "education") .IsPage }}{{ $ptype = "Education" }}{{ end }}
   <meta data-pagefind-filter="type[content]" data-pagefind-meta="type[content]" content="{{ $ptype }}">
 
 {{/* ASTRONOMY */}}

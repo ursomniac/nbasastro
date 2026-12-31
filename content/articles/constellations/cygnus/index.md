@@ -24,7 +24,7 @@ stars_multiple: ["Albireo"]
 dso_messier: ["29"]
 dso_ngc: ["6960", "6992", "6946", "7000"]
 dso_caldwell: ["12", "33", "34"]
-dso_other: ["Sh2-101"]
+dso_other: ["Sh 2-101"]
 
 # The 6 Objects of Interest
 highlights:

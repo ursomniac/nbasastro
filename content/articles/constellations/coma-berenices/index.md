@@ -21,7 +21,7 @@ profile_data:
 # Taxonomy refs:
 dso_messier: ["64", "100"]
 dso_ngc: ["4173", "4565", "4889"]
-dso_other: ["HCG 61", "Melotte 111"]
+dso_other: ["Hickson 61", "Melotte 111"]
 
 # The 6 Objects of Interest
 highlights:

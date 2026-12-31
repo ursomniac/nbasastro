@@ -12,7 +12,6 @@ cascade:
 date: 2026-06-05
 authors: []
 series: ['getting-started']
-knowledgetopics: ['tech']
 description: "Information you want when considering a telescope!"
 byline: "Information you want when considering a telescope!"
 thumbnail: "icon.webp"

@@ -36,6 +36,8 @@ finder_charts:
       image:   "printable/m_67.jpg"
       caption: "Cnc · 25′ cluster · ~3.2–5.0 Gyr"
 
+knowledgepaths: ["outward:nebulae"]
+question: "How do some star clusters outlive all the others?"
 ---
 
 ## Born in Groups

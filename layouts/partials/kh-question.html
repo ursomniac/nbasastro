@@ -1,0 +1,2 @@
+{{- /* Knowledge Hub: the question an article answers, under its title. From question in its front matter. */ -}}
+{{- range slice | append .Params.question }}{{ with . }}<p class="kh2-asked">This article answers: <b>{{ . }}</b></p>{{ end }}{{ end -}}

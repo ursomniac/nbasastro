@@ -2,7 +2,6 @@
 title: "Bright Winter Stars"
 date: 2027-01-19
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Twelve questions on winter's brightest stars: why Canopus never rises here, what's hiding inside Castor and Capella, how Procyon got its name, and more."
 byline: "Test your knowledge on some of winter's brightest stars!"
@@ -358,6 +357,7 @@ quiz:
           explanation: >-
             They're about 0.74 AU apart, closer than Earth is to the Sun. A
             pair of faint red dwarfs orbits far beyond them.
+knowledgepaths: ["season"]
 ---
 
 {{< quiz >}}

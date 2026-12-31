@@ -1,4 +1,4 @@
-{{/* v2.0 top nav bar (task 1.3). Home, Read, Observe, Explore, Events, Club, then NBAS Store and New here?.
+{{/* v2.0 top nav bar (task 1.3). Home, Read, Observe, Explore, Learn/Educate (v2.1), Events, Club, then NBAS Store and New here?.
      Each menu opens a full-width panel below the bar. Read is final. Observe, Explore, Events and Club
      hold interim links (the v1.2 nav links) until their own tasks build them: 1.4, 1.5, 1.6 and 1.7.
      Search moves into the bar with the search task; until then it stays in the v1.2 sidebar. */}}
@@ -6,8 +6,8 @@
 <nav class="v2nav" aria-label="Main" data-pagefind-ignore="all">
   <div class="v2nav-bar">
     <a class="v2nav-item{{ if .IsHome }} is-current{{ end }}" href="/"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a>
-    {{- range slice "Read" "Observe" "Explore" "Events" "Club" }}
-    <button class="v2nav-item" type="button" aria-expanded="false" aria-controls="v2nav-{{ lower . }}">{{ . }}<svg aria-hidden="true" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    {{- range slice "Read" "Observe" "Explore" "Learn/Educate" "Events" "Club" }}
+    <button class="v2nav-item" type="button" aria-expanded="false" aria-controls="v2nav-{{ index (split (lower .) "/") 0 }}">{{ . }}<svg aria-hidden="true" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
     {{- end }}
     <span class="v2nav-spacer"></span>
     {{/* Search (task 3.8): the box opens a full-width results overlay under the bar (js/v2-search.js, Pagefind JS API). */}}
@@ -87,10 +87,19 @@
        with the same taxonomy keys, labels, order and counts, plus the latest Constellation Highlight. */}}
   <div class="v2nav-panel" id="v2nav-explore" hidden>
     <div class="v2nav-grid v2nav-grid-explore">
-      <a class="v2nav-link v2nav-explore-head" href="/explorer/"><span class="t">Astro Explorer · All objects</span><span class="d">Observational targets by catalog and type</span></a>
+      {{- /* The box that promotes Astro Explorer: a small map of tonight's sky, drawn when the site is built. Words: data/home_features.yaml */}}
+      {{- $sky := partialCached "v2/sky-now.html" "sky" }}{{ $say := hugo.Data.home_features.menu.explorer }}
+      <a class="v2nav-promo v2nav-explore-head" href="/explorer/">
+        <img src="{{ $sky.src }}" width="96" height="96" alt="" loading="lazy">
+        <span class="v2nav-promotext"><span class="t">Astro Explorer</span><span class="d">{{ replace $say.blurb "{n}" (string $sky.n) }}</span></span>
+        <span class="v2nav-go">{{ $say.cta }} →</span>
+      </a>
       {{- partial "v2/explore-links.html" (dict "current" "") }}
     </div>
   </div>
+
+  {{/* LEARN/EDUCATE (v2.1): Knowledge Hub and Education Hub, half each */}}
+  {{ partialCached "v2/learn-educate-card.html" . }}
 
   {{/* EVENTS (task 1.6). Left: every upcoming NBAS Event (series nbas-events) by event_date, soonest first.
        Right: NBAS Events and Announcements published in the last 30 days, newest first, up to 10.
@@ -167,3 +176,6 @@
 </nav>
 {{ with resources.Get "js/v2-search.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}
 {{ with resources.Get "js/v2-nav.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}
+{{/* Knowledge Hub: its styles, and the path bar on articles */}}
+{{ with resources.Get "css/v2-knowledge-hub.css" }}{{ with . | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}{{ end }}
+{{ with resources.Get "js/kh-trail.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}{{ end }}

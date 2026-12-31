@@ -1,0 +1,13 @@
+{{- /* v2.1 Knowledge Hub: small picture tile for an article, quiz or activity.
+     Call: partial "kh-item.html" (dict "page" PAGE "label" "text above the title" "blurb" true) */ -}}
+{{- $p := .page }}{{ $img := false }}
+{{- with $p.Params.banner }}{{ with $p.Resources.GetMatch . }}{{ $img = . }}{{ end }}{{ end }}
+{{- if not $img }}{{ with $p.Params.thumbnail }}{{ with $p.Resources.GetMatch . }}{{ $img = . }}{{ end }}{{ end }}{{ end }}
+{{- /* No banner or thumbnail: the first picture in the article */}}
+{{- if not $img }}{{ range $p.Resources.ByType "image" }}{{ if and (not $img) (in (slice "webp" "jpeg" "png") .MediaType.SubType) }}{{ $img = . }}{{ end }}{{ end }}{{ end }}
+<div class="kh-item">
+  <a class="kh-itempic" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ if $img }}{{ with $img.Fit "600x315 webp" }}<img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}{{ else }}<span class="kh-itemicon">{{ partial "icons/star.html" $p }}</span>{{ end }}</a>
+  {{- with .label }}<span class="v2home-label">{{ . }}</span>{{ end }}
+  <a class="kh-itemtitle" href="{{ $p.RelPermalink }}">{{ $p.LinkTitle }}</a>
+  {{- if .blurb }}{{ with $p.Params.byline | default $p.Description }}<span class="kh-itemblurb">{{ . }}</span>{{ end }}{{ end }}
+</div>

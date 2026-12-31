@@ -2,7 +2,6 @@
 title: "Winter Messier Objects"
 date: 2026-12-16
 series: ["astronomy-quiz"]
-knowledgetopics: ["quizzes"]
 level: "intermediate"
 description: "Twelve questions on the Messier objects of the winter sky -- a lost cluster, a borrowed globular, a nebula split in two, and why the Pleiades made a list of things not to mistake for comets."
 banner: "banner.webp"
@@ -435,5 +434,6 @@ quiz:
             "nebulous" stars turned out the same way. The Beehive is about
             600 light-years away and roughly 600 to 700 million years old.
 
+knowledgepaths: ["season"]
 ---
 {{< quiz >}}

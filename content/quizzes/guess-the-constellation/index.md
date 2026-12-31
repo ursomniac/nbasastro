@@ -6,8 +6,6 @@
 - "nbas-staff"
 "series":
 - "astronomy-quiz"
-"knowledgetopics":
-- "quizzes"
 "level": "beginner"
 "description": "Twelve star fields, no stick figures, no names -- can you pick the right constellation from four choices, using nothing but the stars themselves?"
 "thumbnail": "thumbnail.webp"
@@ -257,5 +255,6 @@
       "image": "lines/cygnus_lines.webp"
       "correct": false
       "explanation": "No, that's Cygnus, marked by Deneb and a long cross-shaped line of stars. This field's small parallelogram next to one bright star is a different pattern."
+knowledgepaths: ["new"]
 ---
 {{< quiz >}}

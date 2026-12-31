@@ -1,0 +1,41 @@
+{{- /* v2.1 catalog list. One template for all 15 catalogs: filter box, sortable columns, and only the columns this catalog has facts for. */}}
+{{- $k := .Data.Plural }}
+{{- $rows := slice }}{{ $types := false }}{{ $cons := false }}{{ $mags := false }}
+{{- range .Data.Terms }}{{ $i := partialCached "ae/label.html" .Page .Page.RelPermalink }}
+  {{- $n := 999999 }}{{ with findRE `\d+` .Page.Title 1 }}{{ if in (slice "dso_messier" "dso_caldwell" "dso_ngc" "sso_comets" "sso_asteroids") $k }}{{ $n = int (strings.TrimLeft "0" (index . 0) | default "0") }}{{ end }}{{ end }}
+  {{- if $i.con }}{{ $cons = true }}{{ end }}{{ if $i.mag }}{{ $mags = true }}{{ end }}
+  {{- $rows = $rows | append (merge $i (dict "sort" (printf "%08d-%s" $n (lower .Page.Title)))) }}{{ end }}
+{{- $types = hasPrefix $k "dso_" }}{{ $dated := not $cons }}
+{{- $mon := slice "" "Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec" }}
+<div class="ae-head"><p class="ae-back"><a href="/explorer/">← Astro Explorer</a></p><h1>{{ .Title }}</h1>
+<p class="ae-lede">{{ with .Description }}{{ strings.TrimSuffix "." . }}. {{ end }}We've written about {{ len $rows }} so far.</p></div>
+<div class="v2-article-layout v2-ae-layout">
+<div class="v2-article-col v2cat-col">
+{{- if gt (len $rows) 12 }}
+<div class="ae-tools" hidden><input type="search" id="ae-f" placeholder="{{ if $types }}Filter by name, type or constellation{{ else }}Filter by name{{ end }}" aria-label="Filter this list"><span id="ae-n" aria-live="polite"></span></div>{{ end }}
+<table class="v2cat-table ae-table" id="ae-t">
+<thead><tr><th data-c="0">Object</th>{{ if $types }}<th data-c="1">Type</th>{{ end }}{{ if $cons }}<th data-c="2">Constellation</th>{{ end }}{{ if $mags }}<th data-c="3" class="v2cat-n">Mag.</th>{{ end }}{{ if $cons }}<th data-c="4">Best in</th>{{ end }}{{ if $dated }}<th data-c="6">Latest article</th>{{ end }}<th data-c="5" class="v2cat-n">Articles</th></tr></thead>
+<tbody>
+{{- range $j, $r := sort $rows "sort" }}{{ $con := site.GetPage (printf "/constellations/%s" (replace (lower ($r.con | default "x")) " " "-")) }}
+<tr data-s="{{ lower (printf "%s %s %s %s %s" $r.label $r.name $r.names $r.type $r.con) }}">
+<td data-v="{{ $j }}"><a href="{{ $r.url }}">{{ partial "ae/sym.html" $r.sym }}<span><b>{{ $r.label }}</b>{{ with $r.name }}<i>{{ . }}</i>{{ end }}</span></a></td>
+{{- if $types }}<td data-v="{{ $r.type }}">{{ $r.type }}</td>{{ end }}
+{{- if $cons }}<td data-v="{{ $r.con | default "~" }}">{{ with $r.con }}{{ if $con }}<a class="q" href="{{ $con.RelPermalink }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}{{ end }}</td>{{ end }}
+{{- if $mags }}<td class="v2cat-n" data-v="{{ $r.mag | default 99 }}">{{ with $r.mag }}{{ printf "%.1f" (float .) }}{{ end }}</td>{{ end }}
+{{- if $cons }}<td data-v="{{ $r.best | default 99 }}">{{ with $r.best }}{{ index $mon (int .) }}{{ end }}</td>{{ end }}
+{{- if $dated }}{{ $l := index ($r.pages.ByPublishDate.Reverse) 0 }}<td data-v="-{{ $l.PublishDate.Unix }}"><a class="q" href="{{ $l.RelPermalink }}">{{ $l.Title }}</a></td>{{ end }}
+<td class="v2cat-n" data-v="-{{ len $r.pages }}">{{ len $r.pages }}</td></tr>
+{{- end }}
+</tbody></table>
+<p class="ae-none" id="ae-none" hidden>Nothing here matches that.</p>
+{{- if $cons }}<p class="ae-note">"Best in" is the month the object is highest at 9 p.m. Blank means we don't have that fact yet. {{ partial "ae/credit.html" . }}</p>{{ end }}
+</div>
+{{ partial "v2/ae-rail.html" . }}
+</div>
+<script>(function(){
+var t=document.getElementById('ae-t'),b=t.tBodies[0],rows=[].slice.call(b.rows),f=document.getElementById('ae-f'),n=document.getElementById('ae-n');
+if(f){f.parentNode.hidden=false;f.addEventListener('input',function(){var w=f.value.toLowerCase().split(/\s+/),c=0;rows.forEach(function(r){r.hidden=!w.every(function(x){return r.dataset.s.indexOf(x)>-1;});if(!r.hidden)c++;});n.textContent=f.value?c+' of '+rows.length:'';document.getElementById('ae-none').hidden=c>0;});}
+[].forEach.call(t.tHead.rows[0].cells,function(h,i){var bt=document.createElement('button');bt.type='button';bt.textContent=h.textContent;h.textContent='';h.appendChild(bt);if(!i)h.setAttribute('aria-sort','ascending');
+bt.addEventListener('click',function(){var up=h.getAttribute('aria-sort')!=='ascending';[].forEach.call(t.tHead.rows[0].cells,function(x){x.removeAttribute('aria-sort');});h.setAttribute('aria-sort',up?'ascending':'descending');
+rows.slice().sort(function(x,y){var a=x.cells[i].dataset.v,c=y.cells[i].dataset.v,d=(isNaN(a)||isNaN(c))?a.localeCompare(c):a-c;return(up?d:-d)||rows.indexOf(x)-rows.indexOf(y);}).forEach(function(r){b.appendChild(r);});});});
+})();</script>

@@ -5,7 +5,6 @@ description: "Learn how to observe Haumea and Makemake, two of the brightest dwa
 byline: "Two dwarf planets near opposition"
 authors: ["bob-donahue"]
 series: ["observing-challenges", "smart-scopes"]
-knowledgetopics: ["observing"]
 sso_planets: ["Haumea", "Makemake"]
 thumbnail: "icon.webp"
 
@@ -15,6 +14,7 @@ challenge:
   duration: "weeks"
   target: "Haumea and Makemake"
   window: "May-June 2026"
+knowledgepaths: ["smart:challenge:4"]
 ---
 
 {{< challenge-specs >}}

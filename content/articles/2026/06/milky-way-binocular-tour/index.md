@@ -9,8 +9,9 @@ tags: []
 thumbnail: "icon2.webp"
 banner: "banner.webp"
 dso_messier: ["6", "7", "11", "17"]
-dso_other: ["Cr 399"]
+dso_other: ["Collinder 399"]
 stars_bright: ["Deneb", "Antares", "Altair"]
+knowledgepaths: ["season:summer"]
 ---
 
 ## Introduction: The Summer Sky

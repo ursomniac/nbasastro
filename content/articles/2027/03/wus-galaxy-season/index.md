@@ -5,7 +5,6 @@ description: "Fourteen spring galaxies to find with a small telescope or smart s
 byline: "Fourteen smudges, and what each one isn't telling you"
 authors: ["bob-donahue"]
 series: ["whats-up-in-the-sky"]
-knowledgetopics: ["observing-guides"]
 thumbnail: "thumbnail.webp"
 banner: "banner.webp"
 dso_messier: ["58", "59", "60", "85", "89", "98"]
