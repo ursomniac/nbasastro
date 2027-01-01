@@ -1,0 +1,15 @@
+{{- /*
+layouts/shortcodes/fov-drift.html -- simulated eyepiece for FOV 5, "Why Things Drift Out of View".
+
+  {{< nbas-callout kind="exercise" title="Try it Out" >}}
+  Time a star as it drifts across the view.
+  {{< fov-drift >}}                    (a round eyepiece view)
+  {{< fov-drift show="lacaille" >}}    (Lacaille's diamond, 3 degree field)
+  {{< /nbas-callout >}}
+
+Markup and script: layouts/partials/fov-drift/widget.html. Its few styles are in the widget; the rest is the existing fov-calc block.
+*/ -}}
+{{- $id := printf "fovdrift-%d" .Ordinal -}}
+{{- with .Parent }}{{ $id = printf "fovdrift-%d-%d" .Ordinal $.Ordinal }}{{ end -}}
+{{- /* Blank lines inside a callout would let Markdown break the script, so they are removed (same fix as fov-calc). */ -}}
+{{ partial "fov-drift/widget.html" (dict "id" $id "show" (.Get "show" | default "eyepiece")) | replaceRE `\n\s*\n` "\n" | safeHTML }}

@@ -393,6 +393,7 @@ topics:
       - /articles/miniseries/fields-of-view/02-magnification
       - /articles/miniseries/fields-of-view/03-field-of-view
       - /articles/miniseries/fields-of-view/04-eye-relief
+      - /articles/miniseries/fields-of-view/05-drift
   smart-scopes:
     collect: [smart-scopes]
     pic: ["/articles/2026/12/smart-scope-xmas-gift", "banner.webp"]

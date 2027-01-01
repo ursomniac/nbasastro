@@ -1,0 +1,137 @@
+{{- /*
+layouts/partials/fov-drift/widget.html -- simulated eyepiece: time a star's drift.
+Input: dict "id" (unique element id) "show" ("eyepiece" | "lacaille").
+  true field = 50 deg / (telescope focal length / eyepiece focal length)            (FOV 3)
+  time across the middle = field x 3.989 min per degree / cos(declination)          (fov5-notes)
+  eyepiece: a star crossing h (0 to 1) of the way from the middle to the edge takes sqrt(1 - h^2) of that time
+  lacaille: diamond as wide as the 3-degree field; at height h it takes (1 - h) of the time
+Paths are drawn as straight lines (the real ones curve very slightly). Draft 2027-01-01 (Claude).
+*/ -}}
+{{- $id := .id -}}
+{{- $show := .show | default "eyepiece" -}}
+<style>
+.fov-drift-view { display: block; width: 320px; max-width: 100%; height: auto; margin: 1em auto 0.6em; }
+.fov-drift-controls { justify-content: center; }
+.fov-drift-controls button { font-size: 1em; padding: 0.35em 0.9em; }
+.fov-drift-controls button:disabled { opacity: 0.4; cursor: default; }
+.fov-drift-clock { min-width: 3.5em; text-align: right; font-variant-numeric: tabular-nums; color: #ffffff; font-size: 1.1em; }
+.fov-drift .fov-calc-hint { text-align: center; }
+</style>
+<div class="fov-calc fov-drift" id="{{ $id }}" data-show="{{ $show }}">
+  <div class="fov-calc-inputs">
+    {{- if eq $show "eyepiece" }}
+    <label>Telescope
+      <span class="fov-calc-field"><select data-k="f"><option value="660">4-inch refractor</option><option value="750">6-inch reflector</option><option value="1200" selected>8-inch Dobsonian</option><option value="1500">5-inch Maksutov</option></select></span>
+    </label>
+    <label>Eyepiece
+      <span class="fov-calc-field"><select data-k="e"><option value="25">25 mm</option><option value="10">10 mm</option></select></span>
+    </label>
+    <label>Star
+      <span class="fov-calc-field"><select data-k="star"><option value="0">Porrima</option><option value="1">Arcturus</option><option value="2">Dubhe</option><option value="3">Kochab</option><option value="m">Mystery star</option></select></span>
+    </label>
+    {{- end }}
+    <label>Clock speed
+      <span class="fov-calc-field"><select data-k="speed"><option value="1">real time</option><option value="10" selected>10&times; faster</option><option value="60">60&times; faster</option></select></span>
+    </label>
+  </div>
+  <canvas class="fov-drift-view" width="320" height="320" role="img" aria-label="Simulated eyepiece view. A bright star drifts from left to right."></canvas>
+  <div class="fov-calc-presets fov-drift-controls">
+    <button type="button" data-k="go">Start the drift</button>
+    <button type="button" data-k="mark" disabled>It's in!</button>
+    <span class="fov-drift-clock" data-k="clock">0:00</span>
+  </div>
+  <p class="fov-calc-hint" data-k="hint"></p>
+  <dl class="fov-calc-out" aria-live="polite"></dl>
+</div>
+<script>
+(function () {
+  var root = document.getElementById("{{ $id }}");
+  if (!root) return;
+  var q = function (k) { return root.querySelector('[data-k="' + k + '"]'); };
+  var LAC = root.dataset.show === "lacaille";
+  var STARS = [["Porrima", -1.6], ["Arcturus", 19.0], ["Dubhe", 61.6], ["Kochab", 74.0]];
+  var MYSTERY = [["Procyon", 5.2], ["Arcturus", 19.0], ["Dubhe", 61.6], ["Kochab", 74.0]];
+  var MIN_PER_DEG = 3.989;
+  var cv = root.querySelector("canvas"), ctx = cv.getContext("2d"), out = root.querySelector(".fov-calc-out");
+  var go = q("go"), mark = q("mark"), clock = q("clock"), hint = q("hint");
+  var S = 320, R = 150, dpr = window.devicePixelRatio || 1;
+  cv.width = S * dpr; cv.height = S * dpr; ctx.scale(dpr, dpr);
+  var field = [], i;
+  for (i = 0; i < 70; i++) field.push([Math.random() * 8 - 6.5, Math.random() * 2 - 1, 0.4 + Math.random() * 0.7, 0.25 + Math.random() * 0.45]);
+  var run = null, raf = 0;
+  function val(k) { var el = q(k); return el ? el.value : null; }
+  function mmss(t) { t = Math.round(t); return Math.floor(t / 60) + ":" + ("0" + t % 60).slice(-2); }
+  function words(t) { t = Math.round(t); var m = Math.floor(t / 60), s = t % 60; return (m ? m + " min " : "") + s + " s"; }
+  function halfWidth(h) { return LAC ? 1 - Math.abs(h) : Math.sqrt(1 - h * h); }
+  function setup() {
+    var F = LAC ? 3 : 50 / (parseFloat(val("f")) / parseFloat(val("e")));
+    var star, h = 0;
+    if (LAC) { star = ["the star", -45]; h = (Math.random() < 0.5 ? -1 : 1) * (0.15 + 0.65 * Math.random()); }
+    else if (val("star") === "m") star = MYSTERY[Math.floor(Math.random() * MYSTERY.length)];
+    else star = STARS[parseInt(val("star"), 10)];
+    var full = F * MIN_PER_DEG * 60 / Math.cos(star[1] * Math.PI / 180);
+    return { F: F, star: star, mystery: !LAC && val("star") === "m", h: h, full: full, base: F * MIN_PER_DEG * 60,
+             x: -halfWidth(h) - 0.12, sky: 0, last: null, t0: null, t1: null, speed: parseFloat(val("speed")) };
+  }
+  function shape() {
+    ctx.beginPath();
+    if (LAC) { ctx.moveTo(S / 2, S / 2 - R); ctx.lineTo(S / 2 + R, S / 2); ctx.lineTo(S / 2, S / 2 + R); ctx.lineTo(S / 2 - R, S / 2); ctx.closePath(); }
+    else ctx.arc(S / 2, S / 2, R, 0, 2 * Math.PI);
+  }
+  function dot(x, y, r, a) { ctx.globalAlpha = a; ctx.beginPath(); ctx.arc(S / 2 + x * R, S / 2 - y * R, r, 0, 2 * Math.PI); ctx.fill(); ctx.globalAlpha = 1; }
+  function draw() {
+    ctx.clearRect(0, 0, S, S);
+    shape(); ctx.fillStyle = "#03060d"; ctx.fill();
+    ctx.save(); shape(); ctx.clip();
+    ctx.fillStyle = "#ffffff";
+    var shift = run ? run.x : -0.3;
+    field.forEach(function (s) { dot(s[0] + shift + 1, s[1], s[2], s[3]); });
+    if (run) { ctx.fillStyle = "#fff6da"; dot(run.x, run.h, 7, 0.18); dot(run.x, run.h, 3.2, 1); }
+    ctx.restore();
+    shape(); ctx.strokeStyle = "#d1d1d1"; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.fillStyle = "#8f9bb0"; ctx.font = "12px sans-serif"; ctx.textAlign = "right"; ctx.fillText("west \u2192", S - 2, 14);
+  }
+  function tick(now) {
+    if (!run) return;
+    if (run.last !== null) { var dt = (now - run.last) / 1000 * run.speed; run.sky += dt; run.x += 2 * dt / run.full; }
+    run.last = now;
+    clock.textContent = mmss(run.t0 === null ? 0 : (run.t1 === null ? run.sky : run.t1) - run.t0);
+    draw();
+    if (run.t1 === null && run.x > halfWidth(run.h) + 0.6) { finish(true); return; }
+    if (run.t1 === null) raf = requestAnimationFrame(tick);
+  }
+  function row(a, b, n) { return "<dt>" + a + "</dt><dd><strong>" + b + "</strong>" + (n ? " <span>" + n + "</span>" : "") + "</dd>"; }
+  function finish(missed) {
+    cancelAnimationFrame(raf);
+    mark.disabled = true; mark.textContent = "It's in!"; go.textContent = "Start again";
+    if (missed) { hint.textContent = "The star has gone. Start again, and press the button once when it appears and once when it disappears."; run = null; return; }
+    var t = run.t1 - run.t0, calc = run.full * halfWidth(run.h), html = row("You timed", words(t));
+    if (LAC) {
+      var h = Math.max(0, 1 - t / run.full);
+      html += row("Calculated", words(calc));
+      html += row("So it passed", (h * 1.5).toFixed(1) + "&deg; from the middle", "really " + Math.abs(run.h * 1.5).toFixed(1) + "&deg; " + (run.h > 0 ? "above" : "below"));
+    } else if (run.mystery) {
+      var c = run.base / t;
+      html += row("Declination", c < 1 ? "about " + Math.round(Math.acos(c) * 180 / Math.PI) + "&deg;" : "close to 0&deg;", "from your time");
+      html += row("It was", run.star[0], "at " + run.star[1].toFixed(0) + "&deg;");
+    } else {
+      html += row("Calculated", words(calc), run.F.toFixed(run.F < 1 ? 2 : 1) + "&deg; of sky, declination " + run.star[1].toFixed(0).replace("-", "\u2212") + "&deg;");
+    }
+    out.innerHTML = html;
+    hint.textContent = "All times are sky time, whatever the clock speed.";
+  }
+  function reset() {
+    cancelAnimationFrame(raf); run = null; out.innerHTML = ""; clock.textContent = "0:00"; mark.disabled = true; mark.textContent = "It's in!"; go.textContent = "Start the drift";
+    hint.textContent = "Press Start. When the bright star comes in on the left, press \u201cIt's in!\u201d. When it slips out on the right, press again.";
+    draw();
+  }
+  go.addEventListener("click", function () { reset(); run = setup(); mark.disabled = false; go.textContent = "Start again"; raf = requestAnimationFrame(tick); });
+  mark.addEventListener("click", function () {
+    if (!run) return;
+    if (run.t0 === null) { run.t0 = run.sky; mark.textContent = "It's gone!"; }
+    else { run.t1 = run.sky; finish(false); }
+  });
+  root.querySelectorAll("select").forEach(function (s) { s.addEventListener("change", reset); });
+  reset();
+})();
+</script>
