@@ -71,6 +71,19 @@
   color: rgb(74, 163, 223);
 }
 
+/* quick-reference boxes (the facts to take outside: peak, window, Moon, rate). Gold bar across the
+   top and a faint gold wash, so a reader can find it again by scrolling. Use:
+   {{< nbas-callout kind="quick-reference" title="Quick Reference" >}} markdown list {{< /nbas-callout >}}
+   Added 2026-12-31 for Meteor Watch. */
+.article-body aside.nbas-callout-quick-reference {
+  background: rgba(212, 175, 55, 0.07);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-top: 4px solid rgb(212, 175, 55);
+}
+.article-body aside.nbas-callout-quick-reference ul {
+  margin-top: 0;
+}
+
 /* nbas-equation -- displayed equations (KaTeX HTML rendered at build time).
    Palette as callout.css: page #1a2a44, text #d1d1d1, muted #8f9bb0. */
 .article-body .nbas-equation {

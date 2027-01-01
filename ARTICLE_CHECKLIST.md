@@ -55,6 +55,20 @@ The keys for paths and topics are in `data/knowledge_hub.yaml`. Leave out any li
 - [ ] ACL/formula-driven articles: linear section-by-section drafting works better, since the structure is already fixed.
 - [ ] Keep prose consistent with PHILOSOPHY.md's voice: curious and direct, not academic, not breathless, accuracy non-negotiable, treat the reader as a capable adult.
 
+## Callout kinds
+
+`{{< nbas-callout kind="..." title="..." >}}` ... `{{< /nbas-callout >}}` (styles: `assets/css/callout.css`).
+
+| kind | Use it for |
+|---|---|
+| `note` (default) | A short aside |
+| `definition` | A key term, defined once |
+| `exercise` | "Try it Out" work |
+| `experiment` | Something to try for yourself |
+| `safety` | Warnings, such as anything involving the Sun |
+| `smart-scope` | How an idea applies to a smart scope |
+| `quick-reference` | The facts to take outside (event and Meteor Watch articles). Title it "Quick Reference" and put a Markdown list inside. |
+
 ## 7. Shortcode / rendering QA — do this before calling an article done
 
 - [ ] **A markdown table needs its header-separator row** (`|---|---|...`) or it silently renders as plain text through *any* Hugo shortcode wrapper — this isn't shortcode-specific, it's basic CommonMark/GFM table syntax, but it's an easy miss.
