@@ -1,9 +1,11 @@
 {{/* v2.0.1: the Astro Explorer rail (Explore cell, this catalog marked) in the article sidebar's frame
      and phone accordion. Used by object pages (astro-articles.html) and catalog lists (astro-numeric,
-     astro-alpha, astro-custom). */}}
+     astro-alpha, astro-custom), and by constellation pages, which also get the Neighboring
+     Constellations cell. */}}
 <details class="v2-rail-acc" data-pagefind-ignore>
-  <summary class="v2-rail-sum">Astro Explorer catalogs</summary>
+  <summary class="v2-rail-sum">{{ if eq .Data.Plural "constellations" }}Neighbors and catalogs{{ else }}Astro Explorer catalogs{{ end }}</summary>
   <aside class="v2-rail" aria-label="Astro Explorer">
+    {{ partial "v2/cells/neighbors.html" . }}
     {{ partial "v2/cells/explore.html" . }}
   </aside>
 </details>

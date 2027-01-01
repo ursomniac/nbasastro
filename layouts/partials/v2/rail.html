@@ -1,7 +1,8 @@
 {{/* v2.0 article sidebar frame (task 1.10). One slot on the right of article pages.
      Each cell is its own partial in v2/cells/ and returns nothing when it has nothing to show,
      so an empty cell never renders. Order (approved): Miniseries, Series,
-     Education Hub (v2.1, activities that refer to this article), Objects, Related,
+     Education Hub (v2.1, activities that refer to this article), Objects, Neighboring Constellations
+     (Constellation Highlights only), Related,
      Next meeting, NBAS calendar, On this page. No repeats: Related skips anything already in
      the Miniseries or Series cells, and the calendar starts after the next meeting.
      The sidebar scrolls with the page (no sticky positioning for now). */}}
@@ -10,6 +11,7 @@
     (partial "v2/cells/series.html" .)
     (partial "v2/cells/try-it.html" .)
     (partial "v2/cells/objects.html" .)
+    (partial "v2/cells/neighbors.html" .)
     (partial "v2/cells/related.html" .)
     (partial "v2/next-meeting.html" .)
     (partial "v2/cells/nbas-calendar.html" .)

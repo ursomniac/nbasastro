@@ -1,0 +1,26 @@
+{{/* Neighboring Constellations cell: the constellations that border this one, from
+     data/constellations_neighbors.yaml. Shows on Constellation Highlight articles (in v2/rail.html)
+     and on the Astro Explorer constellation pages (in v2/ae-rail.html); returns nothing elsewhere.
+     An article links to the neighbor's own article when it is published, otherwise to the neighbor's
+     Astro Explorer page. An Astro Explorer page links to the other Astro Explorer pages.
+     A neighbor with neither page shows as plain text, so there is never a dead link. */}}
+{{- $isArticle := eq .Layout "single-constellation" }}
+{{- $isTerm := and (eq .Kind "term") (eq .Data.Plural "constellations") }}
+{{- if or $isArticle $isTerm }}
+{{- $me := urlize (lower .Title) }}
+{{- $names := slice }}{{ range $n, $list := hugo.Data.constellations_neighbors }}{{ if eq (urlize (lower $n)) $me }}{{ $names = $list }}{{ end }}{{ end }}
+{{- $articles := dict }}{{ if $isArticle }}{{ range site.RegularPages }}{{ if eq .Layout "single-constellation" }}{{ $articles = merge $articles (dict (urlize (lower .Title)) .RelPermalink) }}{{ end }}{{ end }}{{ end }}
+{{- /* Matched by title, not address: the address of Boötes keeps its ö */}}
+{{- $terms := dict }}{{ with site.GetPage "/constellations" }}{{ range .Pages }}{{ $terms = merge $terms (dict (urlize (lower .Title)) .RelPermalink) }}{{ end }}{{ end }}
+{{- with $names }}
+<section class="v2-cell" id="neighbors">
+  <h2 class="v2-cell-label">Neighboring Constellations</h2>
+  <div class="v2-chips">
+  {{- range . }}
+    {{- $slug := urlize (lower .) }}
+    {{- $url := index $articles $slug | default (index $terms $slug) }}
+    {{- if $url }}<a class="v2-chip" href="{{ $url }}">{{ . }}</a>{{ else }}<span class="v2-chip v2-chip-plain">{{ . }}</span>{{ end }}
+  {{- end }}</div>
+</section>
+{{- end }}
+{{- end }}
