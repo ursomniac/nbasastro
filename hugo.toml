@@ -19,6 +19,9 @@ ignoreFiles = ['/notes(\.txt|\.md)?$']
 
   # RSS: sections whose pages go in the main feed (/index.xml).
   rss_home_sections = ["articles"]
+  # RSS: series left out of the articles-only feed (/articles/index.xml), which is for auto-posting.
+  # The main feed still carries them. These are the series the site search labels Newsletter or Club.
+  rss_articles_exclude_series = ["nbas-newsletter", "nbas-events", "nbas-announcements", "members-skies"]
 
   # Banner image map: [filename, X%, Y%, scale%]
   # X: 0=left 50=center 100=right
@@ -65,6 +68,7 @@ ignoreFiles = ['/notes(\.txt|\.md)?$']
   date = ["lastmod", "date", "publishDate"]
 
 # RSS feeds: home feed on; section/taxonomy/term feeds off by default.
+# The articles section has an articles-only feed (/articles/index.xml).
 # Series, miniseries, sso_planets and sso_meteors pages get feeds via the
 # [[cascade]] at the bottom. (Authors: add "/authors/**" there in v1.3.)
 [outputs]
@@ -222,6 +226,13 @@ ignoreFiles = ['/notes(\.txt|\.md)?$']
   [cascade.target]
     kind = "term"
     path = "{/series/**,/miniseries/**,/sso_planets/**,/sso_meteors/**}"
+
+# The articles-only feed, /articles/index.xml (see rss_articles_exclude_series above).
+[[cascade]]
+  outputs = ["html", "rss"]
+  [cascade.target]
+    kind = "section"
+    path = "/articles"
 
 # v2.0: the nightly star maps live in static/starmap (the deploy workflow writes them there).
 # Mounting that folder into assets as well lets the nav resize them with Hugo image processing.

@@ -194,10 +194,6 @@ Merope, has its own catalog number: NGC 1435, the Merope Nebula.
 
 ### The Taurus Dark Cloud
 
-{{< nbas-image width="400" align="right" src="ngc_1555-noirlab.webp"
-caption="T Tauri and NGC 1555, Hind's Variable Nebula. Credit: T. A. Rector/University of Alaska Anchorage, H. Schweiker/WIYN and NOIRLab/NSF/AURA, CC BY 4.0"
-alt="A small, fan-shaped reflection nebula glowing yellow-orange beside a bright star, T Tauri, against a dark, sparsely starred background." >}}
-
 Much of Taurus is darker than it should be. Spread across the region between the Pleiades and the
 Hyades, and on into Auriga, lies the Taurus Molecular Cloud: cold gas and dust about 430-450
 light-years away. In visible light, it shows up mostly as an absence -- patches of sky with too few

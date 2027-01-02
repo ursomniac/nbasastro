@@ -1,0 +1,16 @@
+{{- /* The page's sharing image, for og:image (partials/head.html) and the RSS feeds (_default/rss.xml).
+     Returns a dict: url, and type, width and height when the image is in the page bundle.
+     v2.0 (task 2.7, Bob): a Constellation Highlights banner is the sharing image only; it is used
+     only when the file is in the page bundle, otherwise the thumbnail or the default applies. */}}
+{{- $page := . }}
+{{- $img := false }}
+{{- with .Params.banner }}{{ with $page.Resources.GetMatch . }}{{ $img = . }}{{ end }}{{ end }}
+{{- if not $img }}{{ with .Params.thumbnail }}{{ with $page.Resources.Get . }}{{ $img = . }}{{ end }}{{ end }}{{ end }}
+{{- $out := dict "url" ("images/og-default.jpg" | absURL) }}
+{{- with $img }}
+  {{- $out = dict "url" .Permalink "type" .MediaType.Type }}
+  {{- if in (slice "jpeg" "png" "webp" "gif") .MediaType.SubType }}
+    {{- $out = merge $out (dict "width" .Width "height" .Height) }}
+  {{- end }}
+{{- end }}
+{{- return $out }}
